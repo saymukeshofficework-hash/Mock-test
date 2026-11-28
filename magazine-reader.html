@@ -23,6 +23,7 @@ const book=list.find(b=>b.id===id)||list[0];
 if(!book){$("msg").textContent="पत्रिका नहीं मिली / Magazine not found";return}
 $("title").textContent=book.hi;document.title=book.hi+" | TET Test Hub";$("total").textContent=book.pages;$("num").max=book.pages;
 const last=book.open?Math.min(book.pages,book.open+1):book.pages;
+if(book.buy){$("note").textContent="केवल ऑनलाइन पढ़ने के लिए · PDF डाउनलोड अलग से / Read online only, PDF download separate";$("buy").href=book.buy;$("buy").hidden=false}
 if(book.open){$("note").textContent="ऑनलाइन: पेज 1–"+book.open+" · पूरी किताब PDF में / Online: pages 1–"+book.open+", full book in PDF";if(book.buy){$("buy").href=book.buy;$("buy").hidden=false}}
 let page=1;try{page=Math.min(last,Math.max(1,parseInt(q.get("p")||localStorage.getItem("tth_book_page_"+book.id)||"1",10)||1))}catch(e){}
 const cache={};

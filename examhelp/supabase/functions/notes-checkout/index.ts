@@ -229,7 +229,7 @@ const MAX_DOWNLOADS = 10;
 const BOOKS: Record<string, { pages: number; hi: string; en: string; open?: number; buy?: string }> = {
   "hc-ag3": { pages: 75, hi: "न्यायालय भर्ती विशेषांक — MP हाई कोर्ट सहायक ग्रेड-3 (2026)", en: "Court Recruitment Special — MP High Court Assistant Grade-3 (2026)" },
   "mp-ca-hi": { pages: 75, hi: "सामान्य ज्ञान नवीन संस्करण — मध्यप्रदेश समसामयिकी (मई–नवंबर 2026)", en: "MP Current Affairs May–Nov 2026 (Hindi)" },
-  "mp-gk": { pages: 209, open: 21, buy: "/mp-gk-ebook/", hi: "मध्यप्रदेश सामान्य ज्ञान 5000 वन-लाइनर", en: "MP GK 5000 One-Liners" },
+  "mp-gk": { pages: 209, buy: "/mp-gk-ebook/", hi: "मध्यप्रदेश सामान्य ज्ञान 5000 वन-लाइनर", en: "MP GK 5000 One-Liners" },
   "mp-ca-en": { pages: 75, hi: "मध्यप्रदेश समसामयिकी (English) — मई–नवंबर 2026", en: "General Knowledge New Edition — MP Current Affairs May–Nov 2026 (English)" },
 };
 const LINK_SECONDS = 600;
