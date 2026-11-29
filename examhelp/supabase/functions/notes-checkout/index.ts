@@ -136,8 +136,8 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     title: "CTET पेपर 1 + पेपर 2 — 75 मॉक टेस्ट / CTET Paper 1 + Paper 2 — 75 Mock Tests",
   },
   "ugcnet-tests": {
-    // combo (owner, 2026-11-25): one ₹99 order opens UGC NET Paper 1 (netp1) and English Paper 2 (neteng)
-    amount: 9900,
+    // combo (owner, 2026-11-25): one ₹199 order opens UGC NET Paper 1 (netp1) and English Paper 2 (neteng)
+    amount: 19900,
     kind: "tests",
     file: "neteng", // private bucket "tests": neteng/02.json … 25.json and netp1/02.json … 25.json; test 1 of each is public
     also: ["netp1"],
