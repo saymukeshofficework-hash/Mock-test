@@ -832,7 +832,7 @@ function showMsg(hi, en) {
 function makeFreeTest() {
   // Each question template uses a test-wide index so its parameter combination
   // is unique across all 25 papers (250 questions per template family).
-  const testNo = Math.max(1, Math.min(25, Number(TEST_NO) || 1));
+  const testNo = 1; // Public browser code contains only the free Test 1 paper.
   const make = (s, hi, en, answer, wrong, shi, sen) => {
     const opts = [String(answer), ...wrong.map(String)];
     // Deterministic option order; questions remain distinct without relying on randomness.
