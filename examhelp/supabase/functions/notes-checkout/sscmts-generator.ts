@@ -153,25 +153,50 @@ export function makeSscMtsTest(requested: number) {
   }
   // General Awareness — rotate through verified fact bank with distinct question framing.
   for(let i=0;i<25;i++){
-    const k=base+i, f=factBank[k%factBank.length], variant=Math.floor(k/factBank.length)%4;
+    const k=base+i, f=factBank[k%factBank.length], variant=Math.floor(k/factBank.length)%6;
     const frames=[
       [f[0],f[1]],
       [`सही तथ्य चुनें: ${f[0]}`,`Choose the correct fact: ${f[1]}`],
       [`सामान्य जागरूकता: ${f[0]}`,`General awareness: ${f[1]}`],
-      [`निम्न प्रश्न का सही उत्तर क्या है? ${f[0]}`,`Select the correct answer: ${f[1]}`]
+      [`निम्न प्रश्न का सही उत्तर क्या है? ${f[0]}`,`Select the correct answer: ${f[1]}`],
+      [`परीक्षा अभ्यास प्रश्न: ${f[0]}`,`Exam practice question: ${f[1]}`],
+      [`इस तथ्य पर आधारित प्रश्न हल करें: ${f[0]}`,`Answer this fact-based question: ${f[1]}`]
     ];
     const [hi,en]=frames[variant];
-    const distractors=["उपरोक्त में से कोई नहीं","इनमें से कोई नहीं","निर्धारित नहीं","इनमें से दो"];
-    questions.push(makeQ("gk",hi,en,f[2],[distractors[(k+1)%4],distractors[(k+2)%4],distractors[(k+3)%4]],`सही उत्तर ${f[2]} है।`,`The correct answer is ${f[3]}.`,k));
+    const wrong: string[] = [];
+    for (let offset=1; wrong.length<3 && offset<=factBank.length; offset++) {
+      const candidate=factBank[(k+offset*7)%factBank.length][2];
+      if(candidate!==f[2] && !wrong.includes(candidate)) wrong.push(candidate);
+    }
+    questions.push(makeQ("gk",hi,en,f[2],wrong,`सही उत्तर ${f[2]} है।`,`The correct answer is ${f[3]}.`,k));
   }
   // English — vocabulary, grammar and usage, with varied contexts.
   for(let i=0;i<25;i++){
-    const k=base+i,t=i%5,who=nouns[k%nouns.length],verb=verbs[(k*3)%verbs.length];
-    if(t===0){const p=wordPairs[k%wordPairs.length];questions.push(makeQ("en",`Choose the synonym of “${p[0]}”.`,`Choose the synonym of “${p[0]}”.`,p[1],[p[2],p[3],"ordinary"],`“${p[0]}” means “${p[1]}”.`,`“${p[0]}” means “${p[1]}”.`,k));}
-    else if(t===1){const subj=["She","He","They","The workers","My friend"][k%5],v=["write","go","study","finish","carry"][k%5],correct=["writes","goes","study","finish","carries"][k%5];questions.push(makeQ("en",`Choose the correct verb: “${subj} ___ every day.”`,`Choose the correct verb: “${subj} ___ every day.”`,correct,[v,v+"s","is "+v],`Subject–verb agreement के अनुसार सही रूप “${correct}” है।`,`Subject–verb agreement requires “${correct}”.`,k));}
-    else if(t===2){const obj=["honest officer","university student","hour-long meeting","European visitor","useful tool"][k%5],art=[ "an","a","an","a","a"][k%5];questions.push(makeQ("en",`Choose the correct article: “___ ${obj}”.`,`Choose the correct article: “___ ${obj}”.`,art,[art==="a"?"an":"a","the","no article"],`सही article “${art}” है।`,`The correct article is “${art}”.`,k));}
-    else if(t===3){const pre=["interested","depend","good","afraid","famous"][k%5],p=["in","on","at","of","for"][k%5];questions.push(makeQ("en",`Choose the correct preposition: “${who} is ${pre} ___ this task.”`,`Choose the correct preposition: “${who} is ${pre} ___ this task.”`,p,["at","by","with"],`इस प्रयोग में सही preposition “${p}” है।`,`The correct preposition in this usage is “${p}”.`,k));}
-    else {const past=verb.endsWith("e")?verb+"d":verb+"ed";questions.push(makeQ("en",`Choose the correct past-tense verb: “Yesterday, ${who} ___ the task.”`,`Choose the correct past-tense verb: “Yesterday, ${who} ___ the task.”`,past,[verb,verb+"s","will "+verb],`“Yesterday” भूतकाल दर्शाता है; सही रूप “${past}” है।`,`“Yesterday” signals the past; the correct form is “${past}”.`,k));}
+    const k=base+i,t=i%5,slot=Math.floor(k/5);
+    if(t===0){
+      const p=wordPairs[slot%wordPairs.length],frames=["Choose the synonym of","Select the word closest in meaning to","Which option means the same as","Identify the synonym for","Choose the nearest meaning of","Find a word similar in meaning to"];
+      const prompt=frames[Math.floor(slot/wordPairs.length)%6];
+      questions.push(makeQ("en",`${prompt} “${p[0]}”.`,`${prompt} “${p[0]}”.`,p[1],[p[2],p[3],"ordinary"],`“${p[0]}” means “${p[1]}”.`,`“${p[0]}” means “${p[1]}”.`,k));
+    }
+    else if(t===1){
+      const subj=nouns[slot%nouns.length],v=verbs[Math.floor(slot/nouns.length)%verbs.length];
+      const correct=v.endsWith("y")?v.slice(0,-1)+"ies":/(s|x|z|ch|sh|o)$/.test(v)?v+"es":v+"s";
+      questions.push(makeQ("en",`Choose the correct verb: “${subj} ${"___"} every morning.”`,`Choose the correct verb: “${subj} ${"___"} every morning.”`,correct,[v,v+"ed","is "+v],`एकवचन subject के साथ सही रूप “${correct}” है।`,`A singular subject takes the form “${correct}”.`,k));
+    }
+    else if(t===2){
+      const items=[["honest officer","an"],["university student","a"],["hour-long meeting","an"],["European visitor","a"],["useful tool","a"],["MBA graduate","an"],["one-rupee coin","a"],["orange umbrella","an"],["historic building","a"],["FBI agent","an"],["unique idea","a"],["8-year-old child","an"],["uniformed guard","a"],["empty bottle","an"],["yellow bus","a"],["ice-cream seller","an"],["one-eyed cat","a"],["engineer","an"],["European country","a"],["interesting book","an"]];
+      const [obj,art]=items[slot%items.length];
+      questions.push(makeQ("en",`Choose the correct article: “___ ${obj}”.`,`Choose the correct article: “___ ${obj}”.`,art,[art==="a"?"an":"a","the","no article"],`सही article “${art}” है।`,`The correct article is “${art}”.`,k));
+    }
+    else if(t===3){
+      const pairs=[["interested","in","science projects"],["dependent","on","rainfall"],["good","at","solving puzzles"],["afraid","of","darkness"],["famous","for","its monuments"],["keen","on","learning languages"],["responsible","for","the report"],["similar","to","the original design"],["proud","of","the achievement"],["capable","of","quick calculations"],["aware","of","the rules"],["different","from","the earlier version"],["married","to","a doctor"],["apologised","for","the delay"],["believe","in","teamwork"],["listen","to","the instructions"],["suffer","from","a fever"],["belong","to","the library"],["apply","for","the position"],["agree","with","the decision"]];
+      const [phrase,p,obj]=pairs[slot%pairs.length];
+      questions.push(makeQ("en",`Choose the correct preposition: “The candidate is ${phrase} ___ ${obj}.”`,`Choose the correct preposition: “The candidate is ${phrase} ___ ${obj}.”`,p,["at","by","with"],`इस प्रयोग में सही preposition “${p}” है।`,`The correct preposition in this usage is “${p}”.`,k));
+    }
+    else {
+      const who=nouns[slot%nouns.length],verb=verbs[Math.floor(slot/nouns.length)%verbs.length],past=verb.endsWith("e")?verb+"d":verb+"ed";
+      questions.push(makeQ("en",`Choose the correct past-tense verb: “Yesterday, ${who} ___ the task.”`,`Choose the correct past-tense verb: “Yesterday, ${who} ___ the task.”`,past,[verb,verb+"s","will "+verb],`“Yesterday” भूतकाल दर्शाता है; सही रूप “${past}” है।`,`“Yesterday” signals the past; the correct form is “${past}”.`,k));
+    }
   }
   return {
     test: testNo,
