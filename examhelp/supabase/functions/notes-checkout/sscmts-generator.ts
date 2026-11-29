@@ -185,13 +185,15 @@ export function makeSscMtsTest(requested: number) {
     }
     else if(t===2){
       const items=[["honest officer","an"],["university student","a"],["hour-long meeting","an"],["European visitor","a"],["useful tool","a"],["MBA graduate","an"],["one-rupee coin","a"],["orange umbrella","an"],["historic building","a"],["FBI agent","an"],["unique idea","a"],["8-year-old child","an"],["uniformed guard","a"],["empty bottle","an"],["yellow bus","a"],["ice-cream seller","an"],["one-eyed cat","a"],["engineer","an"],["European country","a"],["interesting book","an"]];
-      const [obj,art]=items[slot%items.length];
-      questions.push(makeQ("en",`Choose the correct article: “___ ${obj}”.`,`Choose the correct article: “___ ${obj}”.`,art,[art==="a"?"an":"a","the","no article"],`सही article “${art}” है।`,`The correct article is “${art}”.`,k));
+      const [obj,art]=items[slot%items.length],frames=["Choose the correct article for","Select the correct article before","Which article completes","Fill in the blank with the correct article before","Identify the right article for","Choose the suitable article before"];
+      const frame=frames[Math.floor(slot/items.length)%6];
+      questions.push(makeQ("en",`${frame} “${obj}”: ___`,`${frame} “${obj}”: ___`,art,[art==="a"?"an":"a","the","no article"],`सही article “${art}” है।`,`The correct article is “${art}”.`,k));
     }
     else if(t===3){
-      const pairs=[["interested","in","science projects"],["dependent","on","rainfall"],["good","at","solving puzzles"],["afraid","of","darkness"],["famous","for","its monuments"],["keen","on","learning languages"],["responsible","for","the report"],["similar","to","the original design"],["proud","of","the achievement"],["capable","of","quick calculations"],["aware","of","the rules"],["different","from","the earlier version"],["married","to","a doctor"],["apologised","for","the delay"],["believe","in","teamwork"],["listen","to","the instructions"],["suffer","from","a fever"],["belong","to","the library"],["apply","for","the position"],["agree","with","the decision"]];
-      const [phrase,p,obj]=pairs[slot%pairs.length];
-      questions.push(makeQ("en",`Choose the correct preposition: “The candidate is ${phrase} ___ ${obj}.”`,`Choose the correct preposition: “The candidate is ${phrase} ___ ${obj}.”`,p,["at","by","with"],`इस प्रयोग में सही preposition “${p}” है।`,`The correct preposition in this usage is “${p}”.`,k));
+      const pairs=[["interested","in","science projects"],["dependent","on","rainfall"],["good","at","solving puzzles"],["afraid","of","darkness"],["famous","for","its monuments"],["keen","on","learning languages"],["responsible","for","the report"],["similar","to","the original design"],["proud","of","the achievement"],["capable","of","quick calculations"],["aware","of","the rules"],["different","from","the earlier version"],["satisfied","with","the result"],["known","for","public service"],["ready","for","the examination"],["suitable","for","the role"],["full","of","useful information"],["rich","in","natural resources"],["absent","from","the meeting"],["fond","of","classical music"]];
+      const [phrase,p,obj]=pairs[slot%pairs.length],frames=["Choose the correct preposition in","Select the suitable preposition for","Which preposition completes","Fill in the blank with the correct preposition in","Identify the right preposition in","Choose the proper preposition for"];
+      const frame=frames[Math.floor(slot/pairs.length)%6];
+      questions.push(makeQ("en",`${frame}: “The candidate is ${phrase} ___ ${obj}.”`,`${frame}: “The candidate is ${phrase} ___ ${obj}.”`,p,["at","by","with"],`इस प्रयोग में सही preposition “${p}” है।`,`The correct preposition in this usage is “${p}”.`,k));
     }
     else {
       const who=nouns[slot%nouns.length],verb=verbs[Math.floor(slot/nouns.length)%verbs.length],past=verb.endsWith("e")?verb+"d":verb+"ed";
