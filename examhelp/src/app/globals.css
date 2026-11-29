@@ -308,25 +308,28 @@ body.current-affairs-page header .current-affairs-search-icon {
 html[data-theme="dark"] .theme-blue{--brand-950:#e8f0ff;--brand-900:#cfe0ff;--brand-800:#9fc1ff;--brand-700:#3b6fd6;--brand-600:#4f86ee;--brand-500:#6fa0f8;--brand-100:#16284a;--brand-50:#101d36}
 html[data-theme="dark"] .theme-red{--brand-950:#ffecec;--brand-900:#ffd3d3;--brand-800:#ffa3a3;--brand-700:#c93a3a;--brand-600:#e05555;--brand-500:#f07a7a;--brand-100:#4a1616;--brand-50:#361010}
 
-/* Premium exam landing (ExamHero + .ex-premium), CTET first, 29 Nov 2026 */
-.ex-hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(125deg,#0a1633 0%,#13307a 38%,#3b2bb5 72%,#7c3aed 100%);background-size:200% 200%;animation:exHeroShift 14s ease-in-out infinite}
-.ex-hero-blob{position:absolute;z-index:-1;border-radius:9999px;filter:blur(60px);opacity:.55}
-.ex-hero-blob-a{width:22rem;height:22rem;top:-6rem;right:-5rem;background:#38bdf8;animation:exFloat 10s ease-in-out infinite}
-.ex-hero-blob-b{width:18rem;height:18rem;bottom:-7rem;left:-4rem;background:#f472b6;opacity:.35;animation:exFloat 12s ease-in-out infinite reverse}
-.ex-hero-grid{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(180deg,#000 10%,transparent 85%)}
-.ex-hero-badge{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);backdrop-filter:blur(6px);color:#fff;border-radius:9999px;padding:.35rem .85rem;font-size:.8rem;font-weight:700}
-.ex-hero-dot{width:.5rem;height:.5rem;border-radius:9999px;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:exPulse 1.8s infinite}
-.ex-hero-shine{background:linear-gradient(90deg,#fde68a,#f9a8d4,#93c5fd,#fde68a);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:exShine 6s linear infinite}
-.ex-hero-cta{display:inline-flex;align-items:center;justify-content:center;border-radius:.9rem;padding:.9rem 1.4rem;font-weight:800;color:#1e1b4b;background:linear-gradient(90deg,#fde047,#facc15 45%,#fb923c);box-shadow:0 10px 30px -8px rgba(250,204,21,.6);transition:transform .15s,box-shadow .15s}
-.ex-hero-cta:hover{transform:translateY(-2px);box-shadow:0 14px 34px -8px rgba(250,204,21,.75)}
-.ex-hero-time{min-width:4.2rem;text-align:center;color:#fff;border-radius:.9rem;padding:.6rem .5rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px)}
-.ex-hero-stat{border-radius:1rem;padding:.9rem;background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px)}
-.ex-premium .card{border-radius:1.1rem;box-shadow:0 12px 32px -18px rgba(29,78,216,.45)}
-.ex-premium section.card:not(.mock-test-card){background-image:linear-gradient(180deg,var(--brand-50),transparent 140px)}
+/* Premium exam landing (ExamHero + .ex-premium), corporate style, CTET first, 29 Nov 2026 */
+.ex-hero{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(1200px 500px at 85% -10%,rgba(59,130,246,.35),transparent 60%),linear-gradient(135deg,#060d1f 0%,#0b1d45 45%,#13306e 100%)}
+.ex-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#2563eb,#6366f1,#d4a537)}
+.ex-hero-glow{position:absolute;z-index:-1;width:34rem;height:34rem;right:-10rem;bottom:-18rem;border-radius:9999px;background:radial-gradient(circle,rgba(99,102,241,.35),transparent 65%);animation:exFloat 16s ease-in-out infinite}
+.ex-hero-grid{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 30% 30%,#000 20%,transparent 75%)}
+.ex-hero-badge{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(148,163,184,.3);background:rgba(15,23,42,.45);color:#e2e8f0;border-radius:9999px;padding:.35rem .85rem;font-size:.78rem;font-weight:600;letter-spacing:.01em}
+.ex-hero-dot{width:.45rem;height:.45rem;border-radius:9999px;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:exPulse 2s infinite}
+.ex-hero-accent{background:linear-gradient(90deg,#f5d58a,#e0b350 50%,#f8e3b0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ex-hero-cta{display:inline-flex;align-items:center;justify-content:center;border-radius:.75rem;padding:.9rem 1.5rem;font-weight:700;color:#0b1d45;background:linear-gradient(180deg,#fde68a,#f6c445);box-shadow:0 10px 28px -10px rgba(246,196,69,.7),inset 0 1px 0 rgba(255,255,255,.6);transition:transform .15s,box-shadow .15s}
+.ex-hero-cta:hover{transform:translateY(-1px);box-shadow:0 14px 32px -10px rgba(246,196,69,.85)}
+.ex-hero-panel{border-radius:1.25rem;padding:1.25rem 1.35rem;background:linear-gradient(160deg,rgba(30,41,59,.75),rgba(15,23,42,.6));border:1px solid rgba(148,163,184,.22);box-shadow:0 30px 60px -30px rgba(0,0,0,.7);backdrop-filter:blur(10px)}
+.ex-hero-time{text-align:center;color:#fff;border-radius:.75rem;padding:.65rem .4rem;background:rgba(255,255,255,.06);border:1px solid rgba(148,163,184,.2)}
+.ex-trust{background:var(--color-surface,#fff);border-bottom:1px solid rgba(15,23,42,.08);box-shadow:0 8px 24px -20px rgba(15,23,42,.5)}
+.ex-trust-ic{display:inline-flex;flex:none;align-items:center;justify-content:center;width:2.4rem;height:2.4rem;border-radius:.7rem;color:#fff;background:linear-gradient(135deg,#1d4ed8,#4f46e5)}
+.ex-premium .card{border-radius:1rem;border-color:rgba(15,23,42,.08);box-shadow:0 1px 2px rgba(15,23,42,.04),0 14px 32px -22px rgba(15,23,42,.35)}
+.ex-premium [id^="ex-"][id$="-h"],.ex-premium #gd-cd-h{position:relative;padding-left:.85rem}
+.ex-premium [id^="ex-"][id$="-h"]::before,.ex-premium #gd-cd-h::before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:4px;border-radius:4px;background:linear-gradient(180deg,#2563eb,#6366f1)}
+.ex-premium #ex-in-h + ul li{background:var(--color-surface,#fff);border:1px solid rgba(15,23,42,.08);transition:transform .15s,box-shadow .15s}
+.ex-premium #ex-in-h + ul li:hover{transform:translateY(-2px);box-shadow:0 12px 24px -16px rgba(29,78,216,.45)}
+.ex-premium #gd-cd-h ~ div > div{background:linear-gradient(160deg,#0b1d45,#1e3a8a)}
 .ex-premium .mock-test-card{transition:transform .15s,box-shadow .15s}
-.ex-premium .mock-test-card:hover{transform:translateY(-3px);box-shadow:0 16px 30px -16px rgba(59,43,181,.5)}
-@keyframes exHeroShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-@keyframes exFloat{0%,100%{transform:translate(0,0)}50%{transform:translate(-20px,18px)}}
-@keyframes exPulse{70%{box-shadow:0 0 0 8px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
-@keyframes exShine{to{background-position:200% center}}
-@media (prefers-reduced-motion:reduce){.ex-hero,.ex-hero-blob,.ex-hero-dot,.ex-hero-shine{animation:none}}
+.ex-premium .mock-test-card:hover{transform:translateY(-2px);box-shadow:0 14px 28px -18px rgba(29,78,216,.5)}
+@keyframes exFloat{0%,100%{transform:translate(0,0)}50%{transform:translate(-24px,-16px)}}
+@keyframes exPulse{70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+@media (prefers-reduced-motion:reduce){.ex-hero-glow,.ex-hero-dot{animation:none}}
