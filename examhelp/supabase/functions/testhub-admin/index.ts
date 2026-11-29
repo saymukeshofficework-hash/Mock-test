@@ -53,8 +53,23 @@ Deno.serve(async (req) => {
   } catch {
     return json({ error: "bad_json" }, 400);
   }
+  // admin password guessing: after 10 wrong passwords from one IP in 15 minutes, block that IP
+  // for the rest of the window (fails open if the check errors)
+  const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim();
+  const failKey = `admin_fail:ip:${ip}`;
+  const failOk = async (add: number) => {
+    if (!ip) return true;
+    try {
+      const { data, error } = await db.rpc("rate_hit", { p_key: failKey, p_window_seconds: 900, p_max: 10, p_add: add });
+      return error ? true : data !== false;
+    } catch {
+      return true;
+    }
+  };
+  if (!(await failOk(0))) return json({ error: "rate_limited", message: "बहुत ज़्यादा गलत पासवर्ड। 15 मिनट बाद कोशिश करें। / Too many wrong passwords. Try again in 15 minutes." }, 429);
   const want = users.get(String(body.username ?? "").trim().toLowerCase()) ?? "\u0000no-user";
   if (!safeEqual(await sha(String(body.password ?? "")), await sha(want))) {
+    await failOk(1);
     await new Promise((r) => setTimeout(r, 1200)); // slow down guessing
     return json({ error: "wrong_password" }, 401);
   }
