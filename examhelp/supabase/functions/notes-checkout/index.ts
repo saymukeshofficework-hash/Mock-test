@@ -280,6 +280,19 @@ function safeEqual(a: string, b: string) {
 }
 // Main-site login (tettesthub.in, Supabase project "ovaubhek…"). URL and anon key are public
 // (same values as js/site-config.js); the student's access token is checked on that project.
+// Rate limiter (rate_hit SQL function). Fails open: if the check itself errors, the
+// request goes through, so a DB hiccup never blocks a real buyer.
+const clientIp = (req: Request) => (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim();
+async function overLimit(key: string, windowSeconds: number, max: number): Promise<boolean> {
+  try {
+    const { data, error } = await db.rpc("rate_hit", { p_key: key, p_window_seconds: windowSeconds, p_max: max });
+    return !error && data === false;
+  } catch {
+    return false;
+  }
+}
+const busy = () => json({ error: "rate_limited", message: "बहुत ज़्यादा कोशिशें। कुछ मिनट बाद फिर कोशिश करें। / Too many attempts. Please try again in a few minutes." }, 429);
+
 const MAIN_URL = "https://ovaubhekxjtkodkhsybg.supabase.co";
 const MAIN_ANON =
   "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im92YXViaGVreGp0a29ka2hzeWJnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODc4NTk4NDMsImV4cCI6MjEwMzQzNTg0M30.KKDmp6mt2YEIKxI0BP5I7BvAgMAStNXJiwgUy3X4b2s";
@@ -409,6 +422,10 @@ Deno.serve(async (req) => {
       // link the order to the logged-in student so it unlocks on any device, even if the payment page reloads
       const buyer = await loggedInUser(body.access_token);
       if (p.kind === "tet" && !buyer) return json({ error: "login_required" }, 401);
+      // max 30 new orders per IP and 15 per student in 10 minutes (real buyers need 1–3)
+      const ip = clientIp(req);
+      if (ip && (await overLimit(`create:ip:${ip}`, 600, 30))) return busy();
+      if (buyer && (await overLimit(`create:user:${buyer}`, 600, 15))) return busy();
       const r = await fetch("https://api.razorpay.com/v1/orders", {
         method: "POST",
         headers: { "Content-Type": "application/json", Authorization: "Basic " + btoa(`${keyId}:${keySecret}`) },
@@ -498,6 +515,9 @@ Deno.serve(async (req) => {
       const pid = (body.payment_id ?? "").trim();
       const who = (body.contact ?? "").trim().toLowerCase();
       if (!pid.startsWith("pay_") || who.length < 5) return json({ error: "bad_request" }, 400);
+      // stop guessing payment id + email/phone: 10 tries per IP per hour
+      const rip = clientIp(req);
+      if (rip && (await overLimit(`recover:ip:${rip}`, 3600, 10))) return busy();
       const { data: ord } = await db.from("orders").select("*").eq("rzp_payment_id", pid).eq("status", "paid").maybeSingle();
       const digits = (s: string | null) => (s ?? "").replace(/\D/g, "").slice(-10);
       if (!ord || !(ord.email?.toLowerCase() === who || (digits(ord.phone) && digits(ord.phone) === digits(who)))) return json({ error: "not_found" }, 404);
@@ -545,7 +565,10 @@ Deno.serve(async (req) => {
       // logged-in students read the PDF inside the on-screen reader (rendered to canvas, no download button)
       const b = BOOKS[String(body.book ?? "")];
       if (!b?.pdf) return json({ error: "not_found" }, 404);
-      if (!(await loggedInUser(body.access_token))) return json({ error: "login_required" }, 401);
+      const reader = await loggedInUser(body.access_token);
+      if (!reader) return json({ error: "login_required" }, 401);
+      // whole-PDF fetch: 30 per student per hour (stops bulk scraping, normal reading needs a few)
+      if (await overLimit(`book_pdf:user:${reader}`, 3600, 30)) return busy();
       const { data, error } = await db.storage.from("notes").download(b.pdf);
       if (error || !data) return json({ error: "storage" }, 500);
       return new Response(data, { headers: { ...cors, "Content-Type": "application/octet-stream", "Cache-Control": "private, no-store" } });
