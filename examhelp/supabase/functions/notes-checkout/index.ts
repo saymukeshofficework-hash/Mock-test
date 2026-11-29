@@ -292,6 +292,58 @@ function newToken() {
   return btoa(String.fromCharCode(...b)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
 
+function makeMpgrbTest(requestedTestNo: number) {
+  // Each question template uses a test-wide index so its parameter combination
+  // is unique across all 25 papers (250 questions per template family).
+  const testNo = Math.max(1, Math.min(25, Number(requestedTestNo) || 1));
+  const make = (s, hi, en, answer, wrong, shi, sen) => {
+    const opts = [String(answer), ...wrong.map(String)];
+    // Deterministic option order; questions remain distinct without relying on randomness.
+    const shift = (testNo + hi.length + en.length) % opts.length;
+    const ordered = opts.slice(shift).concat(opts.slice(0, shift));
+    return {s,d:"m",a:ordered.indexOf(String(answer)),q:{hi,en},o:{hi:ordered,en:ordered},sol:{hi:shi,en:sen}};
+  };
+  const questions = [];
+  const words = ["BANK","LOAN","CASH","RURAL","MONEY","CROP","FARM","SAVE","CREDIT","VILLAGE"];
+  for (let i=0;i<40;i++) {
+    const k=(testNo-1)*10+Math.floor(i/4), type=i%4;
+    if(type===0) {
+      const n=5+Math.floor(k/10), step=2+(k%10), seq=[n,n+step,n+2*step,n+3*step], ans=n+4*step;
+      questions.push(make("reason",`श्रृंखला पूरी करें: ${seq.join(", ")}, ?`,`Complete the series: ${seq.join(", ")}, ?`,ans,[ans+step,ans-step,ans+2*step],`हर बार ${step} जोड़ने पर अगली संख्या ${ans} है।`,`Add ${step} each time; the next number is ${ans}.`));
+    } else if(type===1) {
+      const w=words[k%words.length], sh=1+Math.floor(k/words.length);
+      const ans=w.split("").map(ch=>String.fromCharCode((ch.charCodeAt(0)-65+sh)%26+65)).join("");
+      questions.push(make("reason",`हर अक्षर को ${sh} स्थान आगे बढ़ाएँ: ${w} का कोड क्या होगा?`,`Shift every letter forward by ${sh}: what is the code for ${w}?`,ans,[w,ans.split("").reverse().join(""),w.split("").reverse().join("")],`प्रत्येक अक्षर ${sh} स्थान आगे बढ़ाने पर ${ans} मिलता है।`,`Shifting each letter forward by ${sh} gives ${ans}.`));
+    } else if(type===2) {
+      const n=5+k, multiplier=3, ans=n*multiplier;
+      questions.push(make("reason",`यदि 1→3, 2→6, 3→9, तो ${n}→?`,`If 1→3, 2→6, 3→9, then ${n}→?`,ans,[ans+3,ans-2,n+3],`संख्या को 3 से गुणा करें: ${n} × 3 = ${ans}।`,`Multiply by 3: ${n} × 3 = ${ans}.`));
+    } else {
+      const x=10+Math.floor(k/40), y=10+(k%40), ans=x+y;
+      questions.push(make("reason",`${x} और ${y} का योग कितना है?`,`What is the sum of ${x} and ${y}?`,ans,[ans+5,ans-3,ans+10],`${x} + ${y} = ${ans}।`,`${x} + ${y} = ${ans}.`));
+    }
+  }
+  for (let i=0;i<40;i++) {
+    const k=(testNo-1)*8+Math.floor(i/5), type=i%5;
+    if(type===0) {
+      const v=20+k, rate=[10,15,20,25,30,40,50][k%7], ans=v*rate/100;
+      questions.push(make("quant",`${v} का ${rate}% कितना है?`,`What is ${rate}% of ${v}?`,ans,[ans+5,ans+10,Math.max(1,ans-5)],`${v} × ${rate}/100 = ${ans}।`,`${v} × ${rate}/100 = ${ans}.`));
+    } else if(type===1) {
+      const principal=500*(1+k), rate=[5,6,8,10,12][k%5], years=1+(k%3), ans=principal*rate*years/100;
+      questions.push(make("quant",`₹${principal} पर ${rate}% से ${years} वर्ष का साधारण ब्याज?`,`Simple interest on ₹${principal} at ${rate}% for ${years} year(s)?`,ans,[ans+50,Math.max(0,ans-50),ans+100],`SI = P × R × T / 100 = ₹${ans}।`,`SI = P × R × T / 100 = ₹${ans}.`));
+    } else if(type===2) {
+      const a=2+Math.floor(k/15), b=2+(k%15), ans=a*b;
+      questions.push(make("quant",`${a} × ${b} का मान ज्ञात करें।`,`Calculate ${a} × ${b}.`,ans,[ans+1,ans+2,ans+3],`${a} × ${b} = ${ans}।`,`${a} × ${b} = ${ans}.`));
+    } else if(type===3) {
+      const a=10+Math.floor(k/50), b=10+(Math.floor(k/10)%5), c=10+(k%10), ans=Number(((a+b+c)/3).toFixed(2));
+      questions.push(make("quant",`${a}, ${b}, ${c} का औसत कितना है?`,`What is the average of ${a}, ${b}, ${c}?`,ans,[Number((ans+2).toFixed(2)),Number((ans+4).toFixed(2)),Number(Math.max(0,ans-2).toFixed(2))],`औसत = (${a}+${b}+${c}) ÷ 3 = ${ans}।`,`Average = (${a}+${b}+${c}) ÷ 3 = ${ans}.`));
+    } else {
+      const price=100*(1+k), disc=[5,10,15,20,25][k%5], ans=price*(100-disc)/100;
+      questions.push(make("quant",`₹${price} की वस्तु पर ${disc}% छूट के बाद कीमत?`,`Price after a ${disc}% discount on ₹${price}?`,ans,[ans+10,ans-10,price],`कीमत = ₹${price} × (100−${disc})/100 = ₹${ans}।`,`Price = ₹${price} × (100−${disc})/100 = ₹${ans}.`));
+    }
+  }
+  return {test:testNo,title:{hi:"मध्य प्रदेश ग्रामीण बैंक — मॉक टेस्ट " + testNo,en:"Madhya Pradesh Gramin Bank — Mock Test " + testNo},sections:[{key:"reason",label:{hi:"रीजनिंग / तार्किक क्षमता",en:"Reasoning Ability"}},{key:"quant",label:{hi:"संख्यात्मक योग्यता",en:"Numerical Ability"}}],questions};
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors });
   if (req.method !== "POST") return json({ error: "method" }, 405);
@@ -506,7 +558,11 @@ Deno.serve(async (req) => {
         if (!(await loggedInUser(body.access_token))) return json({ error: "login_required" }, 401);
         const folder = String(body.series ?? "");
         if (!Object.values(PRODUCTS).some((x) => x.kind === "tests" && (x.file === folder || !!x.also?.includes(folder)))) return json({ error: "not_found" }, 404);
-        const { data, error } = await db.storage.from("tests").download(`${folder}/${String(n).padStart(2, "0")}.json`);
+        if (folder === "mpgrb") {
+        const data = makeMpgrbTest(n);
+        return json(data, 200);
+      }
+      const { data, error } = await db.storage.from("tests").download(`${folder}/${String(n).padStart(2, "0")}.json`);
         if (error || !data) return json({ error: "no_test" }, 404);
         return new Response(await data.text(), { headers: { ...cors, "Content-Type": "application/json", "Cache-Control": "private, max-age=600" } });
       }
