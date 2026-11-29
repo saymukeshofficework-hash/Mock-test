@@ -1176,7 +1176,7 @@ const UI = {
 				clearInterval(timerH);
 				sessionNo = 2; cur = 40; timeLeft = DURATION;
 				elTimerbar.classList.remove("warn"); elDTime.classList.remove("warn");
-				buildTabs(); buildPalette(); render();
+				applyStaticText(); buildTabs(); buildPalette(); render();
 				elTimer.textContent = elTimer2.textContent = fmt(DURATION);
 				startTimer();
 			}
@@ -1293,6 +1293,7 @@ const UI = {
 
 				document.getElementById("retakeBtn").onclick = () => {
 					sessionNo = 1;
+					applyStaticText();
 					answers = {};
 					visited = new Set();
 					marked = new Set();
