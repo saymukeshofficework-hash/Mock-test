@@ -5,7 +5,12 @@ type Question = { s: string; d: "m"; a: number; q: Bilingual; o: { hi: string[];
 const makeQ = (s: string, hi: string, en: string, answer: string | number, wrong: (string | number)[], shi: string, sen: string, seed: number): Question => {
   const a = String(answer);
   const opts = [a, ...wrong.map(String).filter((x, i, all) => x !== a && all.indexOf(x) === i)].slice(0, 4);
-  while (opts.length < 4) opts.push(String(Number(a) + 11 + opts.length + seed));
+  const textFillers = ["none of these", "all of these", "not applicable", "cannot be determined"];
+  while (opts.length < 4) {
+    const numeric = Number(a);
+    const filler = Number.isFinite(numeric) ? String(numeric + 11 + opts.length + seed) : textFillers.find((x) => !opts.includes(x))!;
+    opts.push(filler);
+  }
   const shift = seed % 4;
   const ordered = opts.slice(shift).concat(opts.slice(0, shift));
   return { s, d: "m", a: ordered.indexOf(a), q: { hi, en }, o: { hi: ordered, en: ordered }, sol: { hi: shi, en: sen } };
@@ -190,10 +195,10 @@ export function makeSscMtsTest(requested: number) {
       questions.push(makeQ("en",`${frame} “${obj}”: ___`,`${frame} “${obj}”: ___`,art,[art==="a"?"an":"a","the","no article"],`सही article “${art}” है।`,`The correct article is “${art}”.`,k));
     }
     else if(t===3){
-      const pairs=[["interested","in","science projects"],["dependent","on","rainfall"],["good","at","solving puzzles"],["afraid","of","darkness"],["famous","for","its monuments"],["keen","on","learning languages"],["responsible","for","the report"],["similar","to","the original design"],["proud","of","the achievement"],["capable","of","quick calculations"],["aware","of","the rules"],["different","from","the earlier version"],["satisfied","with","the result"],["known","for","public service"],["ready","for","the examination"],["suitable","for","the role"],["full","of","useful information"],["rich","in","natural resources"],["absent","from","the meeting"],["fond","of","classical music"]];
-      const [phrase,p,obj]=pairs[slot%pairs.length],frames=["Choose the correct preposition in","Select the suitable preposition for","Which preposition completes","Fill in the blank with the correct preposition in","Identify the right preposition in","Choose the proper preposition for"];
-      const frame=frames[Math.floor(slot/pairs.length)%6];
-      questions.push(makeQ("en",`${frame}: “The candidate is ${phrase} ___ ${obj}.”`,`${frame}: “The candidate is ${phrase} ___ ${obj}.”`,p,["at","by","with"],`इस प्रयोग में सही preposition “${p}” है।`,`The correct preposition in this usage is “${p}”.`,k));
+      const pairs=[["The candidate","interested","in","science projects"],["The crop","dependent","on","rainfall"],["The student","good","at","solving puzzles"],["The child","afraid","of","darkness"],["The city","famous","for","its monuments"],["The learner","keen","on","learning languages"],["The officer","responsible","for","the report"],["The model","similar","to","the original design"],["The team","proud","of","the achievement"],["The student","capable","of","quick calculations"],["The applicant","aware","of","the rules"],["The model","different","from","the earlier version"],["The candidate","satisfied","with","the result"],["The officer","known","for","public service"],["The candidate","ready","for","the examination"],["The applicant","suitable","for","the role"],["The book","full","of","useful information"],["The region","rich","in","natural resources"],["The employee","absent","from","the meeting"],["The student","fond","of","classical music"]];
+      const [subject,phrase,p,obj]=pairs[slot%pairs.length],frames=["Choose the correct preposition in","Select the suitable preposition for","Which preposition completes","Fill in the blank with the correct preposition in","Identify the right preposition in","Choose the proper preposition for"];
+      const frame=frames[Math.floor(slot/pairs.length)%6],wrong=["in","on","at","of","for","with","to","from","by"].filter((x)=>x!==p).slice(0,3);
+      questions.push(makeQ("en",`${frame}: “${subject} is ${phrase} ___ ${obj}.”`,`${frame}: “${subject} is ${phrase} ___ ${obj}.”`,p,wrong,`इस प्रयोग में सही preposition “${p}” है।`,`The correct preposition in this usage is “${p}”.`,k));
     }
     else {
       const who=nouns[slot%nouns.length],verb=verbs[Math.floor(slot/nouns.length)%verbs.length],past=verb.endsWith("e")?verb+"d":verb+"ed";
