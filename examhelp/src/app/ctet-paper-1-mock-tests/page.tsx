@@ -1,3 +1,4 @@
+import { CtetPaperTabs } from "@/components/landing/CtetPaperTabs";
 import { ExamLanding } from "@/components/landing/ExamLanding";
 import { pageMeta } from "@/lib/seo";
 
@@ -10,5 +11,5 @@ export const metadata = pageMeta({
 
 // CTET Paper 1 (Classes 1–5), series ctet1, added 2026-11-25.
 export default function Page() {
-  return <ExamLanding id="ctet1" />;
+  return <ExamLanding id="ctet1" tabs={<CtetPaperTabs active="ctet1" />} />;
 }
