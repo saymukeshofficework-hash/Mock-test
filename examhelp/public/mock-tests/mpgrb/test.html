@@ -881,8 +881,21 @@ function makeFreeTest() {
   return {test:testNo,title:{hi:"मध्य प्रदेश ग्रामीण बैंक — मॉक टेस्ट " + testNo,en:"Madhya Pradesh Gramin Bank — Mock Test " + testNo},sections:[{key:"reason",label:{hi:"रीजनिंग / तार्किक क्षमता",en:"Reasoning Ability"}},{key:"quant",label:{hi:"संख्यात्मक योग्यता",en:"Numerical Ability"}}],questions};
 }
 function loadTest() {
-  // All 25 tests are free; no payment API, token, or login gate is used.
-  return Promise.resolve(makeFreeTest());
+  const n = Math.max(1, Math.min(25, Number(TEST_NO) || 1));
+  if (n === 1) return Promise.resolve(makeFreeTest());
+  let token = "";
+  try { token = localStorage.getItem("testhub_dl_mpgrb-tests") || ""; } catch (e) {}
+  if (token.length < 20) return Promise.reject(new Error("locked"));
+  const anon = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6bnVsZXB6ZGl6aHpoam11dnlyb2kiLCJyb2xlIjoiYW5vbiIsImlhdCI6MTc5MTEyMTkyMiwiZXhwIjoyMTA2Njk3OTIyfQ.XoqC6vNDJkEAxgtXLVPCpTxocv3lAa-ZBeg69OdbhdU";
+  return fetch("https://znulepzdihzhjmuvyroi.supabase.co/functions/v1/notes-checkout", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", apikey: anon, Authorization: "Bearer " + anon },
+    body: JSON.stringify({ action: "test", token, series: "mpgrb", n })
+  }).then(async (r) => {
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error === "not_found" ? "locked" : "unavailable");
+    return data;
+  });
 }
 loadTest()
   .then((d) => { SECTIONS = d.sections; Q = d.questions; boot(); })
