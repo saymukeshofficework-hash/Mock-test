@@ -216,6 +216,12 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     downloadName: "TETTESTHUB-MP-Mahila-Supervisor-One-Liner.pdf",
     title: "मध्यप्रदेश महिला पर्यवेक्षक वन-लाइनर (ट्रिक सहित) — PDF",
   },
+  "igk-pdf": {
+    amount: 9900, // ₹99 in paise; guest PDF sale from /india-gk-ebook/ (no login)
+    file: "India-GK-One-Liner-TETTESTHUB.pdf",
+    downloadName: "TETTESTHUB-India-GK-One-Liner.pdf",
+    title: "भारत सामान्य ज्ञान वन-लाइनर (ट्रिक सहित) — PDF",
+  },
 };
 // TET subject series sold on tettesthub.in/tet/ (₹99 each, login required). The main site's
 // tet-unlock function reads paid orders via "tet_paid" and adds the tests to the student's profile.
@@ -232,9 +238,11 @@ const SERIES_FREE_UNTIL: Record<string, number> = {}; // every series locked at 
 const MAX_DOWNLOADS = 10;
 // Read-only e-books (owner, 2026-11-16): page images in the private "books" bucket
 // (books/<id>/p-01.jpg …). Any logged-in main-site student can read; no PDF is ever served.
-const BOOKS: Record<string, { pages: number; hi: string; en: string }> = {
+// "open": only pages 1..open can be read online; the rest is sold as the PDF (e.g. mp-gk → product mpgk-pdf).
+const BOOKS: Record<string, { pages: number; hi: string; en: string; open?: number; buy?: string; pdf?: string }> = {
   "hc-ag3": { pages: 75, hi: "न्यायालय भर्ती विशेषांक — MP हाई कोर्ट सहायक ग्रेड-3 (2026)", en: "Court Recruitment Special — MP High Court Assistant Grade-3 (2026)" },
   "mp-ca-hi": { pages: 75, hi: "सामान्य ज्ञान नवीन संस्करण — मध्यप्रदेश समसामयिकी (मई–नवंबर 2026)", en: "MP Current Affairs May–Nov 2026 (Hindi)" },
+  "mp-gk": { pages: 209, buy: "/mp-gk-ebook/", pdf: "MP-GK-One-Liner-TETTESTHUB.pdf", hi: "मध्यप्रदेश सामान्य ज्ञान 5000 वन-लाइनर", en: "MP GK 5000 One-Liners" },
   "mp-ca-en": { pages: 75, hi: "मध्यप्रदेश समसामयिकी (English) — मई–नवंबर 2026", en: "General Knowledge New Edition — MP Current Affairs May–Nov 2026 (English)" },
 };
 const LINK_SECONDS = 600;
@@ -460,7 +468,17 @@ Deno.serve(async (req) => {
     }
 
     case "book_list": {
-      return json({ books: Object.entries(BOOKS).map(([id, b]) => ({ id, ...b })) });
+      return json({ books: Object.entries(BOOKS).map(([id, b]) => ({ id, pages: b.pages, hi: b.hi, en: b.en, open: b.open, buy: b.buy, pdf: !!b.pdf })) });
+    }
+
+    case "book_pdf": {
+      // logged-in students read the PDF inside the on-screen reader (rendered to canvas, no download button)
+      const b = BOOKS[String(body.book ?? "")];
+      if (!b?.pdf) return json({ error: "not_found" }, 404);
+      if (!(await loggedInUser(body.access_token))) return json({ error: "login_required" }, 401);
+      const { data, error } = await db.storage.from("notes").download(b.pdf);
+      if (error || !data) return json({ error: "storage" }, 500);
+      return new Response(data, { headers: { ...cors, "Content-Type": "application/octet-stream", "Cache-Control": "private, no-store" } });
     }
 
     case "book_pages": {
@@ -470,8 +488,10 @@ Deno.serve(async (req) => {
       if (!(await loggedInUser(body.access_token))) return json({ error: "login_required" }, 401);
       const from = Math.max(1, Math.min(b.pages, parseInt(String(body.from ?? "1"), 10) || 1));
       const count = Math.max(1, Math.min(4, parseInt(String(body.count ?? "2"), 10) || 2));
+      const last = Math.min(b.pages, b.open ?? b.pages);
+      if (from > last) return json({ error: "locked", open: last });
       const paths = [];
-      for (let n = from; n < from + count && n <= b.pages; n++) paths.push(`${body.book}/p-${String(n).padStart(2, "0")}.jpg`);
+      for (let n = from; n < from + count && n <= last; n++) paths.push(`${body.book}/p-${String(n).padStart(2, "0")}.jpg`);
       const { data, error } = await db.storage.from("books").createSignedUrls(paths, 180);
       if (error || !data) return json({ error: "storage" }, 500);
       return json({ pages: b.pages, from, urls: data.map((d) => d.signedUrl) });

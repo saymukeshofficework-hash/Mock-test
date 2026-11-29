@@ -16,7 +16,7 @@ export type GdCfg = {
 const GD: GdCfg = { series: "pcgd", examAt: "2026-12-09T00:00:00+05:30", dateHi: "9 दिसंबर से", path: "/mp-police-constable-gd-mock-tests/" };
 const loginFor = (c: GdCfg) => `/login.html?next=/examhelp${c.path}`;
 
-function useLeft(c: GdCfg = GD) {
+export function useLeft(c: GdCfg = GD) {
   const EXAM_AT = new Date(c.examAt).getTime();
   const [left, setLeft] = useState<number | null>(null);
   useEffect(() => {
@@ -28,7 +28,7 @@ function useLeft(c: GdCfg = GD) {
   return left;
 }
 
-function useAccount(c: GdCfg = GD) {
+export function useAccount(c: GdCfg = GD) {
   const S = MOCK_SERIES[c.series];
   const [st, setSt] = useState({ ready: false, loggedIn: false, unlocked: false });
   useEffect(() => {

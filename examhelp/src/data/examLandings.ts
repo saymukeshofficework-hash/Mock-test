@@ -22,6 +22,8 @@ export type ExamLandingCfg = GdCfg & {
   sourceHi: string; // official source, as printed on the page
   sourceUrl: string;
   label: string; // short name for the sticky bar
+  premium?: boolean; // gradient hero + premium card style (ExamHero)
+  packCount?: number; // tests opened by one payment, if more than this series
 };
 
 const CTET = {
@@ -37,6 +39,8 @@ const CTET = {
   packHi: "CTET पेपर 1 + पेपर 2 के सभी 75 टेस्ट",
   packEn: "all 75 CTET Paper 1 + Paper 2 tests",
   label: "CTET",
+  premium: true,
+  packCount: 75,
 };
 
 const NET = {
