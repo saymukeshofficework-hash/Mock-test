@@ -125,6 +125,9 @@ export function forgetOtherAccountTokens() {
   }
 }
 
+/** Products whose ?buy= link must not open Razorpay by itself (owner, 2026-11-29). */
+const TAP_FIRST = ["ctet-tests"];
+
 /**
  * After the login page sends the student back with ?buy=<product>, runs `start(product)` once
  * (opens Razorpay) if they are now logged in, and removes the parameter from the address bar.
@@ -139,6 +142,13 @@ export function resumeBuyAfterLogin(products: string[], start: (product: string)
       if (/Android/i.test(navigator.userAgent)) openInRealBrowser(product);
       return;
     }
+    // CTET ad link: show the page first; Razorpay opens only after the student taps Buy/Unlock.
+    // `go=1` is added by buyNotes when that tap sent them to login, so it opens right after login.
+    if (TAP_FIRST.includes(product) && u.searchParams.get("go") !== "1") {
+      u.searchParams.delete("buy");
+      history.replaceState(null, "", u.pathname + u.search + u.hash);
+      return;
+    }
     if (!localStorage.getItem(SESSION_KEY)) {
       // direct-buy link (e.g. from an ad) opened logged out: register first, then come back here
       // with ?buy=<product> kept, so Razorpay opens right after sign-up (owner, 2026-11-27)
@@ -146,6 +156,7 @@ export function resumeBuyAfterLogin(products: string[], start: (product: string)
       return;
     }
     u.searchParams.delete("buy");
+    u.searchParams.delete("go");
     history.replaceState(null, "", u.pathname + u.search + u.hash);
     if (localStorage.getItem(SESSION_KEY)) start(product);
   } catch {
@@ -314,6 +325,7 @@ export async function buyNotes(
       // come back with ?buy=<product> so the payment opens right after login / sign-up
       const q = new URLSearchParams(location.search);
       q.set("buy", product);
+      q.set("go", "1");
       window.location.href = `/login.html?next=${encodeURIComponent(`${location.pathname}?${q.toString()}`)}`;
       return;
     }

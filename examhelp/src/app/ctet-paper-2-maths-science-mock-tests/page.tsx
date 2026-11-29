@@ -1,3 +1,4 @@
+import { CtetPaperTabs } from "@/components/landing/CtetPaperTabs";
 import { ExamLanding } from "@/components/landing/ExamLanding";
 import { pageMeta } from "@/lib/seo";
 
@@ -10,5 +11,5 @@ export const metadata = pageMeta({
 
 // CTET Paper 2 (Classes 6–8), series ctet2ms, added 2026-11-25. Same ₹99 order as Paper 1 (product ctet-tests).
 export default function Page() {
-  return <ExamLanding id="ctet2ms" />;
+  return <ExamLanding id="ctet2ms" tabs={<CtetPaperTabs active="ctet2ms" />} />;
 }
