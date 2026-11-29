@@ -5,7 +5,7 @@
 // SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY are provided by the platform.
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "npm:@supabase/supabase-js@2";
-import { makeSscMtsTest } from "./sscmts-generator.ts";
+import { makeSscMtsTest, validateSscMtsSeries } from "./sscmts-generator.ts";
 
 // kind "pdf": one private file in bucket "notes"; kind "tests": unlocks private test files in bucket "tests";
 // kind "combo": the PDF in `file` + the test series (bucket "tests", folder TESTS_FOLDER)
@@ -385,7 +385,8 @@ Deno.serve(async (req) => {
         const dir = p.also?.includes(String(body.series ?? "")) ? String(body.series) : p.file;
         // SSC MTS Tests 2–25 are generated server-side after paid-token verification.
         if (body.product === "sscmts-tests") {
-          return json({ ready, amount: p.amount, tests: Array.from({ length: 24 }, (_, i) => i + 2) });
+          const validation = validateSscMtsSeries();
+          return json({ ready: ready && validation.ok, amount: p.amount, tests: validation.ok ? Array.from({ length: 24 }, (_, i) => i + 2) : [] });
         }
         // MP Gramin Bank papers 2–25 are generated server-side after token verification,
         // so they do not need individual objects in the private storage bucket.
