@@ -217,3 +217,21 @@ export function makeSscMtsTest(requested: number) {
     questions
   };
 }
+
+export function validateSscMtsSeries() {
+  const seen = new Set<string>();
+  const expected: Record<string, number> = { ma: 20, re: 20, gk: 25, en: 25 };
+  for (let n = 2; n <= 25; n++) {
+    const paper = makeSscMtsTest(n);
+    if (paper.questions.length !== 90) return { ok: false };
+    const counts: Record<string, number> = { ma: 0, re: 0, gk: 0, en: 0 };
+    for (const q of paper.questions) {
+      if (!(q.s in counts) || !q.q.hi || !q.q.en || !q.sol.hi || !q.sol.en || q.o.hi.length !== 4 || q.o.en.length !== 4 || q.a < 0 || q.a > 3) return { ok: false };
+      counts[q.s]++;
+      if (seen.has(q.q.hi)) return { ok: false };
+      seen.add(q.q.hi);
+    }
+    for (const key of Object.keys(expected)) if (counts[key] !== expected[key]) return { ok: false };
+  }
+  return { ok: true };
+}
