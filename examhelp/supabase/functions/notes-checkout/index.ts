@@ -375,6 +375,11 @@ Deno.serve(async (req) => {
       if (p.kind === "tet") return json({ ready, amount: p.amount });
       if (p.kind === "tests") {
         const dir = p.also?.includes(String(body.series ?? "")) ? String(body.series) : p.file;
+        // MP Gramin Bank papers 2–25 are generated server-side after token verification,
+        // so they do not need individual objects in the private storage bucket.
+        if (body.product === "mpgrb-tests") {
+          return json({ ready, amount: p.amount, tests: Array.from({ length: 24 }, (_, i) => i + 2) });
+        }
         const { data } = await db.storage.from("tests").list(dir, { limit: 100 });
         const files = (data ?? []).filter((f) => f.name.endsWith(".json")).map((f) => parseInt(f.name, 10)).filter((n) => n > 0).sort((a, b) => a - b);
         return json({ ready: ready && files.length > 0, amount: p.amount, tests: files });
