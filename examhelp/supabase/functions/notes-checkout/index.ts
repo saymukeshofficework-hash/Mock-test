@@ -209,6 +209,12 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     downloadName: "TETTESTHUB-MP-Mahila-Supervisor-One-Liner.pdf",
     title: "मध्यप्रदेश महिला पर्यवेक्षक वन-लाइनर (ट्रिक सहित) — PDF",
   },
+  "igk-pdf": {
+    amount: 9900, // ₹99 in paise; guest PDF sale from /india-gk-ebook/ (no login)
+    file: "India-GK-One-Liner-TETTESTHUB.pdf",
+    downloadName: "TETTESTHUB-India-GK-One-Liner.pdf",
+    title: "भारत सामान्य ज्ञान वन-लाइनर (ट्रिक सहित) — PDF",
+  },
 };
 // TET subject series sold on tettesthub.in/tet/ (₹99 each, login required). The main site's
 // tet-unlock function reads paid orders via "tet_paid" and adds the tests to the student's profile.
