@@ -886,7 +886,7 @@ function loadTest() {
   let token = "";
   try { token = localStorage.getItem("testhub_dl_mpgrb-tests") || ""; } catch (e) {}
   if (token.length < 20) return Promise.reject(new Error("locked"));
-  const anon = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6bnVsZXB6ZGl6aHpoam11dnlyb2kiLCJyb2xlIjoiYW5vbiIsImlhdCI6MTc5MTEyMTkyMiwiZXhwIjoyMTA2Njk3OTIyfQ.XoqC6vNDJkEAxgtXLVPCpTxocv3lAa-ZBeg69OdbhdU";
+  const anon = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpudWxlcHpkaWh6aGptdXZ5cm9pIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTExMjE5MjIsImV4cCI6MjEwNjY5NzkyMn0.XoqC6vNDJkEAxgtXLVPCpTxocv3lAa-ZBeg69OdbhdU";
   return fetch("https://znulepzdihzhjmuvyroi.supabase.co/functions/v1/notes-checkout", {
     method: "POST",
     headers: { "Content-Type": "application/json", apikey: anon, Authorization: "Bearer " + anon },
