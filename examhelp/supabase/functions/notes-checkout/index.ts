@@ -5,6 +5,7 @@
 // SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY are provided by the platform.
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "npm:@supabase/supabase-js@2";
+import { makeSscMtsTest } from "./sscmts-generator.ts";
 
 // kind "pdf": one private file in bucket "notes"; kind "tests": unlocks private test files in bucket "tests";
 // kind "combo": the PDF in `file` + the test series (bucket "tests", folder TESTS_FOLDER)
@@ -382,6 +383,10 @@ Deno.serve(async (req) => {
       if (p.kind === "tet") return json({ ready, amount: p.amount });
       if (p.kind === "tests") {
         const dir = p.also?.includes(String(body.series ?? "")) ? String(body.series) : p.file;
+        // SSC MTS Tests 2–25 are generated server-side after paid-token verification.
+        if (body.product === "sscmts-tests") {
+          return json({ ready, amount: p.amount, tests: Array.from({ length: 24 }, (_, i) => i + 2) });
+        }
         // MP Gramin Bank papers 2–25 are generated server-side after token verification,
         // so they do not need individual objects in the private storage bucket.
         if (body.product === "mpgrb-tests") {
@@ -585,6 +590,9 @@ Deno.serve(async (req) => {
       // each token only opens its own series folder (combo tokens → the AG-3 series)
       const folder = p.kind !== "tests" ? TESTS_FOLDER : p.also?.includes(String(body.series ?? "")) ? String(body.series) : p.file;
       if (body.series && body.series !== folder) return json({ error: "wrong_series" }, 403);
+      if (folder === "sscmts" && n >= 2 && n <= 25) {
+        return json(makeSscMtsTest(n), 200);
+      }
       const { data, error } = await db.storage.from("tests").download(`${folder}/${String(n).padStart(2, "0")}.json`);
       if (error || !data) return json({ error: "no_test" }, 404);
       return new Response(await data.text(), { headers: { ...cors, "Content-Type": "application/json", "Cache-Control": "private, max-age=600" } });
