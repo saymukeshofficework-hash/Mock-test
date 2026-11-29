@@ -148,7 +148,8 @@
 				position: relative;
 				cursor: pointer;
 			}
-			.pcell.disabled{opacity:.25;pointer-events:none;filter:grayscale(1)}\n\t\t\t.pcell.current {
+			.pcell.disabled{opacity:.25;pointer-events:none;filter:grayscale(1)}\n\t\t\t.pcell.disabled{opacity:.25;pointer-events:none;filter:grayscale(1)}
+			.pcell.current {
 				outline: 2px solid var(--navy);
 				outline-offset: 1px;
 			}
@@ -981,6 +982,7 @@ const UI = {
 
 			const TOTAL = Q.length;
 			const DURATION = 45 * 60;
+			let sessionNo = 1;
 			let cur = 0,
 				answers = {},
 				visited = new Set(),
@@ -1007,7 +1009,7 @@ const UI = {
 
 			function buildTabs() {
 				elTabs.innerHTML = "";
-				SECTIONS.forEach((sec) => {
+				SECTIONS.filter((sec) => sessionNo === 1 ? secRange[sec.key].start < 40 : secRange[sec.key].start >= 40).forEach((sec) => {
 					const b = document.createElement("button");
 					b.textContent = sec.label[lang];
 					b.dataset.key = sec.key;
@@ -1026,6 +1028,7 @@ const UI = {
 					c.className = "pcell";
 					c.textContent = i + 1;
 					c.onclick = () => {
+						if ((sessionNo === 1 && i >= 40) || (sessionNo === 2 && i < 40)) return;
 						cur = i;
 						render();
 					};
@@ -1038,6 +1041,7 @@ const UI = {
 				for (let i = 0; i < TOTAL; i++) {
 					const c = cells[i];
 					c.className = "pcell";
+					if ((sessionNo === 1 && i >= 40) || (sessionNo === 2 && i < 40)) c.classList.add("disabled");
 					if (i === cur) c.classList.add("current");
 					if (Q[i].s !== Q[cur].s) c.classList.add("othersec");
 					const hasA = answers.hasOwnProperty(i);
@@ -1142,12 +1146,13 @@ const UI = {
 			};
 			document.getElementById("saveBtn").onclick = goNext;
 			document.getElementById("prevBtn").onclick = () => {
-				if (cur > 0) {
+				if (cur > (sessionNo === 1 ? 0 : 40)) {
 					cur--;
 					render();
 				}
 			};
 			function goNext() {
+				if (sessionNo === 1 && cur === 39) { startSessionTwo(); return; }
 				if (cur < TOTAL - 1) {
 					cur++;
 					render();
@@ -1155,6 +1160,7 @@ const UI = {
 			}
 
 			document.getElementById("submitBtn").onclick = () => {
+				if (sessionNo === 1) { if (confirm(lang === "hi" ? "Session-I समाप्त करके Session-II शुरू करें?" : "Finish Session I and start Session II?")) startSessionTwo(); return; }
 				const u = TOTAL - Object.keys(answers).length;
 				if (confirm(t().confirmMsg(u))) submitTest();
 			};
@@ -1166,7 +1172,15 @@ const UI = {
 					String(s % 60).padStart(2, "0")
 				);
 			}
-			function startSessionTwo() {\n\t\t\t\tclearInterval(timerH); sessionNo = 2; cur = 40; timeLeft = DURATION;\n\t\t\t\telTimerbar.classList.remove("warn"); elDTime.classList.remove("warn");\n\t\t\t\tbuildTabs(); buildPalette(); render(); elTimer.textContent = elTimer2.textContent = fmt(DURATION); startTimer();\n\t\t\t}\n\t\t\tfunction startTimer() {
+			function startSessionTwo() {
+				clearInterval(timerH);
+				sessionNo = 2; cur = 40; timeLeft = DURATION;
+				elTimerbar.classList.remove("warn"); elDTime.classList.remove("warn");
+				buildTabs(); buildPalette(); render();
+				elTimer.textContent = elTimer2.textContent = fmt(DURATION);
+				startTimer();
+			}
+			function startTimer() {
 				timerH = setInterval(() => {
 					timeLeft--;
 					elTimer.textContent = fmt(Math.max(timeLeft, 0));
@@ -1174,7 +1188,7 @@ const UI = {
 					if (timeLeft <= 300) { elTimerbar.classList.add("warn"); elDTime.classList.add("warn"); }
 					if (timeLeft <= 0) {
 						clearInterval(timerH);
-						submitTest(true);
+						if (sessionNo === 1) startSessionTwo(); else submitTest(true);
 					}
 				}, 1000);
 			}
@@ -1201,8 +1215,8 @@ const UI = {
 					if (g === undefined) byS[item.s].sk++;
 					else if (g === item.a) {
 						byS[item.s].c++;
-						tot += 2;
-					} else { byS[item.s].w++; tot -= 0.25; }
+						tot += 3;
+					} else { byS[item.s].w++; if (i >= 40) tot -= 1; }
 				});
 
 				document.getElementById("app").style.display = "none";
@@ -1278,6 +1292,7 @@ const UI = {
 				document.getElementById("langBtnResult").onclick = toggleLang;
 
 				document.getElementById("retakeBtn").onclick = () => {
+					sessionNo = 1;
 					answers = {};
 					visited = new Set();
 					marked = new Set();
