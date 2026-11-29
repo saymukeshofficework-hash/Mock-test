@@ -1294,6 +1294,7 @@ const UI = {
 				document.getElementById("retakeBtn").onclick = () => {
 					sessionNo = 1;
 					applyStaticText();
+					buildTabs();
 					answers = {};
 					visited = new Set();
 					marked = new Set();
