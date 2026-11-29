@@ -112,6 +112,13 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     downloadName: "",
     title: "RRB स्टेशन मास्टर — 25 मॉक टेस्ट / RRB Station Master — 25 Mock Tests",
   },
+  "sscmts-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "sscmts", // private bucket "tests": sscmts/02.json … sscmts/25.json; test 1 is public
+    downloadName: "",
+    title: "SSC MTS — 25 bilingual mock tests",
+  },
   "sscgd-tests": {
     amount: 9900,
     kind: "tests",
