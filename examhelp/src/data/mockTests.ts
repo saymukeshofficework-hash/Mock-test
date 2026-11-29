@@ -392,6 +392,51 @@ export const MOCK_SERIES: Record<string, MockSeries> = {
     unlockBtn: { hi: "सभी टेस्ट अनलॉक करें", en: "Unlock all tests" },
     links: [],
   },
+  sscmts: {
+    id: "sscmts",
+    total: 25,
+    free: [1],
+    product: "sscmts-tests",
+    price: 99,
+    enginePath: "/mock-tests/sscmts/test.html",
+    scorePrefix: "testhub_sscmts_mock_",
+    listPath: "/ssc-mts-mock-tests",
+    meta: { hi: "90 प्रश्न · 45 + 45 मिनट", en: "90 questions · 45 + 45 min" },
+    title: { hi: "SSC MTS — 25 फुल मॉक टेस्ट", en: "SSC MTS — 25 Full Mock Tests" },
+    sub: {
+      hi: "SSC MTS के नवीनतम उपलब्ध आधिकारिक पैटर्न पर आधारित। टेस्ट 1 फ्री; सभी पेपर हिंदी/English में, उत्तर व व्याख्या सहित।",
+      en: "Based on the latest available official SSC MTS pattern. Test 1 is free; papers are bilingual with answers and explanations.",
+    },
+    rows: {
+      hi: [
+        ["संख्यात्मक एवं गणितीय क्षमता", "20", "हिंदी/English"],
+        ["रीजनिंग एवं समस्या समाधान", "20", "हिंदी/English"],
+        ["सामान्य जागरूकता", "25", "हिंदी/English"],
+        ["अंग्रेज़ी भाषा एवं बोध", "25", "English"],
+      ],
+      en: [
+        ["Numerical and Mathematical Ability", "20", "Hindi/English"],
+        ["Reasoning Ability and Problem Solving", "20", "Hindi/English"],
+        ["General Awareness", "25", "Hindi/English"],
+        ["English Language and Comprehension", "25", "English"],
+      ],
+    },
+    totalLine: {
+      hi: "कुल 90 प्रश्न · 270 अंक · 2 सेशन · प्रत्येक सेशन 45 मिनट",
+      en: "90 questions · 270 marks · 2 sessions · 45 minutes each",
+    },
+    neg: {
+      hi: "सही उत्तर +3 अंक। Session-I में नेगेटिव मार्किंग नहीं; Session-II में प्रत्येक गलत उत्तर पर −1 अंक।",
+      en: "+3 for each correct answer. No negative marking in Session I; −1 for each wrong answer in Session II.",
+    },
+    unlockTitle: { hi: "पूरी टेस्ट सीरीज़ — 25 फुल मॉक टेस्ट", en: "Full test series — 25 Full Mock Tests" },
+    unlockSub: {
+      hi: "टेस्ट 1 फ्री है। बाकी 24 टेस्ट एक बार ₹99 देकर अनलॉक होंगे।",
+      en: "Test 1 is free. Unlock the remaining 24 tests once for ₹99.",
+    },
+    unlockBtn: { hi: "सभी टेस्ट अनलॉक करें", en: "Unlock all tests" },
+    links: [],
+  },
   sscgd: {
     id: "sscgd",
     total: 25,
