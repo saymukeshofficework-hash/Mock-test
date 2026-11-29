@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { MetaLeadOnRegister } from "@/components/layout/MetaLeadOnRegister";
+import { ExamHero } from "@/components/landing/ExamHero";
 import { GdBuyCard, GdCountdown, GdDaysChip, GdSticky } from "@/components/landing/GdLanding";
 import { MockTestList } from "@/components/mock/MockTestList";
 import { JsonLd } from "@/components/ui/Primitives";
@@ -63,8 +64,9 @@ export function ExamLanding({ id, tabs }: { id: string; tabs?: ReactNode }) {
   );
 
   return (
-    <div className={`theme-${c.theme}`}>
+    <div className={`theme-${c.theme}${c.premium ? " ex-premium" : ""}`}>
       <MetaLeadOnRegister />
+      {c.premium ? <ExamHero cfg={c} /> : null}
       {tabs}
       <div id="tests">
         <MockTestList series={id} topCta={topCta} topCtaIn={<GdBuyCard cfg={c} />} noFreeBadge />
