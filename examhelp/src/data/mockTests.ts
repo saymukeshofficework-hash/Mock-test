@@ -28,6 +28,8 @@ export type MockSeries = {
   testHref?: (n: number) => string;
   /** Series sold on the main site: unlock link used instead of the in-page payment button (site-root path). */
   unlockHref?: string;
+  /** ISO time: before it the list shows a countdown and hides buying and tests */
+  launchAt?: string;
   /** Every test opens from the list; access is enforced by the engine page (free test, or login + purchase). */
   openAll?: boolean;
 };
@@ -223,6 +225,7 @@ export const MOCK_SERIES: Record<string, MockSeries> = {
     product: "psachiv-tests",
     price: 99,
     enginePath: "/mock-tests/psachiv/test.html",
+    launchAt: "2026-11-30T19:00:00+05:30",
     scorePrefix: "testhub_psachiv_mock_",
     listPath: "/mp-panchayat-sachiv-mock-tests",
     meta: { hi: "100 प्रश्न · 120 मिनट", en: "100 Qs · 120 min" },
