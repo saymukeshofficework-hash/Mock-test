@@ -46,6 +46,16 @@ export function MockTestList({ series = "ag3", topCta, topCtaIn, noFreeBadge }: 
   const [freeNow, setFreeNow] = useState(false);
   const [loggedIn, setLoggedIn] = useState(false);
   const [loginHref, setLoginHref] = useState("/login.html");
+  // launch countdown: null until the client clock is read, so the static build never opens early
+  const [nowMs, setNowMs] = useState<number | null>(null);
+  useEffect(() => {
+    if (!S.launchAt) return;
+    setNowMs(Date.now());
+    const id = window.setInterval(() => setNowMs(Date.now()), 1000);
+    return () => window.clearInterval(id);
+  }, [S.launchAt]);
+  const launchMs = S.launchAt ? Date.parse(S.launchAt) : 0;
+  const prelaunch = !!S.launchAt && (nowMs === null || nowMs < launchMs);
   useEffect(() => {
     setFreeNow(freeAccessOn() || seriesFreeOn(series));
     setLoginHref(`/login.html?next=${encodeURIComponent(location.pathname)}`);
@@ -202,6 +212,17 @@ export function MockTestList({ series = "ag3", topCta, topCtaIn, noFreeBadge }: 
         <p className="exam-pattern-negative">{S.neg[lang]}</p>
       </section>
 
+      {prelaunch ? (
+        <section className="mt-6 rounded-2xl border-2 border-brand-700 bg-brand-50 p-5 text-center" aria-live="polite">
+          <p className="text-lg font-extrabold text-brand-900">{lang === "hi" ? "यह टेस्ट सीरीज़ आज शाम 7:00 बजे शुरू होगी" : "This test series opens today at 7:00 PM"}</p>
+          {nowMs !== null ? (() => {
+            const s = Math.max(0, Math.floor((launchMs - nowMs) / 1000));
+            const hh = String(Math.floor(s / 3600)).padStart(2, "0"), mm = String(Math.floor((s % 3600) / 60)).padStart(2, "0"), ss = String(s % 60).padStart(2, "0");
+            return <p className="mt-3 font-mono text-4xl font-extrabold tracking-wider text-accent-700">{hh}:{mm}:{ss}</p>;
+          })() : null}
+          <p className="mt-3 text-sm text-ink-600">{lang === "hi" ? "समय पूरा होते ही टेस्ट 1 (लॉगिन के बाद) और पूरी सीरीज़ अनलॉक यहीं खुल जाएगी।" : "When the timer ends, Test 1 (after login) and the full-series unlock open right here."}</p>
+        </section>
+      ) : <>
       {S.free.length < S.total ? (
         <section data-sale className="mt-6">
           {freeNow ? (
@@ -277,6 +298,7 @@ export function MockTestList({ series = "ag3", topCta, topCtaIn, noFreeBadge }: 
           );
         })}
       </ol>
+      </>}
     </div>
   );
 }
