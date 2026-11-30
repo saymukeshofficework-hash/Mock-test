@@ -27,7 +27,10 @@ const results=await Promise.allSettled(feeds.map(feed));
 results.forEach((r,i)=>console.log((r.status==="fulfilled"?r.value.length+" items":"FAIL "+r.reason?.message)+" | "+feeds[i].slice(0,70)));
 const headlines=results.flatMap(r=>r.status==="fulfilled"?r.value:[]).filter((x,i,a)=>a.findIndex(y=>y.link===x.link)===i).slice(0,60);
 if(headlines.length<12)throw Error("Insufficient news sources");
-const base=process.env.SUPABASE_URL.replace(/\/$/,""), key=process.env.SUPABASE_SERVICE_ROLE_KEY;
+// SUPABASE_URL secret may be saved without https:// or as a bare project ref; normalise it.
+let su=process.env.SUPABASE_URL.trim().replace(/^["']|["']$/g,"");
+if(!/^https?:\/\//.test(su))su=/^[a-z0-9]{20}$/.test(su)?"https://"+su+".supabase.co":"https://"+su;
+const base=new URL(su).origin, key=process.env.SUPABASE_SERVICE_ROLE_KEY.trim();
 // Do not overwrite a day that is already published (the nightly task writes richer rows); a manual run still overwrites.
 if(process.env.GITHUB_EVENT_NAME!=="workflow_dispatch"){const ex=await fetch(base+"/rest/v1/ca_days?select=day&day=eq."+target,{headers:{apikey:key,Authorization:"Bearer "+key}});if(ex.ok&&(await ex.json()).length){console.log("Already published "+target+", skipping.");process.exit(0)}}
 const prompt=`TET Test Hub के लिए ${target} की daily current affairs सामग्री बनाओ। केवल supplied headlines/snippets से समर्थित तथ्य उपयोग करो, कोई तथ्य/स्रोत न गढ़ो। हिंदी व अंग्रेज़ी दोनों में लिखो। केवल JSON लौटाओ: {"day":"${target}","title":{"hi":"...","en":"..."},"items":[{"id":"unique-id","region":"mp|india|world","cat":"polity|economy|science|sports|awards|schemes|environment|defence|appointments|days|relations|reports|other","title":{"hi":"...","en":"..."},"summary":{"hi":"...","en":"..."},"points":{"hi":["..."],"en":["..."]},"sources":[{"name":"source","url":"exact supplied URL"}]}],"oneliners":{"hi":["..."],"en":["..."]},"quiz":[{"q":{"hi":"...","en":"..."},"o":{"hi":["A","B","C","D"],"en":["A","B","C","D"]},"a":0,"exp":{"hi":"...","en":"..."}}]}. items में 10-15 समाचार और quiz में 8 से 10 प्रश्न हों। हर प्रश्न में चार विकल्प, सही answer का 0-based index और explanation हो। sources में केवल नीचे दिए exact URLs इस्तेमाल हों। समाचार: ${JSON.stringify(headlines)}`;
