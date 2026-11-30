@@ -831,7 +831,7 @@ function showMsg(hi, en) {
   document.getElementById("nameInput").parentNode.style.display = "none";
   const back = document.getElementById("backLink"); if (back) back.textContent = L === "en" ? "\u2190 Back to all tests" : "\u2190 सभी टेस्ट पर वापस जाएँ";
 }
-let MAINS = false, MK = { c: 1, w: 0 };
+let MAINS = false, MK = { c: 3, w: 1 };
 // Test 1 is public; tests 2-25 stay in the private Supabase bucket "tests" (mppsc2/NN.json).
 // The series is free for now (owner, 2026-11-13): any logged-in student opens every test.
 async function loadTest() {
@@ -856,7 +856,7 @@ async function loadTest() {
   return r.json();
 }
 loadTest()
-  .then((d) => { SECTIONS = d.sections; Q = d.questions; MAINS = false; MK = d.marks || { c: 1, w: 0 }; boot(); })
+  .then((d) => { SECTIONS = d.sections; Q = d.questions; MAINS = false; MK = { c: 3, w: 1 }; /* official MPPSC 2027 scheme (notice 26/11/2026): +3 / -1 */ boot(); })
   .catch((e) => {
     if (e.message === "login") { showMsg("सभी टेस्ट फ्री हैं। टेस्ट देने के लिए लॉगिन करें।", "All tests are free. Please log in to take this test."); const b = document.getElementById("backLink"); if (b) { b.href = "/login.html?next=" + encodeURIComponent(location.pathname + location.search); b.textContent = "लॉगिन करें / Log in"; } }
     else if (e.message === "locked") showMsg("यह टेस्ट, टेस्ट सीरीज़ (₹99) का हिस्सा है। सभी टेस्ट अनलॉक करने के लिए वापस जाएँ।", "This test is part of the test series (₹99). Go back to unlock all tests.");
@@ -892,7 +892,7 @@ const UI = {
 					thCorrect: "Correct",
 					thWrong: "Wrong",
 					thSkipped: "Skipped",
-					rnote: ("Each question carries 1 mark. There is no negative marking.") + " Tap any question below to see the answer and explanation.",
+					rnote: ("Each question carries 3 marks; 1 mark is deducted for each wrong answer (official MPPSC 2027 scheme: score = 3 × right − 1 × wrong). Minimum 40% in each paper (30% for SC/ST/OBC/EWS/PwD).") + " Tap any question below to see the answer and explanation.",
 					tagOk: "Correct",
 					tagBad: "Incorrect",
 					tagSkip: "Skipped",
@@ -953,7 +953,7 @@ const UI = {
 					thCorrect: "\u0938\u0939\u0940",
 					thWrong: "\u0917\u0932\u0924",
 					thSkipped: "\u091b\u0942\u091f\u0947",
-					rnote: ("प्रत्येक प्रश्न 1 अंक का है। ऋणात्मक अंकन नहीं है।") + " उत्तर व व्याख्या देखने के लिए नीचे किसी भी प्रश्न पर टैप करें।",
+					rnote: ("प्रत्येक प्रश्न 3 अंक का है; हर गलत उत्तर पर 1 अंक कटेगा (MPPSC 2027 की आधिकारिक योजना: प्राप्तांक = 3 × सही − 1 × गलत)। प्रत्येक प्रश्नपत्र में न्यूनतम 40% अंक (SC/ST/OBC/EWS/दिव्यांग हेतु 30%)।") + " उत्तर व व्याख्या देखने के लिए नीचे किसी भी प्रश्न पर टैप करें।",
 					tagOk: "\u0938\u0939\u0940",
 					tagBad: "\u0917\u0932\u0924",
 					tagSkip: "\u091b\u0942\u091f\u093e",
