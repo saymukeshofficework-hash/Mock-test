@@ -225,7 +225,7 @@ export const MOCK_SERIES: Record<string, MockSeries> = {
     product: "psachiv-tests",
     price: 99,
     enginePath: "/mock-tests/psachiv/test.html",
-    launchAt: "2026-11-30T19:00:00+05:30",
+    launchAt: "2026-11-30T14:50:00+05:30",
     scorePrefix: "testhub_psachiv_mock_",
     listPath: "/mp-panchayat-sachiv-mock-tests",
     meta: { hi: "100 प्रश्न · 120 मिनट", en: "100 Qs · 120 min" },

@@ -839,7 +839,7 @@ function loadTest() {
   return fetch(CHECKOUT_URL, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ action: "test", token: tok, n: +TEST_NO, series: "psachiv" }) })
     .then((r) => { if (r.status === 404 || r.status === 403) { try { localStorage.removeItem("testhub_dl_psachiv-tests"); } catch (e) {} throw new Error("locked"); } if (!r.ok) throw new Error("x"); return r.json(); });
 }
-const LAUNCH_MS = Date.parse("2026-11-30T19:00:00+05:30");
+const LAUNCH_MS = Date.parse("2026-11-30T14:50:00+05:30");
 (Date.now() < LAUNCH_MS ? Promise.reject(new Error("soon")) : loadTest())
   .then((d) => { SECTIONS = d.sections; Q = d.questions; MAINS = false; MK = d.marks || { c: 1, w: 0 }; boot(); })
   .catch((e) => {
