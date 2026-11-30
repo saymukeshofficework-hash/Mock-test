@@ -99,6 +99,13 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     downloadName: "",
     title: "MP महिला पर्यवेक्षक — 25 फुल मॉक टेस्ट / MP Mahila Supervisor — 25 Mock Tests",
   },
+  "psachiv-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "psachiv", // private bucket "tests": psachiv/02.json … psachiv/25.json; test 1 is public
+    downloadName: "",
+    title: "MP पंचायत सचिव — 25 फुल मॉक टेस्ट / MP Panchayat Sachiv — 25 Mock Tests",
+  },
   "nt-tests": {
     amount: 9900,
     kind: "tests",

@@ -109,6 +109,15 @@ const COURSES = (lang: Lang): Course[] => {
     },
     {
       f: ["new", "tests"], tone: "amber", art: "test", isNew: true,
+      kick: hi ? "पंचायत एवं ग्रामीण विकास" : "Panchayat & Rural Dev.", big: hi ? "पंचायत सचिव" : "Panchayat Sachiv",
+      sub: hi ? ["25 फुल टेस्ट", "टेस्ट 1 फ्री"] : ["25 full tests", "Test 1 free"],
+      tags: hi ? ["पंचायती राज", "टेस्ट सीरीज़"] : ["Panchayati Raj", "Test series"], meta: [hi ? "हर टेस्ट" : "Each test", hi ? "100 प्रश्न · 120 मिनट" : "100 Qs · 120 min"],
+      title: hi ? "MP पंचायत सचिव — 25 फुल मॉक टेस्ट" : "MP Panchayat Sachiv — 25 full mock tests",
+      desc: hi ? "✅ MP GK, हिंदी, गणित-रीजनिंग, कम्प्यूटर, पंचायती राज ✅ टेस्ट 1 फ्री ✅ हिंदी/English, हर प्रश्न की व्याख्या" : "✅ MP GK, Hindi, Maths-Reasoning, Computer, Panchayati Raj ✅ Test 1 free ✅ Hindi/English, explanation for every question",
+      price: 99, href: "/mp-panchayat-sachiv-mock-tests",
+    },
+    {
+      f: ["new", "tests"], tone: "amber", art: "test", isNew: true,
       kick: hi ? "MPESB • महिला बाल विकास" : "MPESB • WCD", big: hi ? "महिला पर्यवेक्षक" : "Mahila Supervisor",
       sub: hi ? ["25 फुल टेस्ट", "टेस्ट 1 फ्री"] : ["25 full tests", "Test 1 free"],
       tags: hi ? ["महिला बाल विकास", "टेस्ट सीरीज़"] : ["WCD", "Test series"], meta: [hi ? "हर टेस्ट" : "Each test", hi ? "200 प्रश्न · 180 मिनट" : "200 Qs · 180 min"],
