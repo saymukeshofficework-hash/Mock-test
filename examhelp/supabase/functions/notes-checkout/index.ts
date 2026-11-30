@@ -225,6 +225,12 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     downloadName: "TETTESTHUB-MP-GK-One-Liner.pdf",
     title: "मध्यप्रदेश सामान्य ज्ञान वन-लाइनर (ट्रिक सहित) — PDF",
   },
+  "gs5020-pdf": {
+    amount: 9900, // ₹99 in paise; guest PDF sale from /gs-5020-ebook/ (no login)
+    file: "GS-5020-One-Liner-TETTESTHUB.pdf",
+    downloadName: "TETTESTHUB-GS-5020-One-Liner.pdf",
+    title: "GS 5020 वन-लाइनर: इतिहास, भूगोल, राजव्यवस्था, अर्थव्यवस्था (ट्रिक सहित) — PDF",
+  },
   "msup-pdf": {
     amount: 9900, // ₹99 in paise; guest PDF sale from /mahila-supervisor-ebook/ (no login)
     file: "MP-Mahila-Supervisor-5000-One-Liner-TETTESTHUB.pdf",
