@@ -17,6 +17,7 @@ const SERIES = [
   { id: "mppsc2", label: "MPPSC Prelims Paper 2 CSAT (mppsc2)" },
   { id: "mpsi", label: "MP Police SI / Subedar (mpsi)" },
   { id: "msup", label: "MP Mahila Supervisor (msup)" },
+  { id: "psachiv", label: "MP Panchayat Sachiv (psachiv)" },
   { id: "nt", label: "MP Naib Tehsildar (nt)" },
   { id: "rrbsm", label: "RRB Station Master (rrbsm)" },
   { id: "sscgd", label: "SSC GD (sscgd)" },
