@@ -314,6 +314,36 @@ async function loggedInUser(accessToken: string | undefined): Promise<string | n
     return null;
   }
 }
+// Admin preview pass (owner, 1 Dec 2026): a main-site admin (is_bridge_admin) gets every product
+// open to check quality, without a fake ₹0 order. The pass is signed here with the service key,
+// tied to one product, and expires after 30 days (the page then claims a new one).
+async function isMainAdmin(accessToken: string | undefined): Promise<boolean> {
+  if (!accessToken || accessToken.length < 20) return false;
+  try {
+    const r = await fetch(`${MAIN_URL}/rest/v1/rpc/is_bridge_admin`, {
+      method: "POST",
+      headers: { apikey: MAIN_ANON, Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
+      body: "{}",
+    });
+    return r.ok && (await r.json()) === true;
+  } catch {
+    return false;
+  }
+}
+const ADMIN_SECRET = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
+const ADMIN_PASS_DAYS = 30;
+async function adminPass(product: string) {
+  const exp = Math.floor(Date.now() / 1000) + ADMIN_PASS_DAYS * 86400;
+  const body = `adm1.${product}.${exp}`;
+  return `${body}.${await hmacHex(ADMIN_SECRET, "admin-pass|" + body)}`;
+}
+// returns the product of a valid, unexpired admin pass, else null
+async function adminPassProduct(token: string): Promise<string | null> {
+  const m = /^adm1\.([a-z0-9-]{2,40})\.(\d{10})\.([0-9a-f]{64})$/.exec(token);
+  if (!m || !ADMIN_SECRET || !PRODUCTS[m[1]] || Number(m[2]) * 1000 < Date.now()) return null;
+  const expected = await hmacHex(ADMIN_SECRET, `admin-pass|adm1.${m[1]}.${m[2]}`);
+  return safeEqual(expected, m[3]) ? m[1] : null;
+}
 function newToken() {
   const b = new Uint8Array(24);
   crypto.getRandomValues(b);
@@ -474,6 +504,7 @@ Deno.serve(async (req) => {
       // a combo also unlocks the AG-3 test series
       const products = product === "ag3-tests" ? ["ag3-tests", "ag3-combo-en", "ag3-combo-hi"] : [product];
       const ids = (Array.isArray(body.order_ids) ? body.order_ids : []).filter((x: unknown) => typeof x === "string" && /^order_[A-Za-z0-9]{6,40}$/.test(x)).slice(0, 10);
+      if (await isMainAdmin(body.access_token)) return json({ token: await adminPass(product), product, admin: true });
       const buyer = await loggedInUser(body.access_token);
       if (!ids.length && !buyer) return json({ error: "not_found" }, 404);
       let q = db.from("orders").select("download_token,product,paid_at").eq("status", "paid").in("product", products).not("download_token", "is", null);
@@ -489,6 +520,7 @@ Deno.serve(async (req) => {
       // TET series the logged-in student has paid for (read by the main site's tet-unlock function)
       const buyer = await loggedInUser(body.access_token);
       if (!buyer) return json({ error: "login_required" }, 401);
+      if (await isMainAdmin(body.access_token)) return json({ series: [...TET_SERIES, "rrbntpc-g", "rrbntpc-u", "cpct"] });
       const { data: rows } = await db.from("orders").select("product").eq("status", "paid").eq("buyer_user_id", buyer).or("product.like.tet-%,product.eq.rrbg-tests,product.eq.rrbu-tests");
       // RRB NTPC series are reported as "rrbntpc-g" (Graduate) and "rrbntpc-u" (10+2)
       const series = [...new Set((rows ?? []).map((r) => (r.product === "rrbg-tests" ? "rrbntpc-g" : r.product === "rrbu-tests" ? "rrbntpc-u" : String(r.product).slice(4))))].filter((s) => TET_SERIES.includes(s) || s === "rrbntpc-g" || s === "rrbntpc-u" || s === "cpct");
@@ -500,15 +532,7 @@ Deno.serve(async (req) => {
       // admin token passes: is_bridge_admin() is checked on the main project with that token.
       const t = String(body.access_token ?? "");
       if (t.length < 20) return json({ error: "login_required" }, 401);
-      let isAdmin = false;
-      try {
-        const r = await fetch(`${MAIN_URL}/rest/v1/rpc/is_bridge_admin`, {
-          method: "POST",
-          headers: { apikey: MAIN_ANON, Authorization: `Bearer ${t}`, "Content-Type": "application/json" },
-          body: "{}",
-        });
-        isAdmin = r.ok && (await r.json()) === true;
-      } catch { /* not admin */ }
+      const isAdmin = await isMainAdmin(t);
       if (!isAdmin) return json({ error: "forbidden" }, 403);
       const { data: rows, error } = await db.from("orders").select("buyer_user_id,email,phone,product,amount,paid_at,rzp_payment_id")
         .eq("status", "paid").gt("amount", 0).order("paid_at", { ascending: false }).limit(5000);
@@ -534,6 +558,16 @@ Deno.serve(async (req) => {
     case "download": {
       const token = body.token ?? "";
       if (token.length < 20) return json({ error: "bad_token" }, 400);
+      const ap = await adminPassProduct(token);
+      if (ap) {
+        // admin pass: no download counter, no order row
+        const p = PRODUCTS[ap];
+        if (body.peek) return json({ product: ap, kind: p.kind ?? "pdf", title: p.title, downloads: 0, max: MAX_DOWNLOADS, admin: true });
+        if (p.kind === "tests" || p.kind === "ca" || p.kind === "tet") return json({ error: "not_a_pdf" }, 400);
+        const { data, error } = await db.storage.from("notes").createSignedUrl(p.file, LINK_SECONDS, { download: p.downloadName });
+        if (error || !data) return json({ error: "storage" }, 500);
+        return json({ url: data.signedUrl, title: p.title, downloads: 0, max: MAX_DOWNLOADS });
+      }
       const { data: ord } = await db.from("orders").select("*").eq("download_token", token).eq("status", "paid").maybeSingle();
       if (!ord) return json({ error: "not_found" }, 404);
       const p = PRODUCTS[ord.product];
@@ -615,7 +649,8 @@ Deno.serve(async (req) => {
         return new Response(await data.text(), { headers: { ...cors, "Content-Type": "application/json", "Cache-Control": "private, max-age=600" } });
       }
       if (token.length < 20 || !(n >= 1 && n <= 50)) return json({ error: "bad_request" }, 400);
-      const { data: ord } = await db.from("orders").select("product,status").eq("download_token", token).eq("status", "paid").maybeSingle();
+      const ap = await adminPassProduct(token);
+      const { data: ord } = ap ? { data: { product: ap } } : await db.from("orders").select("product,status").eq("download_token", token).eq("status", "paid").maybeSingle();
       const p = ord ? PRODUCTS[ord.product] : null;
       if (!p || (p.kind !== "tests" && p.kind !== "combo")) return json({ error: "not_found" }, 404);
       // each token only opens its own series folder (combo tokens → the AG-3 series)
