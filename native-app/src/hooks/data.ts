@@ -19,7 +19,7 @@ export function useStudyStats() {
     queryFn: async () => {
       const since = new Date();
       since.setHours(0, 0, 0, 0);
-      since.setDate(since.getDate() - 6);
+      since.setDate(since.getDate() - 59); // 60 days, so the streak can go past a week
       const [days, today] = await Promise.all([activeDays(uid!, since.getTime()), countToday(uid!)]);
       return { days, today, since };
     },

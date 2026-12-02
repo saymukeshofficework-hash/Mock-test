@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { FlatList, View } from "react-native";
+import { Alert, FlatList, View } from "react-native";
 import { router, useFocusEffect } from "expo-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Bookmark, Clock, Download, RotateCcw } from "@/components/icons";
@@ -7,7 +7,7 @@ import { Button, Card, Chip, EmptyState, Header, Loading, Pill, ProgressBar, Scr
 import { useT, type StrKey } from "@/lib/i18n";
 import { brand, space, useColors } from "@/lib/theme";
 import { useAttempts, useUid } from "@/hooks/data";
-import { discardAttempt, type Attempt } from "@/services/attempts";
+import { discardAttempt, localDay, type Attempt } from "@/services/attempts";
 import { listDownloads, removeTest } from "@/services/offline";
 import { retryQueued } from "@/services/submit";
 import { parseTestKey } from "@/data/catalog";
@@ -16,7 +16,7 @@ import { formatDay } from "./index";
 type Tab = "incomplete" | "completed" | "downloaded" | "wrongPractice";
 const TABS: Tab[] = ["incomplete", "completed", "downloaded", "wrongPractice"];
 
-const fmtDate = (ms: number, lang: string) => formatDay(new Date(ms).toISOString().slice(0, 10), lang);
+const fmtDate = (ms: number, lang: string) => formatDay(localDay(new Date(ms)), lang);
 
 export default function MyTests() {
   const { t, p, lang } = useT();
@@ -49,7 +49,7 @@ export default function MyTests() {
     const done = a.status === "submitted" && a.result;
     const answered = a.answers.filter((x) => x !== null).length;
     return (
-      <Card onPress={() => (done ? router.push({ pathname: "/result/[id]", params: { id: a.id } }) : router.push({ pathname: "/test/[key]", params: { key: a.test_key } }))} style={{ gap: 6 }}>
+      <Card onPress={() => (done || a.status === "queued" ? router.push({ pathname: "/result/[id]", params: { id: a.id } }) : router.push({ pathname: "/test/[key]", params: { key: a.test_key } }))} style={{ gap: 6 }}>
         <Txt w="semibold">{titleOf(a.test_key, a.title)}</Txt>
         <View style={{ flexDirection: "row", gap: space.sm, alignItems: "center", flexWrap: "wrap" }}>
           <Txt size={12} muted>{fmtDate(a.submitted_at ?? a.updated_at, lang)}</Txt>
@@ -61,7 +61,7 @@ export default function MyTests() {
             <ProgressBar value={a.q_count ? answered / a.q_count : 0} />
             <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center" }}>
               <Txt size={12} muted>{`${answered}/${a.q_count} ${t("answeredLower")} · ${Math.ceil(a.remaining_sec / 60)} ${t("minLeft")}`}</Txt>
-              {a.status === "in_progress" ? <Button small kind="ghost" title={t("clear")} onPress={async () => { await discardAttempt(a.id); void all.refetch(); }} /> : null}
+              {a.status === "in_progress" ? <Button small kind="ghost" title={t("clear")} onPress={() => Alert.alert(t("clear"), t("startOverMsg"), [{ text: t("cancel"), style: "cancel" }, { text: t("clear"), style: "destructive", onPress: () => void discardAttempt(a.id).then(() => all.refetch()) }])} /> : null}
             </View>
           </>
         ) : null}

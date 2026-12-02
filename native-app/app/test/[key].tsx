@@ -81,10 +81,13 @@ function Shell({ children }: { children: React.ReactNode }) {
   );
 }
 
-function Instructions({ test, offline, existing, onStart }: { test: NTest; offline: boolean; existing: Attempt | null; onStart: (resume: boolean) => void }) {
+function Instructions({ test, offline, existing, onStart }: { test: NTest; offline: boolean; existing: Attempt | null; onStart: (resume: boolean) => Promise<unknown> | void }) {
   const { t, p, lang } = useT();
   const [busy, setBusy] = useState(false);
-  const go = (resume: boolean) => { setBusy(true); onStart(resume); };
+  const go = (resume: boolean) => {
+    setBusy(true);
+    Promise.resolve(onStart(resume)).catch(() => { setBusy(false); Alert.alert(t("loadError")); });
+  };
   const lines = [
     `${test.questions.length} ${t("questions")} · ${test.minutes} ${t("minutes")} · ${test.sections.length} ${t("sectionsLower")}`,
     markingText(test.scoring, lang, test.marks),
@@ -162,11 +165,18 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
     setPaletteOpen(false);
     const rem = auto ? 0 : Math.max(0, (endAt.current - Date.now()) / 1000);
     const s = latest.current;
-    await saveProgress({ id: initial.id, remaining_sec: rem, current: s.cur, answers: s.answers, marked: s.marked, visited: s.visited });
-    const out = await submitAttempt({ ...initial, answers: s.answers }, test, rem);
-    void qc.invalidateQueries({ queryKey: ["attempts"] });
-    if (auto) Alert.alert(t("timeUp"));
-    router.replace({ pathname: "/result/[id]", params: { id: initial.id, queued: out.kind === "queued" ? "1" : "0" } });
+    try {
+      await saveProgress({ id: initial.id, remaining_sec: rem, current: s.cur, answers: s.answers, marked: s.marked, visited: s.visited });
+      const out = await submitAttempt({ ...initial, answers: s.answers }, test, rem);
+      void qc.invalidateQueries({ queryKey: ["attempts"] });
+      if (auto) Alert.alert(t("timeUp"));
+      router.replace({ pathname: "/result/[id]", params: { id: initial.id, queued: out.kind === "queued" ? "1" : "0" } });
+    } catch {
+      // Answers are saved on the phone; let the student try again instead of a spinner that never ends.
+      done.current = false;
+      setSubmitting(false);
+      Alert.alert(t("loadError"));
+    }
   }, [initial, test, qc, t]);
 
   // Timer from an absolute end time, so it stays accurate when the JS thread is busy.
@@ -224,7 +234,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   };
   const choose = (o: number) => { setAnswers((a) => { const x = [...a]; x[cur] = x[cur] === o ? x[cur] : o; return x; }); setTimeout(persist, 0); };
   const clear = () => { setAnswers((a) => { const x = [...a]; x[cur] = null; return x; }); setTimeout(persist, 0); };
-  const toggleMark = () => setMarked((m) => { const x = [...m]; x[cur] = !x[cur]; return x; });
+  const toggleMark = () => { setMarked((m) => { const x = [...m]; x[cur] = !x[cur]; return x; }); setTimeout(persist, 0); };
   const markAndNext = () => { setMarked((m) => { const x = [...m]; x[cur] = true; return x; }); go(cur + 1); };
   const toggleBookmark = async () => {
     const has = bookmarks.has(cur);
@@ -290,7 +300,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
       <ScrollView contentContainerStyle={{ padding: space.lg, gap: space.md }}>
         <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
           <Txt w="semibold" size={14} color={brand.navy}>{`${t("question")} ${cur + 1}/${test.questions.length}`}</Txt>
-          <Txt size={12} muted>{`+${marks.c} / −${marks.w === 1 / 3 ? "⅓" : marks.w}`}</Txt>
+          <Txt size={12} muted>{marks.w > 0 ? `+${marks.c} / −${marks.w === 1 / 3 ? "⅓" : marks.w}` : `+${marks.c}`}</Txt>
         </View>
         {q.passage ? (
           <View style={{ backgroundColor: c.chip, borderRadius: radius.sm, padding: space.md }}>

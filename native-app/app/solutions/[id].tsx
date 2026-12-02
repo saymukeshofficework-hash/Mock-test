@@ -24,7 +24,7 @@ export default function Solutions() {
     queryKey: ["solutions", id],
     queryFn: async () => {
       const a = await getAttempt(String(id));
-      const test = a ? await loadTest(a.user_id, a.test_key) : null;
+      const test = a ? await loadTest(a.user_id, a.test_key, true) : null;
       return a && test?.key_ ? { a, test, key: test.key_ } : null;
     },
   });

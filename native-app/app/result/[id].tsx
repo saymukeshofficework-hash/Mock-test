@@ -27,7 +27,7 @@ export default function Result() {
       }
       if (!a) return null;
       const prev = a.result ? await previousResult(a.user_id, a.test_key, a.id) : null;
-      const test = await loadTest(a.user_id, a.test_key);
+      const test = await loadTest(a.user_id, a.test_key, true);
       return { a, prev, hasSolutions: !!test?.key_ };
     },
   });

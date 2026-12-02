@@ -43,7 +43,8 @@ export default function CaQuiz() {
   }
 
   const q = quiz[i]!;
-  const opts = lang === "hi" ? q.o.hi : q.o.en;
+  const o = (q.o ?? {}) as { hi?: string[]; en?: string[] } | string[];
+  const opts: string[] = Array.isArray(o) ? o : (lang === "hi" ? o.hi ?? o.en : o.en ?? o.hi) ?? [];
   const mine = picks[i];
   const answered = mine !== null && mine !== undefined;
   return (

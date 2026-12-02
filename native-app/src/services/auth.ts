@@ -6,8 +6,9 @@ export function normalizeIdentifier(input: string): string {
   const v = input.trim();
   if (v.includes("@")) return v.toLowerCase();
   const digits = v.replace(/\D/g, "");
-  if (/^\d{10}$/.test(v)) return `91${digits}@${STUDENT_EMAIL_DOMAIN}`;
-  if (/^91\d{10}$/.test(v)) return `${digits}@${STUDENT_EMAIL_DOMAIN}`;
+  // Count digits only, so "+91 98765 43210" or "98765-43210" work as on the website.
+  if (digits.length === 10) return `91${digits}@${STUDENT_EMAIL_DOMAIN}`;
+  if (digits.length === 12 && digits.startsWith("91")) return `${digits}@${STUDENT_EMAIL_DOMAIN}`;
   return `${v.toLowerCase()}@${STUDENT_EMAIL_DOMAIN}`;
 }
 

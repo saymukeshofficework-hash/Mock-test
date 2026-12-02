@@ -48,14 +48,18 @@ export default function Home() {
     return out;
   }, [stats.data, lang]);
   const streak = useMemo(() => {
+    const days = stats.data?.days;
+    if (!days) return 0;
     let n = 0;
-    for (let i = week.length - 1; i >= 0; i--) {
-      if (week[i]?.on) n++;
-      else if (i === week.length - 1) continue; // today not done yet keeps yesterday's streak
+    for (let i = 0; i < 60; i++) {
+      const d = new Date();
+      d.setDate(d.getDate() - i);
+      if (days.has(localDay(d))) n++;
+      else if (i === 0) continue; // today not done yet keeps yesterday's streak
       else break;
     }
     return n;
-  }, [week]);
+  }, [stats.data]);
 
   const refresh = () => {
     void stats.refetch();
