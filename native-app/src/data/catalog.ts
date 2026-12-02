@@ -63,7 +63,7 @@ export const SERIES: Series[] = [
   main("rrbntpc-u-reason", "rrbntpc-u-reason", { hi: "RRB NTPC अंडरग्रेजुएट — तर्कशक्ति", en: "RRB NTPC Undergraduate — Reasoning" }, "railway", [], 25, 30, 27, { kind: "rpcNeg3" }),
 
   hub("ag3", "ag3-tests", { hi: "MP हाई कोर्ट सहायक ग्रेड-III", en: "MP High Court Assistant Grade-III" }, "mp", ["mphc-assistant-grade-3-2026"], 120, M1),
-  hub("pcgd", "pcgd-tests", { hi: "MP पुलिस आरक्षक (जी.डी.) 2026", en: "MP Police Constable (GD) 2026" }, "police", ["mp-police-constable-gd-2026"], 120, M1),
+  hub("pcgd", "pcgd-tests", { hi: "MP पुलिस आरक्षक (जी.डी.) 2026", en: "MP Police Constable (GD) 2026" }, "police", ["mp-police-constable-gd-2026"], 120, M1, 50), // website shows 50 tests since 27 Nov
   hub("pcdr", "pcdr-tests", { hi: "MP पुलिस आरक्षक (चालक) 2026", en: "MP Police Constable (Driver) 2026" }, "police", ["mp-police-constable-driver-2026"], 120, M1),
   hub("mpsi", "mpsi-tests", { hi: "MP पुलिस SI / सूबेदार 2026", en: "MP Police SI / Subedar 2026" }, "police", ["mp-subedar-si-2026"], 120, MJ),
   hub("asi", "asi-tests", { hi: "MP पुलिस सूबेदार (शीघ्रलेखक) / ASI", en: "MP Police Subedar (Stenographer) / ASI" }, "police", ["mp-subedar-steno-asi-2026"], 120, M1),
@@ -71,7 +71,7 @@ export const SERIES: Series[] = [
   hub("group4", "group4-tests", { hi: "MPESB ग्रुप-4 सहायक ग्रेड-3", en: "MPESB Group-4 Assistant Grade-3" }, "mp", [], 120, M1),
   hub("mppsc", "mppsc-tests", { hi: "MPPSC प्रारंभिक — सामान्य अध्ययन", en: "MPPSC Prelims — General Studies" }, "mp", ["mppsc-state-service-2026"], 120, MJ),
   hub("mppsc2", "mppsc2-tests", { hi: "MPPSC प्रारंभिक — सामान्य अभिरुचि (CSAT)", en: "MPPSC Prelims — General Aptitude (CSAT)" }, "mp", ["mppsc-state-service-2026"], 120, MJ),
-  hub("jnv6", "jnv6-tests", { hi: "नवोदय विद्यालय (JNVST) कक्षा 6", en: "Navodaya Vidyalaya (JNVST) Class 6" }, "other", [], 120, M1, 15, 80),
+  hub("jnv6", "jnv6-tests", { hi: "नवोदय विद्यालय (JNVST) कक्षा 6", en: "Navodaya Vidyalaya (JNVST) Class 6" }, "other", [], 120, { kind: "marks", c: 1.25, w: 0, useJson: false }, 15, 80), // 80 Qs × 1.25 = 100 marks, as on the website
   hub("rrbsm", "rrbsm-tests", { hi: "RRB स्टेशन मास्टर", en: "RRB Station Master" }, "railway", [], 120, { kind: "marks", c: 1, w: 1 / 3, useJson: false }),
   hub("sscgd", "sscgd-tests", { hi: "SSC GD कांस्टेबल", en: "SSC GD Constable" }, "ssc", [], 60, { kind: "marks", c: 2, w: 0.25, useJson: false }, 25, 80),
   hub("netp1", "ugcnet-tests", { hi: "UGC NET पेपर 1", en: "UGC NET Paper 1" }, "teaching", [], 60, MJ, 25, 50, true),

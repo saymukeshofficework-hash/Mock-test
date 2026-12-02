@@ -3,6 +3,11 @@ import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { StatusBar } from "expo-status-bar";
 import { AppState } from "react-native";
+import * as Notifications from "expo-notifications";
+import { router } from "expo-router";
+import { useSettings } from "@/store/settings";
+import { listAttempts } from "@/services/attempts";
+import { resyncReminders } from "@/services/notifications";
 import { focusManager, QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { useFonts, NotoSansDevanagari_400Regular, NotoSansDevanagari_600SemiBold, NotoSansDevanagari_700Bold } from "@expo-google-fonts/noto-sans-devanagari";
@@ -29,6 +34,28 @@ export default function RootLayout() {
   useEffect(() => {
     if (fontsLoaded && ready) SplashScreen.hideAsync().catch(() => undefined);
   }, [fontsLoaded, ready]);
+
+  // Reminders: schedule from saved settings when signed in, and again each time the app comes back.
+  const uid = session?.user.id;
+  useEffect(() => {
+    if (!uid) return;
+    const run = async () => {
+      if (!useSettings.persist.hasHydrated()) await new Promise<void>((r) => { const un = useSettings.persist.onFinishHydration(() => { un(); r(); }); });
+      const st = useSettings.getState();
+      const incomplete = (await listAttempts(uid, "in_progress").catch(() => [])).length > 0;
+      await resyncReminders(st.notif, st.lang, incomplete);
+    };
+    void run();
+    const sub = AppState.addEventListener("change", (s) => { if (s === "active") void run(); });
+    return () => sub.remove();
+  }, [uid]);
+
+  // Tapping a reminder opens the page it is about (current affairs, My Tests, home).
+  const lastTap = Notifications.useLastNotificationResponse();
+  useEffect(() => {
+    const url = lastTap?.notification.request.content.data?.url;
+    if (session && ready && typeof url === "string" && url.startsWith("/")) router.push(url as never);
+  }, [lastTap, session, ready]);
 
   if (!fontsLoaded || !ready) return null;
   return (

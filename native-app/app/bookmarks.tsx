@@ -13,7 +13,7 @@ import { listBookmarks, removeBookmark } from "@/services/offline";
 import { caBookmarks, toggleCaBookmark } from "@/services/currentAffairs";
 import { formatDay } from "./(tabs)/index";
 
-type QB = { title?: string; section?: string; q?: { hi?: string; en?: string } | string; options?: unknown; n?: number };
+type QB = { title?: string | { hi?: string; en?: string }; section?: string; q?: { hi?: string; en?: string } | string; options?: unknown; n?: number };
 
 export default function Bookmarks() {
   const { t, p, lang } = useT();
@@ -34,7 +34,7 @@ export default function Bookmarks() {
         {tab === "q" ? (
           qs.data?.length ? qs.data.map((b) => (
             <Card key={`${b.test_key}|${b.q_index}`} style={{ gap: 6 }}>
-              <Txt size={12} muted>{`${b.data.title ?? b.test_key} · ${t("question")} ${b.data.n ?? b.q_index + 1}`}</Txt>
+              <Txt size={12} muted>{`${(typeof b.data.title === "string" ? b.data.title : b.data.title ? p({ hi: b.data.title.hi ?? b.data.title.en ?? "", en: b.data.title.en ?? b.data.title.hi ?? "" }) : "") || b.test_key} · ${t("question")} ${b.data.n ?? b.q_index + 1}`}</Txt>
               <RichText value={qText(b.data.q)} />
               <View style={{ flexDirection: "row", gap: space.sm }}>
                 <Button small kind="secondary" title={t("open")} onPress={() => router.push({ pathname: "/test/[key]", params: { key: b.test_key } })} />

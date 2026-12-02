@@ -70,3 +70,13 @@ export async function syncReminders(prefs: NotifPrefs, lang: Lang, hasIncomplete
     }
   }
 }
+
+/** Reschedules reminders from saved settings: on app start and when the app comes back, so the
+ *  switches that show ON really schedule something, and the text follows the chosen language. */
+export async function resyncReminders(prefs: NotifPrefs, lang: Lang, hasIncomplete: boolean) {
+  try {
+    await syncReminders(prefs, lang, hasIncomplete);
+  } catch {
+    // notifications unavailable: nothing to do
+  }
+}
