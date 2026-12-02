@@ -1,10 +1,9 @@
 import React, { useEffect } from "react";
-import { Stack } from "expo-router";
+import { Stack , router } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { StatusBar } from "expo-status-bar";
 import { AppState } from "react-native";
 import * as Notifications from "expo-notifications";
-import { router } from "expo-router";
 import { useSettings } from "@/store/settings";
 import { listAttempts } from "@/services/attempts";
 import { resyncReminders } from "@/services/notifications";
