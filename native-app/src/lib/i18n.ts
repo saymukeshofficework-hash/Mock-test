@@ -86,6 +86,7 @@ const S = {
   downloaded: { hi: "डाउनलोड किए टेस्ट", en: "Downloaded tests" },
   accessible: { hi: "खुली टेस्ट सीरीज़", en: "Open test series" },
   download: { hi: "डाउनलोड", en: "Download" },
+  needInternet: { hi: "डाउनलोड के लिए इंटरनेट चाहिए। इंटरनेट चालू करके फिर कोशिश करें।", en: "You need internet to download. Turn it on and try again." },
   downloadedOk: { hi: "ऑफ़लाइन के लिए सेव", en: "Saved for offline" },
   empty: { hi: "अभी यहाँ कुछ नहीं है", en: "Nothing here yet" },
   quiz: { hi: "आज का क्विज़", en: "Today's quiz" },

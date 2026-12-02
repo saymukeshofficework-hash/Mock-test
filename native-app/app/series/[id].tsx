@@ -1,5 +1,5 @@
-import React, { useMemo } from "react";
-import { Alert, Pressable, View } from "react-native";
+import React, { useMemo, useState } from "react";
+import { ActivityIndicator, Alert, Pressable, View } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
 import { useQuery } from "@tanstack/react-query";
 import { CheckCircle2, Download, Lock, PlayCircle, RotateCcw } from "@/components/icons";
@@ -28,6 +28,7 @@ export default function SeriesScreen() {
     enabled: !!series?.product && !!ctx,
     queryFn: () => ownedHubProducts(ctx!, [series!.product!]),
   });
+  const [busyN, setBusyN] = useState<number | null>(null);
   const downloads = useQuery({ queryKey: ["downloads", uid], enabled: !!uid, queryFn: () => listDownloads(uid!) });
 
   const byTest = useMemo(() => {
@@ -52,13 +53,20 @@ export default function SeriesScreen() {
   const openCount = Array.from({ length: series.count }, (_, i) => i + 1).filter((n) => looksUnlocked(series, n, ctx, hubOwned)).length;
 
   const download = async (n: number) => {
-    if (!ctx) return;
-    const r = await fetchTest(series, n, ctx);
-    if (r.status === "ok" && !r.offline) {
-      await saveTest(ctx.userId, r.test, "download");
-      void downloads.refetch();
-      Alert.alert(t("downloadedOk"));
-    } else Alert.alert(r.status === "locked" ? t("lockedMsg") : t("loadError"));
+    if (!ctx || busyN !== null) return; // one download at a time, so a double tap doesn't start two
+    setBusyN(n);
+    try {
+      const r = await fetchTest(series, n, ctx);
+      if (r.status === "ok" && !r.offline) {
+        await saveTest(ctx.userId, r.test, "download");
+        void downloads.refetch();
+        Alert.alert(t("downloadedOk"));
+      } else Alert.alert(r.status === "locked" ? t("lockedMsg") : r.status === "offline" || (r.status === "ok" && r.offline) ? t("needInternet") : t("loadError"));
+    } catch {
+      Alert.alert(t("loadError"));
+    } finally {
+      setBusyN(null);
+    }
   };
 
   return (
@@ -97,7 +105,7 @@ export default function SeriesScreen() {
               </View>
               {unlocked && !dl.has(key) ? (
                 <Pressable onPress={() => void download(n)} accessibilityLabel={t("download")} hitSlop={8} style={{ padding: 4 }}>
-                  <Download color={c.muted} size={20} />
+                  {busyN === n ? <ActivityIndicator color={brand.navy} size="small" /> : <Download color={c.muted} size={20} />}
                 </Pressable>
               ) : null}
               {unlocked ? (info?.inProgress ? <PlayCircle color={brand.review} size={24} /> : info?.tries ? <RotateCcw color={brand.navy} size={22} /> : <CheckCircle2 color={brand.navy} size={22} />) : null}

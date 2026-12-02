@@ -73,7 +73,7 @@ export const SERIES: Series[] = [
   hub("mppsc2", "mppsc2-tests", { hi: "MPPSC प्रारंभिक — सामान्य अभिरुचि (CSAT)", en: "MPPSC Prelims — General Aptitude (CSAT)" }, "mp", ["mppsc-state-service-2026"], 120, MJ),
   hub("jnv6", "jnv6-tests", { hi: "नवोदय विद्यालय (JNVST) कक्षा 6", en: "Navodaya Vidyalaya (JNVST) Class 6" }, "other", [], 120, M1, 15, 80),
   hub("rrbsm", "rrbsm-tests", { hi: "RRB स्टेशन मास्टर", en: "RRB Station Master" }, "railway", [], 120, { kind: "marks", c: 1, w: 1 / 3, useJson: false }),
-  hub("sscgd", "sscgd-tests", { hi: "SSC GD कांस्टेबल", en: "SSC GD Constable" }, "ssc", [], 60, { kind: "marks", c: 2, w: 0.25, useJson: false }),
+  hub("sscgd", "sscgd-tests", { hi: "SSC GD कांस्टेबल", en: "SSC GD Constable" }, "ssc", [], 60, { kind: "marks", c: 2, w: 0.25, useJson: false }, 25, 80),
   hub("netp1", "ugcnet-tests", { hi: "UGC NET पेपर 1", en: "UGC NET Paper 1" }, "teaching", [], 60, MJ, 25, 50, true),
   hub("neteng", "ugcnet-tests", { hi: "UGC NET अंग्रेज़ी (पेपर 2)", en: "UGC NET English (Paper 2)" }, "teaching", [], 120, MJ, 25, 100, true),
   hub("uptet", "uptet-tests", { hi: "UPTET (पेपर 1 + पेपर 2)", en: "UPTET (Paper 1 + Paper 2)" }, "teaching", [], 150, MJ, 25, 150),
