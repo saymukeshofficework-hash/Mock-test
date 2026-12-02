@@ -146,6 +146,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   const [bookmarks, setBookmarks] = useState<Set<number>>(new Set());
   const endAt = useRef(Date.now() + initial.remaining_sec * 1000);
   const done = useRef(false);
+  const sending = useRef(false);
   const latest = useRef({ cur, answers, marked, visited, remaining });
   latest.current = { cur, answers, marked, visited, remaining };
 
@@ -160,6 +161,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   const submit = useCallback(async (auto: boolean) => {
     if (done.current) return;
     done.current = true;
+    sending.current = true;
     setSubmitting(true);
     setConfirmOpen(false);
     setPaletteOpen(false);
@@ -174,6 +176,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
     } catch {
       // Answers are saved on the phone; let the student try again instead of a spinner that never ends.
       done.current = false;
+      sending.current = false;
       setSubmitting(false);
       Alert.alert(t("loadError"));
     }
@@ -182,6 +185,8 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   // Timer from an absolute end time, so it stays accurate when the JS thread is busy.
   useEffect(() => {
     const id = setInterval(() => {
+      // Android can keep JS timers running in the background: don't count down or auto-submit then.
+      if (AppState.currentState !== "active") return;
       const left = (endAt.current - Date.now()) / 1000;
       setRemaining(left);
       if (left <= 0) void submit(true);
@@ -194,7 +199,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   useEffect(() => {
     let leftAt: number | null = null;
     const sub = AppState.addEventListener("change", (st) => {
-      if (st !== "active") { persist(); leftAt = Date.now(); }
+      if (st !== "active") { persist(); leftAt ??= Date.now(); }
       else if (leftAt) { endAt.current += Date.now() - leftAt; leftAt = null; }
     });
     return () => sub.remove();
@@ -203,6 +208,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   // Exit protection: back button and swipe ask first; answers are already saved.
   useEffect(() => {
     const ask = () => {
+      if (sending.current) return true; // submitting: back does nothing until the result opens
       Alert.alert(t("exitTest"), t("exitTestMsg"), [
         { text: t("stay"), style: "cancel" },
         { text: t("leave"), style: "destructive", onPress: () => { persist(); done.current = true; router.back(); } },
