@@ -131,6 +131,7 @@ const S = {
   enterEmail: { hi: "सही ईमेल लिखें।", en: "Enter a valid email." },
   email: { hi: "ईमेल", en: "Email" },
   resetHelp: { hi: "अकाउंट वाला ईमेल लिखें। पासवर्ड बदलने का लिंक ईमेल पर आएगा।", en: "Enter your account email. We'll send a link to set a new password." },
+  resetMobile: { hi: "मोबाइल नंबर से अकाउंट बनाया है? तो ईमेल नहीं आएगा। पासवर्ड बदलने के लिए WhatsApp पर मदद लें।", en: "Signed up with a mobile number? No email can reach you. Get help on WhatsApp to reset your password." },
   resetSent: { hi: "लिंक भेज दिया गया है। ईमेल देखें (स्पैम फ़ोल्डर भी)।", en: "Link sent. Check your email, including spam." },
   changePassword: { hi: "पासवर्ड बदलें", en: "Change password" },
   passwordChanged: { hi: "पासवर्ड बदल गया।", en: "Password changed." },

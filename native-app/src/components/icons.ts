@@ -1,5 +1,7 @@
 // Icons imported one file each, so the app bundle carries only these (not all of lucide).
 export { default as AlertCircle } from "lucide-react-native/icons/circle-exclamation-point";
+export { default as Eye } from "lucide-react-native/icons/eye";
+export { default as EyeOff } from "lucide-react-native/icons/eye-off";
 export { default as ArrowLeft } from "lucide-react-native/icons/arrow-left";
 export { default as BadgeCheck } from "lucide-react-native/icons/badge-check";
 export { default as Bell } from "lucide-react-native/icons/bell";

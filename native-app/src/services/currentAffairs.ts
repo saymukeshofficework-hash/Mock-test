@@ -18,7 +18,11 @@ export async function caDay(day?: string): Promise<CaDay | null> {
   const r = await hubCall<{ day?: string; data?: CaDay }>({ action: "ca_day", ...(day ? { day } : {}) });
   if (r.status === 404) return null;
   if (!r.ok || !r.data?.data) throw new Error("ca_day_failed");
-  return { ...r.data.data, day: r.data.day ?? r.data.data.day, items: r.data.data.items ?? [] };
+  const bi = (v: unknown): Bi => { const o = (v ?? {}) as Partial<Bi>; const s = typeof v === "string" ? v : undefined; return { hi: s ?? o.hi ?? o.en ?? "", en: s ?? o.en ?? o.hi ?? "" }; };
+  const list = (v: unknown): BiList => { if (Array.isArray(v)) return { hi: v.map(String), en: v.map(String) }; const o = (v ?? {}) as Partial<BiList>; return { hi: o.hi ?? o.en ?? [], en: o.en ?? o.hi ?? [] }; };
+  // One language missing in the published data should not crash search or the cards.
+  const items = (r.data.data.items ?? []).map((it, i) => ({ ...it, id: it.id ?? String(i), title: bi(it.title), points: list(it.points) }));
+  return { ...r.data.data, day: r.data.day ?? r.data.data.day, items };
 }
 
 /** Filter chips asked for in the app spec, mapped from the website's free-form categories. */

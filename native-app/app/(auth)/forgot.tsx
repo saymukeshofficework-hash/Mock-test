@@ -1,3 +1,4 @@
+import { Linking } from "react-native";
 import React, { useState } from "react";
 import { Link } from "expo-router";
 import { AuthShell, Field, FormError } from "@/components/AuthShell";
@@ -5,6 +6,7 @@ import { Button, Txt } from "@/components/ui";
 import { useT } from "@/lib/i18n";
 import { authErrorKey, sendPasswordReset } from "@/services/auth";
 import { brand } from "@/lib/theme";
+import { LINKS } from "@/lib/config";
 
 export default function Forgot() {
   const { t } = useT();
@@ -36,6 +38,8 @@ export default function Forgot() {
           <Button title={t("sendReset")} onPress={submit} loading={busy} />
         </>
       )}
+      <Txt size={13} muted style={{ marginTop: 8 }}>{t("resetMobile")}</Txt>
+      <Button title="WhatsApp" kind="secondary" onPress={() => void Linking.openURL(LINKS.whatsapp)} />
       <Link href="/login" style={{ marginTop: 12, alignSelf: "center" }}><Txt color={brand.blue} w="semibold">{t("haveAccount")}</Txt></Link>
     </AuthShell>
   );

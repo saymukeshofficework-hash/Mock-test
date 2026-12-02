@@ -25,6 +25,7 @@ export default function SeriesScreen() {
   const attempts = useAttempts();
   const owned = useQuery({
     queryKey: ["hub-owned", uid, series?.product],
+    staleTime: 60_000, // re-checked when the student comes back from buying on the website
     enabled: !!series?.product && !!ctx,
     queryFn: () => ownedHubProducts(ctx!, [series!.product!]),
   });

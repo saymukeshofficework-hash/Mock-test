@@ -1,4 +1,5 @@
 import { supabase } from "@/lib/supabase";
+import { timedFetch } from "@/lib/net";
 import { LINKS, MAIN_SUPABASE_ANON_KEY, MAIN_SUPABASE_URL, STUDENT_EMAIL_DOMAIN } from "@/lib/config";
 
 /** Same mapping as the website (js/auth.js normalizeIdentifier). */
@@ -68,7 +69,7 @@ export async function getProfile(userId: string): Promise<Profile | null> {
  */
 export async function syncWebsitePurchases(accessToken: string): Promise<void> {
   try {
-    await fetch(`${MAIN_SUPABASE_URL}/functions/v1/tet-unlock`, {
+    await timedFetch(`${MAIN_SUPABASE_URL}/functions/v1/tet-unlock`, {
       method: "POST",
       headers: { apikey: MAIN_SUPABASE_ANON_KEY, Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
       body: "{}",

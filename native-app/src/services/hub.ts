@@ -1,9 +1,10 @@
 import * as SecureStore from "expo-secure-store";
 import { EXAMHELP_URL, HUB_FUNCTIONS_URL } from "@/lib/config";
+import { timedFetch } from "@/lib/net";
 
 /** exam-hub Edge Function notes-checkout. Only read actions are used by the app (no checkout). */
 export async function hubCall<T>(body: Record<string, unknown>): Promise<{ ok: boolean; status: number; data: T | null }> {
-  const r = await fetch(`${HUB_FUNCTIONS_URL}/notes-checkout`, {
+  const r = await timedFetch(`${HUB_FUNCTIONS_URL}/notes-checkout`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),

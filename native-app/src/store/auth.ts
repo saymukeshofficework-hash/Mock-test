@@ -1,3 +1,4 @@
+import { AppState } from "react-native";
 import { create } from "zustand";
 import type { Session } from "@supabase/supabase-js";
 import { supabase } from "@/lib/supabase";
@@ -32,6 +33,14 @@ export const useAuth = create<AuthState>((set, get) => ({
       set({ session, recovery: event === "PASSWORD_RECOVERY" ? true : get().recovery });
       if (event === "SIGNED_IN") void get().refreshProfile(true);
       if (event === "SIGNED_OUT") set({ profile: null });
+    });
+    // Back from the website (e.g. after buying a series): pull purchases again, at most once a minute.
+    let lastSync = Date.now();
+    AppState.addEventListener("change", (st) => {
+      if (st === "active" && get().session && Date.now() - lastSync > 60_000) {
+        lastSync = Date.now();
+        void get().refreshProfile(true);
+      }
     });
     const { data } = await supabase.auth.getSession();
     set({ session: data.session, ready: true });

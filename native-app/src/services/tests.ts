@@ -4,6 +4,7 @@ import { isFreeTest, testKey, type Series } from "@/data/catalog";
 import { normalizeHub, normalizeMain } from "@/engine/normalize";
 import { fromRpc, mainPayload, scoreClient, type Answers, type RpcScore } from "@/engine/scoring";
 import type { NTest, ScoreResult } from "@/engine/types";
+import { timedFetch } from "@/lib/net";
 import { getSeriesToken, hubCall, publicHubTestUrl } from "./hub";
 import { loadTest, removeTest } from "./offline";
 
@@ -45,7 +46,7 @@ async function fetchRemote(series: Series, n: number, ctx: Ctx | null): Promise<
   }
   const folder = series.folder!;
   if (isFreeTest(n)) {
-    const r = await fetch(publicHubTestUrl(folder, n));
+    const r = await timedFetch(publicHubTestUrl(folder, n));
     if (!r.ok) return { status: "error", message: `http_${r.status}` };
     return { status: "ok", test: normalizeHub(key, series, n, await r.json()) };
   }
