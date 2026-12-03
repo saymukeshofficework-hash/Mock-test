@@ -305,7 +305,7 @@ call({action:"status",product:PROD}).then(function(s){
  if(s.amount){var r="₹"+Math.round(s.amount/100);$("amt").textContent=r;}
 });
 var saved=null;try{saved=localStorage.getItem(TKEY)}catch(e){}
-call({action:"claim",product:PROD,order_ids:ids(),access_token:(function(){try{return JSON.parse(localStorage.getItem("sb-ovaubhekxjtkodkhsybg-auth-token")||"null").access_token}catch(e){}})()}).then(function(c){if(c.token)owned(c.token);else if(saved)call({action:"download",token:saved,peek:true}).then(function(p){if(p.product===PROD)owned(saved)})});
+call({action:"claim",product:PROD,order_ids:ids(),access_token:(function(){try{return JSON.parse(localStorage.getItem("sb-ovaubhekxjtkodkhsybg-auth-token")||"null").access_token}catch(e){}})()}).then(function(c){if(c.token&&!c.admin)owned(c.token);else if(saved)call({action:"download",token:saved,peek:true}).then(function(p){if(p.product===PROD&&!p.admin)owned(saved)})});
 
 // recover with payment id + contact
 $("rbtn").addEventListener("click",function(){
