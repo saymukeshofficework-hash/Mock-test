@@ -231,6 +231,12 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     downloadName: "TETTESTHUB-GS-5020-One-Liner.pdf",
     title: "GS 5020 वन-लाइनर: इतिहास, भूगोल, राजव्यवस्था, अर्थव्यवस्था (ट्रिक सहित) — PDF",
   },
+  "sci5000-pdf": {
+    amount: 9900, // ₹99 in paise; guest PDF sale from /science-5000-ebook/ (no login)
+    file: "Science-5000-One-Liner-TETTESTHUB.pdf",
+    downloadName: "TETTESTHUB-Science-5000-One-Liner.pdf",
+    title: "सामान्य विज्ञान 5000 वन-लाइनर: जीव विज्ञान, रसायन, भौतिकी, पर्यावरण (ट्रिक सहित) — PDF",
+  },
   "msup-pdf": {
     amount: 9900, // ₹99 in paise; guest PDF sale from /mahila-supervisor-ebook/ (no login)
     file: "MP-Mahila-Supervisor-5000-One-Liner-TETTESTHUB.pdf",
