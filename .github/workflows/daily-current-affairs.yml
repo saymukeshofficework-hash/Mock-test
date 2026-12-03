@@ -13,12 +13,12 @@ on:
         description: "First date to generate (YYYY-MM-DD)"
         required: true
         type: string
-        default: "2026-11-28"
+        default: "2026-12-03"
       end_date:
         description: "Last date to generate (YYYY-MM-DD)"
         required: true
         type: string
-        default: "2026-11-29"
+        default: "2026-12-03"
 permissions:
   contents: read
 concurrency:
