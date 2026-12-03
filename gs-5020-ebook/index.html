@@ -128,9 +128,15 @@ footer{background:var(--navy)}
   <span class="tag">📘 नया संस्करण · नवंबर 2026</span>
   <h1>Static GK वन-लाइनर<br><em>इतिहास • भूगोल • राजव्यवस्था • अर्थव्यवस्था</em><small>हर तथ्य के साथ याद रखने की ट्रिक</small></h1>
   <div class="buybox" id="buy">
-   <div class="price" data-sale><div class="pbox"><i>PDF सिर्फ</i><b><span id="amt">₹99</span> में</b></div><span>पूरी PDF · एक बार भुगतान<br>Full PDF · one-time payment</span></div>
+   <div class="price" data-sale><div class="pbox"><i>PDF सिर्फ</i><b><span id="amt">₹99</span> में</b></div><span>पूरी PDF · एक बार भुगतान<br>5020 तथ्य = करीब 2 पैसे प्रति तथ्य<br>Full PDF · one-time payment</span></div>
    <button class="btn buy" id="buybtn" data-sale>📥 अभी खरीदें ₹99 / Buy Now</button>
    <p class="msg" id="msg"></p>
+   <div id="up" hidden style="margin-top:12px;padding:12px;border:2px dashed #f59e0b;border-radius:12px;background:#fffbeb;text-align:center">
+    <b style="display:block;font-size:16px">🎁 सिर्फ आपके लिए: MP GK 5000 वन-लाइनर PDF भी सिर्फ ₹49 में</b>
+    <span style="display:block;font-size:13px;margin:4px 0 8px">MP पुलिस, ESB, MPPSC के लिए · 209 पेज · हर तथ्य के साथ ट्रिक (असली कीमत ₹99)<br>Add the MP GK PDF for just ₹49</span>
+    <button class="btn buy" id="upbtn" type="button">📥 MP GK PDF जोड़ें — ₹49</button>
+    <p class="msg" id="upmsg"></p>
+   </div>
    <p class="note" data-sale>भुगतान के तुरंत बाद इसी पेज पर डाउनलोड बटन आ जाएगा। लॉगिन या रजिस्ट्रेशन की ज़रूरत नहीं।<br>Download appears right here after payment. No login needed.</p>
    <div class="trust"><span>🔒 Razorpay सुरक्षित भुगतान</span><span>📱 UPI / कार्ड / नेट बैंकिंग</span><span>⚡ तुरंत डाउनलोड</span></div>
   </div>
@@ -140,6 +146,11 @@ footer{background:var(--navy)}
  <div class="cover"><img src="ad.jpg" alt="Static GK वन-लाइनर PDF" width="700" height="990"></div>
 </div></div>
 
+<section style="padding-top:8px"><div class="wrap">
+ <h2>किन परीक्षाओं के लिए? <span class="en" style="display:inline;font-size:.6em">Useful for</span></h2>
+ <p class="sub">इतिहास, भूगोल, राजव्यवस्था और अर्थव्यवस्था हर प्रतियोगी परीक्षा में आते हैं।</p>
+ <div class="for"><span>SSC (GD, CGL, CHSL, MTS)</span><span>रेलवे (NTPC, Group D)</span><span>बैंक</span><span>MP पुलिस</span><span>ESB / पटवारी</span><span>MPPSC व राज्य PSC</span><span>पुलिस भर्ती</span><span>TET / CTET</span></div>
+</div></section>
 <section><div class="wrap">
  <h2>इस PDF में क्या खास है? <span class="en" style="display:inline;font-size:.6em">What you get</span></h2>
  <p class="sub">परीक्षा से पहले कम समय में पूरा पाठ्यक्रम दोहराने के लिए बनाई गई पुस्तक।</p>
@@ -206,11 +217,6 @@ footer{background:var(--navy)}
  </ul>
 </div></section>
 
-<section style="background:#fff"><div class="wrap">
- <h2>किन परीक्षाओं के लिए? <span class="en" style="display:inline;font-size:.6em">Useful for</span></h2>
- <p class="sub">इतिहास, भूगोल, राजव्यवस्था और अर्थव्यवस्था हर प्रतियोगी परीक्षा में आते हैं।</p>
- <div class="for"><span>SSC (GD, CGL, CHSL, MTS)</span><span>रेलवे (NTPC, Group D)</span><span>बैंक</span><span>पुलिस भर्ती</span><span>MPPSC व राज्य PSC</span><span>ESB / पटवारी</span><span>TET / CTET</span></div>
-</div></section>
 
 <section data-sale><div class="wrap">
  <div class="cta2">
@@ -268,6 +274,7 @@ function owned(t){
  var b=$("buybtn");b.className="btn dl";b.textContent="📥 PDF डाउनलोड करें / Download PDF";b.removeAttribute("data-sale");b.disabled=false;
  document.querySelectorAll("[data-buy]").forEach(function(x){x.textContent="📥 PDF डाउनलोड करें";});
  say("✅ आपने यह PDF खरीद ली है / You own this PDF","ok");
+ showUp();
 }
 function dl(){
  var b=$("buybtn");b.disabled=true;say("PDF तैयार हो रही है… / Preparing PDF…");
@@ -297,6 +304,28 @@ function buy(){
  }).catch(function(){done();say("पेमेंट शुरू नहीं हुआ, फिर कोशिश करें / Could not start payment, try again","err")});
 }
 buyBtns.forEach(function(b){b.addEventListener("click",buy)});
+var UKEY="tth_token_mpgk-upsell",utok=null;
+try{utok=localStorage.getItem(UKEY)}catch(e){}
+function showUp(){if(!utok&&token&&ready!==null)$("up").hidden=false;else if(utok){var u=$("upbtn");$("up").hidden=false;u.className="btn dl";u.textContent="📥 MP GK PDF डाउनलोड करें";$("upmsg").textContent="";}}
+function ucall(b){return fetch(FN.replace("notes-checkout","notes-upsell"),{method:"POST",headers:{"Content-Type":"application/json",apikey:ANON,Authorization:"Bearer "+ANON},body:JSON.stringify(b)}).then(function(r){return r.json()}).catch(function(){return{error:"net"}})}
+function udl(){var u=$("upbtn");u.disabled=true;ucall({action:"download",token:utok}).then(function(d){u.disabled=false;if(d.url)location.href=d.url;else $("upmsg").textContent="डाउनलोड नहीं हुआ, फिर कोशिश करें / Download failed, try again"})}
+function upsell(){
+ if(utok)return udl();
+ var u=$("upbtn");u.disabled=true;$("upmsg").textContent="पेमेंट खुल रहा है… / Opening payment…";
+ ucall({action:"create",with_token:token}).then(function(o){
+  if(!o.order_id)throw new Error(o.error||"order");
+  if(String(o.key_id).indexOf("rzp_test_")===0)throw new Error("test_key");
+  return loadRzp().then(function(){
+   new Razorpay({key:o.key_id,order_id:o.order_id,amount:o.amount,currency:o.currency,name:"TETTESTHUB",description:"MP GK One-Liner PDF (add-on)",theme:{color:"#0f3d6e"},
+    handler:function(r){$("upmsg").textContent="पेमेंट जाँच रहे हैं… / Checking payment…";
+     ucall({action:"verify",order_id:r.razorpay_order_id,payment_id:r.razorpay_payment_id,signature:r.razorpay_signature}).then(function(v){u.disabled=false;
+      if(v.token){utok=v.token;try{localStorage.setItem(UKEY,v.token);window.fbq&&fbq("track","Purchase",{content_name:"mpgk-upsell",value:49,currency:"INR"})}catch(e){}$("upmsg").textContent="";showUp();udl()}else $("upmsg").textContent="पेमेंट मिला, पेज रीलोड करें / Payment received, please reload"})},
+    modal:{ondismiss:function(){u.disabled=false;$("upmsg").textContent=""}}}).open();
+  });
+ }).catch(function(){u.disabled=false;$("upmsg").textContent="पेमेंट शुरू नहीं हुआ, फिर कोशिश करें / Could not start payment"});
+}
+$("upbtn").addEventListener("click",upsell);
+
 
 // price + sale status from the server; restore an earlier purchase on this browser
 call({action:"status",product:PROD}).then(function(s){
