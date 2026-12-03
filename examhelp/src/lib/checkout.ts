@@ -390,6 +390,16 @@ export async function buyNotes(
             } catch {
               /* private mode */
             }
+            // Meta Pixel: count a real sale only after the payment is verified (never for ₹0 orders)
+            try {
+              const rupees = Math.round(Number(order.amount) / 100);
+              if (rupees > 0) {
+                const fbq = (window as unknown as { fbq?: (...a: unknown[]) => void }).fbq;
+                fbq?.("track", "Purchase", { content_name: product, value: rupees, currency: "INR" }, { eventID: res.razorpay_payment_id });
+              }
+            } catch {
+              /* pixel blocked */
+            }
             if (onPaid) {
               onState("idle");
               onPaid(v.token);
