@@ -305,19 +305,20 @@ function buy(){
 }
 buyBtns.forEach(function(b){b.addEventListener("click",buy)});
 var UKEY="tth_token_mpgk-upsell",utok=null;
-try{utok=localStorage.getItem(UKEY)||localStorage.getItem("tth_token_mpgk-pdf")}catch(e){}
+try{utok=localStorage.getItem(UKEY)}catch(e){}
 function showUp(){if(!utok&&token&&ready!==null)$("up").hidden=false;else if(utok){var u=$("upbtn");$("up").hidden=false;u.className="btn dl";u.textContent="📥 MP GK PDF डाउनलोड करें";$("upmsg").textContent="";}}
-function udl(){var u=$("upbtn");u.disabled=true;call({action:"download",token:utok}).then(function(d){u.disabled=false;if(d.url)location.href=d.url;else $("upmsg").textContent="डाउनलोड नहीं हुआ, फिर कोशिश करें / Download failed, try again"})}
+function ucall(b){return fetch(FN.replace("notes-checkout","notes-upsell"),{method:"POST",headers:{"Content-Type":"application/json",apikey:ANON,Authorization:"Bearer "+ANON},body:JSON.stringify(b)}).then(function(r){return r.json()}).catch(function(){return{error:"net"}})}
+function udl(){var u=$("upbtn");u.disabled=true;ucall({action:"download",token:utok}).then(function(d){u.disabled=false;if(d.url)location.href=d.url;else $("upmsg").textContent="डाउनलोड नहीं हुआ, फिर कोशिश करें / Download failed, try again"})}
 function upsell(){
  if(utok)return udl();
  var u=$("upbtn");u.disabled=true;$("upmsg").textContent="पेमेंट खुल रहा है… / Opening payment…";
- call({action:"create",product:"mpgk-upsell",with_token:token}).then(function(o){
+ ucall({action:"create",with_token:token}).then(function(o){
   if(!o.order_id)throw new Error(o.error||"order");
   if(String(o.key_id).indexOf("rzp_test_")===0)throw new Error("test_key");
   return loadRzp().then(function(){
    new Razorpay({key:o.key_id,order_id:o.order_id,amount:o.amount,currency:o.currency,name:"TETTESTHUB",description:"MP GK One-Liner PDF (add-on)",theme:{color:"#0f3d6e"},
     handler:function(r){$("upmsg").textContent="पेमेंट जाँच रहे हैं… / Checking payment…";
-     call({action:"verify",order_id:r.razorpay_order_id,payment_id:r.razorpay_payment_id,signature:r.razorpay_signature}).then(function(v){u.disabled=false;
+     ucall({action:"verify",order_id:r.razorpay_order_id,payment_id:r.razorpay_payment_id,signature:r.razorpay_signature}).then(function(v){u.disabled=false;
       if(v.token){utok=v.token;try{localStorage.setItem(UKEY,v.token);window.fbq&&fbq("track","Purchase",{content_name:"mpgk-upsell",value:49,currency:"INR"})}catch(e){}$("upmsg").textContent="";showUp();udl()}else $("upmsg").textContent="पेमेंट मिला, पेज रीलोड करें / Payment received, please reload"})},
     modal:{ondismiss:function(){u.disabled=false;$("upmsg").textContent=""}}}).open();
   });
