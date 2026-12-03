@@ -289,7 +289,7 @@ function buy(){
   if(!o.order_id)throw new Error(o.error||"order");
   if(String(o.key_id).indexOf("rzp_test_")===0)throw new Error("test_key");
   try{localStorage.setItem(KEY,JSON.stringify([o.order_id].concat(ids()).slice(0,10)))}catch(e){}
-  if(ph){try{fetch(FN.split("/functions/")[0]+"/rest/v1/buy_leads",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json",apikey:ANON,Authorization:"Bearer "+ANON,Prefer:"return=minimal"},body:JSON.stringify({product:PROD,phone:ph,order_id:o.order_id})}).catch(function(){})}catch(e){}}
+  if(ph)log("phone",o.order_id,ph);
   return loadRzp().then(function(){
    new Razorpay({key:o.key_id,order_id:o.order_id,amount:o.amount,currency:o.currency,name:"TETTESTHUB",description:"MP GK 5000 One-Liner PDF",theme:{color:"#0f3d6e"},prefill:ph?{contact:"+91"+ph}:undefined,
     handler:function(r){log("paid",o.order_id);say("पेमेंट जाँच रहे हैं… / Checking payment…");
