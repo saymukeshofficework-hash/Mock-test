@@ -193,6 +193,7 @@ jobs:
           cp -r mahila-supervisor-ebook _site/mahila-supervisor-ebook
           cp -r gs-5020-ebook _site/gs-5020-ebook
           cp -r science-5000-ebook _site/science-5000-ebook
+          cp -r mp-samsamayiki-ebook _site/mp-samsamayiki-ebook
           cp -r mpgk _site/mpgk
           cp -r naib-tehsildar _site/naib-tehsildar
           cp -r mp-cpct-mock-test _site/mp-cpct-mock-test
