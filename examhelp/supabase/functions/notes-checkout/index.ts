@@ -243,6 +243,12 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     downloadName: "TETTESTHUB-MP-Mahila-Supervisor-One-Liner.pdf",
     title: "मध्यप्रदेश महिला पर्यवेक्षक वन-लाइनर (ट्रिक सहित) — PDF",
   },
+  "mpsam-pdf": {
+    amount: 9900, // ₹99 in paise; both MP Samsamayiki issues (2025 + Jan–Nov 2026) as one PDF, guest sale from /mp-samsamayiki-ebook/ (no login)
+    file: "MP-Samsamayiki-2025-2026-TETTESTHUB.pdf",
+    downloadName: "TETTESTHUB-MP-Samsamayiki-2025-2026.pdf",
+    title: "मध्यप्रदेश समसामयिकी 2025 + 2026 (दोनों अंक) — PDF",
+  },
 };
 // TET subject series sold on tettesthub.in/tet/ (₹99 each, login required). The main site's
 // tet-unlock function reads paid orders via "tet_paid" and adds the tests to the student's profile.
