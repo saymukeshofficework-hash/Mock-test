@@ -7,6 +7,7 @@ import { checkout, downloadPath, forgetOtherAccountTokens } from "@/lib/checkout
 import { site } from "@/lib/site";
 
 /** Private download page for paid notes: /download/?t=<token>. Bilingual (Hindi first). */
+const GD_PACK = "pcgd-mpgk-pack";
 type Info = { title: string; downloads: number; max: number; payment_id?: string; kind?: string; product?: string };
 
 function Support({ pid }: { pid?: string }) {
@@ -64,7 +65,11 @@ export function DownloadClient() {
       } else {
         if (r.kind === "combo") {
           try {
-            localStorage.setItem("testhub_dl_ag3-tests", tk);
+            if (r.product === GD_PACK) {
+              // GD Pack: same token opens the GD tests and the MP GK PDF page
+              localStorage.setItem("testhub_dl_pcgd-tests", tk);
+              localStorage.setItem("tth_token_mpgk-pdf", tk);
+            } else localStorage.setItem("testhub_dl_ag3-tests", tk);
           } catch {
             /* ignore */
           }
@@ -175,9 +180,15 @@ export function DownloadClient() {
         {info.payment_id ? <><br />Payment ID: <span className="font-mono">{info.payment_id}</span></> : null}
       </p>
       {info.kind === "combo" ? (
-        <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/mp-high-court-assistant-grade-3-mock-tests/`} className="btn-outline mt-5 w-full">
-          25 मॉक टेस्ट (अनलॉक) / Go to your 25 mock tests
-        </a>
+        info.product === GD_PACK ? (
+          <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/mp-police-constable-gd-mock-tests/`} className="btn-outline mt-5 w-full">
+            50 GD मॉक टेस्ट (अनलॉक) / Go to your 50 GD mock tests
+          </a>
+        ) : (
+          <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/mp-high-court-assistant-grade-3-mock-tests/`} className="btn-outline mt-5 w-full">
+            25 मॉक टेस्ट (अनलॉक) / Go to your 25 mock tests
+          </a>
+        )
       ) : null}
       <Support pid={info.payment_id} />
     </div>

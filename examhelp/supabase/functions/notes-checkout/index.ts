@@ -10,7 +10,7 @@ import { makeSscMtsTest, validateSscMtsSeries } from "./sscmts-generator.ts";
 // kind "pdf": one private file in bucket "notes"; kind "tests": unlocks private test files in bucket "tests";
 // kind "combo": the PDF in `file` + the test series (bucket "tests", folder TESTS_FOLDER)
 const TESTS_FOLDER = "ag3";
-const PRODUCTS: Record<string, { amount: number; file: string; downloadName: string; title: string; kind?: "pdf" | "tests" | "combo" | "ca" | "tet"; also?: string[] }> = {
+const PRODUCTS: Record<string, { amount: number; file: string; downloadName: string; title: string; kind?: "pdf" | "tests" | "combo" | "ca" | "tet"; also?: string[]; tests?: string }> = {
   "static-gk-hi-en": {
     amount: 9900, // ₹99 in paise
     file: "TETTestHub_Static_GK_Hindi_English.pdf",
@@ -224,6 +224,16 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     file: "MP-GK-One-Liner-TETTESTHUB.pdf",
     downloadName: "TETTESTHUB-MP-GK-One-Liner.pdf",
     title: "मध्यप्रदेश सामान्य ज्ञान वन-लाइनर (ट्रिक सहित) — PDF",
+  },
+  "pcgd-mpgk-pack": {
+    // GD Pack (owner, 5 Dec 2026): one order opens the MP Police GD tests (bucket "tests", folder pcgd)
+    // + the MP GK 5000 one-liner PDF. Login needed (tests are tied to the account).
+    amount: 12900,
+    kind: "combo",
+    file: "MP-GK-One-Liner-TETTESTHUB.pdf",
+    tests: "pcgd",
+    downloadName: "TETTESTHUB-MP-GK-One-Liner.pdf",
+    title: "MP Police GD Pack: 50 मॉक टेस्ट + MP GK 5000 वन-लाइनर PDF",
   },
   "gs5020-pdf": {
     amount: 9900, // ₹99 in paise; guest PDF sale from /gs-5020-ebook/ (no login)
@@ -514,7 +524,9 @@ Deno.serve(async (req) => {
       const p = PRODUCTS[product];
       if (!p) return json({ error: "unknown_product" }, 400);
       // a combo also unlocks the AG-3 test series
-      const products = product === "ag3-tests" ? ["ag3-tests", "ag3-combo-en", "ag3-combo-hi"] : [product];
+      // the GD Pack also unlocks the GD tests and the MP GK PDF
+      const products = product === "ag3-tests" ? ["ag3-tests", "ag3-combo-en", "ag3-combo-hi"]
+        : product === "pcgd-tests" || product === "mpgk-pdf" ? [product, "pcgd-mpgk-pack"] : [product];
       const ids = (Array.isArray(body.order_ids) ? body.order_ids : []).filter((x: unknown) => typeof x === "string" && /^order_[A-Za-z0-9]{6,40}$/.test(x)).slice(0, 10);
       if (await isMainAdmin(body.access_token)) return json({ token: await adminPass(product), product, admin: true });
       const buyer = await loggedInUser(body.access_token);
@@ -666,7 +678,7 @@ Deno.serve(async (req) => {
       const p = ord ? PRODUCTS[ord.product] : null;
       if (!p || (p.kind !== "tests" && p.kind !== "combo")) return json({ error: "not_found" }, 404);
       // each token only opens its own series folder (combo tokens → the AG-3 series)
-      const folder = p.kind !== "tests" ? TESTS_FOLDER : p.also?.includes(String(body.series ?? "")) ? String(body.series) : p.file;
+      const folder = p.kind !== "tests" ? (p.tests ?? TESTS_FOLDER) : p.also?.includes(String(body.series ?? "")) ? String(body.series) : p.file;
       if (body.series && body.series !== folder) return json({ error: "wrong_series" }, 403);
       if (folder === "sscmts" && n >= 2 && n <= 25) {
         return json(makeSscMtsTest(n), 200);
