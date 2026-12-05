@@ -149,7 +149,7 @@ export function GdPackCard() {
         <span className="block text-sm font-normal text-ink-700">Complete preparation in one pack</span>
       </p>
       <ul className="mt-2 space-y-1 text-sm text-ink-800">
-        <li>✅ <b>{S.total} फुल मॉक टेस्ट:</b> असली पेपर जैसा अभ्यास (100 प्रश्न, 120 मिनट), गति और समय-प्रबंधन मज़बूत होगा। <span className="text-ink-500">Builds exam speed and time management.</span></li>
+        <li>✅ <b>{S.total} फुल मॉक टेस्ट:</b> रियल पेपर जैसा अभ्यास (100 प्रश्न, 120 मिनट), गति और समय-प्रबंधन मज़बूत होगा। <span className="text-ink-500">Builds exam speed and time management.</span></li>
         <li>✅ <b>MP GK 5000 वन-लाइनर PDF:</b> सामान्य ज्ञान खंड (40 प्रश्न) में MP के प्रश्नों की पक्की तैयारी, हर तथ्य ट्रिक से याद। <span className="text-ink-500">Strong MP GK for the GK section.</span></li>
         <li>✅ <b>MP समसामयिकी 2025 + 2026 PDF:</b> MP की ताज़ा घटनाओं से आने वाले प्रश्नों के लिए। <span className="text-ink-500">Covers recent MP current affairs.</span></li>
       </ul>
