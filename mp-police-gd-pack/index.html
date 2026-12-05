@@ -128,6 +128,12 @@ footer{background:var(--navy)}
 .items p{margin:0;font-size:15px;color:#2b3a52}.items small{display:block;color:var(--mut);margin-top:6px}
 .inc{list-style:none;padding:0;margin:10px 0 0;font-size:15px}.inc li{margin:4px 0}
 @media (max-width:820px){.items{grid-template-columns:1fr}}
+.cd{display:inline-block;margin:10px 0 0;background:#fff3cd;color:#7a4b00;border:1px solid #f3d27a;font-weight:800;font-size:15px;border-radius:10px;padding:6px 12px}
+.cd[hidden]{display:none}
+.samples{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory}
+.samples a{flex:0 0 46%;max-width:220px;scroll-snap-align:start;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;text-align:center}
+.samples img{width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:0 8px 20px rgba(13,34,64,.12);display:block;margin-bottom:6px}
+.share{display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;font-weight:800;text-decoration:none;border-radius:11px;padding:12px 18px;margin-top:6px}
 </style>
 <script src="/js/meta-pixel.js" defer></script>
 </head>
@@ -137,6 +143,7 @@ footer{background:var(--navy)}
 <div class="hero"><div class="wrap">
  <div>
   <span class="tag">👮 MP पुलिस आरक्षक (GD) 2026 · परीक्षा 9 दिसंबर से</span>
+  <br><span class="cd" id="cd" hidden></span>
   <h1>MP Police<br><em>GD Pack</em><small>एक पैक में पूरी तैयारी · Complete preparation in one pack</small></h1>
   <div class="buybox" id="buy">
    <div class="price" data-sale><div class="pbox"><i>GD Pack</i><b>₹179</b></div><span>अपनी तैयारी को आज ही पूरा करें<br>Complete your preparation today</span></div>
@@ -170,7 +177,9 @@ footer{background:var(--navy)}
   <li>🗺️ <b>रोज़ 1 घंटा:</b> MP GK वन-लाइनर के 2–3 अध्याय दोहराएँ। <span style="color:var(--mut)">1 hour of MP GK revision.</span></li>
   <li>📰 <b>आख़िरी 2 दिन:</b> MP समसामयिकी और कमज़ोर खंड का रिवीज़न। <span style="color:var(--mut)">Last 2 days: current affairs + weak areas.</span></li>
  </ul>
- <p style="margin-top:14px">नमूना देखें / See samples: <a href="/mp-gk-ebook/#sample" style="color:var(--navy);font-weight:700">MP GK पेज</a> · <a href="/mp-samsamayiki-ebook/#demo" style="color:var(--navy);font-weight:700">MP समसामयिकी पेज</a> · <a href="/examhelp/mp-police-constable-gd-mock-tests/" style="color:var(--navy);font-weight:700">GD टेस्ट सूची</a></p>
+ <h3 style="margin:22px 0 8px;color:var(--navy)">PDF के अंदर के पेज देखें <span style="font-size:.7em;color:var(--mut)">See inside the PDFs →</span></h3>
+ <div class="samples"><a href="/mp-gk-ebook/demo/demo-2.jpg" target="_blank" rel="noopener"><img src="/mp-gk-ebook/demo/demo-2.jpg" alt="MP GK: नमूना पेज 1" loading="lazy">MP GK: नमूना पेज 1</a><a href="/mp-gk-ebook/demo/demo-3.jpg" target="_blank" rel="noopener"><img src="/mp-gk-ebook/demo/demo-3.jpg" alt="MP GK: नमूना पेज 2" loading="lazy">MP GK: नमूना पेज 2</a><a href="/mp-gk-ebook/demo/demo-4.jpg" target="_blank" rel="noopener"><img src="/mp-gk-ebook/demo/demo-4.jpg" alt="MP GK: नमूना पेज 3" loading="lazy">MP GK: नमूना पेज 3</a><a href="/mp-samsamayiki-ebook/demo/demo-2.jpg" target="_blank" rel="noopener"><img src="/mp-samsamayiki-ebook/demo/demo-2.jpg" alt="समसामयिकी: विषय सूची" loading="lazy">समसामयिकी: विषय सूची</a><a href="/mp-samsamayiki-ebook/demo/demo-3.jpg" target="_blank" rel="noopener"><img src="/mp-samsamayiki-ebook/demo/demo-3.jpg" alt="समसामयिकी: मार्च 2025" loading="lazy">समसामयिकी: मार्च 2025</a><a href="/mp-samsamayiki-ebook/demo/demo-4.jpg" target="_blank" rel="noopener"><img src="/mp-samsamayiki-ebook/demo/demo-4.jpg" alt="समसामयिकी: फ़रवरी 2026" loading="lazy">समसामयिकी: फ़रवरी 2026</a></div>
+ <p style="margin-top:6px"><a href="/examhelp/mp-police-constable-gd-mock-tests/" style="color:var(--navy);font-weight:700">50 GD टेस्ट की सूची देखें / See all 50 tests →</a></p>
 </div></section>
 
 <section data-sale><div class="wrap">
@@ -188,6 +197,7 @@ footer{background:var(--navy)}
  <details><summary>ये प्रश्न कहाँ से हैं? / Where are the questions from?</summary><p>टेस्ट हमारी टीम ने MPESB नियम पुस्तिका 2026 के पाठ्यक्रम पर तैयार किए हैं, पिछले वर्षों के पेपर की कॉपी नहीं हैं।<br><i>Original questions written on the MPESB 2026 rule-book syllabus.</i></p></details>
 </div></section>
 
+<section style="padding:6px 16px 26px;text-align:center"><div class="wrap"><p style="margin:0 0 6px;font-weight:700">अपने GD वाले दोस्तों को भेजें / Share with friends</p><a class="share" href="https://wa.me/?text=MP%20%E0%A4%AA%E0%A5%81%E0%A4%B2%E0%A4%BF%E0%A4%B8%20GD%20%E0%A4%AA%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%209%20%E0%A4%A6%E0%A4%BF%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%B0%20%E0%A4%B8%E0%A5%87%20%E0%A4%B9%E0%A5%88%E0%A5%A4%2050%20%E0%A4%AE%E0%A5%89%E0%A4%95%20%E0%A4%9F%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F%20%2B%20MP%20GK%205000%20%E0%A4%B5%E0%A4%A8-%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8%E0%A4%B0%20PDF%20%2B%20MP%20%E0%A4%B8%E0%A4%AE%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%AF%E0%A4%BF%E0%A4%95%E0%A5%80%202025-26%20PDF%2C%20%E0%A4%B8%E0%A4%AC%20%E0%A4%8F%E0%A4%95%20%E0%A4%AA%E0%A5%88%E0%A4%95%20%E0%A4%AE%E0%A5%87%E0%A4%82%3A%20https%3A//tettesthub.in/mp-police-gd-pack/%3Futm_source%3Dwa_share" target="_blank" rel="noopener">📲 WhatsApp पर शेयर करें</a></div></section>
 <section style="padding:22px 16px 30px;text-align:center;background:#f0fdf4;border-top:2px solid #16a34a"><div style="max-width:520px;margin:0 auto">
  <h2 style="color:#14532d;font-size:22px">कोई समस्या? संपर्क करें</h2>
  <p style="margin:0 0 12px;color:#334155">Any problem? पेमेंट या टेस्ट में दिक्कत हो तो WhatsApp करें</p>
@@ -196,5 +206,11 @@ footer{background:var(--navy)}
 
 <footer><div class="wrap">© TETTESTHUB · <a href="/">tettesthub.in</a> · <a href="/examhelp/refund-policy/">Refund Policy</a></div></footer>
 <div class="sticky" data-sale><div class="wrap"><b>MP Police GD Pack<i>₹179</i></b><a class="btn buy" href="/examhelp/mp-police-constable-gd-mock-tests/?buy=pcgd-mpgk-pack">📦 लें / Get</a></div></div>
+<script>
+(function(){var el=document.getElementById("cd");if(!el)return;
+var exam=Date.UTC(2026,11,9)-19800000;var now=Date.now();
+var d=Math.ceil((exam-now)/86400000);
+if(d>=1){el.textContent="⏳ परीक्षा में सिर्फ़ "+d+" दिन बाकी · "+d+(d>1?" days":" day")+" left";el.hidden=false;}})();
+</script>
 </body>
 </html>
