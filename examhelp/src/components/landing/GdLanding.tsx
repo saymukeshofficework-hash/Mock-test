@@ -121,7 +121,6 @@ export function GdBuyCard({ cfg = GD }: { cfg?: GdCfg }) {
 // GD Pack (owner, 5 Dec 2026): GD tests + MP GK 5000 one-liner PDF in one payment (notes-checkout pcgd-mpgk-pack).
 export const GD_PACK = "pcgd-mpgk-pack";
 const PACK_PRICE = 179;
-const PDF_PRICE = 99; // MP GK and MP Samsamayiki are ₹99 each
 function buyPack(setMsg?: (m: string) => void) {
   buyNotes(GD_PACK, {
     onState: (s) => setMsg?.(s === "verifying" ? "पेमेंट जाँच रहे हैं… / Checking payment…" : ""),
@@ -146,13 +145,14 @@ export function GdPackCard() {
     <div id="gd-pack" className="mt-5 rounded-xl border-2 border-amber-400 bg-amber-50 p-4" data-sale>
       <p className="text-xs font-bold uppercase tracking-wide text-amber-800">📦 MP Police GD Pack</p>
       <p className="mt-1 font-bold text-ink-900">
-        {S.total} फुल टेस्ट + MP GK 5000 वन-लाइनर PDF + MP समसामयिकी 2025-26 PDF
-        <span className="block text-sm font-normal text-ink-700">{S.total} full tests + MP GK 5000 one-liner PDF + MP current affairs 2025-26 PDF</span>
+        एक पैक में पूरी तैयारी <span className="text-lg text-brand-900">₹{PACK_PRICE}</span>
+        <span className="block text-sm font-normal text-ink-700">Complete preparation in one pack</span>
       </p>
-      <p className="mt-2 text-sm text-ink-700">
-        अलग-अलग: टेस्ट ₹{S.price} + दो PDF ₹{PDF_PRICE} + ₹{PDF_PRICE} = ₹{S.price + 2 * PDF_PRICE}. पैक में तीनों सिर्फ़ <b className="text-lg text-brand-900">₹{PACK_PRICE}</b>
-        <span className="block text-xs">Separately ₹{S.price + 2 * PDF_PRICE}, all three together ₹{PACK_PRICE}.</span>
-      </p>
+      <ul className="mt-2 space-y-1 text-sm text-ink-800">
+        <li>✅ <b>{S.total} फुल मॉक टेस्ट:</b> असली पेपर जैसा अभ्यास (100 प्रश्न, 120 मिनट), गति और समय-प्रबंधन मज़बूत होगा। <span className="text-ink-500">Builds exam speed and time management.</span></li>
+        <li>✅ <b>MP GK 5000 वन-लाइनर PDF:</b> सामान्य ज्ञान खंड (40 प्रश्न) में MP के प्रश्नों की पक्की तैयारी, हर तथ्य ट्रिक से याद। <span className="text-ink-500">Strong MP GK for the GK section.</span></li>
+        <li>✅ <b>MP समसामयिकी 2025 + 2026 PDF:</b> MP की ताज़ा घटनाओं से आने वाले प्रश्नों के लिए। <span className="text-ink-500">Covers recent MP current affairs.</span></li>
+      </ul>
       <button type="button" onClick={() => buyPack(setMsg)} className="btn-unlock mt-3 w-full">
         ₹{PACK_PRICE} में GD Pack लें (Get GD Pack)
       </button>
