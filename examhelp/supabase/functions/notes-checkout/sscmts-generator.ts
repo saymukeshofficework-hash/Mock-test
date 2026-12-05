@@ -144,7 +144,7 @@ export function makeSscMtsTest(requested: number) {
     else if (t === 5) { const d=36+2*k,s=3+(k%8),v=d*s; questions.push(makeQ("ma", `एक वाहन ${d} किमी/घंटा की गति से ${s} घंटे चलता है। दूरी कितनी होगी?`, `A vehicle travels at ${d} km/h for ${s} hours. Find the distance.`,v,[v+ d,v-s,v+10],`दूरी = गति × समय = ${d} × ${s} = ${v} किमी।`,`Distance = speed × time = ${d} × ${s} = ${v} km.`,k)); }
     else if (t === 6) { const cp=300+40*k,pr=[5,10,15,20,25][k%5],v=cp*(100+pr)/100; questions.push(makeQ("ma", `₹${cp} के क्रय मूल्य पर ${pr}% लाभ हो, तो विक्रय मूल्य?`, `An item costs ₹${cp}. Find its selling price at ${pr}% profit.`,v,[v+20,v-20,cp-pr],`विक्रय मूल्य = ${cp} × (100+${pr})/100 = ₹${v}।`,`Selling price = ${cp} × (100+${pr})/100 = ₹${v}.`,k)); }
     else if (t === 7) { const n=12+2*k,div=[3,4,6,8,9][k%5],v=n*div; questions.push(makeQ("ma", `${n} और ${v} का महत्तम समापवर्तक कितना है?`, `Find the HCF of ${n} and ${v}.`,n,[div,n+div,v/n],`क्योंकि ${v} = ${n} × ${div}, HCF = ${n}।`,`Since ${v} = ${n} × ${div}, HCF = ${n}.`,k)); }
-    else if (t === 8) { const l=2+(k%8),w=3+(k%7),v=2*(l+w); questions.push(makeQ("ma", `लंबाई ${l*5} सेमी और चौड़ाई ${w*4} सेमी वाले आयत का परिमाप?`, `Find the perimeter of a rectangle of length ${l*5} cm and width ${w*4} cm.`,2*(l*5+w*4),[v*4,v*5,2*(l*5+w*4)+10],`परिमाप = 2 × (लंबाई + चौड़ाई) = ${2*(l*5+w*4)} सेमी।`,`Perimeter = 2 × (length + width) = ${2*(l*5+w*4)} cm.`,k)); }
+    else if (t === 8) { const l=2+Math.floor(k/10),w=3+(k%7),v=2*(l+w); questions.push(makeQ("ma", `लंबाई ${l*5} सेमी और चौड़ाई ${w*4} सेमी वाले आयत का परिमाप?`, `Find the perimeter of a rectangle of length ${l*5} cm and width ${w*4} cm.`,2*(l*5+w*4),[v*4,v*5,2*(l*5+w*4)+10],`परिमाप = 2 × (लंबाई + चौड़ाई) = ${2*(l*5+w*4)} सेमी।`,`Perimeter = 2 × (length + width) = ${2*(l*5+w*4)} cm.`,k)); }
     else { const n=25+5*k,p=[10,20,25,30,40][k%5],v=n*(100-p)/100; questions.push(makeQ("ma", `₹${n} की वस्तु पर ${p}% छूट के बाद कीमत?`, `Find the price after ${p}% discount on ₹${n}.`,v,[v+5,v+10,n],`छूट के बाद कीमत = ${n} × (100−${p})/100 = ₹${v}।`,`Discounted price = ${n} × (100−${p})/100 = ₹${v}.`,k)); }
   }
   // Reasoning — series, coding, relations and classification.
@@ -186,7 +186,7 @@ export function makeSscMtsTest(requested: number) {
     else if(t===1){
       const subj=nouns[slot%nouns.length],v=verbs[Math.floor(slot/nouns.length)%verbs.length];
       const correct=v.endsWith("y")?v.slice(0,-1)+"ies":/(s|x|z|ch|sh|o)$/.test(v)?v+"es":v+"s";
-      questions.push(makeQ("en",`Choose the correct verb: “${subj} ${"___"} every morning.”`,`Choose the correct verb: “${subj} ${"___"} every morning.”`,correct,[v,v+"ed","is "+v],`एकवचन subject के साथ सही रूप “${correct}” है।`,`A singular subject takes the form “${correct}”.`,k));
+      questions.push(makeQ("en",`Choose the correct form of “${v}”: “${subj} ___ every morning.”`,`Choose the correct form of “${v}”: “${subj} ___ every morning.”`,correct,[v,v+"ed","is "+v],`एकवचन subject के साथ सही रूप “${correct}” है।`,`A singular subject takes the form “${correct}”.`,k));
     }
     else if(t===2){
       const items=[["honest officer","an"],["university student","a"],["hour-long meeting","an"],["European visitor","a"],["useful tool","a"],["MBA graduate","an"],["one-rupee coin","a"],["orange umbrella","an"],["historic building","a"],["FBI agent","an"],["unique idea","a"],["8-year-old child","an"],["uniformed guard","a"],["empty bottle","an"],["yellow bus","a"],["ice-cream seller","an"],["one-eyed cat","a"],["engineer","an"],["European country","a"],["interesting book","an"]];
@@ -202,7 +202,7 @@ export function makeSscMtsTest(requested: number) {
     }
     else {
       const who=nouns[slot%nouns.length],verb=verbs[Math.floor(slot/nouns.length)%verbs.length],past=verb.endsWith("e")?verb+"d":verb+"ed";
-      questions.push(makeQ("en",`Choose the correct past-tense verb: “Yesterday, ${who} ___ the task.”`,`Choose the correct past-tense verb: “Yesterday, ${who} ___ the task.”`,past,[verb,verb+"s","will "+verb],`“Yesterday” भूतकाल दर्शाता है; सही रूप “${past}” है।`,`“Yesterday” signals the past; the correct form is “${past}”.`,k));
+      questions.push(makeQ("en",`Choose the correct past-tense form of “${verb}”: “Yesterday, ${who} ___ the task.”`,`Choose the correct past-tense form of “${verb}”: “Yesterday, ${who} ___ the task.”`,past,[verb,verb+"s","will "+verb],`“Yesterday” भूतकाल दर्शाता है; सही रूप “${past}” है।`,`“Yesterday” signals the past; the correct form is “${past}”.`,k));
     }
   }
   return {
