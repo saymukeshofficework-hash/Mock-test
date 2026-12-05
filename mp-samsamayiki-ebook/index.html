@@ -134,6 +134,12 @@ footer{background:var(--navy)}
    <p class="msg" id="msg"></p>
    <p class="note" data-sale>भुगतान के तुरंत बाद इसी पेज पर डाउनलोड बटन आ जाएगा। लॉगिन या रजिस्ट्रेशन की ज़रूरत नहीं।<br>Download appears right here after payment. No login needed.</p>
    <div class="trust"><span>🔒 Razorpay सुरक्षित भुगतान</span><span>📱 UPI / कार्ड / नेट बैंकिंग</span><span>⚡ तुरंत डाउनलोड</span></div>
+   <div data-sale id="gdpack" style="margin-top:14px;padding:12px 14px;border:2px dashed #b3261e;border-radius:12px;background:#fff7ed">
+    <b style="color:#b3261e">📦 MP Police GD Pack · ₹179</b>
+    <p style="margin:4px 0 8px;font-size:.92em">एक पैक में पूरी तैयारी / Complete preparation in one pack:<br>✅ <b>50 GD फुल मॉक टेस्ट:</b> रियल पेपर जैसा अभ्यास, गति और समय-प्रबंधन मज़बूत।<br>✅ <b>MP GK 5000 वन-लाइनर PDF:</b> सामान्य ज्ञान खंड में MP के प्रश्नों की पक्की तैयारी।<br>✅ <b>MP समसामयिकी 2025 + 2026 PDF:</b> MP की ताज़ा घटनाओं के प्रश्नों के लिए।<br><span style="color:#5b6573">Mock tests for speed, MP GK for the GK section, MP current affairs for recent events.</span></p>
+    <a class="btn buy" href="/mp-police-gd-pack/" style="display:inline-block;padding:10px 16px;font-size:.95em">₹179 में GD Pack लें / Get GD Pack</a>
+    <p class="note" style="margin-top:6px">टेस्ट आपके अकाउंट में खुलते हैं, इसलिए पैक के लिए ईमेल से रजिस्टर/लॉगिन करें।<br>Tests open in your account, so the pack needs a quick email register/login.</p>
+   </div>
   </div>
   <p class="lead">मध्य प्रदेश की 23 महीनों की खास खबरें महीनेवार: हर खबर के साथ तारीख, स्थान, मुख्य विवरण और परीक्षा के लिए पृष्ठभूमि। हर अंक के अंत में व्याख्या सहित क्विज़।<span class="en">MP current affairs, Jan 2025 to Nov 2026, month by month: each news item with date, place, key facts and background, plus a quiz with explained answers.</span></p>
   <ul class="chips"><li>📰 196 खबरें</li><li>🗓️ जनवरी 2025 – नवंबर 2026</li><li>❓ 48 क्विज़ प्रश्न, व्याख्या सहित</li><li>📄 126 पेज PDF</li><li>🗂️ महीनेवार विषय सूची</li></ul>
@@ -256,7 +262,7 @@ function owned(t){
 }
 function dl(){
  var b=$("buybtn");b.disabled=true;say("PDF तैयार हो रही है… / Preparing PDF…");
- call({action:"download",token:token}).then(function(d){b.disabled=false;
+ call({action:"download",token:token,pdf:PROD}).then(function(d){b.disabled=false;
   if(d.url){say("✅ डाउनलोड शुरू / Download started ("+d.downloads+"/"+d.max+")","ok");location.href=d.url}
   else say(d.error==="limit"?"डाउनलोड सीमा पूरी हो गई, सहायता से संपर्क करें / Download limit reached":"डाउनलोड नहीं हुआ, फिर कोशिश करें / Download failed, try again","err")});
 }
@@ -290,7 +296,7 @@ call({action:"status",product:PROD}).then(function(s){
  if(s.amount){var r="₹"+Math.round(s.amount/100);$("amt").textContent=r;}
 });
 var saved=null;try{saved=localStorage.getItem(TKEY)}catch(e){}
-call({action:"claim",product:PROD,order_ids:ids(),access_token:(function(){try{return JSON.parse(localStorage.getItem("sb-ovaubhekxjtkodkhsybg-auth-token")||"null").access_token}catch(e){}})()}).then(function(c){if(c.token)owned(c.token);else if(saved)call({action:"download",token:saved,peek:true}).then(function(p){if(p.product===PROD)owned(saved)})});
+call({action:"claim",product:PROD,order_ids:ids(),access_token:(function(){try{return JSON.parse(localStorage.getItem("sb-ovaubhekxjtkodkhsybg-auth-token")||"null").access_token}catch(e){}})()}).then(function(c){if(c.token)owned(c.token);else if(saved)call({action:"download",token:saved,peek:true}).then(function(p){if(p.product===PROD||p.product==="pcgd-mpgk-pack")owned(saved)})});
 
 // recover with payment id + contact
 $("rbtn").addEventListener("click",function(){

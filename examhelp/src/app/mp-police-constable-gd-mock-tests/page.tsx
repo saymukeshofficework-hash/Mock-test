@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { MetaLeadOnRegister } from "@/components/layout/MetaLeadOnRegister";
-import { GdBuyCard, GdCountdown, GdDaysChip, GdSticky } from "@/components/landing/GdLanding";
+import { GdBuyCard, GdCountdown, GdDaysChip, GdPackResume, GdSticky } from "@/components/landing/GdLanding";
 import { MockTestList } from "@/components/mock/MockTestList";
 import { JsonLd } from "@/components/ui/Primitives";
 import { pageMeta } from "@/lib/seo";
@@ -79,6 +79,7 @@ export default function Page() {
   return (
     <>
       <MetaLeadOnRegister />
+      <GdPackResume />
       <MockTestList series="pcgd" topCta={TopCta} topCtaIn={<GdBuyCard />} noFreeBadge />
       <div className="container-page space-y-8 pb-28 sm:pb-12">
         <GdCountdown />

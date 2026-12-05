@@ -167,7 +167,7 @@ export function resumeBuyAfterLogin(products: string[], start: (product: string)
 /** Products whose tests open on the main site (profiles.purchased_tests via tet-unlock). */
 // Every test series (and the AG-3 combos, which include the tests) needs a login first, so the
 // purchase is linked to the student's account and opens on any device (owner, 2026-11-24).
-const needsLogin = (product: string) => product.startsWith("tet-") || product.endsWith("-tests") || product.startsWith("ag3-combo");
+const needsLogin = (product: string) => product.startsWith("tet-") || product.endsWith("-tests") || product.startsWith("ag3-combo") || product.endsWith("-pack");
 
 /** Asks the main site to add every paid TET / RRB series to the logged-in student's tests. */
 export async function mainSiteUnlock(): Promise<boolean> {
@@ -252,7 +252,7 @@ function logCheckout(ev: string, product: string, order_id?: string, detail?: st
 // "Why did you close the payment?" sheet (owner 2026-11-28), GD only for now. One tap logs the reason to
 // checkout_events (ev close_reason); WhatsApp help (number not shown on the page) for anyone stuck at UPI.
 const HELP_WA = "https://wa.me/918770375866";
-const ASK_WHY = new Set(["pcgd-tests"]);
+const ASK_WHY = new Set(["pcgd-tests", "pcgd-mpgk-pack"]);
 function askCloseReason(product: string, order_id: string) {
   if (!ASK_WHY.has(product)) return;
   try {
