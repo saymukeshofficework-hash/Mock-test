@@ -190,6 +190,7 @@ jobs:
           # MP CPCT mock + typing tests
           cp -r cpct _site/cpct
           cp -r mp-gk-ebook _site/mp-gk-ebook
+          cp -r mp-police-gd-pack _site/mp-police-gd-pack
           cp -r mahila-supervisor-ebook _site/mahila-supervisor-ebook
           cp -r gs-5020-ebook _site/gs-5020-ebook
           cp -r science-5000-ebook _site/science-5000-ebook
