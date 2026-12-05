@@ -120,8 +120,8 @@ export function GdBuyCard({ cfg = GD }: { cfg?: GdCfg }) {
 
 // GD Pack (owner, 5 Dec 2026): GD tests + MP GK 5000 one-liner PDF in one payment (notes-checkout pcgd-mpgk-pack).
 export const GD_PACK = "pcgd-mpgk-pack";
-const PACK_PRICE = 129;
-const MPGK_PRICE = 99;
+const PACK_PRICE = 179;
+const PDF_PRICE = 99; // MP GK and MP Samsamayiki are ₹99 each
 function buyPack(setMsg?: (m: string) => void) {
   buyNotes(GD_PACK, {
     onState: (s) => setMsg?.(s === "verifying" ? "पेमेंट जाँच रहे हैं… / Checking payment…" : ""),
@@ -130,6 +130,7 @@ function buyPack(setMsg?: (m: string) => void) {
       try {
         localStorage.setItem("testhub_dl_pcgd-tests", tk);
         localStorage.setItem("tth_token_mpgk-pdf", tk);
+        localStorage.setItem("tth_token_mpsam-pdf", tk);
       } catch {
         /* private mode */
       }
@@ -145,12 +146,12 @@ export function GdPackCard() {
     <div id="gd-pack" className="mt-5 rounded-xl border-2 border-amber-400 bg-amber-50 p-4" data-sale>
       <p className="text-xs font-bold uppercase tracking-wide text-amber-800">📦 MP Police GD Pack</p>
       <p className="mt-1 font-bold text-ink-900">
-        {S.total} फुल टेस्ट + MP GK 5000 वन-लाइनर PDF
-        <span className="block text-sm font-normal text-ink-700">{S.total} full tests + MP GK 5000 one-liner PDF (209 pages)</span>
+        {S.total} फुल टेस्ट + MP GK 5000 वन-लाइनर PDF + MP समसामयिकी 2025-26 PDF
+        <span className="block text-sm font-normal text-ink-700">{S.total} full tests + MP GK 5000 one-liner PDF + MP current affairs 2025-26 PDF</span>
       </p>
       <p className="mt-2 text-sm text-ink-700">
-        अलग-अलग: टेस्ट ₹{S.price} + PDF ₹{MPGK_PRICE} = ₹{S.price + MPGK_PRICE}. पैक में दोनों सिर्फ़ <b className="text-lg text-brand-900">₹{PACK_PRICE}</b>
-        <span className="block text-xs">Separately ₹{S.price + MPGK_PRICE}, both together ₹{PACK_PRICE}.</span>
+        अलग-अलग: टेस्ट ₹{S.price} + दो PDF ₹{PDF_PRICE} + ₹{PDF_PRICE} = ₹{S.price + 2 * PDF_PRICE}. पैक में तीनों सिर्फ़ <b className="text-lg text-brand-900">₹{PACK_PRICE}</b>
+        <span className="block text-xs">Separately ₹{S.price + 2 * PDF_PRICE}, all three together ₹{PACK_PRICE}.</span>
       </p>
       <button type="button" onClick={() => buyPack(setMsg)} className="btn-unlock mt-3 w-full">
         ₹{PACK_PRICE} में GD Pack लें (Get GD Pack)

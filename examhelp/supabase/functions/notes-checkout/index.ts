@@ -10,7 +10,7 @@ import { makeSscMtsTest, validateSscMtsSeries } from "./sscmts-generator.ts";
 // kind "pdf": one private file in bucket "notes"; kind "tests": unlocks private test files in bucket "tests";
 // kind "combo": the PDF in `file` + the test series (bucket "tests", folder TESTS_FOLDER)
 const TESTS_FOLDER = "ag3";
-const PRODUCTS: Record<string, { amount: number; file: string; downloadName: string; title: string; kind?: "pdf" | "tests" | "combo" | "ca" | "tet"; also?: string[]; tests?: string }> = {
+const PRODUCTS: Record<string, { amount: number; file: string; downloadName: string; title: string; kind?: "pdf" | "tests" | "combo" | "ca" | "tet"; also?: string[]; tests?: string; pdfs?: string[] }> = {
   "static-gk-hi-en": {
     amount: 9900, // ₹99 in paise
     file: "TETTestHub_Static_GK_Hindi_English.pdf",
@@ -227,13 +227,15 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
   },
   "pcgd-mpgk-pack": {
     // GD Pack (owner, 5 Dec 2026): one order opens the MP Police GD tests (bucket "tests", folder pcgd)
-    // + the MP GK 5000 one-liner PDF. Login needed (tests are tied to the account).
-    amount: 12900,
+    // + the MP GK 5000 one-liner PDF + the MP Samsamayiki 2025+2026 PDF (download with pdf: "<product>").
+    // Login needed (tests are tied to the account). Download count is shared by both PDFs.
+    amount: 17900,
     kind: "combo",
     file: "MP-GK-One-Liner-TETTESTHUB.pdf",
     tests: "pcgd",
+    pdfs: ["mpgk-pdf", "mpsam-pdf"],
     downloadName: "TETTESTHUB-MP-GK-One-Liner.pdf",
-    title: "MP Police GD Pack: 50 मॉक टेस्ट + MP GK 5000 वन-लाइनर PDF",
+    title: "MP Police GD Pack: 50 मॉक टेस्ट + MP GK 5000 वन-लाइनर PDF + MP समसामयिकी 2025-26 PDF",
   },
   "gs5020-pdf": {
     amount: 9900, // ₹99 in paise; guest PDF sale from /gs-5020-ebook/ (no login)
@@ -273,6 +275,9 @@ const FREE_ACCESS_UNTIL = Date.parse("2026-11-04T23:59:59+05:30");
 // per-series free week (owner, 2026-11-05)
 const SERIES_FREE_UNTIL: Record<string, number> = {}; // every series locked at ₹99, Test 1 free (owner, 2026-11-24)
 const MAX_DOWNLOADS = 10;
+// a pack with several PDFs: `pdf` names one of its pdfs products, otherwise its own `file`
+const pdfOf = (p: { file: string; downloadName: string; title: string; pdfs?: string[] }, pdf: unknown) =>
+  typeof pdf === "string" && p.pdfs?.includes(pdf) && PRODUCTS[pdf] ? PRODUCTS[pdf] : p;
 // Read-only e-books (owner, 2026-11-16): page images in the private "books" bucket
 // (books/<id>/p-01.jpg …). Any logged-in main-site student can read; no PDF is ever served.
 // "open": only pages 1..open can be read online; the rest is sold as the PDF (e.g. mp-gk → product mpgk-pdf).
@@ -526,7 +531,7 @@ Deno.serve(async (req) => {
       // a combo also unlocks the AG-3 test series
       // the GD Pack also unlocks the GD tests and the MP GK PDF
       const products = product === "ag3-tests" ? ["ag3-tests", "ag3-combo-en", "ag3-combo-hi"]
-        : product === "pcgd-tests" || product === "mpgk-pdf" ? [product, "pcgd-mpgk-pack"] : [product];
+        : product === "pcgd-tests" || product === "mpgk-pdf" || product === "mpsam-pdf" ? [product, "pcgd-mpgk-pack"] : [product];
       const ids = (Array.isArray(body.order_ids) ? body.order_ids : []).filter((x: unknown) => typeof x === "string" && /^order_[A-Za-z0-9]{6,40}$/.test(x)).slice(0, 10);
       if (await isMainAdmin(body.access_token)) return json({ token: await adminPass(product), product, admin: true });
       const buyer = await loggedInUser(body.access_token);
@@ -588,9 +593,10 @@ Deno.serve(async (req) => {
         const p = PRODUCTS[ap];
         if (body.peek) return json({ product: ap, kind: p.kind ?? "pdf", title: p.title, downloads: 0, max: MAX_DOWNLOADS, admin: true });
         if (p.kind === "tests" || p.kind === "ca" || p.kind === "tet") return json({ error: "not_a_pdf" }, 400);
-        const { data, error } = await db.storage.from("notes").createSignedUrl(p.file, LINK_SECONDS, { download: p.downloadName });
+        const f = pdfOf(p, body.pdf);
+        const { data, error } = await db.storage.from("notes").createSignedUrl(f.file, LINK_SECONDS, { download: f.downloadName });
         if (error || !data) return json({ error: "storage" }, 500);
-        return json({ url: data.signedUrl, title: p.title, downloads: 0, max: MAX_DOWNLOADS });
+        return json({ url: data.signedUrl, title: f.title, downloads: 0, max: MAX_DOWNLOADS });
       }
       const { data: ord } = await db.from("orders").select("*").eq("download_token", token).eq("status", "paid").maybeSingle();
       if (!ord) return json({ error: "not_found" }, 404);
@@ -601,10 +607,11 @@ Deno.serve(async (req) => {
       }
       if (p.kind === "tests" || p.kind === "ca" || p.kind === "tet") return json({ error: "not_a_pdf" }, 400);
       if (ord.downloads >= MAX_DOWNLOADS) return json({ error: "limit", max: MAX_DOWNLOADS }, 429);
-      const { data, error } = await db.storage.from("notes").createSignedUrl(p.file, LINK_SECONDS, { download: p.downloadName });
+      const f = pdfOf(p, body.pdf);
+      const { data, error } = await db.storage.from("notes").createSignedUrl(f.file, LINK_SECONDS, { download: f.downloadName });
       if (error || !data) return json({ error: "storage" }, 500);
       await db.from("orders").update({ downloads: ord.downloads + 1 }).eq("id", ord.id);
-      return json({ url: data.signedUrl, title: p.title, downloads: ord.downloads + 1, max: MAX_DOWNLOADS });
+      return json({ url: data.signedUrl, title: f.title, downloads: ord.downloads + 1, max: MAX_DOWNLOADS });
     }
 
     case "ca_index": {

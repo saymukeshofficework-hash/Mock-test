@@ -69,6 +69,7 @@ export function DownloadClient() {
               // GD Pack: same token opens the GD tests and the MP GK PDF page
               localStorage.setItem("testhub_dl_pcgd-tests", tk);
               localStorage.setItem("tth_token_mpgk-pdf", tk);
+              localStorage.setItem("tth_token_mpsam-pdf", tk);
             } else localStorage.setItem("testhub_dl_ag3-tests", tk);
           } catch {
             /* ignore */
@@ -80,10 +81,10 @@ export function DownloadClient() {
     }).catch(() => setState("error"));
   }, []);
 
-  const download = async () => {
+  const download = async (pdf?: string) => {
     if (!token) return;
     setState("busy");
-    const r = await checkout<{ url: string; downloads: number; max: number }>({ action: "download", token });
+    const r = await checkout<{ url: string; downloads: number; max: number }>({ action: "download", token, ...(pdf ? { pdf } : {}) });
     if (r.url) {
       setInfo((i) => (i ? { ...i, downloads: r.downloads } : i));
       setState(r.downloads >= r.max ? "limit" : "ready");
@@ -167,10 +168,21 @@ export function DownloadClient() {
           Download limit reached. Please contact us with your Payment ID.
         </p>
       ) : (
-        <button type="button" onClick={download} disabled={state === "busy"} className="btn-primary mt-6 w-full text-base">
-          {state === "busy" ? <Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" /> : <Download className="h-5 w-5" aria-hidden="true" />}
-          PDF डाउनलोड करें / Download PDF
-        </button>
+        info.product === GD_PACK ? (
+          <>
+            <button type="button" onClick={() => download("mpgk-pdf")} disabled={state === "busy"} className="btn-primary mt-6 w-full text-base">
+              <Download className="h-5 w-5" aria-hidden="true" /> MP GK 5000 वन-लाइनर PDF / Download
+            </button>
+            <button type="button" onClick={() => download("mpsam-pdf")} disabled={state === "busy"} className="btn-primary mt-3 w-full text-base">
+              <Download className="h-5 w-5" aria-hidden="true" /> MP समसामयिकी 2025-26 PDF / Download
+            </button>
+          </>
+        ) : (
+          <button type="button" onClick={() => download()} disabled={state === "busy"} className="btn-primary mt-6 w-full text-base">
+            {state === "busy" ? <Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" /> : <Download className="h-5 w-5" aria-hidden="true" />}
+            PDF डाउनलोड करें / Download PDF
+          </button>
+        )
       )}
       {state === "error" ? <p role="alert" className="mt-3 text-sm text-danger-700">कुछ गड़बड़ हुई, दोबारा प्रयास करें। / Something went wrong, please try again.</p> : null}
       <p className="mt-4 text-xs text-ink-500">
