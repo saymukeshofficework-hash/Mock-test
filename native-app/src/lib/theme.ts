@@ -24,6 +24,7 @@ const light = {
   notVisited: "#E5E7EB",
   notVisitedText: "#4B5563",
   selectedBg: "#EEF2FC",
+  accent: brand.navy, // navy text/outline; a light blue in dark mode so it stays readable
 };
 const dark: typeof light = {
   ...brand,
@@ -39,6 +40,7 @@ const dark: typeof light = {
   notVisited: "#2B3550",
   notVisitedText: "#C7CEDD",
   selectedBg: "#1F2E57",
+  accent: "#9DB4FF",
 };
 export type Colors = typeof light;
 

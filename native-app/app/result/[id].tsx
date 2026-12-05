@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
-import { BackHandler, View } from "react-native";
+import { BackHandler, Linking, View } from "react-native";
+import { LINKS } from "@/lib/config";
 import { router, useLocalSearchParams } from "expo-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Lightbulb, RotateCcw, BookOpenCheck } from "@/components/icons";
@@ -7,28 +8,31 @@ import { Button, Card, ErrorState, Header, Loading, ProgressBar, Ring, Screen, S
 import { useT, pick } from "@/lib/i18n";
 import { brand, space } from "@/lib/theme";
 import { getAttempt, previousResult } from "@/services/attempts";
-import { retryQueued } from "@/services/submit";
+import { retryQueuedDetail } from "@/services/submit";
 import { loadTest } from "@/services/offline";
 import { parseTestKey } from "@/data/catalog";
 import { accuracy } from "@/engine/scoring";
 
 export default function Result() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { t, lang } = useT();
+  const { t, p, lang } = useT();
   const qc = useQueryClient();
   const q = useQuery({
     queryKey: ["attempt", id],
     queryFn: async () => {
       let a = await getAttempt(String(id));
+      let rejected = false;
       if (a?.status === "queued") {
-        await retryQueued(a.user_id);
+        // 77: Retry here sends only this attempt
+        const r = await retryQueuedDetail(a.user_id, a.id);
+        rejected = r.rejected.has(a.id);
         a = await getAttempt(String(id));
         void qc.invalidateQueries({ queryKey: ["attempts"] });
       }
       if (!a) return null;
       const prev = a.result ? await previousResult(a.user_id, a.test_key, a.id) : null;
       const test = await loadTest(a.user_id, a.test_key, true);
-      return { a, prev, hasSolutions: !!test?.key_ };
+      return { a, prev, hasSolutions: !!test?.key_, rejected };
     },
   });
   useEffect(() => {
@@ -38,16 +42,21 @@ export default function Result() {
 
   if (q.isLoading) return <Screen><Loading /></Screen>;
   if (!q.data) return <Screen><ErrorState onRetry={() => void q.refetch()} /></Screen>;
-  const { a, prev, hasSolutions } = q.data;
+  const { a, prev, hasSolutions, rejected } = q.data;
   const parsed = parseTestKey(a.test_key);
   const r = a.result;
+  // 48: the title follows the app language
+  const title = parsed ? `${p(parsed.series.title)} · ${t("test")} ${parsed.n}` : a.title;
 
   if (!r) {
     return (
       <Screen>
-        <Header title={t("result")} subtitle={a.title} />
+        <Header title={t("result")} subtitle={title} />
         <Card style={{ margin: space.lg, gap: space.md }}>
-          <Txt w="semibold">{t("queued")}</Txt>
+          <Txt w="semibold">{t("scorePending")}</Txt>
+          {/* 78: a server refusal is not shown as an internet problem */}
+          <Txt size={14} color={rejected ? brand.error : undefined}>{rejected ? t("scoreRejected") : t("queued")}</Txt>
+          {rejected ? <Button title="WhatsApp" kind="secondary" onPress={() => void Linking.openURL(LINKS.whatsapp)} /> : null}
           <Button title={t("retry")} onPress={() => void q.refetch()} loading={q.isFetching} />
           <Button title={t("myTests")} kind="secondary" onPress={() => router.replace("/my-tests")} />
         </Card>
@@ -62,7 +71,7 @@ export default function Result() {
 
   return (
     <Screen>
-      <Header title={t("result")} subtitle={a.title}>
+      <Header title={t("result")} subtitle={title}>
         <View style={{ alignItems: "center", marginTop: space.lg }}>
           <Ring value={pct}>
             <Txt w="bold" size={28} color="#fff">{String(r.score)}</Txt>

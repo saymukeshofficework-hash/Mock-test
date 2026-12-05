@@ -33,11 +33,12 @@ export default function SeriesScreen() {
   const downloads = useQuery({ queryKey: ["downloads", uid], enabled: !!uid, queryFn: () => listDownloads(uid!) });
 
   const byTest = useMemo(() => {
-    const m = new Map<string, { inProgress: boolean; best: number | null; max: number | null; tries: number }>();
+    const m = new Map<string, { inProgress: boolean; pending: boolean; best: number | null; max: number | null; tries: number }>();
     for (const a of attempts.data ?? []) {
       if (a.series_id !== series?.id) continue;
-      const e = m.get(a.test_key) ?? { inProgress: false, best: null, max: null, tries: 0 };
+      const e = m.get(a.test_key) ?? { inProgress: false, pending: false, best: null, max: null, tries: 0 };
       if (a.status === "in_progress") e.inProgress = true;
+      if (a.status === "queued") e.pending = true; // 46
       if (a.result) {
         e.tries++;
         e.best = e.best === null ? a.result.score : Math.max(e.best, a.result.score);
@@ -49,6 +50,7 @@ export default function SeriesScreen() {
   }, [attempts.data, series?.id]);
 
   if (!series) return <Screen><BackHeader title={t("exams")} /><ErrorState message={t("notFound")} /></Screen>;
+  // 68: if the server could not be reached, do not claim the series is locked: keep what was known
   const hubOwned = owned.data ?? new Set<string>();
   const dl = new Set((downloads.data ?? []).map((d) => d.test_key));
   const openCount = Array.from({ length: series.count }, (_, i) => i + 1).filter((n) => looksUnlocked(series, n, ctx, hubOwned)).length;
@@ -99,6 +101,7 @@ export default function SeriesScreen() {
                 <Txt w="semibold">{`${t("test")} ${n}`}</Txt>
                 <View style={{ flexDirection: "row", gap: 6, flexWrap: "wrap" }}>
                   {info?.inProgress ? <Pill text={t("inProgress")} color={brand.review} /> : null}
+                  {info?.pending ? <Pill text={t("scorePending")} color={brand.review} /> : null}
                   {info?.best !== null && info?.best !== undefined ? <Pill text={`${t("best")} ${info.best}/${info.max}`} color={brand.success} /> : null}
                   {dl.has(key) ? <Pill text={t("offlineReady")} color={brand.blue} /> : null}
                   {!unlocked ? <Txt size={12} muted>{t("locked")}</Txt> : null}

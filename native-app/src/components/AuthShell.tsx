@@ -1,6 +1,7 @@
 import React, { useState, type ReactNode } from "react";
 import { Image, KeyboardAvoidingView, Platform, Pressable, ScrollView, TextInput, View, type TextInputProps } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { StatusBar } from "expo-status-bar";
 import { brand, font, radius, space, useColors } from "@/lib/theme";
 import { Txt } from "./ui";
 import { Eye, EyeOff } from "./icons";
@@ -9,6 +10,7 @@ export function AuthShell({ title, subtitle, children }: { title: string; subtit
   const c = useColors();
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: brand.navy }}>
+      <StatusBar style="light" />
       <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : undefined} style={{ flex: 1 }}>
         <ScrollView contentContainerStyle={{ flexGrow: 1 }} keyboardShouldPersistTaps="handled">
           <View style={{ alignItems: "center", paddingVertical: space.xl * 1.5 }}>

@@ -1,5 +1,5 @@
-import React, { useMemo } from "react";
-import { Pressable, View } from "react-native";
+import React, { useEffect, useMemo, useState } from "react";
+import { AppState, Pressable, View } from "react-native";
 import { router } from "expo-router";
 import { Bell, CalendarDays, Check, ChevronRight, Newspaper, PlayCircle, Target, Trophy } from "@/components/icons";
 import { Button, Card, Header, Pill, ProgressBar, Screen, SectionTitle, Skeleton, Txt } from "@/components/ui";
@@ -21,7 +21,16 @@ export default function Home() {
   const inProgress = useAttempts("in_progress");
   const done = useAttempts("submitted");
   const ca = useCaDay();
-  const exams = useMemo(() => upcomingExams().slice(0, 3), []);
+  // 65: the day changes while the app stays open: recompute "days left" when the date changes or the app returns
+  const [dayStamp, setDayStamp] = useState(localDay(new Date()));
+  useEffect(() => {
+    const tick = () => setDayStamp((d) => { const n = localDay(new Date()); return n === d ? d : n; });
+    const sub = AppState.addEventListener("change", (s) => { if (s === "active") tick(); });
+    const id = setInterval(tick, 60_000);
+    return () => { sub.remove(); clearInterval(id); };
+  }, []);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const exams = useMemo(() => upcomingExams().slice(0, 3), [dayStamp]);
 
   const name = profile?.full_name?.trim() || profile?.student_id || "";
   const resume = inProgress.data?.[0];
@@ -46,7 +55,8 @@ export default function Home() {
       out.push({ key: localDay(d), label: d.toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { weekday: "narrow" }), on: !!stats.data?.days.has(localDay(d)) });
     }
     return out;
-  }, [stats.data, lang]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stats.data, lang, dayStamp]);
   const streak = useMemo(() => {
     const days = stats.data?.days;
     if (!days) return 0;
@@ -59,7 +69,8 @@ export default function Home() {
       else break;
     }
     return n;
-  }, [stats.data]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stats.data, dayStamp]);
 
   const refresh = () => {
     void stats.refetch();

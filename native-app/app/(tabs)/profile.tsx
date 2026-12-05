@@ -1,6 +1,6 @@
-import React, { useMemo } from "react";
+import React, { useMemo, useState } from "react";
 import { Alert, Linking, Pressable, Switch, View } from "react-native";
-import { router } from "expo-router";
+import { router, useFocusEffect } from "expo-router";
 import Constants from "expo-constants";
 import { ChevronRight, FileText, HelpCircle, KeyRound, LogOut, MessageCircle, Shield, Trash2, Bookmark } from "@/components/icons";
 import { Button, Card, Chip, Header, Screen, SectionTitle, Txt } from "@/components/ui";
@@ -10,7 +10,7 @@ import { LINKS } from "@/lib/config";
 import { useAuth } from "@/store/auth";
 import { useSettings, type NotifPrefs, type ThemeMode } from "@/store/settings";
 import { useAttempts } from "@/hooks/data";
-import { ensurePermission, syncReminders } from "@/services/notifications";
+import { canAskPermission, ensurePermission, hasPermission, syncReminders } from "@/services/notifications";
 
 const NOTIF: { k: keyof NotifPrefs; label: StrKey }[] = [
   { k: "dailyCA", label: "notifDailyCA" }, { k: "examReminders", label: "notifExam" },
@@ -25,6 +25,8 @@ export default function Profile() {
   const logout = useAuth((s) => s.logout);
   const s = useSettings();
   const attempts = useAttempts();
+  const [perm, setPerm] = useState(true); // 31: switches show OFF while the phone permission is denied
+  useFocusEffect(React.useCallback(() => { void hasPermission().then(setPerm); }, []));
 
   const stats = useMemo(() => {
     const done = (attempts.data ?? []).filter((a) => a.status === "submitted" && a.result && a.result.max > 0);
@@ -38,7 +40,13 @@ export default function Profile() {
   const name = profile?.full_name?.trim() || profile?.student_id || shownEmail || "";
 
   const setNotif = async (k: keyof NotifPrefs, v: boolean) => {
-    if (v && !(await ensurePermission())) { Alert.alert(t("notifications"), t("notifDenied")); return; }
+    if (v) {
+      if (!(await hasPermission())) {
+        // 31: say why, then ask; after a refusal the switch stays OFF
+        const ask = (await canAskPermission()) ? await new Promise<boolean>((res) => Alert.alert(t("notifWhyTitle"), t("notifWhy"), [{ text: t("notNow"), style: "cancel", onPress: () => res(false) }, { text: t("allow"), onPress: () => res(true) }], { onDismiss: () => res(false) })) : false;
+        if (!ask || !(await ensurePermission())) { Alert.alert(t("notifications"), t("notifDenied")); return; }
+      }
+    }
     s.setNotif({ [k]: v });
     await syncReminders({ ...s.notif, [k]: v }, s.lang, stats.incomplete);
   };
@@ -94,7 +102,7 @@ export default function Profile() {
           {NOTIF.map((n) => (
             <View key={n.k} style={{ flexDirection: "row", alignItems: "center", minHeight: 48 }}>
               <Txt style={{ flex: 1 }}>{t(n.label)}</Txt>
-              <Switch value={s.notif[n.k]} onValueChange={(v) => void setNotif(n.k, v)} trackColor={{ true: brand.blue, false: c.border }} accessibilityLabel={t(n.label)} />
+              <Switch value={s.notif[n.k] && perm}  onValueChange={(v) => void setNotif(n.k, v)} trackColor={{ true: brand.blue, false: c.border }} accessibilityLabel={t(n.label)} />
             </View>
           ))}
         </Card>
@@ -103,7 +111,7 @@ export default function Profile() {
           {row(ic(Bookmark), t("bookmarks"), () => router.push("/bookmarks"))}
           {row(ic(KeyRound), t("changePassword"), () => router.push("/change-password"))}
           {row(ic(MessageCircle), t("help"), () => void Linking.openURL(LINKS.whatsapp))}
-          {row(ic(HelpCircle), "FAQ", () => void Linking.openURL(LINKS.help))}
+          {row(ic(HelpCircle), t("faq"), () => void Linking.openURL(LINKS.help))}
           {row(ic(Shield), t("privacy"), () => void Linking.openURL(LINKS.privacy))}
           {row(ic(FileText), t("terms"), () => void Linking.openURL(LINKS.terms))}
           {row(ic(Trash2, brand.error), t("deleteAccount"), () => Alert.alert(t("deleteAccount"), t("deleteAccountMsg"), [

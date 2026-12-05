@@ -28,6 +28,8 @@ export default function Exams() {
   }, [q]);
 
   const renderItem = ({ item }: { item: Series }) => {
+    // 37: padding cell keeps the last card at half width when the number of results is odd
+    if (item.id === "__spacer__") return <View style={{ flex: 1, margin: space.xs }} />;
     const Icon = CAT_ICON[item.category];
     return (
       <Card onPress={() => router.push({ pathname: "/series/[id]", params: { id: item.id } })} style={{ flex: 1, margin: space.xs, padding: space.md, minHeight: 150 }} accessibilityLabel={p(item.title)}>
@@ -62,7 +64,7 @@ export default function Exams() {
         </ScrollView>
       </View>
       <FlatList
-        data={list}
+        data={list.length % 2 === 1 ? [...list, { id: "__spacer__" } as Series] : list}
         keyExtractor={(s) => s.id}
         numColumns={2}
         renderItem={renderItem}
@@ -77,7 +79,7 @@ export default function Exams() {
             ))}
           </View>
         ) : null}
-        ListEmptyComponent={<EmptyState message={t("noMatch")} />}
+        ListEmptyComponent={examHits.length ? null : <EmptyState message={t("noMatch")} />}
       />
     </Screen>
   );

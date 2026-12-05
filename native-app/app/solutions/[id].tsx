@@ -16,7 +16,8 @@ type Filter = "all" | "wrong" | "skipped";
 export default function Solutions() {
   const { id, mode } = useLocalSearchParams<{ id: string; mode?: string }>();
   const practice = mode === "practice";
-  const { t, lang } = useT();
+  const { t, lang: appLang } = useT();
+  const [lang, setLang] = useState(appLang); // 41: Hindi / English switch on this page too
   const c = useColors();
   const [filter, setFilter] = useState<Filter>(practice ? "wrong" : "all");
   const [picked, setPicked] = useState<Record<number, number>>({});
@@ -42,6 +43,10 @@ export default function Solutions() {
   return (
     <Screen scroll={false}>
       <BackHeader title={practice ? t("wrongPractice") : t("solutions")} subtitle={q.data.a.title} />
+      <View style={{ flexDirection: "row", paddingHorizontal: space.lg, paddingTop: space.md }}>
+        <Chip label="हिंदी" active={lang === "hi"} onPress={() => setLang("hi")} />
+        <Chip label="English" active={lang === "en"} onPress={() => setLang("en")} />
+      </View>
       {!practice ? (
         <View style={{ flexDirection: "row", padding: space.lg, paddingBottom: 0 }}>
           <Chip label={t("all")} active={filter === "all"} onPress={() => setFilter("all")} />
@@ -59,7 +64,7 @@ export default function Solutions() {
           const reveal = !practice || picked[r.i] !== undefined;
           return (
             <Card style={{ gap: space.sm }}>
-              <Txt w="semibold" size={13} color={brand.navy}>{`${t("question")} ${r.i + 1}`}</Txt>
+              <Txt w="semibold" size={13} color={c.accent}>{`${t("question")} ${r.i + 1}`}</Txt>
               {r.qq.passage ? <View style={{ backgroundColor: c.chip, padding: space.sm, borderRadius: radius.sm }}><RichText value={pick(r.qq.passage, lang)} size={14} /></View> : null}
               <RichText value={pick(r.qq.q, lang)} w="medium" />
               {r.qq.figure ? <RichText value={r.qq.figure} /> : null}

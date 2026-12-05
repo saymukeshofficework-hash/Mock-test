@@ -7,6 +7,7 @@ import { getProfile, syncWebsitePurchases, type Profile } from "@/services/auth"
 import { wipeUser } from "@/services/db";
 import { clearSeriesTokens } from "@/services/hub";
 import { dropOfflineKey } from "@/services/offline";
+import { cancelAllReminders } from "@/services/notifications";
 import type { Ctx } from "@/services/tests";
 
 type AuthState = {
@@ -34,10 +35,10 @@ export const useAuth = create<AuthState>((set, get) => ({
       if (event === "SIGNED_IN") void get().refreshProfile(true);
       if (event === "SIGNED_OUT") set({ profile: null });
     });
-    // Back from the website (e.g. after buying a series): pull purchases again, at most once a minute.
-    let lastSync = Date.now();
+    // 16: back from the website (e.g. after buying a series): pull purchases again, at most every 15 s.
+    let lastSync = 0;
     AppState.addEventListener("change", (st) => {
-      if (st === "active" && get().session && Date.now() - lastSync > 60_000) {
+      if (st === "active" && get().session && Date.now() - lastSync > 15_000) {
         lastSync = Date.now();
         void get().refreshProfile(true);
       }
@@ -49,7 +50,8 @@ export const useAuth = create<AuthState>((set, get) => ({
   async refreshProfile(sync = false) {
     const s = get().session;
     if (!s) return;
-    if (sync) await syncWebsitePurchases(s.access_token);
+    // 71: use a fresh token (the stored one can expire while the app is in the background)
+    if (sync) await syncWebsitePurchases((await supabase.auth.getSession().catch(() => null))?.data.session?.access_token ?? s.access_token);
     try {
       set({ profile: await getProfile(s.user.id) });
     } catch {
@@ -58,6 +60,7 @@ export const useAuth = create<AuthState>((set, get) => ({
   },
   async logout() {
     const s = get().session;
+    await cancelAllReminders(); // 26: no reminders after logout
     if (s) {
       const uid = s.user.id;
       await wipeUser(uid).catch(() => undefined);

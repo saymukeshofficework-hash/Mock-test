@@ -13,6 +13,14 @@ export function normalizeIdentifier(input: string): string {
   return `${v.toLowerCase()}@${STUDENT_EMAIL_DOMAIN}`;
 }
 
+/** 34: input without "@" must be a 10-digit mobile number (+91 / spaces allowed), or a student ID with letters. */
+export function badMobile(input: string): boolean {
+  const v = input.trim();
+  if (v.includes("@") || /[a-z]/i.test(v)) return false;
+  const d = v.replace(/\D/g, "");
+  return !(d.length === 10 || (d.length === 12 && d.startsWith("91")));
+}
+
 export type Profile = {
   student_id: string | null;
   full_name: string | null;
@@ -84,6 +92,7 @@ export function authErrorKey(e: unknown): "badLogin" | "network" | "passwordShor
   if (msg.includes("password_short") || msg.includes("at least 6")) return "passwordShort";
   if (msg.includes("invalid login") || msg.includes("invalid credentials")) return "badLogin";
   if (msg.includes("already registered") || msg.includes("already exists")) return "exists";
-  if (msg.includes("network") || msg.includes("fetch")) return "network";
+  // 30: a timeout on a slow network is a network problem too, not "something went wrong"
+  if (/network|fetch|abort|timeout|timed out|retryable/.test(msg) || (e instanceof Error && /abort|retryable|fetch/i.test(e.name))) return "network";
   return "generic";
 }

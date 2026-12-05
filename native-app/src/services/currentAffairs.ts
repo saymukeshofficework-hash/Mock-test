@@ -21,15 +21,16 @@ export async function caDay(day?: string): Promise<CaDay | null> {
   const bi = (v: unknown): Bi => { const o = (v ?? {}) as Partial<Bi>; const s = typeof v === "string" ? v : undefined; return { hi: s ?? o.hi ?? o.en ?? "", en: s ?? o.en ?? o.hi ?? "" }; };
   const list = (v: unknown): BiList => { if (Array.isArray(v)) return { hi: v.map(String), en: v.map(String) }; const o = (v ?? {}) as Partial<BiList>; return { hi: o.hi ?? o.en ?? [], en: o.en ?? o.hi ?? [] }; };
   // One language missing in the published data should not crash search or the cards.
-  const items = (r.data.data.items ?? []).map((it, i) => ({ ...it, id: it.id ?? String(i), title: bi(it.title), points: list(it.points) }));
-  return { ...r.data.data, day: r.data.day ?? r.data.data.day, items };
+  const items = (r.data.data.items ?? []).map((it, i) => ({ ...it, id: it.id ?? String(i), cat: typeof it.cat === "string" ? it.cat : "", title: bi(it.title), points: list(it.points) }));
+  const raw = r.data.data;
+  return { ...raw, day: r.data.day ?? raw.day, items, oneliners: raw.oneliners ? list(raw.oneliners) : undefined };
 }
 
 /** Filter chips asked for in the app spec, mapped from the website's free-form categories. */
 export type CaFilter = "all" | "mp" | "national" | "international" | "sports" | "schemes" | "scitech";
 export const CA_FILTERS: CaFilter[] = ["all", "mp", "national", "international", "sports", "schemes", "scitech"];
 export function caFilterOf(item: CaItem): CaFilter[] {
-  const c = item.cat.toLowerCase();
+  const c = (item.cat ?? "").toLowerCase();
   const text = `${item.title.en ?? ""} ${item.title.hi ?? ""}`.toLowerCase();
   const out: CaFilter[] = [];
   if (c.includes("mp") || c.includes("madhya") || /madhya pradesh|मध्य प्रदेश|\bmp\b/.test(text)) out.push("mp");
@@ -43,7 +44,7 @@ export function caFilterOf(item: CaItem): CaFilter[] {
 
 export async function saveQuizScore(userId: string, day: string, score: number, total: number) {
   const d = await db();
-  await d.runAsync("INSERT OR REPLACE INTO ca_quiz (user_id, day, score, total, at) VALUES (?, ?, ?, ?, ?)", userId, day, score, total, Date.now());
+  await d.runAsync("INSERT INTO ca_quiz (user_id, day, score, total, at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(user_id, day) DO UPDATE SET score = excluded.score, total = excluded.total", userId, day, score, total, Date.now());
 }
 export async function quizScores(userId: string): Promise<{ day: string; score: number; total: number }[]> {
   const d = await db();

@@ -67,7 +67,7 @@ export const SERIES: Series[] = [
   hub("pcdr", "pcdr-tests", { hi: "MP पुलिस आरक्षक (चालक) 2026", en: "MP Police Constable (Driver) 2026" }, "police", ["mp-police-constable-driver-2026"], 120, M1),
   hub("mpsi", "mpsi-tests", { hi: "MP पुलिस SI / सूबेदार 2026", en: "MP Police SI / Subedar 2026" }, "police", ["mp-subedar-si-2026"], 120, MJ),
   hub("asi", "asi-tests", { hi: "MP पुलिस सूबेदार (शीघ्रलेखक) / ASI", en: "MP Police Subedar (Stenographer) / ASI" }, "police", ["mp-subedar-steno-asi-2026"], 120, M1),
-  hub("nt", "nt-tests", { hi: "MP नायब तहसीलदार सीमित परीक्षा", en: "MP Naib Tehsildar Limited Exam" }, "mp", ["mp-nayab-tahsildar-2026"], 240, MJ),
+  hub("nt", "nt-tests", { hi: "MP नायब तहसीलदार सीमित परीक्षा", en: "MP Naib Tehsildar Limited Exam" }, "mp", ["mp-nayab-tahsildar-2026"], 240, MJ, 25, 200),
   hub("group4", "group4-tests", { hi: "MPESB ग्रुप-4 सहायक ग्रेड-3", en: "MPESB Group-4 Assistant Grade-3" }, "mp", [], 120, M1),
   hub("mppsc", "mppsc-tests", { hi: "MPPSC प्रारंभिक — सामान्य अध्ययन", en: "MPPSC Prelims — General Studies" }, "mp", ["mppsc-state-service-2026"], 120, MJ),
   hub("mppsc2", "mppsc2-tests", { hi: "MPPSC प्रारंभिक — सामान्य अभिरुचि (CSAT)", en: "MPPSC Prelims — General Aptitude (CSAT)" }, "mp", ["mppsc-state-service-2026"], 120, MJ),

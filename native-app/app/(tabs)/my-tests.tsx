@@ -9,6 +9,7 @@ import { brand, space, useColors } from "@/lib/theme";
 import { useAttempts, useUid } from "@/hooks/data";
 import { discardAttempt, localDay, type Attempt } from "@/services/attempts";
 import { listDownloads, removeTest } from "@/services/offline";
+import { resyncFor } from "@/services/notifications";
 import { retryQueued } from "@/services/submit";
 import { parseTestKey } from "@/data/catalog";
 import { formatDay } from "./index";
@@ -16,6 +17,7 @@ import { formatDay } from "./index";
 type Tab = "incomplete" | "completed" | "downloaded" | "wrongPractice";
 const TABS: Tab[] = ["incomplete", "completed", "downloaded", "wrongPractice"];
 
+// 9: between midnight and 5:30 AM the CA/test day still follows the clock, so show the real calendar day of the attempt
 const fmtDate = (ms: number, lang: string) => formatDay(localDay(new Date(ms)), lang);
 
 export default function MyTests() {
@@ -48,20 +50,23 @@ export default function MyTests() {
   const renderAttempt = (a: Attempt) => {
     const done = a.status === "submitted" && a.result;
     const answered = a.answers.filter((x) => x !== null).length;
+    const pending = a.status === "queued";
     return (
       <Card onPress={() => (done || a.status === "queued" ? router.push({ pathname: "/result/[id]", params: { id: a.id } }) : router.push({ pathname: "/test/[key]", params: { key: a.test_key } }))} style={{ gap: 6 }}>
         <Txt w="semibold">{titleOf(a.test_key, a.title)}</Txt>
         <View style={{ flexDirection: "row", gap: space.sm, alignItems: "center", flexWrap: "wrap" }}>
           <Txt size={12} muted>{fmtDate(a.submitted_at ?? a.updated_at, lang)}</Txt>
-          {a.status === "queued" ? <Pill text={t("queued")} color={brand.review} /> : null}
+          {pending ? <Pill text={t("scorePending")} color={brand.review} /> : null}
           {done ? <Pill text={`${t("score")} ${a.result!.score}/${a.result!.max}`} color={brand.success} /> : null}
         </View>
-        {!done ? (
+        {/* 52: a pending score shows only "Score pending", no minutes left or progress bar */}
+        {!done && !pending ? (
           <>
             <ProgressBar value={a.q_count ? answered / a.q_count : 0} />
             <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center" }}>
               <Txt size={12} muted>{`${answered}/${a.q_count} ${t("answeredLower")} · ${Math.ceil(a.remaining_sec / 60)} ${t("minLeft")}`}</Txt>
-              {a.status === "in_progress" ? <Button small kind="ghost" title={t("clear")} onPress={() => Alert.alert(t("clear"), t("startOverMsg"), [{ text: t("cancel"), style: "cancel" }, { text: t("clear"), style: "destructive", onPress: () => void discardAttempt(a.id).then(() => all.refetch()) }])} /> : null}
+              {/* 11, 62: confirm before deleting an unfinished test; button says Remove */}
+              <Button small kind="ghost" title={t("remove")} onPress={() => Alert.alert(t("remove"), t("startOverMsg"), [{ text: t("cancel"), style: "cancel" }, { text: t("remove"), style: "destructive", onPress: () => void discardAttempt(a.id).then(() => { void all.refetch(); void resyncFor(a.user_id); }) }])} />
             </View>
           </>
         ) : null}
@@ -76,7 +81,7 @@ export default function MyTests() {
         <Txt w="semibold">{titleOf(d.test_key)}</Txt>
         <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center" }}>
           <Txt size={12} muted>{fmtDate(d.saved_at, lang)}</Txt>
-          <Button small kind="ghost" title={t("clear")} onPress={async () => { await removeTest(uid!, d.test_key, "download"); void downloads.refetch(); }} />
+          <Button small kind="ghost" title={t("remove")} onPress={() => Alert.alert(t("remove"), t("removeDownloadMsg"), [{ text: t("cancel"), style: "cancel" }, { text: t("remove"), style: "destructive", onPress: async () => { await removeTest(uid!, d.test_key, "download"); void downloads.refetch(); } }])} />
         </View>
       </Card>) }))
     : (tab === "incomplete" ? incomplete : tab === "completed" ? completed : wrongs).map((a) => ({ k: a.id, el: renderAttempt(a) }));

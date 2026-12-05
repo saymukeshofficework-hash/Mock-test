@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import { Link } from "expo-router";
 import { View } from "react-native";
 import { AuthShell, Field, FormError } from "@/components/AuthShell";
@@ -13,9 +13,12 @@ export default function Login() {
   const [pw, setPw] = useState("");
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
+  const sending = useRef(false); // 66: a quick double Enter sends one login request
 
   const submit = async () => {
     if (!id.trim() || !pw) return setErr(t("fillAll"));
+    if (sending.current) return;
+    sending.current = true;
     setBusy(true);
     setErr(null);
     try {
@@ -24,6 +27,7 @@ export default function Login() {
     } catch (e) {
       setErr(t(authErrorKey(e)));
     } finally {
+      sending.current = false;
       setBusy(false);
     }
   };

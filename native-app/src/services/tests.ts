@@ -52,7 +52,7 @@ async function fetchRemote(series: Series, n: number, ctx: Ctx | null): Promise<
   }
   if (!ctx) return { status: "login" };
   for (const refresh of [false, true]) {
-    const token = await getSeriesToken(ctx.userId, ctx.accessToken, series.product!, refresh);
+    const token = await getSeriesToken(ctx.userId, await freshAccessToken(ctx), series.product!, refresh);
     if (!token) return { status: "locked" };
     const res = await hubCall<Record<string, unknown>>({ action: "test", token, n, series: series.seriesParam ? folder : undefined });
     if (res.ok && res.data && Array.isArray((res.data as { questions?: unknown }).questions)) {
@@ -75,7 +75,12 @@ export async function fetchTest(series: Series, n: number, ctx: Ctx | null): Pro
   }
   try {
     const res = await fetchRemote(series, n, ctx);
-    if (res.status === "locked" && ctx) await removeTest(ctx.userId, key);
+    if (res.status === "locked" && ctx) await removeTest(ctx.userId, key, "download");
+    // 59: internet "on" but not working (server/RPC error): use the downloaded copy if there is one
+    if (res.status === "error" && ctx) {
+      const cached = await loadTest(ctx.userId, key);
+      if (cached) return { status: "ok", test: cached, offline: true };
+    }
     return res;
   } catch (e) {
     const cached = ctx ? await loadTest(ctx.userId, key) : null;
@@ -88,21 +93,31 @@ export async function fetchTest(series: Series, n: number, ctx: Ctx | null): Pro
 export async function scoreAttempt(test: NTest, series: Series, n: number, answers: Answers): Promise<ScoreResult> {
   if (test.scoring.kind === "marks") return scoreClient(test, answers);
   const { data, error } = await supabase.rpc("score_test_attempt", { p_test_id: series.mainId!(n), p_answers: mainPayload(test, answers) });
-  if (error || !data) throw new Error(error?.message ?? "score_failed");
+  if (error || !data) {
+    const msg = error?.message ?? "score_failed";
+    const e = new Error(msg);
+    // The server answered but refused (not a network/timeout problem): retrying won't help.
+    if (error && !/fetch|network|abort|timeout|timed out/i.test(msg)) e.name = "ScoreRejected";
+    throw e;
+  }
   return fromRpc(test, data as RpcScore);
 }
 
 /** Series this account has bought on the website (exam-hub products), checked with the server. */
 export async function ownedHubProducts(ctx: Ctx, products: string[]): Promise<Set<string>> {
   const out = new Set<string>();
-  await Promise.all(
-    products.map(async (p) => {
-      try {
-        if (await getSeriesToken(ctx.userId, ctx.accessToken, p)) out.add(p);
-      } catch {
-        // offline: unknown
-      }
-    }),
-  );
+  const token = await freshAccessToken(ctx);
+  // Throws on a network/server error, so the screen knows access is unknown rather than "locked".
+  await Promise.all(products.map(async (p) => { if (await getSeriesToken(ctx.userId, token, p)) out.add(p); }));
   return out;
+}
+
+/** 71: after a long time in the background the saved access token may have expired; getSession refreshes it. */
+async function freshAccessToken(ctx: Ctx): Promise<string> {
+  try {
+    const { data } = await supabase.auth.getSession();
+    return data.session?.access_token ?? ctx.accessToken;
+  } catch {
+    return ctx.accessToken;
+  }
 }

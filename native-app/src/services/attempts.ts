@@ -99,8 +99,8 @@ export async function inProgressFor(userId: string, testKey: string): Promise<At
 export async function listAttempts(userId: string, status?: AttemptStatus): Promise<Attempt[]> {
   const d = await db();
   const rows = status
-    ? await d.getAllAsync<Row>("SELECT * FROM attempts WHERE user_id = ? AND status = ? ORDER BY updated_at DESC LIMIT 200", userId, status)
-    : await d.getAllAsync<Row>("SELECT * FROM attempts WHERE user_id = ? ORDER BY updated_at DESC LIMIT 200", userId);
+    ? await d.getAllAsync<Row>("SELECT * FROM attempts WHERE user_id = ? AND status = ? ORDER BY updated_at DESC", userId, status)
+    : await d.getAllAsync<Row>("SELECT * FROM attempts WHERE user_id = ? ORDER BY updated_at DESC", userId);
   return rows.map(parse);
 }
 

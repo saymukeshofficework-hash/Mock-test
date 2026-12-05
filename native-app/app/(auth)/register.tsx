@@ -1,9 +1,9 @@
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import { Link } from "expo-router";
 import { AuthShell, Field, FormError } from "@/components/AuthShell";
 import { Button, Txt } from "@/components/ui";
 import { useT } from "@/lib/i18n";
-import { authErrorKey, signUp } from "@/services/auth";
+import { authErrorKey, badMobile, signUp } from "@/services/auth";
 import { brand } from "@/lib/theme";
 
 export default function Register() {
@@ -14,10 +14,14 @@ export default function Register() {
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const [done, setDone] = useState(false);
+  const sending = useRef(false);
 
   const submit = async () => {
     if (!name.trim() || !id.trim() || !pw) return setErr(t("fillAll"));
+    if (badMobile(id)) return setErr(t("enterMobile"));
     if (pw.length < 6) return setErr(t("passwordShort"));
+    if (sending.current) return;
+    sending.current = true;
     setBusy(true);
     setErr(null);
     try {
@@ -26,6 +30,7 @@ export default function Register() {
     } catch (e) {
       setErr(t(authErrorKey(e)));
     } finally {
+      sending.current = false;
       setBusy(false);
     }
   };

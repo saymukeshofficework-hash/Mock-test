@@ -8,6 +8,7 @@ import { CaItemCard } from "@/components/CaItemCard";
 import { useT, type StrKey } from "@/lib/i18n";
 import { brand, font, radius, space, useColors } from "@/lib/theme";
 import { useCaDay, useCaIndex, useUid } from "@/hooks/data";
+import { formatDay } from "./index";
 import { CA_FILTERS, caBookmarks, caFilterOf, toggleCaBookmark, type CaFilter } from "@/services/currentAffairs";
 
 const F_LABEL: Record<CaFilter, StrKey> = { all: "all", mp: "catMP", national: "caNational", international: "caInternational", sports: "caSports", schemes: "caSchemes", scitech: "caSciTech" };
@@ -98,7 +99,7 @@ export default function CurrentAffairs() {
             <View style={{ gap: space.sm, marginTop: space.md }}>
               <Txt w="semibold">{t("archive")}</Txt>
               <View style={{ flexDirection: "row", flexWrap: "wrap" }}>
-                {index.data!.slice(30).map((d) => <Chip key={d.day} label={d.day} onPress={() => router.push({ pathname: "/ca/[day]", params: { day: d.day } })} />)}
+                {index.data!.slice(30).map((d) => <Chip key={d.day} label={formatDay(d.day, lang)} onPress={() => router.push({ pathname: "/ca/[day]", params: { day: d.day } })} />)}
               </View>
             </View>
           ) : null}

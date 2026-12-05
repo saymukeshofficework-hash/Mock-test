@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { ScrollView, View } from "react-native";
+import { Alert, ScrollView, View } from "react-native";
 import { router } from "expo-router";
 import { useQuery } from "@tanstack/react-query";
 import { BackHeader } from "@/components/BackHeader";
@@ -37,8 +37,8 @@ export default function Bookmarks() {
               <Txt size={12} muted>{`${(typeof b.data.title === "string" ? b.data.title : b.data.title ? p({ hi: b.data.title.hi ?? b.data.title.en ?? "", en: b.data.title.en ?? b.data.title.hi ?? "" }) : "") || b.test_key} · ${t("question")} ${b.data.n ?? b.q_index + 1}`}</Txt>
               <RichText value={qText(b.data.q)} />
               <View style={{ flexDirection: "row", gap: space.sm }}>
-                <Button small kind="secondary" title={t("open")} onPress={() => router.push({ pathname: "/test/[key]", params: { key: b.test_key } })} />
-                <Button small kind="ghost" title={t("clear")} onPress={async () => { await removeBookmark(uid!, b.test_key, b.q_index); void qs.refetch(); }} />
+                <Button small kind="secondary" title={t("open")} onPress={() => router.push({ pathname: "/test/[key]", params: { key: b.test_key, q: String(b.q_index) } })} />
+                <Button small kind="ghost" title={t("remove")} onPress={() => Alert.alert(t("remove"), t("removeBookmarkMsg"), [{ text: t("cancel"), style: "cancel" }, { text: t("remove"), style: "destructive", onPress: async () => { await removeBookmark(uid!, b.test_key, b.q_index); void qs.refetch(); } }])} />
               </View>
             </Card>
           )) : !qs.isLoading ? <EmptyState /> : null

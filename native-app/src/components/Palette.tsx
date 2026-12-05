@@ -19,7 +19,7 @@ export function PaletteCell({ n, state, current, onPress, size = 42 }: { n: numb
   const bg = { answered: brand.success, notAnswered: brand.error, notVisited: c.notVisited, marked: brand.review, markedAnswered: brand.review }[state];
   const fg = state === "notVisited" ? c.notVisitedText : "#fff";
   return (
-    <Pressable onPress={onPress} accessibilityLabel={`Q${n}`} style={{ width: size, height: size, borderRadius: 8, backgroundColor: bg, alignItems: "center", justifyContent: "center", borderWidth: current ? 3 : 0, borderColor: brand.navy, margin: 4 }}>
+    <Pressable onPress={onPress} accessibilityLabel={`Q${n}`} style={{ width: size, height: size, borderRadius: 8, backgroundColor: bg, alignItems: "center", justifyContent: "center", borderWidth: current ? 3 : 0, borderColor: c.accent, margin: 4 }}>
       <Txt w="semibold" size={13} color={fg}>{n}</Txt>
       {state === "markedAnswered" ? <View style={{ position: "absolute", right: 3, bottom: 3, width: 8, height: 8, borderRadius: 4, backgroundColor: brand.success, borderWidth: 1, borderColor: "#fff" }} /> : null}
     </Pressable>
@@ -30,7 +30,8 @@ export function Legend({ counts }: { counts: Record<QState, number> }) {
   const { t } = useT();
   const c = useColors();
   const items: [string, string, number][] = [
-    [brand.success, t("answered"), counts.answered],
+    // 51: answered includes answered-and-marked, the same count as the Submit box
+    [brand.success, t("answered"), counts.answered + counts.markedAnswered],
     [brand.error, t("notAnswered"), counts.notAnswered],
     [c.notVisited, t("notVisited"), counts.notVisited],
     [brand.review, t("marked"), counts.marked + counts.markedAnswered],

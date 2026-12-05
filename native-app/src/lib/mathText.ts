@@ -17,7 +17,7 @@ export function mathText(s: string): string {
     .replace(/\\%/g, "%")
     .replace(/\\[()[\]]/g, "")
     .replace(/\$\$?/g, "")
-    .replace(/\\,|\;|\\!/g, " ")
+    .replace(/\\[,;!]/g, " ")
     .replace(/[ \t]{2,}/g, " ");
   return out.trim();
 }

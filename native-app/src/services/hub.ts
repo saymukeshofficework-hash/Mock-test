@@ -36,7 +36,8 @@ export async function getSeriesToken(userId: string, accessToken: string, produc
     return res.data.token;
   }
   if (res.status === 404) await SecureStore.deleteItemAsync(k);
-  return null;
+  if (res.status === 401 || res.status === 403 || res.status === 404 || res.ok) return null;
+  throw new Error(`http_${res.status}`); // server error: access unknown, not withdrawn
 }
 
 export async function clearSeriesTokens(userId: string, products: string[]) {

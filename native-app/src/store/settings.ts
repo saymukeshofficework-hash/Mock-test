@@ -16,6 +16,9 @@ interface SettingsState {
   theme: ThemeMode;
   dailyGoal: number; // tests per day
   notif: NotifPrefs;
+  /** the reason for notifications was shown once (asked before the system dialog) */
+  notifAsked: boolean;
+  setNotifAsked: () => void;
   setLang: (l: Lang) => void;
   setTheme: (t: ThemeMode) => void;
   setDailyGoal: (n: number) => void;
@@ -30,6 +33,8 @@ export const useSettings = create<SettingsState>()(
       theme: "system",
       dailyGoal: 1,
       notif: { dailyCA: true, studyReminder: false, examReminders: true, incompleteTest: true },
+      notifAsked: false,
+      setNotifAsked: () => set({ notifAsked: true }),
       setLang: (lang) => set({ lang }),
       setTheme: (theme) => set({ theme }),
       setDailyGoal: (dailyGoal) => set({ dailyGoal: Math.min(10, Math.max(1, Math.round(dailyGoal))) }),

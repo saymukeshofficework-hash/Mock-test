@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Pressable, ScrollView, View } from "react-native";
+import { Alert, Pressable, ScrollView, View } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
 import { useQueryClient } from "@tanstack/react-query";
 import { BackHeader } from "@/components/BackHeader";
@@ -8,6 +8,7 @@ import { useT, pick } from "@/lib/i18n";
 import { brand, radius, space, useColors } from "@/lib/theme";
 import { useCaDay, useUid } from "@/hooks/data";
 import { saveQuizScore } from "@/services/currentAffairs";
+import { formatDay } from "../(tabs)/index";
 
 const L = ["A", "B", "C", "D", "E"];
 
@@ -15,6 +16,7 @@ export default function CaQuiz() {
   const { day } = useLocalSearchParams<{ day: string }>();
   const { t, lang } = useT();
   const c = useColors();
+  const dayText = formatDay(String(day), lang);
   const uid = useUid();
   const qc = useQueryClient();
   const ca = useCaDay(String(day));
@@ -30,7 +32,7 @@ export default function CaQuiz() {
   if (finished) {
     return (
       <Screen>
-        <BackHeader title={t("quiz")} subtitle={String(day)} />
+        <BackHeader title={t("caQuiz")} subtitle={dayText} />
         <View style={{ alignItems: "center", padding: space.xl, gap: space.md }}>
           <Ring value={score / quiz.length} color={brand.navy} track={c.skeleton}>
             <Txt w="bold" size={28}>{`${score}/${quiz.length}`}</Txt>
@@ -49,7 +51,7 @@ export default function CaQuiz() {
   const answered = mine !== null && mine !== undefined;
   return (
     <Screen>
-      <BackHeader title={t("quiz")} subtitle={`${i + 1}/${quiz.length}`} />
+      <BackHeader title={t("caQuiz")} subtitle={`${dayText} · ${i + 1}/${quiz.length}`} />
       <ScrollView contentContainerStyle={{ padding: space.lg, gap: space.md }}>
         <ProgressBar value={(i + 1) / quiz.length} />
         <Txt w="medium" size={17}>{pick(q.q, lang)}</Txt>
@@ -67,9 +69,15 @@ export default function CaQuiz() {
         <View style={{ flexDirection: "row", gap: space.sm }}>
           <Button title={t("prev")} kind="secondary" disabled={i === 0} onPress={() => setI(i - 1)} style={{ flex: 1 }} />
           {i < quiz.length - 1 ? <Button title={t("next")} onPress={() => setI(i + 1)} style={{ flex: 1 }} /> : (
-            <Button title={t("finish")} onPress={async () => {
-              if (uid && ca.data) { await saveQuizScore(uid, ca.data.day, score, quiz.length); void qc.invalidateQueries({ queryKey: ["attempts"] }); }
-              setFinished(true);
+            <Button title={t("finish")} onPress={() => {
+              const finish = async () => {
+                if (uid && ca.data) { await saveQuizScore(uid, ca.data.day, score, quiz.length); void qc.invalidateQueries({ queryKey: ["attempts"] }); }
+                setFinished(true);
+              };
+              // 56: ask before finishing with unanswered questions
+              const skipped = quiz.filter((_, k) => picks[k] === null || picks[k] === undefined).length;
+              if (skipped > 0) Alert.alert(t("finish"), t("quizUnanswered"), [{ text: t("cancel"), style: "cancel" }, { text: t("finish"), onPress: () => void finish() }]);
+              else void finish();
             }} style={{ flex: 1 }} />
           )}
         </View>

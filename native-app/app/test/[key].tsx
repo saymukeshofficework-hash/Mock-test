@@ -4,6 +4,7 @@ import { router, useLocalSearchParams, useNavigation } from "expo-router";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useQueryClient } from "@tanstack/react-query";
 import { useKeepAwake } from "expo-keep-awake";
+import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Bookmark, BookmarkCheck, Flag, Grid3x3, Clock, X } from "@/components/icons";
 import { Button, Card, ErrorState, Loading, Txt } from "@/components/ui";
 import { RichText } from "@/components/RichText";
@@ -15,7 +16,8 @@ import { useCtx } from "@/store/auth";
 import { useSettings, type Lang } from "@/store/settings";
 import { fetchTest, type FetchResult } from "@/services/tests";
 import { createAttempt, discardAttempt, inProgressFor, saveProgress, type Attempt } from "@/services/attempts";
-import { bookmarkedIndexes, removeBookmark, saveBookmark, saveTest } from "@/services/offline";
+import { bookmarkedIndexes, loadTest, removeBookmark, saveBookmark, saveTest } from "@/services/offline";
+import { resyncFor } from "@/services/notifications";
 import { submitAttempt } from "@/services/submit";
 import { markingText } from "@/lib/marking";
 import { LINKS } from "@/lib/config";
@@ -24,7 +26,7 @@ import type { NTest } from "@/engine/types";
 const L = ["A", "B", "C", "D", "E", "F"];
 
 export default function TestScreen() {
-  const { key } = useLocalSearchParams<{ key: string }>();
+  const { key, q: qParam } = useLocalSearchParams<{ key: string; q?: string }>();
   const parsed = parseTestKey(String(key));
   const ctx = useCtx();
   const { t } = useT();
@@ -36,9 +38,19 @@ export default function TestScreen() {
   const doLoad = useCallback(async () => {
     if (!parsed) return;
     setLoad(null);
-    const [res, prev] = await Promise.all([fetchTest(parsed.series, parsed.n, ctx), uid ? inProgressFor(uid, String(key)) : Promise.resolve(null)]);
-    setExisting(prev);
-    setLoad(res);
+    try {
+      const [res, prev] = await Promise.all([fetchTest(parsed.series, parsed.n, ctx), uid ? inProgressFor(uid, String(key)) : Promise.resolve(null)]);
+      // 76: the test changed (questions added/removed) since this attempt was saved: answers would not match
+      if (prev && res.status === "ok" && prev.q_count !== res.test.questions.length) {
+        await discardAttempt(prev.id);
+        setExisting(null);
+        Alert.alert(t("testChanged"));
+      } else setExisting(prev);
+      setLoad(res);
+    } catch (e) {
+      // 72: storage or secure-key error: show the error with Retry instead of loading forever
+      setLoad({ status: "error", message: e instanceof Error ? e.message : String(e) });
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key, uid]);
   useEffect(() => { void doLoad(); }, [doLoad]);
@@ -59,13 +71,17 @@ export default function TestScreen() {
           if (!uid) return;
           if (resume && existing) return setAttempt(existing);
           if (existing) await discardAttempt(existing.id);
-          await saveTest(uid, load.test, "session"); // encrypted copy for crash recovery / offline submit
+          // 60: keep the answer key an earlier attempt of this same test got, so its Solutions stay
+          const keyed = load.test.key_ ? null : await loadTest(uid, String(key), true).catch(() => null);
+          const keep = keyed?.key_ && keyed.key_.a.length === load.test.questions.length ? { ...load.test, key_: keyed.key_ } : load.test;
+          await saveTest(uid, keep, "session"); // encrypted copy for crash recovery / offline submit
           setAttempt(await createAttempt({ user_id: uid, test_key: String(key), series_id: parsed.series.id, n: parsed.n, total_sec: load.test.minutes * 60, q_count: load.test.questions.length, title: pick(load.test.title, "hi") || pick(load.test.title, "en") }));
         }}
       />
     );
   }
-  return <Engine test={load.test} initial={attempt} />;
+  const startAt = qParam !== undefined && Number.isInteger(Number(qParam)) ? Math.max(0, Math.min(load.test.questions.length - 1, Number(qParam))) : null;
+  return <Engine test={load.test} initial={startAt !== null && !existing ? { ...attempt, current: startAt } : attempt} />;
 }
 
 function Shell({ children }: { children: React.ReactNode }) {
@@ -134,7 +150,11 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   const qc = useQueryClient();
   const navigation = useNavigation();
   const appLang = useSettings((s) => s.lang);
-  const [lang, setLang] = useState<Lang>(appLang);
+  const [lang, setLangState] = useState<Lang>(appLang);
+  // 55: the language picked inside this attempt is kept when the test is resumed
+  const langKey = `tth-tlang-${initial.id}`;
+  useEffect(() => { void AsyncStorage.getItem(langKey).then((v) => { if (v === "hi" || v === "en") setLangState(v); }).catch(() => undefined); }, [langKey]);
+  const setLang = (l: Lang) => { setLangState(l); void AsyncStorage.setItem(langKey, l).catch(() => undefined); };
   const [cur, setCur] = useState(Math.min(initial.current, test.questions.length - 1));
   const [answers, setAnswers] = useState(initial.answers);
   const [marked, setMarked] = useState(initial.marked);
@@ -147,15 +167,23 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   const endAt = useRef(Date.now() + initial.remaining_sec * 1000);
   const done = useRef(false);
   const sending = useRef(false);
+  const autoFailed = useRef(false);
+  const bmBusy = useRef(false);
   const latest = useRef({ cur, answers, marked, visited, remaining });
   latest.current = { cur, answers, marked, visited, remaining };
 
   useEffect(() => { void bookmarkedIndexes(initial.user_id, initial.test_key).then(setBookmarks); }, [initial.user_id, initial.test_key]);
+  // 45: Home and series pages show this test as in progress right away
+  useEffect(() => { void qc.invalidateQueries({ queryKey: ["attempts"] }); }, [qc]);
 
+  // While the app is in the background the clock is paused; this is when it was left.
+  const leftAt = useRef<number | null>(null);
   const persist = useCallback(() => {
     const s = latest.current;
     if (done.current) return;
-    void saveProgress({ id: initial.id, remaining_sec: Math.max(0, (endAt.current - Date.now()) / 1000), current: s.cur, answers: s.answers, marked: s.marked, visited: s.visited });
+    // 24: time spent in the background is not counted, even if Android closes the app there
+    const now = leftAt.current ?? Date.now();
+    void saveProgress({ id: initial.id, remaining_sec: Math.max(0, (endAt.current - now) / 1000), current: s.cur, answers: s.answers, marked: s.marked, visited: s.visited });
   }, [initial.id]);
 
   const submit = useCallback(async (auto: boolean) => {
@@ -171,6 +199,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
       await saveProgress({ id: initial.id, remaining_sec: rem, current: s.cur, answers: s.answers, marked: s.marked, visited: s.visited });
       const out = await submitAttempt({ ...initial, answers: s.answers }, test, rem);
       void qc.invalidateQueries({ queryKey: ["attempts"] });
+      void resyncFor(initial.user_id); // 27: no "continue your test" reminder for a finished test
       if (auto) Alert.alert(t("timeUp"));
       router.replace({ pathname: "/result/[id]", params: { id: initial.id, queued: out.kind === "queued" ? "1" : "0" } });
     } catch {
@@ -178,7 +207,9 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
       done.current = false;
       sending.current = false;
       setSubmitting(false);
-      Alert.alert(t("loadError"));
+      // 43: one message; the timer does not try again every second
+      if (auto) autoFailed.current = true;
+      Alert.alert(auto ? t("autoSubmitFailed") : t("loadError"));
     }
   }, [initial, test, qc, t]);
 
@@ -189,18 +220,17 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
       if (AppState.currentState !== "active") return;
       const left = (endAt.current - Date.now()) / 1000;
       setRemaining(left);
-      if (left <= 0) void submit(true);
+      if (left <= 0 && !autoFailed.current) void submit(true);
     }, 1000);
-    const save = setInterval(persist, 5000);
+    const save = setInterval(() => { if (AppState.currentState === "active") persist(); }, 5000);
     return () => { clearInterval(id); clearInterval(save); };
   }, [persist, submit]);
 
   // The clock pauses while the app is in the background or closed, and resumes from the saved time.
   useEffect(() => {
-    let leftAt: number | null = null;
     const sub = AppState.addEventListener("change", (st) => {
-      if (st !== "active") { persist(); leftAt ??= Date.now(); }
-      else if (leftAt) { endAt.current += Date.now() - leftAt; leftAt = null; }
+      if (st !== "active") { leftAt.current ??= Date.now(); persist(); }
+      else if (leftAt.current) { endAt.current += Date.now() - leftAt.current; leftAt.current = null; }
     });
     return () => sub.remove();
   }, [persist]);
@@ -211,7 +241,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
       if (sending.current) return true; // submitting: back does nothing until the result opens
       Alert.alert(t("exitTest"), t("exitTestMsg"), [
         { text: t("stay"), style: "cancel" },
-        { text: t("leave"), style: "destructive", onPress: () => { persist(); done.current = true; router.back(); } },
+        { text: t("leave"), style: "destructive", onPress: () => { persist(); done.current = true; void qc.invalidateQueries({ queryKey: ["attempts"] }); router.back(); } },
       ]);
       return true;
     };
@@ -222,7 +252,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
       ask();
     });
     return () => { bh.remove(); unsub(); };
-  }, [navigation, persist, t]);
+  }, [navigation, persist, t, qc]);
 
   const q = test.questions[cur]!;
   const states = useMemo(() => test.questions.map((_, i) => qState(answers[i] !== null && answers[i] !== undefined, !!visited[i], !!marked[i])), [answers, visited, marked, test.questions]);
@@ -234,19 +264,48 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
 
   const go = (i: number) => {
     const n = Math.max(0, Math.min(test.questions.length - 1, i));
+    const v = latest.current.visited;
+    const nv = v[n] ? v : v.map((x, k) => (k === n ? true : x));
+    latest.current = { ...latest.current, cur: n, visited: nv };
     setCur(n);
-    setVisited((v) => { if (v[n]) return v; const x = [...v]; x[n] = true; return x; });
-    setTimeout(persist, 0);
+    setVisited(nv);
+    persist();
   };
-  const choose = (o: number) => { setAnswers((a) => { const x = [...a]; x[cur] = x[cur] === o ? x[cur] : o; return x; }); setTimeout(persist, 0); };
-  const clear = () => { setAnswers((a) => { const x = [...a]; x[cur] = null; return x; }); setTimeout(persist, 0); };
-  const toggleMark = () => { setMarked((m) => { const x = [...m]; x[cur] = !x[cur]; return x; }); setTimeout(persist, 0); };
-  const markAndNext = () => { setMarked((m) => { const x = [...m]; x[cur] = true; return x; }); go(cur + 1); };
+  const setAns = (val: number | null) => {
+    const x = [...latest.current.answers];
+    x[cur] = val;
+    latest.current = { ...latest.current, answers: x };
+    setAnswers(x);
+    persist();
+  };
+  const setMark = (val: boolean) => {
+    const x = [...latest.current.marked];
+    x[cur] = val;
+    latest.current = { ...latest.current, marked: x };
+    setMarked(x);
+    persist();
+  };
+  const choose = (o: number) => setAns(o);
+  const clear = () => setAns(null);
+  const toggleMark = () => setMark(!latest.current.marked[cur]);
+  const markAndNext = () => {
+    setMark(true);
+    // 57: on the last question there is no "next": open the palette so the student sees the mark
+    if (cur >= test.questions.length - 1) setPaletteOpen(true);
+    else go(cur + 1);
+  };
   const toggleBookmark = async () => {
-    const has = bookmarks.has(cur);
-    if (has) await removeBookmark(initial.user_id, initial.test_key, cur);
-    else await saveBookmark(initial.user_id, initial.test_key, cur, { title: test.title, section: test.sections[q.section]?.name, q: q.q, options: q.options, passage: q.passage, figure: q.figure, n: cur + 1 });
-    setBookmarks((b) => { const x = new Set(b); if (has) x.delete(cur); else x.add(cur); return x; });
+    if (bmBusy.current) return; // 74: a quick double tap is one toggle
+    bmBusy.current = true;
+    try {
+      const has = bookmarks.has(cur);
+      if (has) await removeBookmark(initial.user_id, initial.test_key, cur);
+      else await saveBookmark(initial.user_id, initial.test_key, cur, { title: test.title, section: test.sections[q.section]?.name, q: q.q, options: q.options, passage: q.passage, figure: q.figure, n: cur + 1 });
+      setBookmarks((b) => { const x = new Set(b); if (has) x.delete(cur); else x.add(cur); return x; });
+      void qc.invalidateQueries({ queryKey: ["q-bm"] }); // 54: Bookmarks list shows it at once
+    } finally {
+      bmBusy.current = false;
+    }
   };
   const report = () => {
     const text = `Question report / प्रश्न रिपोर्ट\n${pick(test.title, "en")}\nQ${cur + 1}`;
@@ -295,8 +354,8 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
             const first = test.questions.findIndex((x) => x.section === si);
             const active = q.section === si;
             return (
-              <Pressable key={si} onPress={() => first >= 0 && go(first)} style={{ paddingHorizontal: 12, paddingVertical: 10, borderBottomWidth: 3, borderBottomColor: active ? brand.navy : "transparent" }}>
-                <Txt w={active ? "semibold" : "regular"} size={13} color={active ? brand.navy : c.muted}>{sectionName(si)}</Txt>
+              <Pressable key={si} onPress={() => first >= 0 && go(first)} style={{ paddingHorizontal: 12, paddingVertical: 10, borderBottomWidth: 3, borderBottomColor: active ? c.accent : "transparent" }}>
+                <Txt w={active ? "semibold" : "regular"} size={13} color={active ? c.accent : c.muted}>{sectionName(si)}</Txt>
               </Pressable>
             );
           })}
@@ -305,7 +364,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
 
       <ScrollView contentContainerStyle={{ padding: space.lg, gap: space.md }}>
         <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
-          <Txt w="semibold" size={14} color={brand.navy}>{`${t("question")} ${cur + 1}/${test.questions.length}`}</Txt>
+          <Txt w="semibold" size={14} color={c.accent}>{`${t("question")} ${cur + 1}/${test.questions.length}`}</Txt>
           <Txt size={12} muted>{marks.w > 0 ? `+${marks.c} / −${marks.w === 1 / 3 ? "⅓" : marks.w}` : `+${marks.c}`}</Txt>
         </View>
         {q.passage ? (
@@ -320,7 +379,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
             const sel = answers[cur] === i;
             return (
               <Pressable key={i} onPress={() => choose(i)} accessibilityRole="radio" accessibilityState={{ selected: sel }}
-                style={{ flexDirection: "row", alignItems: "center", gap: space.md, padding: space.md, borderRadius: radius.md, borderWidth: 2, borderColor: sel ? brand.navy : c.border, backgroundColor: sel ? c.selectedBg : c.card, minHeight: 52 }}>
+                style={{ flexDirection: "row", alignItems: "center", gap: space.md, padding: space.md, borderRadius: radius.md, borderWidth: 2, borderColor: sel ? c.accent : c.border, backgroundColor: sel ? c.selectedBg : c.card, minHeight: 52 }}>
                 <View style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: sel ? brand.navy : c.chip, alignItems: "center", justifyContent: "center" }}>
                   <Txt w="bold" size={13} color={sel ? "#fff" : c.text}>{L[i] ?? i + 1}</Txt>
                 </View>

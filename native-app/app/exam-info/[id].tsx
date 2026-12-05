@@ -12,7 +12,7 @@ import { formatDay, statusLabel } from "../(tabs)/index";
 
 const DATE_LABEL: Record<string, [string, string]> = {
   notification: ["अधिसूचना", "Notification"], applicationStart: ["आवेदन शुरू", "Application starts"], applicationEnd: ["आवेदन अंतिम तिथि", "Application ends"],
-  admitCard: ["प्रवेश पत्र", "Admit card"], exam: ["परीक्षा", "Exam"], result: ["परिणाम", "Result"], answerKey: ["उत्तर कुंजी", "Answer key"],
+  correctionEnd: ["सुधार की अंतिम तिथि", "Correction window ends"], admitCard: ["प्रवेश पत्र", "Admit card"], exam: ["परीक्षा", "Exam"], result: ["परिणाम", "Result"], answerKey: ["उत्तर कुंजी", "Answer key"],
 };
 
 export default function ExamInfo() {
@@ -35,7 +35,9 @@ export default function ExamInfo() {
         <Card style={{ gap: space.sm }}>
           {Object.entries(exam.dates).filter(([, v]) => v).map(([k, v]) => {
             const label = DATE_LABEL[k] ? (lang === "hi" ? DATE_LABEL[k]![0] : DATE_LABEL[k]![1]) : k;
-            const when = v!.date ? formatDay(v!.date, lang) + (v!.endDate ? ` – ${formatDay(v!.endDate, lang)}` : "") : v!.month ?? "—";
+            // 35: "2026-12" shows as "December 2026"
+            const monthText = v!.month && /^\d{4}-\d{2}$/.test(v!.month) ? new Date(`${v!.month}-01T00:00:00`).toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { month: "long", year: "numeric" }) : v!.month;
+            const when = v!.date ? formatDay(v!.date, lang) + (v!.endDate ? ` – ${formatDay(v!.endDate, lang)}` : "") : monthText ?? "—";
             const left = v!.date && v!.status === "CONFIRMED" ? daysUntil(v!.date) : null;
             return (
               <View key={k} style={{ flexDirection: "row", justifyContent: "space-between", gap: space.sm }}>
@@ -43,6 +45,8 @@ export default function ExamInfo() {
                 <View style={{ alignItems: "flex-end", flex: 1 }}>
                   <Txt>{when}</Txt>
                   <Txt size={12} muted>{statusLabel(v!.status, lang)}{left !== null && left >= 0 ? ` · ${left} ${t("daysLeft")}` : ""}</Txt>
+                  {/* 29: official note (postponement, check the notice) shown with the date */}
+                  {v!.note ? <Txt size={12} muted style={{ textAlign: "right" }}>{p(v!.note)}</Txt> : null}
                 </View>
               </View>
             );

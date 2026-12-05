@@ -6,13 +6,13 @@ const variant = process.env.APP_VARIANT ?? "preview";
 const isProd = variant === "production";
 // Play Console's latest uploaded versionCode must be checked before a production build.
 // The TWA manifest in this repo says 3, so the first native release must be 4 or higher.
-const versionCode = Number(process.env.ANDROID_VERSION_CODE ?? 4);
+const versionCode = Number(process.env.ANDROID_VERSION_CODE ?? 5);
 
 const config: ExpoConfig = {
   name: isProd ? "TETTESTHUB" : "TETTESTHUB Preview",
   slug: "tettesthub",
   scheme: "tettesthub",
-  version: "2.0.0",
+  version: "2.0.1",
   orientation: "portrait",
   icon: "./assets/icon.png",
   userInterfaceStyle: "automatic",
