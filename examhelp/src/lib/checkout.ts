@@ -395,6 +395,8 @@ export async function buyNotes(
               const rupees = Math.round(Number(order.amount) / 100);
               if (rupees > 0) {
                 const fbq = (window as unknown as { fbq?: (...a: unknown[]) => void }).fbq;
+                // Lead also only on a real sale (owner 2026-12-05), so Lead-optimised ads learn from buyers
+                fbq?.("track", "Lead", { content_name: product, value: rupees, currency: "INR" }, { eventID: "lead_" + res.razorpay_payment_id });
                 fbq?.("track", "Purchase", { content_name: product, value: rupees, currency: "INR" }, { eventID: res.razorpay_payment_id });
               }
             } catch {
@@ -422,10 +424,9 @@ export async function buyNotes(
       onError("failed");
     });
     onState("open");
-    // Meta Pixel: the payment popup opened (signal for the direct-buy ad, owner 2026-11-27)
+    // Meta Pixel: the payment popup opened (Lead moved to verified payment, owner 2026-12-05)
     try {
       const fbq = (window as unknown as { fbq?: (...a: unknown[]) => void }).fbq;
-      fbq?.("track", "Lead", { content_name: product });
       fbq?.("track", "InitiateCheckout", { content_name: product, value: order.amount / 100, currency: "INR" });
     } catch {
       /* pixel blocked */
