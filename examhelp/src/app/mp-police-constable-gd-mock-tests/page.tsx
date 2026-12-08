@@ -82,6 +82,7 @@ export default function Page() {
       <GdPackResume />
       <MockTestList series="pcgd" topCta={TopCta} topCtaIn={<GdBuyCard />} noFreeBadge />
       <div className="container-page space-y-8 pb-28 sm:pb-12">
+        <a href="/examhelp/mock-tests/pcgd/reports.html" className="btn-outline">सभी मॉक की रिपोर्ट / All mock reports</a>
         <GdCountdown />
 
         <section aria-labelledby="gd-in-h" className="card p-5 sm:p-6">

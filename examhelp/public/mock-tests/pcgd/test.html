@@ -713,6 +713,7 @@ img,svg,video,canvas,table{max-width:100%}
 					Enter your name so it appears on your result.
 				</div>
 				<p class="nsub" id="historyNotice"></p>
+				<a href="./reports.html" id="allGdHistory" class="backlink"></a>
 				<ul id="rules"></ul>
 				<details id="historyPanel"><summary id="historyTitle"></summary>
 					<button type="button" id="historyOwn"></button>
@@ -823,7 +824,7 @@ img,svg,video,canvas,table{max-width:100%}
 		<div id="resultScreen"></div>
 
 		<script src="/js/site-config.js"></script>
-		<script src="/examhelp/mock-tests/pcgd/history.js?v=1"></script>
+		<script src="/examhelp/mock-tests/pcgd/history.js?v=2"></script>
 		<script src="/examhelp/mock-tests/free-pass.js?v=1"></script>
 <script>
 			let SECTIONS = [], Q = [];
@@ -1009,6 +1010,7 @@ const UI = {
 				document.getElementById("historyNotice").textContent = copy(
 					"Signed-in students' submitted answers and scores are stored for review. Authorized TETTESTHUB mentors can review your results to support your preparation.",
 					"लॉगिन करने वाले छात्रों के जमा किए गए जवाब और स्कोर समीक्षा के लिए सेव होंगे। तैयारी में मदद के लिए अधिकृत TETTESTHUB मेंटर आपकी रिपोर्ट देख सकते हैं।");
+				document.getElementById("allGdHistory").textContent = copy("All GD reports", "सभी GD मॉक की रिपोर्ट");
 				document.getElementById("historyTitle").textContent = copy("Saved reports for this mock", "इस मॉक की सेव रिपोर्ट");
 				document.getElementById("historyOwn").textContent = copy("My reports", "मेरी रिपोर्ट");
 				document.getElementById("historyEmailLabel").textContent = copy("Mentor: student email", "मेंटर: छात्र का ईमेल");
@@ -1384,6 +1386,7 @@ const UI = {
     ${rows}
    </table>
    <p class="rnote" id="attemptSaveStatus" aria-live="polite"></p>
+   <p class="rnote"><a href="./reports.html">${copy("All GD reports", "सभी GD मॉक की रिपोर्ट")}</a></p>
    <p class="rnote">${u.rnote}</p>
    ${review}
    <button id="retakeBtn">${u.retake}</button>

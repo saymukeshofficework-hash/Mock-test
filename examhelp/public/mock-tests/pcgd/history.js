@@ -57,14 +57,40 @@
     return r.json();
   }
 
+  async function all(email, cursor, owner) {
+    const h = await headers(owner);
+    const r = await request(root + "rpc/pcgd_all_reports", {
+      method: "POST", headers: h,
+      body: JSON.stringify({ student_email: email || null, before_time: cursor?.created_at || null, before_id: cursor?.attempt_id || null }),
+    });
+    if (!r.ok) throw new Error(r.status === 403 ? "mentor" : r.status === 400 ? "ambiguous" : "load");
+    return r.json();
+  }
+
   function snapshot(test, uid, questions, sections, answers) {
+    const valid = i => Number.isInteger(answers[i]) && answers[i] >= 0 && answers[i] <= 3;
+    const localized = (h, e, max) => {
+      const hi = String(h || e || "").slice(0, max), en = String(e || h || "").slice(0, max);
+      return hi === en ? { hi } : { hi, en };
+    };
+    const wrong = questions.flatMap((q, i) => {
+      const choice = answers[i];
+      if (!valid(i) || choice === q.a || !Number.isInteger(q.a) || q.a < 0 || q.a > 3) return [];
+      return [{
+        n: i + 1, correct: "ABCD"[q.a],
+        question: localized(q.q?.hi, q.q?.en, 450),
+        selected: localized(q.o?.hi?.[choice], q.o?.en?.[choice], 150),
+        answer: localized(q.o?.hi?.[q.a], q.o?.en?.[q.a], 150),
+      }];
+    });
     return {
       user_id: uid, attempt_id: crypto.randomUUID(), test_no: Number(test),
       choices: questions.map((q, i) => Number.isInteger(answers[i]) && answers[i] >= 0 && answers[i] <= 3 ? "ABCD"[answers[i]] : "-").join(""),
       verdicts: questions.map((q, i) => Number.isInteger(answers[i]) && answers[i] >= 0 && answers[i] <= 3 ? (answers[i] === q.a ? "C" : "W") : "S").join(""),
       sections: questions.map(q => sections.findIndex(s => s.key === q.s) + 1 || "?").join(""),
+      wrong_details: wrong,
     };
   }
 
-  window.pcgdHistory = { save, list, snapshot, owner: () => session()?.user?.id };
+  window.pcgdHistory = { save, list, all, snapshot, owner: () => session()?.user?.id };
 })();
