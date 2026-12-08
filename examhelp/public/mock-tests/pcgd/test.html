@@ -712,7 +712,13 @@ img,svg,video,canvas,table{max-width:100%}
 				<div class="nsub" id="nCardSub">
 					Enter your name so it appears on your result.
 				</div>
+				<p class="nsub" id="historyNotice"></p>
 				<ul id="rules"></ul>
+				<details id="historyPanel"><summary id="historyTitle"></summary>
+					<button type="button" id="historyOwn"></button>
+					<form id="historyMentor"><label for="historyEmail" id="historyEmailLabel"></label> <input type="email" id="historyEmail" autocomplete="off" maxlength="254" required> <button type="submit" id="historyLookup"></button></form>
+					<div id="historyOutput" aria-live="polite"></div>
+				</details>
 				<div class="nfield">
 					<label for="nameInput" id="nFieldLabel">Student Name</label>
 					<input
@@ -816,6 +822,8 @@ img,svg,video,canvas,table{max-width:100%}
 
 		<div id="resultScreen"></div>
 
+		<script src="/js/site-config.js"></script>
+		<script src="/examhelp/mock-tests/pcgd/history.js?v=1"></script>
 		<script src="/examhelp/mock-tests/free-pass.js?v=1"></script>
 <script>
 			let SECTIONS = [], Q = [];
@@ -994,6 +1002,101 @@ const UI = {
 				timerH = null;
 			let studentName = "";
 			let lastResult = null;
+			let attemptOwner;
+			const copy = (en, hi) => lang === "en" ? en : hi;
+			const historyOutput = document.getElementById("historyOutput");
+			function historyLabels() {
+				document.getElementById("historyNotice").textContent = copy(
+					"Signed-in students' submitted answers and scores are stored for review. Authorized TETTESTHUB mentors can review your results to support your preparation.",
+					"लॉगिन करने वाले छात्रों के जमा किए गए जवाब और स्कोर समीक्षा के लिए सेव होंगे। तैयारी में मदद के लिए अधिकृत TETTESTHUB मेंटर आपकी रिपोर्ट देख सकते हैं।");
+				document.getElementById("historyTitle").textContent = copy("Saved reports for this mock", "इस मॉक की सेव रिपोर्ट");
+				document.getElementById("historyOwn").textContent = copy("My reports", "मेरी रिपोर्ट");
+				document.getElementById("historyEmailLabel").textContent = copy("Mentor: student email", "मेंटर: छात्र का ईमेल");
+				document.getElementById("historyLookup").textContent = copy("Find reports", "रिपोर्ट खोजें");
+			}
+			let historyRequest = 0;
+			async function showHistory(email) {
+				const requestID = ++historyRequest;
+				const owner = window.pcgdHistory?.owner();
+				historyOutput.textContent = copy("Loading…", "खुल रहा है…");
+				try {
+					const records = await window.pcgdHistory.list(TEST_NO, email);
+					if (requestID !== historyRequest || owner !== window.pcgdHistory.owner()) return;
+					historyOutput.replaceChildren();
+					if (!records.length) historyOutput.textContent = copy("No saved attempts for this mock.", "इस मॉक की कोई रिपोर्ट सेव नहीं है।");
+					for (const row of records) {
+						const labels = { C: copy("Correct", "सही"), W: copy("Wrong", "गलत"), S: copy("Skipped", "छोड़ा") };
+						const line = (positions) => ["C", "W", "S"].map(k =>
+							labels[k] + ": " + positions.filter(i => row.verdicts[i] === k).length).join(" · ");
+						const details = document.createElement("details");
+						const title = document.createElement("summary");
+						const indices = Array.from(row.verdicts, (_, i) => i);
+						title.textContent = new Date(row.created_at).toLocaleString(lang === "en" ? "en-IN" : "hi-IN") + " · " + line(indices);
+						details.append(title);
+						SECTIONS.forEach((sec, i) => {
+							const p = document.createElement("p");
+							p.textContent = sec.label[lang] + " · " + line(indices.filter(n => row.sections[n] === String(i + 1)));
+							details.append(p);
+						});
+						const list = document.createElement("ol");
+						for (const i of indices) {
+							const item = document.createElement("li");
+							item.textContent = row.choices[i] + " · " + labels[row.verdicts[i]];
+							list.append(item);
+						}
+						details.append(list);
+						historyOutput.append(details);
+					}
+				} catch (e) {
+					if (requestID !== historyRequest) return;
+					historyOutput.textContent = e.message === "mentor" ? copy("Only approved mentors may see another student's reports.", "दूसरे छात्र की रिपोर्ट सिर्फ़ अधिकृत मेंटर देख सकते हैं।") :
+						copy("Could not open reports. Check your login and try again.", "रिपोर्ट नहीं खुली। लॉगिन जाँचकर फिर कोशिश करें।");
+				}
+			}
+			let panelOwner = window.pcgdHistory?.owner();
+			window.addEventListener("storage", () => {
+				const owner = window.pcgdHistory?.owner();
+				if (owner === panelOwner) return;
+				panelOwner = owner;
+				historyRequest++;
+				historyOutput.replaceChildren();
+				document.getElementById("historyEmail").value = "";
+			});
+			document.getElementById("historyOwn").onclick = () => showHistory("");
+			document.getElementById("historyMentor").onsubmit = e => {
+				e.preventDefault();
+				showHistory(document.getElementById("historyEmail").value.trim());
+			};
+			function paintSave(result) {
+				if (lastResult !== result) return;
+				const el = document.getElementById("attemptSaveStatus");
+				if (!el) return;
+				el.textContent = ({
+					pending: copy("Saving report…", "रिपोर्ट सेव हो रही है…"),
+					saved: copy("Report saved to your account.", "रिपोर्ट आपके खाते में सेव हो गई।"),
+					failed: copy("Report not saved. Keep this page open and retry.", "रिपोर्ट सेव नहीं हुई। यह पेज खुला रखें और फिर कोशिश करें।"),
+					local: copy("Report not saved to an account: no signed-in account was available.", "रिपोर्ट खाते में सेव नहीं हुई: लॉगिन उपलब्ध नहीं था।"),
+				})[result.saveState];
+				if (result.saveState === "failed") {
+					const retry = document.createElement("button");
+					retry.type = "button";
+					retry.textContent = copy("Retry save", "फिर सेव करें");
+					retry.onclick = () => persist(result);
+					el.append(" ", retry);
+				}
+			}
+			async function persist(result) {
+				if (!result.row || result.saveState === "pending" || result.saveState === "saved") return;
+				result.saveState = "pending";
+				paintSave(result);
+				try {
+					await window.pcgdHistory.save(result.row);
+					result.saveState = "saved";
+				} catch {
+					result.saveState = "failed";
+				}
+				paintSave(result);
+			}
 
 			const secRange = {};
 			SECTIONS.forEach((sec) => {
@@ -1185,14 +1288,20 @@ const UI = {
 			}
 
 			function submitTest(auto) {
+				if (lastResult) return;
 				clearInterval(timerH);
-				lastResult = { auto: !!auto };
+				let row = null;
+				if (attemptOwner) {
+					try { row = window.pcgdHistory.snapshot(TEST_NO, attemptOwner, Q, SECTIONS, answers); } catch {}
+				}
+				lastResult = { auto: !!auto, row, saveState: row ? "ready" : "local" };
 				try {
 					let sc = 0; Q.forEach((it, i) => { if (answers[i] === it.a) sc++; });
 					const key = "testhub_pcgd_mock_" + TEST_NO, prev = JSON.parse(localStorage.getItem(key) || "null");
 					localStorage.setItem(key, JSON.stringify({ last: sc, best: Math.max(sc, prev ? prev.best : 0), total: TOTAL, at: Date.now() }));
 				} catch (e) {}
 				renderResultScreen();
+				persist(lastResult);
 			}
 
 			function renderResultScreen() {
@@ -1274,15 +1383,19 @@ const UI = {
 				}</th><th>${u.thSkipped}</th></tr>
     ${rows}
    </table>
+   <p class="rnote" id="attemptSaveStatus" aria-live="polite"></p>
    <p class="rnote">${u.rnote}</p>
    ${review}
    <button id="retakeBtn">${u.retake}</button>
    <div style="text-align:center"><a class="backlink" href="../../mp-police-constable-gd-mock-tests/">${u.back}</a></div>
   </div>`;
 
+				if (lastResult.saveState !== "ready") paintSave(lastResult);
 				document.getElementById("langBtnResult").onclick = toggleLang;
 
 				document.getElementById("retakeBtn").onclick = () => {
+					if (lastResult && ["pending", "failed"].includes(lastResult.saveState) && !confirm(copy("Start again before this report is saved?", "रिपोर्ट सेव होने से पहले नया टेस्ट शुरू करें?"))) return;
+					attemptOwner = window.pcgdHistory?.owner();
 					answers = {};
 					visited = new Set();
 					marked = new Set();
@@ -1334,6 +1447,7 @@ const UI = {
 				document.getElementById("nCardTitle").textContent =
 					u.nCardTitle;
 				document.getElementById("nCardSub").textContent = u.nCardSub;
+				historyLabels();
 				document.getElementById("nFieldLabel").textContent =
 					u.nFieldLabel;
 				document.getElementById("nameInput").placeholder =
@@ -1361,6 +1475,7 @@ const UI = {
 			document.getElementById("langSel").onchange = (e) => { if (e.target.value !== lang) toggleLang(); };
 
 			function beginTest() {
+				attemptOwner = window.pcgdHistory?.owner();
 				const val = document.getElementById("nameInput").value.trim();
 				studentName = val;
 				document.getElementById("nameScreen").style.display = "none";
