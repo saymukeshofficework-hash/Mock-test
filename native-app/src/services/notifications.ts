@@ -4,7 +4,6 @@ import { CA_REMINDER } from "@/lib/config";
 import { tr } from "@/lib/i18n";
 import { useSettings, type Lang } from "@/store/settings";
 import { listAttempts } from "./attempts";
-import { upcomingExams } from "./exams";
 
 /**
  * Local reminders only. Remote push (FCM) needs a Firebase google-services.json that is not in
@@ -97,18 +96,7 @@ async function doSync(prefs: NotifPrefs, lang: Lang, hasIncomplete: boolean) {
       trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: outsideQuietHours(new Date(Date.now() + 6 * 3600 * 1000)), channelId },
     });
   }
-  if (prefs.examReminders) {
-    // One reminder 3 days before, at 09:00, for exams with a confirmed date only.
-    for (const e of upcomingExams().filter((x) => x.status === "CONFIRMED")) {
-      const at = new Date(`${e.date}T09:00:00`);
-      at.setDate(at.getDate() - 3);
-      if (at.getTime() <= Date.now()) continue;
-      await Notifications.scheduleNotificationAsync({
-        content: { title: lang === "hi" ? e.exam.name.hi : e.exam.name.en, body: tr(lang, "examReminderBody"), data: { url: `/exam-info/${e.exam.id}` } },
-        trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: at, channelId },
-      });
-    }
-  }
+  // Exam-date reminders removed (Play policy, 15 Dec 2026).
 }
 
 /** 26: logout stops every reminder. */
