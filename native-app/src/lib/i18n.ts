@@ -208,7 +208,7 @@ const S = {
   passwordMismatch: { hi: "दोनों पासवर्ड एक जैसे नहीं हैं।", en: "The two passwords don't match." },
   enterMobile: { hi: "सही 10 अंकों का मोबाइल नंबर लिखें।", en: "Enter a valid 10-digit mobile number." },
   notifWhyTitle: { hi: "रिमाइंडर चालू करें?", en: "Turn on reminders?" },
-  notifWhy: { hi: "रोज़ सुबह करंट अफेयर्स, परीक्षा तिथि और अधूरे टेस्ट की याद दिलाने के लिए ऐप को नोटिफ़िकेशन की अनुमति चाहिए।", en: "The app needs notification permission to remind you about daily current affairs, exam dates and unfinished tests." },
+  notifWhy: { hi: "रोज़ सुबह करंट अफेयर्स और अधूरे टेस्ट की याद दिलाने के लिए ऐप को नोटिफ़िकेशन की अनुमति चाहिए।", en: "The app needs notification permission to remind you about daily current affairs and unfinished tests." },
   notNow: { hi: "अभी नहीं", en: "Not now" },
   allow: { hi: "अनुमति दें", en: "Allow" },
   quizUnanswered: { hi: "कुछ प्रश्न छूटे हैं। फिर भी क्विज़ पूरा करें?", en: "Some questions are unanswered. Finish the quiz anyway?" },

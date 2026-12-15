@@ -13,7 +13,7 @@ import { useAttempts } from "@/hooks/data";
 import { canAskPermission, ensurePermission, hasPermission, syncReminders } from "@/services/notifications";
 
 const NOTIF: { k: keyof NotifPrefs; label: StrKey }[] = [
-  { k: "dailyCA", label: "notifDailyCA" }, { k: "examReminders", label: "notifExam" },
+  { k: "dailyCA", label: "notifDailyCA" },
   { k: "studyReminder", label: "notifStudy" }, { k: "incompleteTest", label: "notifIncomplete" },
 ];
 

@@ -1,14 +1,13 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { AppState, Pressable, View } from "react-native";
 import { router } from "expo-router";
-import { Bell, CalendarDays, Check, ChevronRight, Newspaper, PlayCircle, Target, Trophy } from "@/components/icons";
+import { Bell, Check, ChevronRight, Newspaper, PlayCircle, Target, Trophy } from "@/components/icons";
 import { Button, Card, Header, Pill, ProgressBar, Screen, SectionTitle, Skeleton, Txt } from "@/components/ui";
 import { useT } from "@/lib/i18n";
 import { brand, radius, space, useColors } from "@/lib/theme";
 import { useAuth } from "@/store/auth";
 import { useSettings } from "@/store/settings";
 import { useAttempts, useCaDay, useStudyStats } from "@/hooks/data";
-import { upcomingExams } from "@/services/exams";
 import { localDay } from "@/services/attempts";
 import { SERIES, seriesById } from "@/data/catalog";
 
@@ -29,8 +28,6 @@ export default function Home() {
     const id = setInterval(tick, 60_000);
     return () => { sub.remove(); clearInterval(id); };
   }, []);
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  const exams = useMemo(() => upcomingExams().slice(0, 3), [dayStamp]);
 
   const name = profile?.full_name?.trim() || profile?.student_id || "";
   const resume = inProgress.data?.[0];
@@ -41,10 +38,9 @@ export default function Home() {
     return ids.slice(0, 3).map(seriesById).filter((s) => !!s);
   }, [inProgress.data, done.data]);
   const recommended = useMemo(() => {
-    const examIds = new Set(exams.map((e) => e.exam.id));
-    const near = SERIES.filter((s) => s.examIds.some((id) => examIds.has(id)) && !recentSeries.some((r) => r?.id === s.id));
-    return near.slice(0, 4);
-  }, [exams, recentSeries]);
+    // No exam dates in the app (Play policy, 15 Dec 2026): suggest series the student hasn't opened yet.
+    return SERIES.filter((s) => !recentSeries.some((r) => r?.id === s.id)).slice(0, 4);
+  }, [recentSeries]);
 
   const week = useMemo(() => {
     const out: { key: string; label: string; on: boolean }[] = [];
@@ -157,23 +153,6 @@ export default function Home() {
             </View>
           </Card>
         ) : null}
-      </View>
-
-      <SectionTitle title={t("upcoming")} right={<CalendarDays color={c.muted} size={18} />} />
-      <View style={{ paddingHorizontal: space.lg, gap: space.sm }}>
-        {exams.length === 0 ? <Txt muted>{t("noUpcoming")}</Txt> : exams.map((e) => (
-          <Card key={e.exam.id} onPress={() => router.push({ pathname: "/exam-info/[id]", params: { id: e.exam.id } })} style={{ flexDirection: "row", alignItems: "center", gap: space.md, padding: space.md }}>
-            <View style={{ width: 54, alignItems: "center", backgroundColor: c.chip, borderRadius: radius.sm, paddingVertical: 6 }}>
-              <Txt w="bold" size={18} color={brand.navy}>{e.days}</Txt>
-              <Txt size={10} muted>{t("daysLeft")}</Txt>
-            </View>
-            <View style={{ flex: 1 }}>
-              <Txt w="semibold" numberOfLines={2}>{p(e.exam.name)}</Txt>
-              <Txt size={12} muted>{`${formatDay(e.date, lang)} · ${statusLabel(e.status, lang)}`}</Txt>
-            </View>
-            <ChevronRight color={c.muted} size={18} />
-          </Card>
-        ))}
       </View>
 
       {recentSeries.length ? (
