@@ -2,8 +2,8 @@ import { useColorScheme } from "react-native";
 import { useSettings } from "@/store/settings";
 
 export const brand = {
-  navy: "#19336F",
-  blue: "#25469D",
+  navy: "#5632B5", // website purple (tettesthub.in),
+  blue: "#6D28D9",
   yellow: "#FFD34D",
   success: "#16A34A",
   error: "#DC2626",
@@ -12,35 +12,35 @@ export const brand = {
 
 const light = {
   ...brand,
-  bg: "#F3F5FA",
+  bg: "#F6F3FC",
   card: "#FFFFFF",
   text: "#172238",
   muted: "#727B8D",
-  border: "#E3E7F0",
-  chip: "#E8EDF8",
+  border: "#E6E0F2",
+  chip: "#EFEAFB",
   header: brand.navy,
   headerText: "#FFFFFF",
   skeleton: "#E6EAF2",
   notVisited: "#E5E7EB",
   notVisitedText: "#4B5563",
-  selectedBg: "#EEF2FC",
-  accent: brand.navy, // navy text/outline; a light blue in dark mode so it stays readable
+  selectedBg: "#F3EEFC",
+  accent: brand.navy, // purple text/outline; a light blue in dark mode so it stays readable
 };
 const dark: typeof light = {
   ...brand,
-  bg: "#0D1424",
-  card: "#16203A",
+  bg: "#120E1F",
+  card: "#1D1730",
   text: "#E8ECF5",
   muted: "#9AA3B5",
-  border: "#26304A",
-  chip: "#1F2B4A",
-  header: "#122652",
+  border: "#2E2645",
+  chip: "#2A2244",
+  header: "#2A1A5E",
   headerText: "#FFFFFF",
-  skeleton: "#222D48",
-  notVisited: "#2B3550",
+  skeleton: "#2A2340",
+  notVisited: "#2F2848",
   notVisitedText: "#C7CEDD",
-  selectedBg: "#1F2E57",
-  accent: "#9DB4FF",
+  selectedBg: "#2B2150",
+  accent: "#C4B5FD",
 };
 export type Colors = typeof light;
 
