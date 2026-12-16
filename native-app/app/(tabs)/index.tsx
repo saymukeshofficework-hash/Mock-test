@@ -1,8 +1,9 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { AppState, Pressable, View } from "react-native";
+import { AppState, Linking, View } from "react-native";
 import { router } from "expo-router";
-import { Bell, Check, ChevronRight, Newspaper, PlayCircle, Target, Trophy } from "@/components/icons";
-import { Button, Card, Header, Pill, ProgressBar, Screen, SectionTitle, Skeleton, Txt } from "@/components/ui";
+import { Check, ChevronRight, Newspaper, PlayCircle, Target, Trophy } from "@/components/icons";
+import { GradientBox, SiteTile, SiteTopBar } from "@/components/SiteParts";
+import { Button, Card, Pill, ProgressBar, Screen, SectionTitle, Skeleton, Txt } from "@/components/ui";
 import { useT } from "@/lib/i18n";
 import { brand, radius, space, useColors } from "@/lib/theme";
 import { useAuth } from "@/store/auth";
@@ -10,6 +11,23 @@ import { useSettings } from "@/store/settings";
 import { useAttempts, useCaDay, useStudyStats } from "@/hooks/data";
 import { localDay } from "@/services/attempts";
 import { SERIES, seriesById } from "@/data/catalog";
+
+// Home tiles copy the website home folders (app mode). Bridge Course is hidden in the app on the site too.
+const HOME_TILES = [
+  [
+    { id: "mytest", emoji: "📝", title: "My Test", sub: { hi: "डैशबोर्ड और आपकी तैयारी", en: "Dashboard and Your Preparation" }, color: "#0F766E", href: "/my-tests" },
+    { id: "series", emoji: "🎓", title: "Test Series", sub: { hi: "परीक्षा फ़ोल्डर चुनें", en: "Choose an Exam Folder" }, color: "#6D28D9", href: "/exams" },
+  ],
+  [
+    { id: "ca", emoji: "📰", title: "Current Affairs", sub: { hi: "रोज़ का करंट अफेयर्स", en: "Daily Current Affairs" }, color: "#B45309", href: "/current-affairs" },
+    { id: "cpct", emoji: "⌨️", title: "MP CPCT Test", sub: { hi: "CPCT मॉक टेस्ट", en: "CPCT Mock Tests" }, color: "#DB2777", href: "/series/cpct-exam" },
+  ],
+];
+const SOCIAL = [
+  { name: "Telegram", sub: "ग्रुप जॉइन करें", url: "https://t.me/+OBFcaMOr5RUwMGY1", color: "#229ED9", letter: "T" },
+  { name: "Facebook", sub: "पेज फॉलो करें", url: "https://www.facebook.com/share/18gtBX1C7J/", color: "#1877F2", letter: "f" },
+  { name: "Instagram", sub: "@tettesthub", url: "https://www.instagram.com/tettesthub/", color: "#E1306C", letter: "◎" },
+];
 
 export default function Home() {
   const { t, p, lang } = useT();
@@ -76,21 +94,29 @@ export default function Home() {
 
   return (
     <Screen refreshing={ca.isRefetching} onRefresh={refresh}>
-      <Header
-        title={`${t("hello")}${name ? `, ${name}` : ""} 👋`}
-        subtitle={new Date().toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { weekday: "long", day: "numeric", month: "long" })}
-        right={
-          <View style={{ flexDirection: "row", gap: space.md, alignItems: "center" }}>
-            <Pressable onPress={() => router.push("/profile")} accessibilityLabel={t("notifications")} hitSlop={8}>
-              <Bell color="#fff" size={22} />
-            </Pressable>
-            <Pressable onPress={() => router.push("/profile")} accessibilityLabel={t("profile")} style={{ width: 36, height: 36, borderRadius: 18, backgroundColor: brand.yellow, alignItems: "center", justifyContent: "center" }}>
-              <Txt w="bold" color="#1B2440">{(name[0] ?? "T").toUpperCase()}</Txt>
-            </Pressable>
+      {/* Same look as the website home (tettesthub.in): top bar, greeting, purple banner, folder tiles */}
+      <SiteTopBar accountLabel={p({ hi: "मेरा अकाउंट", en: "MY ACCOUNT" })} />
+      <View style={{ flexDirection: "row", paddingHorizontal: space.md, paddingTop: space.sm }}>
+        <View style={{ backgroundColor: c.card, borderRadius: radius.pill, borderWidth: 1, borderColor: c.border, paddingHorizontal: 12, paddingVertical: 4 }}>
+          <Txt size={13}>🙏 {p({ hi: "नमस्कार", en: "Namaskar" })}, <Txt w="bold" size={13} color={c.accent}>{name || p({ hi: "विद्यार्थी", en: "Student" })}</Txt></Txt>
+        </View>
+      </View>
+      <GradientBox id="hero" from="#3B1D8F" to="#7C4DFF" style={{ margin: space.md, borderRadius: radius.lg, padding: space.lg, paddingVertical: space.xl }}>
+        <View style={{ alignSelf: "flex-start", backgroundColor: "#FFF3A6", borderRadius: radius.pill, paddingHorizontal: 12, paddingVertical: 4, marginBottom: space.md }}>
+          <Txt w="bold" size={12} color="#29203B">{p({ hi: "सभी परीक्षाओं के मॉक टेस्ट", en: "Mock Tests for All Exams" })}</Txt>
+        </View>
+        <Txt w="bold" size={24} color="#fff" style={{ lineHeight: 32 }}>{p({ hi: "अपनी परीक्षा की तैयारी यहीं से शुरू करें", en: "Start Preparing for Your Exam Here" })}</Txt>
+        <Txt w="semibold" size={14} color={brand.yellow} style={{ marginTop: 6 }}>{p({ hi: "तैयारी. अभ्यास. सफलता.", en: "Prepare. Practice. Succeed." })}</Txt>
+      </GradientBox>
+      <View style={{ paddingHorizontal: space.sm }}>
+        {HOME_TILES.map((row, i) => (
+          <View key={i} style={{ flexDirection: "row" }}>
+            {row.map((tl) => <SiteTile key={tl.id} id={`tile-${tl.id}`} emoji={tl.emoji} title={tl.title} sub={p(tl.sub)} color={tl.color} onPress={() => router.push(tl.href as never)} />)}
           </View>
-        }
-      >
-        <View style={{ marginTop: space.lg, backgroundColor: "rgba(255,255,255,0.1)", borderRadius: radius.md, padding: space.md, gap: space.sm }}>
+        ))}
+      </View>
+      <View style={{ paddingHorizontal: space.lg, marginTop: space.md }}>
+        <GradientBox id="goal" from="#4B278C" to="#272036" style={{ borderRadius: radius.lg, padding: space.md, gap: space.sm }}>
           <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
             <Target color={brand.yellow} size={18} />
             <Txt w="semibold" color="#fff" style={{ flex: 1 }}>{t("dailyGoal")}</Txt>
@@ -108,8 +134,8 @@ export default function Home() {
             ))}
           </View>
           <Txt size={12} color="rgba(255,255,255,0.85)">{streak > 0 ? `🔥 ${streak} ${t("dayStreak")}` : t("startStreak")}</Txt>
-        </View>
-      </Header>
+        </GradientBox>
+      </View>
 
       <View style={{ paddingHorizontal: space.lg, gap: space.md, marginTop: space.lg }}>
         {resume ? (
@@ -182,6 +208,21 @@ export default function Home() {
           </View>
         </>
       ) : null}
+      {/* "हमसे जुड़ें / Follow us" like the website home */}
+      <Txt w="bold" size={16} center style={{ marginTop: space.xl, marginBottom: space.sm }}>हमसे जुड़ें / Follow us</Txt>
+      <View style={{ paddingHorizontal: space.md, flexDirection: "row", flexWrap: "wrap", gap: space.sm }}>
+        {SOCIAL.map((so) => (
+          <Card key={so.name} onPress={() => void Linking.openURL(so.url)} accessibilityLabel={so.name} style={{ flexGrow: 1, flexBasis: "45%", padding: space.md, flexDirection: "row", alignItems: "center", gap: 10 }}>
+            <View style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: so.color, alignItems: "center", justifyContent: "center" }}>
+              <Txt w="bold" color="#fff" size={14}>{so.letter}</Txt>
+            </View>
+            <View style={{ flex: 1 }}>
+              <Txt w="semibold" size={15}>{so.name}</Txt>
+              <Txt size={11} muted>{so.sub}</Txt>
+            </View>
+          </Card>
+        ))}
+      </View>
     </Screen>
   );
 }

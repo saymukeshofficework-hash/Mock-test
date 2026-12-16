@@ -155,7 +155,7 @@ const S = {
   notFound: { hi: "यह पेज नहीं मिला।", en: "This page wasn't found." },
   lockedMsg: { hi: "यह टेस्ट आपके अकाउंट के लिए अभी खुला नहीं है।", en: "This test isn't unlocked for your account yet." },
   openForYou: { hi: "टेस्ट आपके लिए खुले", en: "tests open for you" },
-  examDetails: { hi: "परीक्षा की जानकारी व तिथियाँ", en: "Exam details and dates" },
+  examDetails: { hi: "परीक्षा की जानकारी", en: "Exam details" },
   test: { hi: "टेस्ट", en: "Test" },
   inProgress: { hi: "अधूरा", en: "In progress" },
   best: { hi: "सर्वश्रेष्ठ", en: "Best" },
