@@ -1,5 +1,5 @@
-import React, { type ReactNode } from "react";
-import { Pressable, StyleSheet, View, type StyleProp, type ViewStyle } from "react-native";
+import React, { useState, type ReactNode } from "react";
+import { Pressable, StyleSheet, View, type LayoutChangeEvent, type StyleProp, type ViewStyle } from "react-native";
 import Svg, { Circle, Defs, LinearGradient, Rect, Stop } from "react-native-svg";
 import { router } from "expo-router";
 import { BookOpen } from "@/components/icons";
@@ -13,18 +13,27 @@ import { brand, radius, space, useColors } from "@/lib/theme";
 
 /** Box with a diagonal colour gradient (drawn with react-native-svg, no extra package). */
 export function GradientBox({ from, to, children, style, id }: { from: string; to: string; children?: ReactNode; style?: StyleProp<ViewStyle>; id: string }) {
+  // Android draws "100%" SVG sizes from the first layout only, so the gradient came out smaller than the
+  // box on phones (2.0.3). Use the measured size, and the start colour as a solid fallback background.
+  const [size, setSize] = useState({ w: 0, h: 0 });
+  const onLayout = (e: LayoutChangeEvent) => {
+    const { width, height } = e.nativeEvent.layout;
+    setSize((o) => (Math.round(o.w) === Math.round(width) && Math.round(o.h) === Math.round(height) ? o : { w: width, h: height }));
+  };
   return (
-    <View style={[{ overflow: "hidden" }, style]}>
-      <Svg style={StyleSheet.absoluteFill} width="100%" height="100%" preserveAspectRatio="none">
-        <Defs>
-          <LinearGradient id={id} x1="0" y1="0" x2="1" y2="1">
-            <Stop offset="0" stopColor={from} />
-            <Stop offset="1" stopColor={to} />
-          </LinearGradient>
-        </Defs>
-        <Rect x="0" y="0" width="100%" height="100%" fill={`url(#${id})`} />
-        <Circle cx="92%" cy="18%" r="70" fill="rgba(255,255,255,0.10)" />
-      </Svg>
+    <View onLayout={onLayout} style={[{ overflow: "hidden", backgroundColor: from }, style]}>
+      {size.w > 0 ? (
+        <Svg style={StyleSheet.absoluteFill} width={size.w} height={size.h}>
+          <Defs>
+            <LinearGradient id={id} x1="0" y1="0" x2="1" y2="1">
+              <Stop offset="0" stopColor={from} />
+              <Stop offset="1" stopColor={to} />
+            </LinearGradient>
+          </Defs>
+          <Rect x={0} y={0} width={size.w} height={size.h} fill={`url(#${id})`} />
+          <Circle cx={size.w * 0.92} cy={size.h * 0.18} r={70} fill="rgba(255,255,255,0.10)" />
+        </Svg>
+      ) : null}
       {children}
     </View>
   );
@@ -55,8 +64,8 @@ export function SiteTile({ emoji, title, sub, color, onPress, id }: { emoji: str
           <Txt size={17}>{emoji}</Txt>
         </View>
         <View style={{ flex: 1 }}>
-          <Txt w="bold" size={13} color="#fff" style={{ textTransform: "uppercase", lineHeight: 17 }}>{title}</Txt>
-          <Txt size={10} color="rgba(255,255,255,0.85)" style={{ lineHeight: 14 }}>{sub}</Txt>
+          <Txt w="bold" size={13} color="#fff" style={{ textTransform: "uppercase" }} numberOfLines={2}>{title}</Txt>
+          <Txt size={11} color="rgba(255,255,255,0.85)" numberOfLines={2}>{sub}</Txt>
         </View>
         <Txt w="bold" size={20} color="#fff">›</Txt>
       </GradientBox>
