@@ -13,6 +13,7 @@ import { useAttempts, useUid } from "@/hooks/data";
 import { fetchTest, looksUnlocked, ownedHubProducts } from "@/services/tests";
 import { listDownloads, saveTest } from "@/services/offline";
 import { markingText } from "@/lib/marking";
+import { askUnlock } from "@/lib/unlock";
 
 export default function SeriesScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -64,7 +65,8 @@ export default function SeriesScreen() {
         await saveTest(ctx.userId, r.test, "download");
         void downloads.refetch();
         Alert.alert(t("downloadedOk"));
-      } else Alert.alert(r.status === "locked" ? t("lockedMsg") : r.status === "offline" || (r.status === "ok" && r.offline) ? t("needInternet") : t("loadError"));
+      } else if (r.status === "locked") askUnlock(t("locked"), t("lockedMsg"), `${p(series.title)} - Test ${n}`, t("cancel"));
+      else Alert.alert(r.status === "offline" || (r.status === "ok" && r.offline) ? t("needInternet") : t("loadError"));
     } catch {
       Alert.alert(t("loadError"));
     } finally {
@@ -92,7 +94,7 @@ export default function SeriesScreen() {
           const info = byTest.get(key);
           return (
             <Card key={n} style={{ flexDirection: "row", alignItems: "center", gap: space.md, padding: space.md }}
-              onPress={() => (unlocked ? router.push({ pathname: "/test/[key]", params: { key } }) : Alert.alert(t("locked"), t("lockedMsg")))}
+              onPress={() => (unlocked ? router.push({ pathname: "/test/[key]", params: { key } }) : askUnlock(t("locked"), t("lockedMsg"), `${p(series.title)} - Test ${n}`, t("cancel")))}
               accessibilityLabel={`${t("test")} ${n}`}>
               <View style={{ width: 40, height: 40, borderRadius: 20, backgroundColor: unlocked ? c.chip : c.notVisited, alignItems: "center", justifyContent: "center" }}>
                 {unlocked ? <Txt w="bold" color={brand.navy}>{n}</Txt> : <Lock color={c.muted} size={18} />}

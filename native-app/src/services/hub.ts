@@ -45,3 +45,11 @@ export async function clearSeriesTokens(userId: string, products: string[]) {
 }
 
 export const publicHubTestUrl = (folder: string, n: number) => `${EXAMHELP_URL}/mock-tests/${folder}/tests/${String(n).padStart(2, "0")}.json`;
+
+/** Download link for an e-book PDF this account owns (notes-checkout "download"). Null when not owned. */
+export async function ebookDownloadUrl(userId: string, accessToken: string, product: string): Promise<{ url?: string; error?: string } | null> {
+  const token = await getSeriesToken(userId, accessToken, product);
+  if (!token) return null;
+  const res = await hubCall<{ url?: string; error?: string }>({ action: "download", token, pdf: product });
+  return res.data ?? { error: `http_${res.status}` };
+}

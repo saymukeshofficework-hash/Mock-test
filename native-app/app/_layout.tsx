@@ -94,6 +94,8 @@ export default function RootLayout() {
               <Stack.Screen name="ca/[day]" />
               <Stack.Screen name="ca-quiz/[day]" />
               <Stack.Screen name="bookmarks" />
+              <Stack.Screen name="ebooks/index" />
+              <Stack.Screen name="ebooks/[id]" />
               <Stack.Screen name="change-password" />
             </Stack.Protected>
           </Stack>
