@@ -10,7 +10,7 @@ import { radius, space, useColors } from "@/lib/theme";
 import { ebookById, ebookSamples } from "@/data/ebooks";
 import { useCtx } from "@/store/auth";
 import { ebookDownloadUrl, getSeriesToken } from "@/services/hub";
-import { UNLOCK_BUTTON, UNLOCK_HINT, openUnlockWhatsApp } from "@/lib/unlock";
+import { UNLOCK_BUTTON, UNLOCK_TITLE, openUnlockWhatsApp } from "@/lib/unlock";
 
 export default function EbookScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -64,8 +64,7 @@ export default function EbookScreen() {
         ) : (
           <Card style={{ gap: space.sm, alignItems: "center" }}>
             <Lock color={c.muted} size={24} />
-            <Txt w="semibold" center>{p({ hi: "पूरी ई-बुक अभी आपके अकाउंट में खुली नहीं है।", en: "The full e-book isn't unlocked for your account yet." })}</Txt>
-            <Txt size={13} muted center>{UNLOCK_HINT}</Txt>
+            <Txt w="semibold" center>{UNLOCK_TITLE}</Txt>
             <Button title={UNLOCK_BUTTON} onPress={() => openUnlockWhatsApp(title)} style={{ alignSelf: "stretch", backgroundColor: "#25D366" }} />
           </Card>
         )}

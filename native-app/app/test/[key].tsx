@@ -21,7 +21,7 @@ import { resyncFor } from "@/services/notifications";
 import { submitAttempt } from "@/services/submit";
 import { markingText } from "@/lib/marking";
 import { LINKS } from "@/lib/config";
-import { UNLOCK_BUTTON, UNLOCK_HINT, openUnlockWhatsApp } from "@/lib/unlock";
+import { UNLOCK_BUTTON, UNLOCK_TITLE, openUnlockWhatsApp } from "@/lib/unlock";
 import type { NTest } from "@/engine/types";
 
 const L = ["A", "B", "C", "D", "E", "F"];
@@ -63,7 +63,7 @@ export default function TestScreen() {
     if (load.status === "locked") {
       return (
         <Shell>
-          <ErrorState message={`${msg}\n\n${UNLOCK_HINT}`} />
+          <ErrorState message={UNLOCK_TITLE} />
           <Button title={UNLOCK_BUTTON} onPress={() => openUnlockWhatsApp(String(key))} style={{ marginHorizontal: space.xl, backgroundColor: "#25D366" }} />
         </Shell>
       );

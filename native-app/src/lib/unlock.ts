@@ -12,14 +12,13 @@ export function openUnlockWhatsApp(item: string) {
   void Linking.openURL(unlockWhatsAppUrl(item));
 }
 
-/** Alert shown when a locked item is tapped: Cancel or "WhatsApp करें". */
-export function askUnlock(title: string, message: string, item: string, cancel: string) {
-  Alert.alert(title, `${message}\n\n${UNLOCK_HINT}`, [
+/** Alert shown when a locked item is tapped: only "अनलॉक करें" and the WhatsApp button (owner, 17 Dec 2026). */
+export function askUnlock(item: string, cancel: string) {
+  Alert.alert(UNLOCK_TITLE, undefined, [
     { text: cancel, style: "cancel" },
     { text: UNLOCK_BUTTON, onPress: () => openUnlockWhatsApp(item) },
   ]);
 }
 
+export const UNLOCK_TITLE = "अनलॉक करें / Unlock";
 export const UNLOCK_BUTTON = "WhatsApp करें / WhatsApp us";
-export const CARE_NUMBER = LINKS.whatsapp.replace(/\D/g, "").slice(-10);
-export const UNLOCK_HINT = `अनलॉक करने के लिए हमारे नंबर ${CARE_NUMBER} पर WhatsApp करें। / WhatsApp us on ${CARE_NUMBER} to unlock.`;
