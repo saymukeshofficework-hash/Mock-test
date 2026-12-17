@@ -21,4 +21,4 @@ export function askUnlock(item: string, cancel: string) {
 }
 
 export const UNLOCK_TITLE = "अनलॉक करें / Unlock";
-export const UNLOCK_BUTTON = "WhatsApp करें / WhatsApp us";
+export const UNLOCK_BUTTON = "मदद के लिए WhatsApp करें / WhatsApp for help";
