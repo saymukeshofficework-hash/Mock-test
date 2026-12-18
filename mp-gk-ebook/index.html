@@ -129,6 +129,7 @@ footer{background:var(--navy)}
   <h1>मध्यप्रदेश सामान्य ज्ञान<br><em>5000 वन-लाइनर</em><small>हर तथ्य के साथ याद रखने की ट्रिक</small></h1>
   <div class="buybox" id="buy">
    <div class="price" data-sale><div class="pbox"><i>PDF सिर्फ</i><b><span id="amt">₹99</span> में</b></div><span>पूरी PDF · एक बार भुगतान<br>Full PDF · one-time payment</span></div>
+   <div class="ph" data-sale style="margin:0 0 10px"><input id="ph" type="tel" inputmode="numeric" maxlength="10" placeholder="मोबाइल नंबर (UPI वाला) / Mobile number" autocomplete="tel-national" style="width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #cbd5e1;border-radius:10px"><div style="font-size:12px;color:#666;margin-top:4px">वैकल्पिक, पेमेंट में मदद और PDF लिंक के लिए / Optional, for payment help</div></div>
    <button class="btn buy" id="buybtn" data-sale>📥 अभी खरीदें ₹99 / Buy Now</button>
    <p class="msg" id="msg"></p>
    <p class="note" data-sale>भुगतान के तुरंत बाद इसी पेज पर डाउनलोड बटन आ जाएगा। लॉगिन या रजिस्ट्रेशन की ज़रूरत नहीं।<br>Download appears right here after payment. No login needed.</p>
@@ -272,7 +273,7 @@ var buyBtns=[$("buybtn")].concat([].slice.call(document.querySelectorAll("[data-
 
 function owned(t){
  token=t;try{localStorage.setItem(TKEY,t)}catch(e){}
- var b=$("buybtn");b.className="btn dl";b.textContent="📥 PDF डाउनलोड करें / Download PDF";b.removeAttribute("data-sale");b.disabled=false;
+ var b=$("buybtn");b.className="btn dl";b.textContent="📥 PDF डाउनलोड करें / Download PDF";b.removeAttribute("data-sale");b.disabled=false;var pw=document.querySelector(".ph");if(pw)pw.style.display="none";
  document.querySelectorAll("[data-buy]").forEach(function(x){x.textContent="📥 PDF डाउनलोड करें";});
  say("✅ आपने यह PDF खरीद ली है / You own this PDF","ok");
 }
@@ -289,12 +290,14 @@ function buy(){
  buyBtns.forEach(function(b){b.disabled=true});say("पेमेंट खुल रहा है… / Opening payment…");
  $("buy").scrollIntoView({behavior:"smooth",block:"center"});
  var done=function(){buyBtns.forEach(function(b){b.disabled=false})};
+ var ph=(($("ph")||{}).value||"").replace(/\D/g,"").slice(-10);if(!/^[6-9]\d{9}$/.test(ph))ph="";
  call({action:"create",product:PROD}).then(function(o){
   if(!o.order_id)throw new Error(o.error||"order");
   if(String(o.key_id).indexOf("rzp_test_")===0)throw new Error("test_key");
   try{localStorage.setItem(KEY,JSON.stringify([o.order_id].concat(ids()).slice(0,10)))}catch(e){}
+  if(ph)log("phone",o.order_id,ph);
   return loadRzp().then(function(){
-   new Razorpay({key:o.key_id,order_id:o.order_id,amount:o.amount,currency:o.currency,name:"TETTESTHUB",description:"MP GK 5000 One-Liner PDF",theme:{color:"#0f3d6e"},
+   new Razorpay({key:o.key_id,order_id:o.order_id,amount:o.amount,currency:o.currency,name:"TETTESTHUB",description:"MP GK 5000 One-Liner PDF",theme:{color:"#0f3d6e"},prefill:ph?{contact:"+91"+ph}:undefined,
     handler:function(r){log("paid",o.order_id);say("पेमेंट जाँच रहे हैं… / Checking payment…");
      call({action:"verify",order_id:r.razorpay_order_id,payment_id:r.razorpay_payment_id,signature:r.razorpay_signature}).then(function(v){done();
       if(v.token){try{window.fbq&&fbq("track","Purchase",{content_name:PROD,value:Math.round(o.amount/100),currency:"INR"})}catch(e){}owned(v.token);dl()}else say("पेमेंट मिला, पेज रीलोड करें / Payment received, please reload this page","err")})},
