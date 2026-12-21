@@ -19,6 +19,7 @@ export type ExamLandingCfg = GdCfg & {
   dateLongEn: string;
   proposed?: boolean; // official date is "प्रस्तावित" (proposed) only
   tentative?: boolean; // official notice not yet read by us; date from reports quoting it
+  tentativeNoteEn?: string; // replaces "Per news reports quoting the official notice" in the FAQ
   sourceHi: string; // official source, as printed on the page
   sourceUrl: string;
   label: string; // short name for the sticky bar
@@ -45,14 +46,17 @@ const CTET = {
 
 const NET = {
   theme: "red" as const,
-  examHi: "UGC NET दिसंबर 2026",
-  examEn: "UGC NET December 2026",
-  examAt: "2026-12-14T00:00:00+05:30",
-  dateHi: "14 दिसंबर से (संभावित)",
-  dateLongHi: "14 से 18 दिसंबर और 21 दिसंबर 2026",
-  dateLongEn: "14–18 December and 21 December 2026",
+  // Dec 2026 cycle (14–18 + 21 Dec) is over; next cycle June 2027 not notified yet (checked 21 Dec 2026).
+  // Date below is an estimate from the June 2026 cycle (22–30 June 2026). Replace once NTA publishes the notice.
+  examHi: "UGC NET जून 2027",
+  examEn: "UGC NET June 2027",
+  examAt: "2027-06-15T00:00:00+05:30",
+  dateHi: "जून 2027 (संभावित)",
+  dateLongHi: "जून 2027 (संभावित, अधिसूचना अभी नहीं आई)",
+  dateLongEn: "June 2027 (expected; not yet notified)",
   tentative: true,
-  sourceHi: "NTA की विषयवार कार्यक्रम सूचना (19.11.2026) पर आधारित समाचार रिपोर्ट; पुष्टि ugcnet.nta.nic.in पर करें",
+  tentativeNoteEn: "NTA has not yet notified the June 2027 cycle; based on the June 2026 cycle",
+  sourceHi: "NTA ने जून 2027 सत्र की सूचना अभी जारी नहीं की है (21.12.2026 तक); पिछले सत्र (जून 2026) के आधार पर संभावित। पुष्टि ugcnet.nta.nic.in पर करें",
   sourceUrl: "https://ugcnet.nta.nic.in/",
   packHi: "पेपर 1 + अंग्रेज़ी पेपर 2 के सभी 50 टेस्ट",
   packEn: "all 50 Paper 1 + English Paper 2 tests",
