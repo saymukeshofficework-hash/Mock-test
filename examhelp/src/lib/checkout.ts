@@ -249,12 +249,93 @@ function logCheckout(ev: string, product: string, order_id?: string, detail?: st
   }
 }
 
+/** Short product name for WhatsApp help text and the phone sheet. */
+function productLabel(product: string): string {
+  const m: Record<string, string> = {
+    "pcgd-tests": "MP Police GD टेस्ट",
+    "pcgd-mpgk-pack": "MP Police GD Pack",
+    "msup-tests": "Mahila Supervisor टेस्ट",
+    "pcdr-tests": "MP Police Driver टेस्ट",
+    "ag3-tests": "High Court AG-3 टेस्ट",
+    "group4-tests": "Group-4 टेस्ट",
+    "mppsc-tests": "MPPSC टेस्ट",
+    "nt-tests": "Naib Tehsildar टेस्ट",
+    "ctet-tests": "CTET टेस्ट",
+    "ugcnet-tests": "UGC NET टेस्ट",
+  };
+  return m[product] ?? "TETTESTHUB टेस्ट";
+}
+
+const PHONE_KEY = "tth_buyer_phone";
+function cleanPhone(v: string): string {
+  let d = String(v || "").replace(/\D/g, "");
+  if (d.length === 12 && d.startsWith("91")) d = d.slice(2);
+  if (d.length === 11 && d.startsWith("0")) d = d.slice(1);
+  return /^[6-9]\d{9}$/.test(d) ? d : "";
+}
+
+/**
+ * WhatsApp number before Razorpay opens (owner, 21 Dec 2026): 8 of 10 people who open the payment
+ * window don't pay and we had no way to help them. Resolves null when the buyer cancels.
+ * Same sheet as /js/ask-phone.js on the static PDF pages.
+ */
+function askPhone(product: string): Promise<string | null> {
+  return new Promise((resolve) => {
+    let saved = "";
+    try {
+      saved = cleanPhone(localStorage.getItem(PHONE_KEY) || "");
+    } catch {
+      /* private mode */
+    }
+    document.getElementById("tth-phone")?.remove();
+    const bg = document.createElement("div");
+    bg.id = "tth-phone";
+    bg.setAttribute("style", "position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center;font:15px/1.45 system-ui,'Noto Sans Devanagari',sans-serif");
+    bg.innerHTML =
+      '<form style="background:#fff;color:#111;width:100%;max-width:520px;border-radius:16px 16px 0 0;padding:18px 18px 22px;box-shadow:0 -6px 24px rgba(0,0,0,.25)">' +
+      '<b style="font-size:17px">अपना WhatsApp नंबर डालें</b>' +
+      `<div style="font-size:13px;color:#555;margin:2px 0 10px">Enter your WhatsApp number · ${productLabel(product)}</div>` +
+      '<input id="tth-ph" type="tel" inputmode="numeric" autocomplete="tel" maxlength="14" placeholder="10 अंकों का मोबाइल नंबर / 10-digit mobile" style="width:100%;box-sizing:border-box;padding:12px;border:1px solid #94a3b8;border-radius:10px;font-size:17px;letter-spacing:.5px">' +
+      '<div id="tth-pherr" style="color:#b91c1c;font-size:13px;min-height:18px;margin-top:4px"></div>' +
+      '<div style="font-size:12px;color:#555;margin-bottom:10px">पेमेंट में दिक्कत आने पर हम इसी नंबर पर मदद करेंगे। · We use it only to help if your payment gets stuck.</div>' +
+      '<button type="submit" style="width:100%;padding:12px;border:0;border-radius:10px;background:#16a34a;color:#fff;font-weight:700;font-size:16px;cursor:pointer">आगे बढ़ें, पेमेंट करें · Continue to payment</button>' +
+      '<button type="button" id="tth-phx" style="width:100%;margin-top:8px;padding:9px;border:0;background:none;color:#475569;font-size:14px;cursor:pointer">रद्द करें · Cancel</button>' +
+      "</form>";
+    document.body.appendChild(bg);
+    const inp = document.getElementById("tth-ph") as HTMLInputElement;
+    inp.value = saved;
+    setTimeout(() => inp.focus(), 50);
+    const close = (v: string | null) => {
+      bg.remove();
+      resolve(v);
+    };
+    document.getElementById("tth-phx")?.addEventListener("click", () => close(null));
+    bg.addEventListener("click", (e) => {
+      if (e.target === bg) close(null);
+    });
+    bg.querySelector("form")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const p = cleanPhone(inp.value);
+      if (!p) {
+        const err = document.getElementById("tth-pherr");
+        if (err) err.textContent = "सही 10 अंकों का नंबर डालें · Enter a valid 10-digit number";
+        return;
+      }
+      try {
+        localStorage.setItem(PHONE_KEY, p);
+      } catch {
+        /* private mode */
+      }
+      close(p);
+    });
+  });
+}
+
 // "Why did you close the payment?" sheet (owner 2026-11-28), GD only for now. One tap logs the reason to
 // checkout_events (ev close_reason); WhatsApp help (number not shown on the page) for anyone stuck at UPI.
 const HELP_WA = "https://wa.me/918770375866";
-const ASK_WHY = new Set(["pcgd-tests", "pcgd-mpgk-pack"]);
+// Was GD only; from 21 Dec 2026 shown for every product (owner: WhatsApp help on every payment page).
 function askCloseReason(product: string, order_id: string) {
-  if (!ASK_WHY.has(product)) return;
   try {
     document.getElementById("tth-why")?.remove();
     const box = document.createElement("div");
@@ -266,7 +347,7 @@ function askCloseReason(product: string, order_id: string) {
       ["price", "कीमत ज़्यादा लगी · Price feels high"],
       ["other", "कुछ और · Something else"],
     ];
-    const wa = `${HELP_WA}?text=${encodeURIComponent("नमस्ते, MP Police GD टेस्ट खरीदने में मदद चाहिए / I need help to pay")}`;
+    const wa = `${HELP_WA}?text=${encodeURIComponent(`नमस्ते, ${productLabel(product)} खरीदने में मदद चाहिए / I need help to pay`)}`;
     box.innerHTML =
       '<button aria-label="बंद करें / Close" style="position:absolute;right:10px;top:6px;border:0;background:none;font-size:22px;cursor:pointer">×</button>' +
       '<b>पेमेंट पूरा नहीं हुआ, क्या दिक्कत आई?</b><div style="font-size:13px;color:#555;margin-bottom:8px">Payment not done. What went wrong?</div>' +
@@ -329,6 +410,11 @@ export async function buyNotes(
       window.location.href = `/login.html?next=${encodeURIComponent(`${location.pathname}?${q.toString()}`)}`;
       return;
     }
+    const phone = await askPhone(product);
+    if (phone === null) {
+      onState("idle");
+      return;
+    }
     await loadRazorpay();
     const order = await checkout<{ order_id: string; key_id: string; amount: number; currency: string; name: string; description: string }>({
       action: "create",
@@ -347,8 +433,10 @@ export async function buyNotes(
     } catch {
       /* private mode */
     }
-    // fill the logged-in student's email and name in Razorpay (phone is still typed there)
-    const prefill: Record<string, string> = {};
+    // the number is kept only in checkout_events (insert-only) next to this order, so we can help on WhatsApp
+    logCheckout("phone", product, order.order_id, phone);
+    // fill the logged-in student's email, name and the number typed above in Razorpay
+    const prefill: Record<string, string> = { contact: phone };
     try {
       const u = JSON.parse(localStorage.getItem(SESSION_KEY) || "null")?.user;
       if (typeof u?.email === "string" && u.email.includes("@")) prefill.email = u.email;
