@@ -116,7 +116,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
   <p class="lead">Skip the thick books. Revise everything in 236 pages before the exam.</p>
 
   <div class="hero">
-    <img src="../cover.jpg" width="700" height="1050" alt="MP Mahila Supervisor 5000 one-liner PDF cover">
+    <img src="/examhelp/mahila-supervisor-pdf-ad/cover.jpg" width="700" height="1050" alt="MP Mahila Supervisor 5000 one-liner PDF cover">
     <div class="stamp"><small>Only</small><b>₹99</b><small>full PDF</small></div>
   </div>
 
@@ -126,7 +126,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
     <div><b>25</b><span>chapters</span></div>
   </div>
 
-  <a class="btn js-buy" id="topbuy" href="/mahila-supervisor-ebook/#buy">📥 Get the PDF now ₹99<small>Instant download after payment</small></a>
+  <a class="btn js-buy" id="topbuy" href="/mahila-supervisor-ebook/?utm_source=ab&utm_campaign=msup_pdf_ab&utm_content=a-en#buy">📥 Get the PDF now ₹99<small>Instant download after payment</small></a>
   <div class="trust"><span>🔒 Secured by Razorpay</span><span>📱 UPI / card</span><span>⚡ Instant download</span><span>👤 No login</span></div>
 
   <section>
@@ -216,7 +216,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
       <p><b>5000 facts = about 2 paise per fact</b></p>
       <p class="calc">₹99 ÷ 5000 ≈ ₹0.02 · one-time payment, the PDF stays on your phone</p>
     </div>
-    <a class="btn js-buy" href="/mahila-supervisor-ebook/#buy">📥 Yes, I want the PDF ₹99</a>
+    <a class="btn js-buy" href="/mahila-supervisor-ebook/?utm_source=ab&utm_campaign=msup_pdf_ab&utm_content=a-en#buy">📥 Yes, I want the PDF ₹99</a>
   </section>
 
   <section>
@@ -239,7 +239,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
     <details><summary>Can I read it on my phone?</summary><p>Yes. Clean layout and an index with page numbers.</p></details>
   </section>
 
-  <a class="btn js-buy" href="/mahila-supervisor-ebook/#buy">📥 Get the PDF now ₹99</a>
+  <a class="btn js-buy" href="/mahila-supervisor-ebook/?utm_source=ab&utm_campaign=msup_pdf_ab&utm_content=a-en#buy">📥 Get the PDF now ₹99</a>
 
   <div class="app">
     <p>Download our app<small>TETTESTHUB on Google Play</small></p>
@@ -252,7 +252,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
   <footer class="foot">tettesthub.in<small>TETTESTHUB · Exam preparation</small></footer>
 </div>
 
-<div class="sticky" id="sticky"><div><b>₹99</b>5000 one-liner PDF</div><a class="js-buy" href="/mahila-supervisor-ebook/#buy">Get the PDF</a></div>
+<div class="sticky" id="sticky"><div><b>₹99</b>5000 one-liner PDF</div><a class="js-buy" href="/mahila-supervisor-ebook/?utm_source=ab&utm_campaign=msup_pdf_ab&utm_content=a-en#buy">Get the PDF</a></div>
 
 <script>
 (function(){
@@ -265,7 +265,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
   } else st.classList.add('on');
   // keep ad UTM tags on the buy link
   var q=location.search;
-  if(q) document.querySelectorAll('.js-buy').forEach(function(a){a.href=a.getAttribute('href').replace('#',q+'#');});
+  if(q&&false) document.querySelectorAll('.js-buy').forEach(function(a){a.href=a.getAttribute('href').replace('#',q+'#');});
 })();
 </script>
 </body>
