@@ -218,6 +218,7 @@ jobs:
 
           # Survey data entry (/survey/), static, login-protected via Supabase
           cp -r survey _site/survey
+          cp -r bridge-course-app _site/bridge-course-app
 
           # BBC English Coaching Classes Burhar platform, static, no build step
           cp -r bbc-english _site/bbc-english
