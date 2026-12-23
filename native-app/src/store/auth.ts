@@ -4,7 +4,7 @@ import type { Session } from "@supabase/supabase-js";
 import { savedSession, supabase } from "@/lib/supabase";
 import { secureSessionStorage } from "@/lib/secureSessionStorage";
 import { SERIES } from "@/data/catalog";
-import { getProfile, syncWebsitePurchases, type Profile } from "@/services/auth";
+import { getProfile, type Profile } from "@/services/auth";
 import { wipeUser } from "@/services/db";
 import { clearSeriesTokens } from "@/services/hub";
 import { dropOfflineKey } from "@/services/offline";
@@ -17,13 +17,13 @@ type AuthState = {
   profile: Profile | null;
   recovery: boolean;
   init: () => Promise<void>;
-  refreshProfile: (sync?: boolean) => Promise<void>;
+  refreshProfile: () => Promise<void>;
   logout: () => Promise<void>;
 };
 
 let started = false;
 
-// The profile (name, opened tests) is kept encrypted on the phone, so tests don't look locked while it loads.
+// The profile (name) is kept encrypted on the phone, so it shows at once.
 const profileKey = (uid: string) => `profile-${uid}`;
 async function savedProfile(uid: string): Promise<Profile | null> {
   try {
@@ -48,28 +48,26 @@ export const useAuth = create<AuthState>((set, get) => ({
       // No internet to refresh an old login: stay signed in. A login that really ended sends SIGNED_OUT.
       if (event === "INITIAL_SESSION" && !session && get().session) return;
       set({ session, recovery: event === "PASSWORD_RECOVERY" ? true : get().recovery });
-      if (event === "SIGNED_IN") void get().refreshProfile(true);
+      if (event === "SIGNED_IN") void get().refreshProfile();
       if (event === "SIGNED_OUT") set({ profile: null });
     });
-    // 16: back from the website (e.g. after buying a series): pull purchases again, at most every 15 s.
+    // Back in the app: refresh the profile, at most every 15 s.
     let lastSync = 0;
     AppState.addEventListener("change", (st) => {
       if (st === "active" && get().session && Date.now() - lastSync > 15_000) {
         lastSync = Date.now();
-        void get().refreshProfile(true);
+        void get().refreshProfile();
       }
     });
     const { data } = await supabase.auth.getSession();
     // Null here means either "no internet to refresh" (login still saved: keep it) or "logged out" (nothing saved).
     const session = data.session ?? ((await savedSession()) ? get().session : null);
     set({ session, ready: true });
-    if (session) void get().refreshProfile(true);
+    if (session) void get().refreshProfile();
   },
-  async refreshProfile(sync = false) {
+  async refreshProfile() {
     const s = get().session;
     if (!s) return;
-    // 71: use a fresh token (the stored one can expire while the app is in the background)
-    if (sync) await syncWebsitePurchases((await supabase.auth.getSession().catch(() => null))?.data.session?.access_token ?? s.access_token);
     try {
       const profile = await getProfile(s.user.id);
       // Nothing came back (e.g. login not refreshed yet), logged out meanwhile, or nothing changed: keep what is shown.
@@ -97,7 +95,6 @@ export const useAuth = create<AuthState>((set, get) => ({
 
 export function useCtx(): Ctx | null {
   const session = useAuth((s) => s.session);
-  const profile = useAuth((s) => s.profile);
   if (!session) return null;
-  return { userId: session.user.id, accessToken: session.access_token, purchased: profile?.purchased_tests ?? [] };
+  return { userId: session.user.id, accessToken: session.access_token };
 }

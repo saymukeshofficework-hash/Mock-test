@@ -15,7 +15,7 @@ jest.mock("@/lib/secureSessionStorage", () => ({
   secureSessionStorage: { getItem: async (k: string) => mockBox.get(k) ?? null, setItem: async (k: string, v: string) => { mockBox.set(k, v); }, removeItem: async (k: string) => { mockBox.delete(k); } },
 }));
 const mockGetProfile = jest.fn();
-jest.mock("@/services/auth", () => ({ getProfile: () => mockGetProfile(), syncWebsitePurchases: async () => undefined }));
+jest.mock("@/services/auth", () => ({ getProfile: () => mockGetProfile() }));
 jest.mock("@/services/db", () => ({ wipeUser: async () => undefined }));
 jest.mock("@/services/hub", () => ({ clearSeriesTokens: async () => undefined }));
 jest.mock("@/services/offline", () => ({ dropOfflineKey: async () => undefined }));
@@ -31,12 +31,12 @@ beforeEach(() => { mockBox.clear(); mockStored = null; mockGetProfile.mockReset(
 
 it("opens at once with the saved login and tests while the network is still waiting", async () => {
   mockStored = saved;
-  mockBox.set("profile-u1", JSON.stringify({ purchased_tests: ["t1"] }));
+  mockBox.set("profile-u1", JSON.stringify({ full_name: "A" }));
   mockGetSession = () => new Promise(() => undefined);
   const useAuth = load();
   void useAuth.getState().init();
   await tick();
-  expect(useAuth.getState()).toMatchObject({ ready: true, session: saved, profile: { purchased_tests: ["t1"] } });
+  expect(useAuth.getState()).toMatchObject({ ready: true, session: saved, profile: { full_name: "A" } });
 });
 
 it("stays signed in when there is no internet to refresh an old login", async () => {
@@ -61,13 +61,13 @@ it("goes to login when the server ended the login", async () => {
 
 it("keeps the known tests when the server returns no profile, and clears them on logout", async () => {
   mockStored = saved;
-  mockBox.set("profile-u1", JSON.stringify({ purchased_tests: ["t1"] }));
+  mockBox.set("profile-u1", JSON.stringify({ full_name: "A" }));
   mockGetProfile.mockResolvedValue(null);
   mockGetSession = async () => ({ data: { session: saved } });
   const useAuth = load();
   await useAuth.getState().init();
   await tick();
-  expect(useAuth.getState().profile).toEqual({ purchased_tests: ["t1"] });
+  expect(useAuth.getState().profile).toEqual({ full_name: "A" });
   await useAuth.getState().logout();
   expect(mockBox.size).toBe(0);
   expect(useAuth.getState().session).toBeNull();

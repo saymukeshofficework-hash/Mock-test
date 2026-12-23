@@ -1,6 +1,5 @@
 import { supabase } from "@/lib/supabase";
-import { timedFetch } from "@/lib/net";
-import { LINKS, MAIN_SUPABASE_ANON_KEY, MAIN_SUPABASE_URL, STUDENT_EMAIL_DOMAIN } from "@/lib/config";
+import { LINKS, STUDENT_EMAIL_DOMAIN } from "@/lib/config";
 
 /** Same mapping as the website (js/auth.js normalizeIdentifier). */
 export function normalizeIdentifier(input: string): string {
@@ -24,8 +23,6 @@ export function badMobile(input: string): boolean {
 export type Profile = {
   student_id: string | null;
   full_name: string | null;
-  package: string | null;
-  purchased_tests: string[] | null;
   status: string | null;
 };
 
@@ -64,27 +61,11 @@ export async function updatePassword(password: string) {
 export async function getProfile(userId: string): Promise<Profile | null> {
   const { data, error } = await supabase
     .from("profiles")
-    .select("student_id, full_name, package, purchased_tests, status")
+    .select("student_id, full_name, status")
     .eq("id", userId)
     .maybeSingle();
   if (error) throw error;
   return data as Profile | null;
-}
-
-/**
- * Pulls test series bought on the website into the profile (same Edge Function the website calls).
- * Read-only for payments: it never starts a purchase.
- */
-export async function syncWebsitePurchases(accessToken: string): Promise<void> {
-  try {
-    await timedFetch(`${MAIN_SUPABASE_URL}/functions/v1/tet-unlock`, {
-      method: "POST",
-      headers: { apikey: MAIN_SUPABASE_ANON_KEY, Authorization: `Bearer ${accessToken}`, "Content-Type": "application/json" },
-      body: "{}",
-    });
-  } catch {
-    // offline: the profile from the last sync still applies
-  }
 }
 
 export function authErrorKey(e: unknown): "badLogin" | "network" | "passwordShort" | "exists" | "generic" {

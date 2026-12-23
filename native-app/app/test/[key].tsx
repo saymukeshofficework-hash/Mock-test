@@ -21,7 +21,6 @@ import { resyncFor } from "@/services/notifications";
 import { submitAttempt } from "@/services/submit";
 import { markingText } from "@/lib/marking";
 import { LINKS } from "@/lib/config";
-import { UNLOCK_BUTTON, UNLOCK_TITLE, openUnlockWhatsApp } from "@/lib/unlock";
 import type { NTest } from "@/engine/types";
 
 const L = ["A", "B", "C", "D", "E", "F"];
@@ -59,15 +58,7 @@ export default function TestScreen() {
   if (!parsed) return <Shell><ErrorState message={t("notFound")} /></Shell>;
   if (!load) return <Shell><Loading /></Shell>;
   if (load.status !== "ok") {
-    const msg = load.status === "locked" ? t("lockedMsg") : load.status === "offline" ? t("offlineNoCopy") : load.status === "login" ? t("login") : t("loadError");
-    if (load.status === "locked") {
-      return (
-        <Shell>
-          <ErrorState message={UNLOCK_TITLE} />
-          <Button title={UNLOCK_BUTTON} onPress={() => openUnlockWhatsApp(String(key))} style={{ marginHorizontal: space.xl, backgroundColor: "#25D366" }} />
-        </Shell>
-      );
-    }
+    const msg = load.status === "offline" ? t("offlineNoCopy") : load.status === "login" ? t("login") : t("loadError");
     return <Shell><ErrorState message={msg} onRetry={doLoad} /></Shell>;
   }
   if (!attempt) {

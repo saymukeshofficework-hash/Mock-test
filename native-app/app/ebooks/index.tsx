@@ -24,8 +24,8 @@ export default function EbooksScreen() {
             </View>
             <View style={{ flex: 1, gap: 2 }}>
               <Txt w="bold" size={15}>{p(b.title)}</Txt>
-              <Txt size={12} muted>{`${p(b.sub)} · ${b.pages} ${p({ hi: "पेज PDF", en: "page PDF" })}`}</Txt>
-              <Txt size={13} w="semibold" color={c.accent} style={{ marginTop: 4 }}>{p({ hi: "सैंपल पेज देखें", en: "View sample pages" })} →</Txt>
+              <Txt size={12} muted>{`${p(b.sub)} · ${b.pages} ${p({ hi: "पेज", en: "pages" })}`}</Txt>
+              <Txt size={13} w="semibold" color={c.accent} style={{ marginTop: 4 }}>{p({ hi: "पढ़ें", en: "Read" })} →</Txt>
             </View>
             <ChevronRight color={c.muted} size={18} />
           </Card>
