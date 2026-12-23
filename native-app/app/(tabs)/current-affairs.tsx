@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
 import { FlatList, Pressable, ScrollView, TextInput, View } from "react-native";
 import { router } from "expo-router";
 import { useQuery } from "@tanstack/react-query";
@@ -8,8 +8,9 @@ import { CaItemCard } from "@/components/CaItemCard";
 import { useT, type StrKey } from "@/lib/i18n";
 import { brand, font, radius, space, useColors } from "@/lib/theme";
 import { useCaDay, useCaIndex, useUid } from "@/hooks/data";
-import { formatDay } from "./index";
-import { CA_FILTERS, caBookmarks, caFilterOf, toggleCaBookmark, type CaFilter } from "@/services/currentAffairs";
+import { dayText, formatDay } from "@/lib/dates";
+import { usePullRefresh } from "@/hooks/usePullRefresh";
+import { CA_FILTERS, caBookmarks, caFilterOf, toggleCaBookmark, type CaFilter, type CaItem } from "@/services/currentAffairs";
 
 const F_LABEL: Record<CaFilter, StrKey> = { all: "all", mp: "catMP", national: "caNational", international: "caInternational", sports: "caSports", schemes: "caSchemes", scitech: "caSciTech" };
 
@@ -26,16 +27,23 @@ export default function CurrentAffairs() {
   const saved = useQuery({ queryKey: ["ca-bm", uid], enabled: !!uid, queryFn: () => caBookmarks(uid!) });
   const savedIds = new Set((saved.data ?? []).map((b) => `${b.day}|${b.item.id}`));
 
+  const shownDay = ca.data?.day;
+  const refetchSaved = saved.refetch;
+  const onToggle = useCallback(async (item: CaItem) => {
+    if (!uid || !shownDay) return;
+    await toggleCaBookmark(uid, shownDay, item);
+    void refetchSaved();
+  }, [uid, shownDay, refetchSaved]);
+  const { refreshing, onRefresh } = usePullRefresh(() => Promise.all([index.refetch(), ca.refetch()]));
+
+  const search = useDeferredValue(q); // typing stays quick while the list filters
   const items = useMemo(() => {
-    const needle = q.trim().toLowerCase();
+    const needle = search.trim().toLowerCase();
     return (ca.data?.items ?? []).filter((it) => (filter === "all" || caFilterOf(it).includes(filter)) &&
       (!needle || `${it.title.hi} ${it.title.en} ${it.points.hi.join(" ")} ${it.points.en.join(" ")}`.toLowerCase().includes(needle)));
-  }, [ca.data, filter, q]);
+  }, [ca.data, filter, search]);
 
-  const dayLabel = (d: string) => {
-    const dt = new Date(`${d}T00:00:00`);
-    return { dd: dt.getDate(), wd: dt.toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { weekday: "short" }), mon: dt.toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { month: "short" }) };
-  };
+  const dayLabel = (d: string) => ({ dd: new Date(`${d}T00:00:00`).getDate(), wd: dayText(d, lang, "weekday"), mon: dayText(d, lang, "month") });
 
   return (
     <Screen scroll={false}>
@@ -60,8 +68,8 @@ export default function CurrentAffairs() {
         data={items}
         keyExtractor={(it) => it.id}
         contentContainerStyle={{ padding: space.lg, gap: space.md, paddingBottom: space.xl * 2 }}
-        refreshing={ca.isRefetching}
-        onRefresh={() => { void index.refetch(); void ca.refetch(); }}
+        refreshing={refreshing}
+        onRefresh={onRefresh}
         ListHeaderComponent={
           <View style={{ gap: space.md }}>
             <View style={{ flexDirection: "row", alignItems: "center", backgroundColor: c.card, borderRadius: radius.sm, paddingHorizontal: 12, borderWidth: 1, borderColor: c.border }}>
@@ -87,7 +95,7 @@ export default function CurrentAffairs() {
           </View>
         }
         renderItem={({ item }) => (
-          <CaItemCard item={item} saved={savedIds.has(`${ca.data?.day}|${item.id}`)} onToggle={uid && ca.data ? async () => { await toggleCaBookmark(uid, ca.data!.day, item); void saved.refetch(); } : undefined} />
+          <CaItemCard item={item} saved={savedIds.has(`${ca.data?.day}|${item.id}`)} onToggle={uid && ca.data ? onToggle : undefined} />
         )}
         ListFooterComponent={<View style={{ gap: space.md }}>{ca.data?.oneliners && (lang === "hi" ? ca.data.oneliners.hi : ca.data.oneliners.en).length ? (
           <Card style={{ gap: 4, marginTop: space.md }}>

@@ -6,6 +6,8 @@ import { GradientBox, SiteTile, SiteTopBar } from "@/components/SiteParts";
 import { Button, Card, Pill, ProgressBar, Screen, SectionTitle, Skeleton, Txt } from "@/components/ui";
 import { useT } from "@/lib/i18n";
 import { brand, radius, space, useColors } from "@/lib/theme";
+import { dayText, formatDay } from "@/lib/dates";
+import { usePullRefresh } from "@/hooks/usePullRefresh";
 import { useAuth } from "@/store/auth";
 import { useSettings } from "@/store/settings";
 import { useAttempts, useCaDay, useStudyStats } from "@/hooks/data";
@@ -69,7 +71,7 @@ export default function Home() {
     for (let i = 6; i >= 0; i--) {
       const d = new Date(base);
       d.setDate(base.getDate() - i);
-      out.push({ key: localDay(d), label: d.toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { weekday: "narrow" }), on: !!stats.data?.days.has(localDay(d)) });
+      out.push({ key: localDay(d), label: dayText(localDay(d), lang, "weekdayNarrow"), on: !!stats.data?.days.has(localDay(d)) });
     }
     return out;
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -89,14 +91,10 @@ export default function Home() {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stats.data, dayStamp]);
 
-  const refresh = () => {
-    void stats.refetch();
-    void inProgress.refetch();
-    void ca.refetch();
-  };
+  const { refreshing, onRefresh } = usePullRefresh(() => Promise.all([stats.refetch(), inProgress.refetch(), ca.refetch()]));
 
   return (
-    <Screen refreshing={ca.isRefetching} onRefresh={refresh}>
+    <Screen refreshing={refreshing} onRefresh={onRefresh}>
       {/* Same look as the website home (tettesthub.in): top bar, greeting, purple banner, folder tiles */}
       <SiteTopBar accountLabel={p({ hi: "मेरा अकाउंट", en: "MY ACCOUNT" })} />
       <View style={{ flexDirection: "row", paddingHorizontal: space.md, paddingTop: space.sm }}>
@@ -230,11 +228,6 @@ export default function Home() {
   );
 }
 
-export function formatDay(day: string, lang: string) {
-  const d = new Date(`${day}T00:00:00`);
-  if (Number.isNaN(d.getTime())) return day;
-  return d.toLocaleDateString(lang === "hi" ? "hi-IN" : "en-IN", { day: "numeric", month: "short", year: "numeric" });
-}
 export function statusLabel(s: string, lang: string) {
   const m: Record<string, [string, string]> = {
     CONFIRMED: ["पक्की तिथि", "Confirmed"],

@@ -5,6 +5,14 @@ import { db } from "./db";
 const keyName = (userId: string) => `tth_off_${userId.replace(/[^a-zA-Z0-9]/g, "")}`;
 export type OfflineKind = "download" | "session";
 
+// Decrypting a full test takes noticeable time on slow phones, and Test -> Result -> Solutions all need the same one.
+// The last few opened tests stay in memory, matched by their encrypted text, so a changed copy is never mixed up.
+const opened: { payload: string; test: NTest }[] = [];
+function remember(payload: string, test: NTest) {
+  opened.unshift({ payload, test });
+  opened.length = Math.min(opened.length, 3);
+}
+
 /** Saves a test encrypted (AES-GCM, per-account key in the Android Keystore). */
 export async function saveTest(userId: string, test: NTest, kind: OfflineKind) {
   const payload = encrypt(await getKey(keyName(userId)), JSON.stringify(test));
@@ -13,6 +21,7 @@ export async function saveTest(userId: string, test: NTest, kind: OfflineKind) {
     "INSERT OR REPLACE INTO offline_tests (user_id, test_key, kind, payload, saved_at) VALUES (?, ?, ?, ?, ?)",
     userId, test.key, kind, payload, Date.now(),
   );
+  remember(payload, test);
 }
 
 /** needKey: return the copy that holds the answer key (the session copy saved after scoring), if any. */
@@ -27,7 +36,11 @@ export async function loadTest(userId: string, testKey: string, needKey = false)
   let first: NTest | null = null;
   for (const r of rows) {
     try {
-      const t = JSON.parse(decrypt(key, r.payload)) as NTest;
+      let t = opened.find((o) => o.payload === r.payload)?.test;
+      if (!t) {
+        t = JSON.parse(decrypt(key, r.payload)) as NTest;
+        remember(r.payload, t);
+      }
       if (!needKey || t.key_) return t;
       first ??= t;
     } catch {
@@ -49,6 +62,7 @@ export async function removeTest(userId: string, testKey: string, kind?: Offline
 }
 
 export async function dropOfflineKey(userId: string) {
+  opened.length = 0;
   await deleteKey(keyName(userId));
 }
 

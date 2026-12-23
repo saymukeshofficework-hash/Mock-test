@@ -1,6 +1,7 @@
 import type { Bi } from "@/lib/i18n";
 import type { BiList } from "@/engine/types";
 import { db } from "./db";
+import { rememberLatestCa } from "./caCache";
 import { hubCall } from "./hub";
 
 export type CaItem = { id: string; cat: string; title: Bi; points: BiList };
@@ -23,7 +24,9 @@ export async function caDay(day?: string): Promise<CaDay | null> {
   // One language missing in the published data should not crash search or the cards.
   const items = (r.data.data.items ?? []).map((it, i) => ({ ...it, id: it.id ?? String(i), cat: typeof it.cat === "string" ? it.cat : "", title: bi(it.title), points: list(it.points) }));
   const raw = r.data.data;
-  return { ...raw, day: r.data.day ?? raw.day, items, oneliners: raw.oneliners ? list(raw.oneliners) : undefined };
+  const out: CaDay = { ...raw, day: r.data.day ?? raw.day, items, oneliners: raw.oneliners ? list(raw.oneliners) : undefined };
+  if (!day) rememberLatestCa(out);
+  return out;
 }
 
 /** Filter chips asked for in the app spec, mapped from the website's free-form categories. */

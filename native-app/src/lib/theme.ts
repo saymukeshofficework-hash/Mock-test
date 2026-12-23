@@ -1,3 +1,4 @@
+import { createContext, createElement, useContext, type ReactNode } from "react";
 import { useColorScheme } from "react-native";
 import { useSettings } from "@/store/settings";
 
@@ -44,17 +45,15 @@ const dark: typeof light = {
 };
 export type Colors = typeof light;
 
-export function useColors(): Colors {
+// The light/dark choice is worked out once at the top of the app; every text and card only reads the answer.
+const DarkContext = createContext(false);
+export function ThemeProvider({ children }: { children: ReactNode }) {
   const system = useColorScheme();
   const mode = useSettings((s) => s.theme);
-  const isDark = mode === "dark" || (mode === "system" && system === "dark");
-  return isDark ? dark : light;
+  return createElement(DarkContext.Provider, { value: mode === "dark" || (mode === "system" && system === "dark") }, children);
 }
-export function useIsDark(): boolean {
-  const system = useColorScheme();
-  const mode = useSettings((s) => s.theme);
-  return mode === "dark" || (mode === "system" && system === "dark");
-}
+export const useIsDark = (): boolean => useContext(DarkContext);
+export const useColors = (): Colors => (useContext(DarkContext) ? dark : light);
 
 export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24 };
 export const radius = { sm: 8, md: 12, lg: 16, pill: 999 };

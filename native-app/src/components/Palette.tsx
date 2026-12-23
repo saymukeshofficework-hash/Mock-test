@@ -48,9 +48,14 @@ export function Legend({ counts }: { counts: Record<QState, number> }) {
   );
 }
 
-export function PaletteModal({ visible, onClose, test, states, current, onJump, onSubmit, sectionName }: {
-  visible: boolean; onClose: () => void; test: NTest; states: QState[]; current: number; onJump: (i: number) => void; onSubmit: () => void; sectionName: (i: number) => string;
-}) {
+type PaletteProps = { visible: boolean; onClose: () => void; test: NTest; states: QState[]; current: number; onJump: (i: number) => void; onSubmit: () => void; sectionName: (i: number) => string };
+
+/** The 100-200 number buttons are built only while the palette is open, not on every answer. */
+export function PaletteModal(props: PaletteProps) {
+  return props.visible ? <PaletteSheet {...props} /> : null;
+}
+
+function PaletteSheet({ visible, onClose, test, states, current, onJump, onSubmit, sectionName }: PaletteProps) {
   const { t } = useT();
   const c = useColors();
   const counts = states.reduce((m, s) => ({ ...m, [s]: m[s] + 1 }), { answered: 0, notAnswered: 0, notVisited: 0, marked: 0, markedAnswered: 0 } as Record<QState, number>);

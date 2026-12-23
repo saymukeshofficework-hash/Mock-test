@@ -8,7 +8,7 @@ import { useT, pick } from "@/lib/i18n";
 import { brand, radius, space, useColors } from "@/lib/theme";
 import { useCaDay, useUid } from "@/hooks/data";
 import { saveQuizScore } from "@/services/currentAffairs";
-import { formatDay } from "../(tabs)/index";
+import { formatDay } from "@/lib/dates";
 
 const L = ["A", "B", "C", "D", "E"];
 

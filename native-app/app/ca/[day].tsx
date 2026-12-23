@@ -9,7 +9,7 @@ import { useT } from "@/lib/i18n";
 import { space } from "@/lib/theme";
 import { useCaDay, useUid } from "@/hooks/data";
 import { caBookmarks, toggleCaBookmark } from "@/services/currentAffairs";
-import { formatDay } from "../(tabs)/index";
+import { formatDay } from "@/lib/dates";
 
 export default function CaDayScreen() {
   const { day } = useLocalSearchParams<{ day: string }>();

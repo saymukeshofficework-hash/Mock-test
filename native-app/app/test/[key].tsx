@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ActivityIndicator, Alert, AppState, BackHandler, Linking, Modal, Pressable, ScrollView, View } from "react-native";
 import { router, useLocalSearchParams, useNavigation } from "expo-router";
 import { SafeAreaView } from "react-native-safe-area-context";
@@ -156,6 +156,44 @@ function fmt(sec: number) {
   return `${h ? `${h}:` : ""}${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
 }
 
+/** Seconds left, updated each second. Used only by the small clock texts, so the question itself is not redrawn. */
+function useSecondsLeft(endAt: React.RefObject<number>) {
+  const [left, setLeft] = useState(() => (endAt.current - Date.now()) / 1000);
+  useEffect(() => {
+    const id = setInterval(() => { if (AppState.currentState === "active") setLeft((endAt.current - Date.now()) / 1000); }, 1000);
+    return () => clearInterval(id);
+  }, [endAt]);
+  return left;
+}
+function TimerPill({ endAt }: { endAt: React.RefObject<number> }) {
+  const { t } = useT();
+  const remaining = useSecondsLeft(endAt);
+  return (
+    <View style={{ flexDirection: "row", alignItems: "center", gap: 4, backgroundColor: remaining < 300 ? brand.error : "rgba(255,255,255,0.15)", paddingHorizontal: 8, paddingVertical: 4, borderRadius: radius.sm }} accessibilityLabel={`${t("timeLeft")} ${fmt(remaining)}`}>
+      <Clock color="#fff" size={14} />
+      <Txt w="bold" size={13} color="#fff">{fmt(remaining)}</Txt>
+    </View>
+  );
+}
+function TimeLeftText({ endAt }: { endAt: React.RefObject<number> }) {
+  const { t } = useT();
+  return <Txt>{`${t("timeLeft")}: ${fmt(useSecondsLeft(endAt))}`}</Txt>;
+}
+
+/** One answer option; redrawn only when its text or selection changes. */
+const OptionRow = memo(function OptionRow({ q, i, value, sel, onChoose }: { q: number; i: number; value: string; sel: boolean; onChoose: (q: number, o: number) => void }) {
+  const c = useColors();
+  return (
+    <Pressable onPress={() => onChoose(q, i)} accessibilityRole="radio" accessibilityState={{ selected: sel }}
+      style={{ flexDirection: "row", alignItems: "center", gap: space.md, padding: space.md, borderRadius: radius.md, borderWidth: 2, borderColor: sel ? c.accent : c.border, backgroundColor: sel ? c.selectedBg : c.card, minHeight: 52 }}>
+      <View style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: sel ? brand.navy : c.chip, alignItems: "center", justifyContent: "center" }}>
+        <Txt w="bold" size={13} color={sel ? "#fff" : c.text}>{L[i] ?? i + 1}</Txt>
+      </View>
+      <View style={{ flex: 1 }}><RichText value={value} size={15} maxSvgWidth={220} /></View>
+    </Pressable>
+  );
+});
+
 function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   useKeepAwake();
   const { t, p } = useT();
@@ -172,7 +210,6 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   const [answers, setAnswers] = useState(initial.answers);
   const [marked, setMarked] = useState(initial.marked);
   const [visited, setVisited] = useState(() => { const v = [...initial.visited]; v[initial.current] = true; return v; });
-  const [remaining, setRemaining] = useState(initial.remaining_sec);
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -182,8 +219,8 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   const sending = useRef(false);
   const autoFailed = useRef(false);
   const bmBusy = useRef(false);
-  const latest = useRef({ cur, answers, marked, visited, remaining });
-  latest.current = { cur, answers, marked, visited, remaining };
+  const latest = useRef({ cur, answers, marked, visited });
+  latest.current = { cur, answers, marked, visited };
 
   useEffect(() => { void bookmarkedIndexes(initial.user_id, initial.test_key).then(setBookmarks); }, [initial.user_id, initial.test_key]);
   // 45: Home and series pages show this test as in progress right away
@@ -232,7 +269,6 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
       // Android can keep JS timers running in the background: don't count down or auto-submit then.
       if (AppState.currentState !== "active") return;
       const left = (endAt.current - Date.now()) / 1000;
-      setRemaining(left);
       if (left <= 0 && !autoFailed.current) void submit(true);
     }, 1000);
     const save = setInterval(() => { if (AppState.currentState === "active") persist(); }, 5000);
@@ -267,6 +303,10 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
     return () => { bh.remove(); unsub(); };
   }, [navigation, persist, t, qc]);
 
+  // Each question opens from its top, not from where the last one was scrolled to.
+  const scroller = useRef<ScrollView>(null);
+  useEffect(() => { scroller.current?.scrollTo({ y: 0, animated: false }); }, [cur]);
+
   const q = test.questions[cur]!;
   const states = useMemo(() => test.questions.map((_, i) => qState(answers[i] !== null && answers[i] !== undefined, !!visited[i], !!marked[i])), [answers, visited, marked, test.questions]);
   const counts = useMemo(() => ({
@@ -284,13 +324,13 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
     setVisited(nv);
     persist();
   };
-  const setAns = (val: number | null) => {
+  const setAns = useCallback((i: number, val: number | null) => {
     const x = [...latest.current.answers];
-    x[cur] = val;
+    x[i] = val;
     latest.current = { ...latest.current, answers: x };
     setAnswers(x);
     persist();
-  };
+  }, [persist]);
   const setMark = (val: boolean) => {
     const x = [...latest.current.marked];
     x[cur] = val;
@@ -298,8 +338,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
     setMarked(x);
     persist();
   };
-  const choose = (o: number) => setAns(o);
-  const clear = () => setAns(null);
+  const clear = () => setAns(cur, null);
   const toggleMark = () => setMark(!latest.current.marked[cur]);
   const markAndNext = () => {
     setMark(true);
@@ -331,7 +370,6 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   const opts = lang === "hi" ? q.options.hi : q.options.en;
   const qText = pick(q.q, lang);
   const sectionName = (i: number) => pick(test.sections[i]?.name, lang) || `${t("section")} ${i + 1}`;
-  const low = remaining < 300;
   const marks = test.marks ?? (test.scoring.kind === "rpcNeg3" ? { c: 1, w: 1 / 3 } : { c: 1, w: 0 });
 
   if (submitting) {
@@ -354,10 +392,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
             </Pressable>
           ))}
         </View>
-        <View style={{ flexDirection: "row", alignItems: "center", gap: 4, backgroundColor: low ? brand.error : "rgba(255,255,255,0.15)", paddingHorizontal: 8, paddingVertical: 4, borderRadius: radius.sm }} accessibilityLabel={`${t("timeLeft")} ${fmt(remaining)}`}>
-          <Clock color="#fff" size={14} />
-          <Txt w="bold" size={13} color="#fff">{fmt(remaining)}</Txt>
-        </View>
+        <TimerPill endAt={endAt} />
         <Pressable onPress={() => setPaletteOpen(true)} accessibilityLabel={t("palette")} hitSlop={8}><Grid3x3 color="#fff" size={22} /></Pressable>
       </View>
 
@@ -375,7 +410,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
         </ScrollView>
       ) : null}
 
-      <ScrollView contentContainerStyle={{ padding: space.lg, gap: space.md }}>
+      <ScrollView ref={scroller} contentContainerStyle={{ padding: space.lg, gap: space.md }}>
         <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
           <Txt w="semibold" size={14} color={c.accent}>{`${t("question")} ${cur + 1}/${test.questions.length}`}</Txt>
           <Txt size={12} muted>{marks.w > 0 ? `+${marks.c} / −${marks.w === 1 / 3 ? "⅓" : marks.w}` : `+${marks.c}`}</Txt>
@@ -388,18 +423,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
         <RichText value={qText} size={17} w="medium" />
         {q.figure ? <RichText value={q.figure} /> : null}
         <View style={{ gap: space.sm }}>
-          {opts.map((o, i) => {
-            const sel = answers[cur] === i;
-            return (
-              <Pressable key={i} onPress={() => choose(i)} accessibilityRole="radio" accessibilityState={{ selected: sel }}
-                style={{ flexDirection: "row", alignItems: "center", gap: space.md, padding: space.md, borderRadius: radius.md, borderWidth: 2, borderColor: sel ? c.accent : c.border, backgroundColor: sel ? c.selectedBg : c.card, minHeight: 52 }}>
-                <View style={{ width: 30, height: 30, borderRadius: 15, backgroundColor: sel ? brand.navy : c.chip, alignItems: "center", justifyContent: "center" }}>
-                  <Txt w="bold" size={13} color={sel ? "#fff" : c.text}>{L[i] ?? i + 1}</Txt>
-                </View>
-                <View style={{ flex: 1 }}><RichText value={o} size={15} maxSvgWidth={220} /></View>
-              </Pressable>
-            );
-          })}
+          {opts.map((o, i) => <OptionRow key={i} q={cur} i={i} value={o} sel={answers[cur] === i} onChoose={setAns} />)}
         </View>
         <View style={{ flexDirection: "row", flexWrap: "wrap", gap: space.sm }}>
           <ToolBtn label={marked[cur] ? t("unmark") : t("markReview")} active={!!marked[cur]} color={brand.review} icon={<Flag color={marked[cur] ? "#fff" : brand.review} size={16} />} onPress={toggleMark} />
@@ -428,7 +452,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
             <Txt>{`${t("answered")}: ${counts.answered}`}</Txt>
             <Txt>{`${t("notAnswered")}: ${test.questions.length - counts.answered}`}</Txt>
             <Txt>{`${t("marked")}: ${counts.marked}`}</Txt>
-            <Txt>{`${t("timeLeft")}: ${fmt(remaining)}`}</Txt>
+            <TimeLeftText endAt={endAt} />
             <View style={{ flexDirection: "row", gap: space.sm }}>
               <Button title={t("cancel")} kind="secondary" onPress={() => setConfirmOpen(false)} style={{ flex: 1 }} />
               <Button title={t("submitShort")} kind="danger" onPress={() => void submit(false)} style={{ flex: 1 }} />

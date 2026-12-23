@@ -6,19 +6,21 @@ import { Bookmark, Clock, Download, RotateCcw } from "@/components/icons";
 import { Button, Card, Chip, EmptyState, Header, Loading, Pill, ProgressBar, Screen, Txt } from "@/components/ui";
 import { useT, type StrKey } from "@/lib/i18n";
 import { brand, space, useColors } from "@/lib/theme";
+import { usePullRefresh } from "@/hooks/usePullRefresh";
 import { useAttempts, useUid } from "@/hooks/data";
 import { discardAttempt, localDay, type Attempt } from "@/services/attempts";
 import { listDownloads, removeTest } from "@/services/offline";
 import { resyncFor } from "@/services/notifications";
 import { retryQueued } from "@/services/submit";
 import { parseTestKey } from "@/data/catalog";
-import { formatDay } from "./index";
+import { formatDay } from "@/lib/dates";
+import type { Lang } from "@/store/settings";
 
 type Tab = "incomplete" | "completed" | "downloaded" | "wrongPractice";
 const TABS: Tab[] = ["incomplete", "completed", "downloaded", "wrongPractice"];
 
 // 9: between midnight and 5:30 AM the CA/test day still follows the clock, so show the real calendar day of the attempt
-const fmtDate = (ms: number, lang: string) => formatDay(localDay(new Date(ms)), lang);
+const fmtDate = (ms: number, lang: Lang) => formatDay(localDay(new Date(ms)), lang);
 
 export default function MyTests() {
   const { t, p, lang } = useT();
@@ -34,6 +36,8 @@ export default function MyTests() {
     void all.refetch(); void downloads.refetch();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [uid]));
+
+  const { refreshing, onRefresh } = usePullRefresh(() => Promise.all([all.refetch(), downloads.refetch()]));
 
   const attempts = all.data ?? [];
   const incomplete = attempts.filter((a) => a.status !== "submitted");
@@ -75,8 +79,8 @@ export default function MyTests() {
     );
   };
 
-  const data: { k: string; el: React.ReactElement }[] =
-    tab === "downloaded" ? (downloads.data ?? []).map((d) => ({ k: d.test_key, el: (
+  const data: { k: string; el: () => React.ReactElement }[] =
+    tab === "downloaded" ? (downloads.data ?? []).map((d) => ({ k: d.test_key, el: () => (
       <Card onPress={() => router.push({ pathname: "/test/[key]", params: { key: d.test_key } })} style={{ gap: 6 }}>
         <Txt w="semibold">{titleOf(d.test_key)}</Txt>
         <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center" }}>
@@ -84,7 +88,7 @@ export default function MyTests() {
           <Button small kind="ghost" title={t("remove")} onPress={() => Alert.alert(t("remove"), t("removeDownloadMsg"), [{ text: t("cancel"), style: "cancel" }, { text: t("remove"), style: "destructive", onPress: async () => { await removeTest(uid!, d.test_key, "download"); void downloads.refetch(); } }])} />
         </View>
       </Card>) }))
-    : (tab === "incomplete" ? incomplete : tab === "completed" ? completed : wrongs).map((a) => ({ k: a.id, el: renderAttempt(a) }));
+    : (tab === "incomplete" ? incomplete : tab === "completed" ? completed : wrongs).map((a) => ({ k: a.id, el: () => renderAttempt(a) }));
 
   return (
     <Screen scroll={false}>
@@ -102,9 +106,9 @@ export default function MyTests() {
       <FlatList
         data={data}
         keyExtractor={(d) => d.k}
-        renderItem={({ item }) => item.el}
-        refreshing={all.isRefetching}
-        onRefresh={() => { void all.refetch(); void downloads.refetch(); }}
+        renderItem={({ item }) => item.el()}
+        refreshing={refreshing}
+        onRefresh={onRefresh}
         contentContainerStyle={{ padding: space.lg, gap: space.md, paddingBottom: space.xl * 2 }}
         ListHeaderComponent={
           <View style={{ gap: space.md }}>

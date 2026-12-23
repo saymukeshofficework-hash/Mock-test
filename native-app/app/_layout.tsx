@@ -1,9 +1,8 @@
-import React, { useEffect, useRef } from "react";
-import { Stack, router, usePathname } from "expo-router";
+import React, { useEffect, useState } from "react";
+import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { StatusBar } from "expo-status-bar";
 import { Alert, AppState } from "react-native";
-import * as Notifications from "expo-notifications";
 import { useSettings } from "@/store/settings";
 import { canAskPermission, ensurePermission, resyncFor } from "@/services/notifications";
 import { tr } from "@/lib/i18n";
@@ -11,17 +10,39 @@ import { focusManager, QueryClient, QueryClientProvider } from "@tanstack/react-
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { useFonts, NotoSansDevanagari_400Regular, NotoSansDevanagari_600SemiBold, NotoSansDevanagari_700Bold } from "@expo-google-fonts/noto-sans-devanagari";
 import { useAuth } from "@/store/auth";
-import { useColors, useIsDark } from "@/lib/theme";
+import { ThemeProvider, useColors, useIsDark } from "@/lib/theme";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
+import { ReminderTap } from "@/components/ReminderTap";
+import { restoreLatestCa } from "@/services/caCache";
 
 SplashScreen.preventAutoHideAsync().catch(() => undefined);
 // React Query refetches stale screens when the app returns to the front (it has no window focus on Android).
 focusManager.setEventListener((handle) => { const sub = AppState.addEventListener("change", (s) => handle(s === "active")); return () => sub.remove(); });
 const queryClient = new QueryClient({ defaultOptions: { queries: { retry: 1, staleTime: 5 * 60 * 1000 } } });
+void restoreLatestCa(queryClient);
+
+/** True once the saved language/theme are read, so the app never opens in the wrong one (gives up after 1.5 s). */
+function useSettingsReady() {
+  const [ok, setOk] = useState(() => useSettings.persist.hasHydrated());
+  useEffect(() => {
+    if (ok) return;
+    const done = () => setOk(true);
+    const un = useSettings.persist.onFinishHydration(done);
+    if (useSettings.persist.hasHydrated()) done();
+    const id = setTimeout(done, 1500);
+    return () => { un(); clearTimeout(id); };
+  }, [ok]);
+  return ok;
+}
 
 export default function RootLayout() {
+  return <ThemeProvider><App /></ThemeProvider>;
+}
+
+function App() {
   const [fontsLoaded] = useFonts({ NotoSansDevanagari_400Regular, NotoSansDevanagari_600SemiBold, NotoSansDevanagari_700Bold });
-  const ready = useAuth((s) => s.ready);
+  const authReady = useAuth((s) => s.ready);
+  const ready = useSettingsReady() && authReady;
   const session = useAuth((s) => s.session);
   const init = useAuth((s) => s.init);
   const c = useColors();
@@ -39,7 +60,7 @@ export default function RootLayout() {
   useEffect(() => {
     if (!uid) return;
     const run = () => void resyncFor(uid);
-    run();
+    const first = setTimeout(run, 2000); // after the first screen is drawn, so opening the app stays smooth
     // 31: say why before the phone's permission dialog, once.
     void (async () => {
       if (!useSettings.persist.hasHydrated()) await new Promise<void>((r) => { const un = useSettings.persist.onFinishHydration(() => { un(); r(); }); });
@@ -54,24 +75,8 @@ export default function RootLayout() {
     const sub = AppState.addEventListener("change", (s) => { if (s === "active") run(); });
     // 40: reminders follow a language change at once
     const unLang = useSettings.subscribe((s, prev) => { if (s.lang !== prev.lang) run(); });
-    return () => { sub.remove(); unLang(); };
+    return () => { clearTimeout(first); sub.remove(); unLang(); };
   }, [uid]);
-
-  // Tapping a reminder opens the page it is about (current affairs, My Tests, home).
-  // 23: each tap opens the page once, and never on top of a running test.
-  const lastTap = Notifications.useLastNotificationResponse();
-  const handledTap = useRef<string | null>(null);
-  const pathname = usePathname();
-  useEffect(() => {
-    if (!lastTap || !session || !ready) return;
-    const id = `${lastTap.notification.request.identifier}|${lastTap.notification.date}`;
-    if (handledTap.current === id) return;
-    handledTap.current = id;
-    const url = lastTap.notification.request.content.data?.url;
-    if (pathname.startsWith("/test/")) return;
-    if (typeof url === "string" && url.startsWith("/")) router.push(url as never);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [lastTap, session, ready]);
 
   if (!fontsLoaded || !ready) return null;
   return (
@@ -99,6 +104,7 @@ export default function RootLayout() {
               <Stack.Screen name="change-password" />
             </Stack.Protected>
           </Stack>
+          {session ? <ReminderTap /> : null}
         </QueryClientProvider>
       </SafeAreaProvider>
     </ErrorBoundary>

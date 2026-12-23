@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from "react";
-import { ActivityIndicator, Alert, Pressable, View } from "react-native";
+import { ActivityIndicator, Alert, FlatList, Pressable, View } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
 import { useQuery } from "@tanstack/react-query";
 import { CheckCircle2, Download, Lock, PlayCircle, RotateCcw } from "@/components/icons";
@@ -78,25 +78,35 @@ export default function SeriesScreen() {
   };
 
   return (
-    <Screen>
-      <BackHeader title={p(series.title)} subtitle={`${series.count} ${t("tests")} · ${series.questions} ${t("questions")} · ${series.minutes} ${t("minutes")}`} />
-      <View style={{ padding: space.lg, gap: space.sm }}>
-        <Card style={{ gap: 4 }}>
-          <Txt w="semibold">{t("pattern")}</Txt>
-          <Txt size={14} muted>{markingText(series.scoring, lang)}</Txt>
-          <Txt size={13} muted>{profileLoaded || series.source === "hub" ? `${openCount}/${series.count} ${t("openForYou")}` : ""}</Txt>
-          {series.examIds[0] ? (
-            <Pressable onPress={() => router.push({ pathname: "/exam-info/[id]", params: { id: series.examIds[0]! } })}>
-              <Txt size={14} color={brand.blue} w="medium">{t("examDetails")} →</Txt>
-            </Pressable>
-          ) : null}
-        </Card>
-        {Array.from({ length: series.count }, (_, i) => i + 1).map((n) => {
+    <Screen scroll={false}>
+      <FlatList
+        data={Array.from({ length: series.count }, (_, i) => i + 1)}
+        keyExtractor={(n) => String(n)}
+        initialNumToRender={12}
+        contentContainerStyle={{ gap: space.sm, paddingBottom: space.xl * 2 + space.lg }}
+        ListHeaderComponent={
+          <>
+            <BackHeader title={p(series.title)} subtitle={`${series.count} ${t("tests")} · ${series.questions} ${t("questions")} · ${series.minutes} ${t("minutes")}`} />
+            <View style={{ paddingHorizontal: space.lg, paddingTop: space.lg }}>
+              <Card style={{ gap: 4 }}>
+                <Txt w="semibold">{t("pattern")}</Txt>
+                <Txt size={14} muted>{markingText(series.scoring, lang)}</Txt>
+                <Txt size={13} muted>{profileLoaded || series.source === "hub" ? `${openCount}/${series.count} ${t("openForYou")}` : ""}</Txt>
+                {series.examIds[0] ? (
+                  <Pressable onPress={() => router.push({ pathname: "/exam-info/[id]", params: { id: series.examIds[0]! } })}>
+                    <Txt size={14} color={brand.blue} w="medium">{t("examDetails")} →</Txt>
+                  </Pressable>
+                ) : null}
+              </Card>
+            </View>
+          </>
+        }
+        renderItem={({ item: n }) => {
           const key = testKey(series.id, n);
           const unlocked = looksUnlocked(series, n, ctx, hubOwned);
           const info = byTest.get(key);
           return (
-            <Card key={n} style={{ flexDirection: "row", alignItems: "center", gap: space.md, padding: space.md }}
+            <Card style={{ marginHorizontal: space.lg, flexDirection: "row", alignItems: "center", gap: space.md, padding: space.md }}
               onPress={() => (unlocked ? router.push({ pathname: "/test/[key]", params: { key } }) : askUnlock(`${p(series.title)} - Test ${n}`, t("cancel"), unlockPay))}
               accessibilityLabel={`${t("test")} ${n}`}>
               <View style={{ width: 40, height: 40, borderRadius: 20, backgroundColor: unlocked ? c.chip : c.notVisited, alignItems: "center", justifyContent: "center" }}>
@@ -120,8 +130,8 @@ export default function SeriesScreen() {
               {unlocked ? (info?.inProgress ? <PlayCircle color={brand.review} size={24} /> : info?.tries ? <RotateCcw color={brand.navy} size={22} /> : <CheckCircle2 color={brand.navy} size={22} />) : null}
             </Card>
           );
-        })}
-      </View>
+        }}
+      />
     </Screen>
   );
 }

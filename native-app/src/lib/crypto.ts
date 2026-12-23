@@ -4,7 +4,19 @@ import * as Crypto from "expo-crypto";
 import * as SecureStore from "expo-secure-store";
 
 /** Returns a 32-byte AES key stored in the Android Keystore-backed SecureStore, creating it once. */
-export async function getKey(name: string): Promise<Uint8Array> {
+export function getKey(name: string): Promise<Uint8Array> {
+  // Reading the Android Keystore is slow: read each key once per app start.
+  let k = keys.get(name);
+  if (!k) {
+    k = readKey(name);
+    keys.set(name, k);
+    k.catch(() => keys.delete(name)); // try again next time
+  }
+  return k;
+}
+const keys = new Map<string, Promise<Uint8Array>>();
+
+async function readKey(name: string): Promise<Uint8Array> {
   const existing = await SecureStore.getItemAsync(name);
   if (existing && existing.length === 64) return hexToBytes(existing);
   const key = Crypto.getRandomBytes(32);
@@ -13,6 +25,7 @@ export async function getKey(name: string): Promise<Uint8Array> {
 }
 
 export async function deleteKey(name: string): Promise<void> {
+  keys.delete(name);
   await SecureStore.deleteItemAsync(name);
 }
 
