@@ -117,6 +117,40 @@ h2{color:var(--navy)}
 footer{background:var(--navy)}
 .price .pbox b span{font-size:inherit;color:inherit}
 @media (max-width:820px){.cover img{max-width:210px}.hero{padding-top:18px}.hero .wrap{gap:16px}.buybox{margin-bottom:18px}}
+
+/* minimalist theme */
+:root{--navy:#0d2240;--red:#0d2240;--bg:#fff;--line:#e8eaee;--mut:#667085}
+body{background:#fff}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .logo{border-bottom:0}
+.hero{background:#fff;padding:56px 0 48px}
+.tag{background:none;color:var(--mut);padding:0;font-weight:600;border-radius:0}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.15}
+h1 em{background:none;padding:0;margin:0;transform:none;color:var(--navy)}
+h1 small{color:var(--mut);font-weight:600}
+.lead{font-size:18px;color:var(--ink);margin:14px 0 8px}
+.peek{margin:0 0 24px}.peek a{color:var(--navy);font-weight:700;text-underline-offset:4px}
+.peek .en{display:inline;margin-left:6px;font-weight:400}
+.buybox{box-shadow:none;border:1px solid var(--line);border-radius:12px;padding:20px}
+.pbox i{background:none;color:var(--mut);padding:0 0 4px;font-weight:600}
+.pbox b{background:none;padding:0;font-size:40px}
+.btn.buy,.cta2 .btn.buy{background:var(--navy);color:#fff;box-shadow:none}
+.btn.buy:active{box-shadow:none}
+#gdpack{border:1px solid var(--line)!important;background:none!important}#gdpack>b{color:var(--navy)!important}
+.cover img{box-shadow:none;border:1px solid var(--line);max-width:320px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section .wrap{max-width:760px}
+h2{font-size:clamp(22px,3vw,28px);margin:0 0 8px}h2 .en{display:inline;font-size:.55em;font-weight:400;color:var(--mut);margin-left:6px}
+.sub{margin:0 0 28px}
+.demo{gap:16px}.demo button{box-shadow:none;border-color:var(--line);padding:4px}
+.list,.steps{margin:0;padding:0 0 0 22px}
+.list li,.steps li{padding:10px 0;font-size:17px}
+.list .en,.steps .en{font-size:.82em;color:var(--mut);opacity:1}
+.all{margin-top:20px}.all .chap{margin-top:12px}
+details{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:14px 0;margin:0;background:none}
+footer{background:#fff;color:var(--mut);border-top:1px solid var(--line)}footer a{color:var(--navy)}
+.sticky b i{background:none;padding:0}
+@media (max-width:820px){.hero{padding:28px 0 32px}section{padding:44px 0}.cover img{max-width:200px}}
 </style>
 <script src="/js/meta-pixel.js" defer></script>
 <script src="/js/ask-phone.js" defer></script>
@@ -126,11 +160,10 @@ footer{background:var(--navy)}
 
 <div class="hero"><div class="wrap">
  <div>
-  <span class="tag">📘 नया संस्करण · नवंबर 2026</span>
+  <span class="tag">नया संस्करण · नवंबर 2026</span>
   <h1>मध्यप्रदेश सामान्य ज्ञान<br><em>5000 वन-लाइनर</em><small>हर तथ्य के साथ याद रखने की ट्रिक</small></h1>
-  <p class="lead">मोटी किताबें छोड़िए: पूरा MP GK 209 पेज में, और हर तथ्य के साथ याद रखने की आसान ट्रिक, ताकि परीक्षा हॉल तक याद रहे।<span class="en">Skip the thick books: all of Madhya Pradesh GK in 209 pages, with a memory trick for every fact.</span></p>
-  <ul class="chips"><li>✅ 5000 तथ्य</li><li>🧠 हर तथ्य के साथ ट्रिक</li><li>📚 25 अध्याय</li><li>📄 209 पेज PDF</li><li>🗂️ पेज नंबर सहित विषय सूची</li></ul>
-  <p style="margin:-8px 0 16px"><a href="#sample" style="color:inherit;font-weight:600;text-decoration:underline">👀 खरीदने से पहले अंदर के 5 पेज मुफ्त देखें ↓<span class="en">See 5 inside pages free before you buy</span></a></p>
+  <p class="lead">पूरा MP GK 209 पेज में। मोटी किताबों की ज़रूरत नहीं।<span class="en">All of MP GK in 209 pages.</span></p>
+  <p class="peek"><a href="#sample">खरीदने से पहले 5 पेज मुफ्त देखें →<span class="en">See 5 pages free first</span></a></p>
   <div class="buybox" id="buy">
    <div class="price" data-sale><div class="pbox"><i>PDF सिर्फ</i><b><span id="amt">₹99</span> में</b></div><span>पूरी PDF · एक बार भुगतान<br>Full PDF · one-time payment</span></div>
    <button class="btn buy" id="buybtn" data-sale>📥 अभी खरीदें ₹99 / Buy Now</button>
@@ -144,13 +177,13 @@ footer{background:var(--navy)}
     <p class="note" style="margin-top:6px">टेस्ट आपके अकाउंट में खुलते हैं, इसलिए पैक के लिए ईमेल से रजिस्टर/लॉगिन करें।<br>Tests open in your account, so the pack needs a quick email register/login.</p>
    </div>
   </div>
-  </div>
+ </div>
  <div class="cover"><img src="ad.jpg" alt="मध्यप्रदेश सामान्य ज्ञान 5000 वन-लाइनर PDF" width="560" height="700"></div>
 </div></div>
 
-<section id="sample" style="background:#fff"><div class="wrap">
- <h2>पहले देखिए, फिर तय कीजिए <span class="en" style="display:inline;font-size:.6em">See first, then decide</span></h2>
- <p class="sub">PDF के अंदर के 5 असली पेज यहाँ मुफ्त में खोलकर पढ़ें: कवर, विषय सूची और अध्यायों के पेज। पेज पर टैप करें, बड़ा दिखेगा।<br>Open and read 5 real inside pages for free. Tap a page to enlarge it.</p>
+<section id="sample"><div class="wrap">
+ <h2>पहले देखिए, फिर तय कीजिए <span class="en">See first, then decide</span></h2>
+ <p class="sub">PDF के 5 असली पेज। टैप करके बड़ा देखें।<br>5 real pages from the PDF. Tap to enlarge.</p>
  <div class="demo" id="demo">
   <button data-i="0"><img src="demo/demo-1.jpg" alt="कवर पेज" loading="lazy"><small>कवर / Cover</small></button>
   <button data-i="1"><img src="demo/demo-2.jpg" alt="विषय सूची पेज नंबर सहित" loading="lazy"><small>विषय सूची / Index</small></button>
@@ -158,35 +191,17 @@ footer{background:var(--navy)}
   <button data-i="3"><img src="demo/demo-4.jpg" alt="अध्याय 1 का पेज" loading="lazy"><small>नामकरण व राजकीय प्रतीक</small></button>
   <button data-i="4"><img src="demo/demo-5.jpg" alt="जनजातियाँ अध्याय" loading="lazy"><small>जनजातियाँ / Tribes</small></button>
  </div>
- <div style="margin-top:20px;text-align:center"><a class="btn buy" href="#buy" style="padding:13px 22px">👍 पेज पसंद आए? पूरी PDF ₹99 में लें / Liked it? Get the full PDF</a><p class="note">बाकी पूरी किताब इसी तरह है: 25 अध्याय, 209 पेज, 5000 तथ्य, हर तथ्य के साथ ट्रिक।<br>The full book follows the same style: 25 chapters, 209 pages.</p></div>
 </div></section>
 
 <section><div class="wrap">
- <h2>इस PDF से आपको क्या मिलेगा? <span class="en" style="display:inline;font-size:.6em">What you get</span></h2>
- <p class="sub">परीक्षा से पहले कम समय में पूरा MP GK बार-बार दोहराने के लिए बनाई गई पुस्तक। अलग-अलग किताबों और नोट्स में ढूँढने की ज़रूरत नहीं।<br>Made for quick, repeated revision of all MP GK before the exam, in one place.</p>
- <div class="feat">
-  <div><b>🧠 हर तथ्य की ट्रिक</b><span>5000 के 5000 तथ्यों के साथ छोटी ट्रिक, ताकि लंबे समय तक याद रहे।</span></div>
-  <div><b>🎯 परीक्षा के काम का</b><span>इतिहास, भूगोल, नदियाँ, जनजातियाँ, कला-संस्कृति, 55 जिले, योजनाएँ।</span></div>
-  <div><b>🆕 2026 तक अपडेट</b><span>नए जिले, टाइगर रिज़र्व, रामसर स्थल, 2024–25 की प्रमुख घटनाएँ।</span></div>
-  <div><b>📱 मोबाइल पर आसान</b><span>साफ़ दो-कॉलम लेआउट, पेज नंबर वाली विषय सूची से सीधे अध्याय पर जाएँ।</span></div>
- </div>
-</div></section>
-
-<section style="padding-top:0"><div class="wrap">
- <h2>नमूना तथ्य <span class="en" style="display:inline;font-size:.6em">Sample one-liners</span></h2>
- <p class="sub">पुस्तक में हर तथ्य इसी तरह ट्रिक के साथ दिया गया है।</p>
- <div class="facts">
-  <div class="fact"><p>सतना से अलग होकर मैहर अक्टूबर 2023 में राज्य का 55वाँ जिला बना।</p><div class="t"><b>ट्रिक:</b> माँ शारदा के मैहर ने पचपन (55) का शुभ अंक पूरा किया।</div></div>
-  <div class="fact"><p>शिवपुरी का माधव टाइगर रिज़र्व मार्च 2025 में प्रदेश का 9वाँ टाइगर रिज़र्व बना।</p><div class="t"><b>ट्रिक:</b> माधव = नौवाँ (2025)।</div></div>
-  <div class="fact"><p>बुंदेलखंड में गहरी काली उपजाऊ मिट्टी को स्थानीय भाषा में 'मार' कहते हैं।</p><div class="t"><b>ट्रिक:</b> मार = मारक (सबसे दमदार) काली मिट्टी।</div></div>
-  <div class="fact"><p>रीवा शहर बीहर और बिछिया नदियों के किनारे बसा है।</p><div class="t"><b>ट्रिक:</b> रीवा = बीहर + बिछिया।</div></div>
- </div>
-</div></section>
-
-
-<section><div class="wrap">
- <h2>25 अध्याय <span class="en" style="display:inline;font-size:.6em">25 chapters</span></h2>
- <p class="sub">हर अध्याय में लगभग 200 वन-लाइनर।</p>
+ <h2>अंदर क्या है <span class="en">What's inside</span></h2>
+ <ul class="list">
+  <li><b>5000 वन-लाइनर</b>, हर तथ्य के साथ याद रखने की ट्रिक<span class="en">5000 one-liners, each with a memory trick</span></li>
+  <li><b>25 अध्याय, 209 पेज</b>, पेज नंबर वाली विषय सूची<span class="en">25 chapters, 209 pages, page-numbered index</span></li>
+  <li><b>2026 तक अपडेट</b>: नए जिले, टाइगर रिज़र्व, रामसर स्थल<span class="en">Updated to 2026</span></li>
+  <li><b>इन परीक्षाओं के लिए</b>: MPPSC, MPESB, MP पुलिस, पटवारी, MP TET, हाईकोर्ट<span class="en">For MPPSC, MPESB, MP Police, Patwari, MP TET, High Court</span></li>
+ </ul>
+ <details class="all"><summary>सभी 25 अध्याय देखें / All 25 chapters</summary>
  <ul class="chap">
   <li><span><b>1</b>मध्यप्रदेश एक नज़र में</span><span>184 तथ्य</span></li>
   <li><span><b>2</b>प्राचीन इतिहास</span><span>203 तथ्य</span></li>
@@ -214,35 +229,21 @@ footer{background:var(--navy)}
   <li><span><b>24</b>सरकारी योजनाएँ</span><span>200 तथ्य</span></li>
   <li><span><b>25</b>खेल, शिक्षा व विविध</span><span>210 तथ्य</span></li>
  </ul>
-</div></section>
-
-<section data-sale style="padding-top:0"><div class="wrap">
- <h2>भुगतान के बाद क्या होगा? <span class="en" style="display:inline;font-size:.6em">What happens after payment</span></h2>
- <p class="sub">पूरा काम 3 आसान कदमों में, लॉगिन या रजिस्ट्रेशन के बिना। / Three simple steps, no login needed.</p>
- <div class="feat">
-  <div><b>1️⃣ UPI से भुगतान</b><span>Razorpay के सुरक्षित पेज पर UPI, कार्ड या नेट बैंकिंग से ₹99 दें।<br>Pay ₹99 by UPI, card or net banking on Razorpay.</span></div>
-  <div><b>2️⃣ तुरंत डाउनलोड बटन</b><span>भुगतान होते ही इसी पेज पर हरा "PDF डाउनलोड करें" बटन आ जाता है।<br>A green Download button appears on this page.</span></div>
-  <div><b>3️⃣ फ़ोन में पढ़ें</b><span>PDF आपके फ़ोन में सेव होगी। एक खरीद पर 10 बार तक डाउनलोड कर सकते हैं।<br>Save it on your phone; up to 10 downloads.</span></div>
-  <div><b>🛟 पेज बंद हो गया?</b><span>Payment ID से नीचे FAQ में PDF वापस पाएँ, या WhatsApp पर मदद लें।<br>Recover it with your Payment ID below, or ask on WhatsApp.</span></div>
- </div>
-</div></section>
-
-<section style="background:#fff"><div class="wrap">
- <h2>किन परीक्षाओं के लिए? <span class="en" style="display:inline;font-size:.6em">Useful for</span></h2>
- <p class="sub">जिन परीक्षाओं में मध्यप्रदेश सामान्य ज्ञान पूछा जाता है।</p>
- <div class="for"><span>MPPSC प्रारंभिक व मुख्य</span><span>MPESB (व्यापम)</span><span>MP पुलिस आरक्षक / SI</span><span>पटवारी</span><span>MP TET</span><span>MP हाईकोर्ट</span><span>ग्रुप-4 / सहायक ग्रेड-3</span><span>नायब तहसीलदार</span></div>
+ </details>
 </div></section>
 
 <section data-sale><div class="wrap">
- <div class="cta2">
-  <div><h2>जितनी जल्दी शुरू करेंगे, परीक्षा से पहले उतनी बार दोहरा पाएँगे</h2><p style="margin:0;opacity:.9">आज PDF लें, आज ही पहला अध्याय पढ़ें · 5000 वन-लाइनर · हर तथ्य के साथ ट्रिक · 209 पेज<span class="en">Start today and you get more revision rounds before the exam.</span></p></div>
-  <button class="btn buy" data-buy>📥 अभी खरीदें ₹99</button>
- </div>
+ <h2>भुगतान के बाद <span class="en">After payment</span></h2>
+ <ol class="steps">
+  <li>UPI, कार्ड या नेट बैंकिंग से ₹99 दें<span class="en">Pay ₹99 by UPI, card or net banking</span></li>
+  <li>इसी पेज पर "PDF डाउनलोड करें" बटन आ जाएगा<span class="en">A Download button appears on this page</span></li>
+  <li>PDF फ़ोन में सेव करें, 10 बार तक डाउनलोड<span class="en">Save it on your phone, up to 10 downloads</span></li>
+ </ol>
+ <p class="note">लॉगिन या रजिस्ट्रेशन की ज़रूरत नहीं। / No login needed.</p>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap">
- <h2>अक्सर पूछे जाने वाले प्रश्न <span class="en" style="display:inline;font-size:.6em">FAQ</span></h2>
- <details><summary>खरीदने से पहले PDF देख सकते हैं? / Can I see it before buying?</summary><p>हाँ। ऊपर <a href="#sample">"पहले देखिए, फिर तय कीजिए"</a> में PDF के 5 असली पेज मुफ्त में खोलकर पढ़ें, फिर तय करें।<br><i>Yes, read 5 real inside pages for free above, then decide.</i></p></details>
+<section><div class="wrap">
+ <h2>सवाल <span class="en">FAQ</span></h2>
  <details><summary>PDF कैसे मिलेगी? / How do I get the PDF?</summary><p>भुगतान सफल होते ही इसी पेज पर हरा "PDF डाउनलोड करें" बटन आ जाता है। लॉगिन या रजिस्ट्रेशन की ज़रूरत नहीं। इसी फ़ोन/ब्राउज़र में पेज दोबारा खोलने पर भी बटन मिलेगा।<br><i>The green Download button appears on this page right after payment. No login needed.</i></p></details>
  <details><summary>क्या PDF दोबारा डाउनलोड कर सकते हैं? / Can I download again?</summary><p>हाँ, एक खरीद पर PDF कई बार (अधिकतम 10 बार) डाउनलोड कर सकते हैं।<br><i>Yes, up to 10 downloads per purchase.</i></p></details>
  <details id="recover"><summary>पेमेंट हो गया पर पेज बंद हो गया? / Paid but closed the page?</summary>
@@ -250,10 +251,10 @@ footer{background:var(--navy)}
   <div class="rec"><input id="rpid" placeholder="pay_XXXXXXXX" autocomplete="off"><input id="rwho" placeholder="ईमेल या मोबाइल / Email or phone" autocomplete="off"><button class="btn" id="rbtn">PDF पाएँ / Get PDF</button></div>
   <p class="msg" id="rmsg"></p>
  </details>
- <details><summary>मदद चाहिए? / Need help?</summary><p>नीचे दिए WhatsApp बटन से हमें संदेश भेजें। भुगतान की समस्या में Payment ID ज़रूर बताएँ।<br><i>Message us with the WhatsApp button below, with your Payment ID.</i></p></details>
+ <details><summary>मदद चाहिए? / Need help?</summary><p>नीचे WhatsApp बटन से संदेश भेजें, Payment ID के साथ।<br><i>Message us on WhatsApp below with your Payment ID.</i></p></details>
 </div></section>
 
-<section style="padding:22px 16px 30px;text-align:center;background:#f0fdf4;border-top:2px solid #16a34a"><div style="max-width:520px;margin:0 auto">
+<section style="padding:40px 16px;text-align:center"><div style="max-width:520px;margin:0 auto">
  <h3 style="margin:0 0 4px;font-size:20px">कोई समस्या? संपर्क करें</h3>
  <p style="margin:0 0 12px;color:#444;font-size:15px">Any problem? Contact us · पेमेंट या डाउनलोड में दिक्कत हो तो WhatsApp करें</p>
  <a href="https://wa.me/918770375866?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%2C%20MP%20GK%20PDF%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%AE%E0%A4%A6%E0%A4%A6%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F" target="_blank" rel="noopener" aria-label="WhatsApp पर संपर्क करें / Chat on WhatsApp" title="WhatsApp" style="display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;background:#25d366;box-shadow:0 4px 14px rgba(37,211,102,.45);text-decoration:none"><svg viewBox="0 0 32 32" width="36" height="36" fill="#fff" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.8-11 10.8zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.9 1.1 3.5.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg></a>
