@@ -33,7 +33,6 @@ const config: ExpoConfig = {
     "expo-font",
     ["expo-notifications", { color: "#19336F" }],
     "./plugins/withLocaleFilter",
-    "./plugins/withRazorpayProguard",
     ["expo-splash-screen", { image: "./assets/splash-icon.png", imageWidth: 180, backgroundColor: "#19336F" }],
   ],
   experiments: { typedRoutes: false },

@@ -21,8 +21,7 @@ import { resyncFor } from "@/services/notifications";
 import { submitAttempt } from "@/services/submit";
 import { markingText } from "@/lib/marking";
 import { LINKS } from "@/lib/config";
-import { PAY_BUTTON, UNLOCK_BUTTON, UNLOCK_TITLE, openUnlockWhatsApp, runUnlock } from "@/lib/unlock";
-import { productForSeries } from "@/services/pay";
+import { UNLOCK_BUTTON, UNLOCK_TITLE, openUnlockWhatsApp } from "@/lib/unlock";
 import type { NTest } from "@/engine/types";
 
 const L = ["A", "B", "C", "D", "E", "F"];
@@ -65,9 +64,6 @@ export default function TestScreen() {
       return (
         <Shell>
           <ErrorState message={UNLOCK_TITLE} />
-          {productForSeries(parsed.series) ? (
-            <Button title={PAY_BUTTON} onPress={() => void runUnlock(productForSeries(parsed.series)!, String(key)).then((ok) => { if (ok) void doLoad(); })} style={{ marginHorizontal: space.xl, marginBottom: space.md }} />
-          ) : null}
           <Button title={UNLOCK_BUTTON} onPress={() => openUnlockWhatsApp(String(key))} style={{ marginHorizontal: space.xl, backgroundColor: "#25D366" }} />
         </Shell>
       );

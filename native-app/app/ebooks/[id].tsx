@@ -10,7 +10,7 @@ import { radius, space, useColors } from "@/lib/theme";
 import { ebookById, ebookSamples } from "@/data/ebooks";
 import { useCtx } from "@/store/auth";
 import { ebookDownloadUrl, getSeriesToken } from "@/services/hub";
-import { PAY_BUTTON, UNLOCK_BUTTON, UNLOCK_TITLE, openUnlockWhatsApp, runUnlock } from "@/lib/unlock";
+import { UNLOCK_BUTTON, UNLOCK_TITLE, openUnlockWhatsApp } from "@/lib/unlock";
 
 export default function EbookScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -65,7 +65,6 @@ export default function EbookScreen() {
           <Card style={{ gap: space.sm, alignItems: "center" }}>
             <Lock color={c.muted} size={24} />
             <Txt w="semibold" center>{UNLOCK_TITLE}</Txt>
-            <Button title={PAY_BUTTON} onPress={() => void runUnlock(book.product, title).then((ok) => { if (ok) void owned.refetch(); })} style={{ alignSelf: "stretch" }} />
             <Button title={UNLOCK_BUTTON} onPress={() => openUnlockWhatsApp(title)} style={{ alignSelf: "stretch", backgroundColor: "#25D366" }} />
           </Card>
         )}
