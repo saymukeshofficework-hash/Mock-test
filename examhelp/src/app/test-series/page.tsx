@@ -90,6 +90,38 @@ export default async function Page() {
         </div>
         <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
       </Link>
+      <Link href="/rrb-alp-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>
+          <p className="mt-1 text-lg font-extrabold text-brand-900">{lang === "hi" ? "RRB ALP CBT-1 — 25 फुल मॉक टेस्ट" : "RRB ALP CBT-1 — 25 full mock tests"}</p>
+          <p className="mt-1 text-sm text-ink-600">{lang === "hi" ? "75 प्रश्न · 60 मिनट · हिंदी/English · टेस्ट 1 फ्री" : "75 Qs · 60 min · Hindi/English · Test 1 free"}</p>
+        </div>
+        <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
+      </Link>
+      <Link href="/rrb-group-d-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>
+          <p className="mt-1 text-lg font-extrabold text-brand-900">{lang === "hi" ? "RRB ग्रुप D — 25 फुल मॉक टेस्ट" : "RRB Group D — 25 full mock tests"}</p>
+          <p className="mt-1 text-sm text-ink-600">{lang === "hi" ? "100 प्रश्न · 90 मिनट · हिंदी/English · टेस्ट 1 फ्री" : "100 Qs · 90 min · Hindi/English · Test 1 free"}</p>
+        </div>
+        <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
+      </Link>
+      <Link href="/rpf-constable-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>
+          <p className="mt-1 text-lg font-extrabold text-brand-900">{lang === "hi" ? "RPF कांस्टेबल — 25 फुल मॉक टेस्ट" : "RPF Constable — 25 full mock tests"}</p>
+          <p className="mt-1 text-sm text-ink-600">{lang === "hi" ? "120 प्रश्न · 90 मिनट · हिंदी/English · टेस्ट 1 फ्री" : "120 Qs · 90 min · Hindi/English · Test 1 free"}</p>
+        </div>
+        <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
+      </Link>
+      <Link href="/ssc-cgl-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>
+          <p className="mt-1 text-lg font-extrabold text-brand-900">{lang === "hi" ? "SSC CGL टियर-1 — 25 फुल मॉक टेस्ट" : "SSC CGL Tier-I — 25 full mock tests"}</p>
+          <p className="mt-1 text-sm text-ink-600">{lang === "hi" ? "100 प्रश्न · 4 × 15 मिनट · हिंदी/English · टेस्ट 1 फ्री" : "100 Qs · 4 × 15 min · Hindi/English · Test 1 free"}</p>
+        </div>
+        <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
+      </Link>
       <Link href="/mp-panchayat-sachiv-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>

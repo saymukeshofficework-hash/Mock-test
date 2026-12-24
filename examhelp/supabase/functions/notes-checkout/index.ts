@@ -5,7 +5,6 @@
 // SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY are provided by the platform.
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "npm:@supabase/supabase-js@2";
-import { makeSscMtsTest, validateSscMtsSeries } from "./sscmts-generator.ts";
 
 // kind "pdf": one private file in bucket "notes"; kind "tests": unlocks private test files in bucket "tests";
 // kind "combo": the PDF in `file` + the test series (bucket "tests", folder TESTS_FOLDER)
@@ -119,6 +118,34 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     file: "rrbsm", // private bucket "tests": rrbsm/02.json … rrbsm/25.json; test 1 is public
     downloadName: "",
     title: "RRB स्टेशन मास्टर — 25 मॉक टेस्ट / RRB Station Master — 25 Mock Tests",
+  },
+  "rrbalp-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "rrbalp", // private bucket "tests": rrbalp/02.json … rrbalp/25.json; test 1 is public
+    downloadName: "",
+    title: "RRB ALP CBT-1 — 25 मॉक टेस्ट / RRB ALP CBT-1 — 25 Mock Tests",
+  },
+  "rrbgd-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "rrbgd", // private bucket "tests": rrbgd/02.json … rrbgd/25.json; test 1 is public
+    downloadName: "",
+    title: "RRB ग्रुप D — 25 मॉक टेस्ट / RRB Group D — 25 Mock Tests",
+  },
+  "rrbrpf-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "rrbrpf", // private bucket "tests": rrbrpf/02.json … rrbrpf/25.json; test 1 is public
+    downloadName: "",
+    title: "RPF कांस्टेबल — 25 मॉक टेस्ट / RPF Constable — 25 Mock Tests",
+  },
+  "ssccgl-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "ssccgl", // private bucket "tests": ssccgl/02.json … ssccgl/25.json; test 1 is public
+    downloadName: "",
+    title: "SSC CGL टियर-1 — 25 मॉक टेस्ट / SSC CGL Tier-I — 25 Mock Tests",
   },
   "sscmts-tests": {
     amount: 9900,
@@ -460,11 +487,6 @@ Deno.serve(async (req) => {
       if (p.kind === "tet") return json({ ready, amount: p.amount });
       if (p.kind === "tests") {
         const dir = p.also?.includes(String(body.series ?? "")) ? String(body.series) : p.file;
-        // SSC MTS Tests 2–25 are generated server-side after paid-token verification.
-        if (body.product === "sscmts-tests") {
-          const validation = validateSscMtsSeries();
-          return json({ ready: ready && validation.ok, amount: p.amount, tests: validation.ok ? Array.from({ length: 24 }, (_, i) => i + 2) : [] });
-        }
         // MP Gramin Bank papers 2–25 are generated server-side after token verification,
         // so they do not need individual objects in the private storage bucket.
         if (body.product === "mpgrb-tests") {
@@ -687,9 +709,6 @@ Deno.serve(async (req) => {
       // each token only opens its own series folder (combo tokens → the AG-3 series)
       const folder = p.kind !== "tests" ? (p.tests ?? TESTS_FOLDER) : p.also?.includes(String(body.series ?? "")) ? String(body.series) : p.file;
       if (body.series && body.series !== folder) return json({ error: "wrong_series" }, 403);
-      if (folder === "sscmts" && n >= 2 && n <= 25) {
-        return json(makeSscMtsTest(n), 200);
-      }
       const { data, error } = await db.storage.from("tests").download(`${folder}/${String(n).padStart(2, "0")}.json`);
       if (error || !data) return json({ error: "no_test" }, 404);
       return new Response(await data.text(), { headers: { ...cors, "Content-Type": "application/json", "Cache-Control": "private, max-age=600" } });
