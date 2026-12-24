@@ -29,6 +29,8 @@ const SERIES = [
   { id: "forest", label: "MP Forest Guard / Jail Prahari (forest)" },
   { id: "tetv3", label: "MP TET Varg-3 (tetv3)" },
   { id: "tetv2", label: "MP TET Varg-2 (tetv2)" },
+  { id: "abkari", label: "MP Abkari Arakshak (abkari)" },
+  { id: "pnst", label: "MP PNST (pnst)" },
   { id: "sscmts", label: "SSC MTS (sscmts)" },
   { id: "sscgd", label: "SSC GD (sscgd)" },
   { id: "netp1", label: "UGC NET Paper 1 (netp1)" },

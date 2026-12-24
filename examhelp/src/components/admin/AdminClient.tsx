@@ -52,6 +52,8 @@ const PRODUCT: Record<string, string> = {
   "forest-tests": "MP Forest Guard / Jail Prahari — 25 tests",
   "tetv3-tests": "MP TET Varg-3 — 25 tests",
   "tetv2-tests": "MP TET Varg-2 — 25 tests",
+  "abkari-tests": "MP Abkari Arakshak — 25 tests",
+  "pnst-tests": "MP PNST — 25 tests",
   "sscgd-tests": "SSC GD — 25 tests",
   "ugcnet-tests": "UGC NET Paper 1 + English P2 — 50 tests",
   "uptet-tests": "UPTET 2026 — 25 tests",

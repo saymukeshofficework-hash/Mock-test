@@ -182,6 +182,20 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     downloadName: "",
     title: "MP TET वर्ग-2 — 25 मॉक टेस्ट / MP TET Varg-2 — 25 Mock Tests",
   },
+  "abkari-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "abkari", // private bucket "tests": abkari/02.json … abkari/25.json; test 1 is public
+    downloadName: "",
+    title: "MP आबकारी आरक्षक — 25 मॉक टेस्ट / MP Abkari Arakshak — 25 Mock Tests",
+  },
+  "pnst-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "pnst", // private bucket "tests": pnst/02.json … pnst/25.json; test 1 is public
+    downloadName: "",
+    title: "MP PNST — 25 मॉक टेस्ट / MP PNST — 25 Mock Tests",
+  },
   "sscmts-tests": {
     amount: 9900,
     kind: "tests",

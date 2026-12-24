@@ -23,6 +23,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/rrb-ntpc-graduate-mock-tests", priority: 0.8, freq: "weekly" },
     { path: "/rrb-ntpc-undergraduate-mock-tests", priority: 0.8, freq: "weekly" },
     { path: "/rrb-station-master-mock-tests", priority: 0.8, freq: "weekly" },
+    { path: "/mp-abkari-arakshak-mock-tests", priority: 0.8, freq: "weekly" },
+    { path: "/mp-pnst-mock-tests", priority: 0.8, freq: "weekly" },
     { path: "/rrb-paramedical-mock-tests", priority: 0.8, freq: "weekly" },
     { path: "/ssc-chsl-mock-tests", priority: 0.8, freq: "weekly" },
     { path: "/mp-forest-guard-jail-prahari-mock-tests", priority: 0.8, freq: "weekly" },

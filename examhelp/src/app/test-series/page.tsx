@@ -90,6 +90,22 @@ export default async function Page() {
         </div>
         <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
       </Link>
+      <Link href="/mp-abkari-arakshak-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>
+          <p className="mt-1 text-lg font-extrabold text-brand-900">{lang === "hi" ? "MP आबकारी आरक्षक — 25 मॉक टेस्ट" : "MP Abkari Arakshak (Excise Constable) — 25 Mock Tests"}</p>
+          <p className="mt-1 text-sm text-ink-600">{lang === "hi" ? "100 प्रश्न · 120 मिनट · हिंदी/English · टेस्ट 1 फ्री" : "100 Qs · 120 min · Hindi/English · Test 1 free"}</p>
+        </div>
+        <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
+      </Link>
+      <Link href="/mp-pnst-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>
+          <p className="mt-1 text-lg font-extrabold text-brand-900">{lang === "hi" ? "MP PNST (प्री नर्सिंग सिलेक्शन टेस्ट) — 25 मॉक टेस्ट" : "MP PNST (Pre-Nursing Selection Test) — 25 Mock Tests"}</p>
+          <p className="mt-1 text-sm text-ink-600">{lang === "hi" ? "100 प्रश्न · 120 मिनट · हिंदी/English · टेस्ट 1 फ्री" : "100 Qs · 120 min · Hindi/English · Test 1 free"}</p>
+        </div>
+        <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
+      </Link>
       <Link href="/rrb-paramedical-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>
