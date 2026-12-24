@@ -1,0 +1,11 @@
+import { MockTestList } from "@/components/mock/MockTestList";
+import { pageMeta } from "@/lib/seo";
+export const metadata = pageMeta({
+  title: "RRB ALP CBT-1 Mock Test — 25 Full Tests (Hindi/English)",
+  description:
+    "RRB ALP (सहायक लोको पायलट) CBT-1 के 25 फुल मॉक टेस्ट — हर टेस्ट 75 प्रश्न · 60 मिनट: गणित, मानसिक क्षमता, सामान्य विज्ञान, हिंदी/English। टेस्ट 1 फ्री, बाकी 24 टेस्ट ₹99 में। 25 full mock tests for RRB ALP CBT-1 (CEN 01/2026 pattern): 75 questions each, Test 1 free, the rest ₹99.",
+  path: "/rrb-alp-mock-tests",
+});
+export default function Page() {
+  return <MockTestList series="rrbalp" />;
+}

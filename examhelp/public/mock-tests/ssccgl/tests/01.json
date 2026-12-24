@@ -1,0 +1,2339 @@
+{
+ "test": 1,
+ "title": {
+  "hi": "SSC CGL टियर-1 — मॉक टेस्ट 1",
+  "en": "SSC CGL Tier-I — Mock Test 1"
+ },
+ "sections": [
+  {
+   "key": "re",
+   "label": {
+    "hi": "सामान्य बुद्धि एवं तर्क (General Intelligence and Reasoning)",
+    "en": "General Intelligence and Reasoning"
+   }
+  },
+  {
+   "key": "ga",
+   "label": {
+    "hi": "सामान्य जागरूकता (General Awareness)",
+    "en": "General Awareness"
+   }
+  },
+  {
+   "key": "qa",
+   "label": {
+    "hi": "मात्रात्मक योग्यता (Quantitative Aptitude)",
+    "en": "Quantitative Aptitude"
+   }
+  },
+  {
+   "key": "en",
+   "label": {
+    "hi": "अंग्रेज़ी बोध (English Comprehension)",
+    "en": "English Comprehension"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "s": "re",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "en": "If '+' means '×', '−' means '−', '×' means '+', '÷' means '÷', then what will be the value of the following expression?\n20 × 16 − 10 ÷ 12 + 18",
+    "hi": "यदि '+' का अर्थ '×' है, '−' का अर्थ '−' है, '×' का अर्थ '+' है, '÷' का अर्थ '÷' है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n20 × 16 − 10 ÷ 12 + 18"
+   },
+   "o": {
+    "hi": [
+     "21",
+     "18",
+     "27",
+     "25"
+    ],
+    "en": [
+     "21",
+     "18",
+     "27",
+     "25"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Three of the following four words are alike in a certain way and one is different. Select the odd one.",
+    "hi": "निम्नलिखित चार शब्दों में से तीन किसी प्रकार एक समान हैं और एक भिन्न है। भिन्न शब्द का चयन कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "कमल",
+     "बरगद",
+     "गेंदा",
+     "गुलाब"
+    ],
+    "en": [
+     "Lotus",
+     "Banyan",
+     "Marigold",
+     "Rose"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Statement: M ≥ S = T ≥ J = Q\nConclusions: I. S = Q  II. S = J\nWhich of the conclusions is/are definitely true?",
+    "hi": "कथन: M ≥ S = T ≥ J = Q\nनिष्कर्ष: I. S = Q  II. S = J\nकौन सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?"
+   },
+   "o": {
+    "hi": [
+     "न तो I और न ही II सत्य है",
+     "I और II दोनों सत्य हैं",
+     "केवल II सत्य है",
+     "केवल I सत्य है"
+    ],
+    "en": [
+     "Neither I nor II is true",
+     "Both I and II are true",
+     "Only II is true",
+     "Only I is true"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Ravi walks 12 km towards East, then turns left and walks 12 km, then turns left and walks 12 km. How far is he from the starting point?",
+    "hi": "रवि पूर्व दिशा में 12 किमी चलता है, फिर बाएँ मुड़कर 12 किमी चलता है, फिर बाएँ मुड़कर 12 किमी चलता है। वह आरंभिक बिंदु से कितनी दूर है?"
+   },
+   "o": {
+    "hi": [
+     "12 किमी",
+     "13 किमी",
+     "14 किमी",
+     "11 किमी"
+    ],
+    "en": [
+     "12 km",
+     "13 km",
+     "14 km",
+     "11 km"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "In a row of students, Rekha is 21st from the left end and 18th from the right end. How many students are there in the row?",
+    "hi": "विद्यार्थियों की एक पंक्ति में रेखा बाएँ छोर से 21वें और दाएँ छोर से 18वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?"
+   },
+   "o": {
+    "hi": [
+     "38",
+     "40",
+     "37",
+     "39"
+    ],
+    "en": [
+     "38",
+     "40",
+     "37",
+     "39"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "How many 1s in the following sequence are immediately preceded by 7 but NOT immediately followed by 4?\n7 2 9 7 7 2 7 1 4 1 5 4 7 1 1 1 3 7 1 7 7 1 9 7",
+    "hi": "निम्नलिखित अनुक्रम में ऐसे कितने 1 हैं जिनके ठीक पहले 7 है, परंतु ठीक बाद 4 नहीं है?\n7 2 9 7 7 2 7 1 4 1 5 4 7 1 1 1 3 7 1 7 7 1 9 7"
+   },
+   "o": {
+    "hi": [
+     "3",
+     "4",
+     "2",
+     "5"
+    ],
+    "en": [
+     "3",
+     "4",
+     "2",
+     "5"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "en": "In a certain code, 'INDIA' is coded as 98. How will 'GARDEN' be coded in the same code?",
+    "hi": "एक निश्चित कूट में 'INDIA' को 98 के रूप में कूटबद्ध किया जाता है। उसी कूट में 'GARDEN' को कैसे कूटबद्ध किया जाएगा?"
+   },
+   "o": {
+    "hi": [
+     "119",
+     "113",
+     "116",
+     "111"
+    ],
+    "en": [
+     "119",
+     "113",
+     "116",
+     "111"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Select the option that is related to the third word in the same way as the second word is related to the first word.\nModest : Arrogant :: Generous : ?",
+    "hi": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है।\nविनम्र : अहंकारी :: उदार : ?"
+   },
+   "o": {
+    "hi": [
+     "कंजूस",
+     "धनी",
+     "सहायक",
+     "दयालु"
+    ],
+    "en": [
+     "Miserly",
+     "Rich",
+     "Helpful",
+     "Kind"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "In a certain code language, 'EAGLE' is written as 'FCHNF'. How will 'KANPUR' be written in that language?",
+    "hi": "एक निश्चित कूट भाषा में 'EAGLE' को 'FCHNF' लिखा जाता है। उसी भाषा में 'KANPUR' को कैसे लिखा जाएगा?"
+   },
+   "o": {
+    "hi": [
+     "LCOSVT",
+     "KCORVT",
+     "LCORVT",
+     "TVROCK"
+    ],
+    "en": [
+     "LCOSVT",
+     "KCORVT",
+     "LCORVT",
+     "TVROCK"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Select the letter-cluster that can replace the question mark (?) in the following series.\nCQ, EP, GO, IN, ?",
+    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सा अक्षर-समूह आएगा?\nCQ, EP, GO, IN, ?"
+   },
+   "o": {
+    "hi": [
+     "KM",
+     "KO",
+     "JM",
+     "MM"
+    ],
+    "en": [
+     "KM",
+     "KO",
+     "JM",
+     "MM"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first.\nJNH : HLF :: BGD : ?",
+    "hi": "उस विकल्प का चयन कीजिए जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले से संबंधित है।\nJNH : HLF :: BGD : ?"
+   },
+   "o": {
+    "hi": [
+     "ADY",
+     "BGD",
+     "CFA",
+     "ZEB"
+    ],
+    "en": [
+     "ADY",
+     "BGD",
+     "CFA",
+     "ZEB"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "A clock shows the time 2:05. What time will its mirror image (mirror placed vertically) show?",
+    "hi": "एक घड़ी 2:05 का समय दिखा रही है। उसके दर्पण प्रतिबिंब (दर्पण ऊर्ध्वाधर रखा गया) में कौन-सा समय दिखेगा?"
+   },
+   "o": {
+    "hi": [
+     "9:55",
+     "10:55",
+     "2:55",
+     "9:25"
+    ],
+    "en": [
+     "9:55",
+     "10:55",
+     "2:55",
+     "9:25"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the option that is related to the third word in the same way as the second word is related to the first word.\nFish : Gills :: Human : ?",
+    "hi": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दूसरा शब्द पहले शब्द से संबंधित है।\nमछली : गलफड़े :: मनुष्य : ?"
+   },
+   "o": {
+    "hi": [
+     "त्वचा",
+     "गुर्दे",
+     "फेफड़े",
+     "हृदय"
+    ],
+    "en": [
+     "Skin",
+     "Kidneys",
+     "Lungs",
+     "Heart"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Which word will come second if the following words are arranged in the order in which they appear in an English dictionary?\nRocket, Rabbit, Remedy, Rapid, Rescue",
+    "hi": "यदि निम्नलिखित शब्दों को अंग्रेज़ी शब्दकोश में आने वाले क्रम में व्यवस्थित किया जाए, तो कौन-सा शब्द दूसरे स्थान पर आएगा?\nRocket, Rabbit, Remedy, Rapid, Rescue"
+   },
+   "o": {
+    "hi": [
+     "Remedy",
+     "Rocket",
+     "Rapid",
+     "Rescue"
+    ],
+    "en": [
+     "Remedy",
+     "Rocket",
+     "Rapid",
+     "Rescue"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the number that can replace the question mark (?) in the following series.\n19, 26, ?, 58, 83, 114",
+    "hi": "उस संख्या का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आ सकती है।\n19, 26, ?, 58, 83, 114"
+   },
+   "o": {
+    "hi": [
+     "45",
+     "51",
+     "33",
+     "39"
+    ],
+    "en": [
+     "45",
+     "51",
+     "33",
+     "39"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the number that can replace the question mark (?) in the following table, where each row follows the same rule.\nRows: 7, 11, 60 | 7, 7, ? | 11, 7, 128",
+    "hi": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी? प्रत्येक पंक्ति एक ही नियम का पालन करती है।\nपंक्तियाँ: 7, 11, 60 | 7, 7, ? | 11, 7, 128"
+   },
+   "o": {
+    "hi": [
+     "57",
+     "14",
+     "49",
+     "56"
+    ],
+    "en": [
+     "57",
+     "14",
+     "49",
+     "56"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the number-pair in which the two numbers are NOT related in the same way as the numbers of the other pairs.",
+    "hi": "उस संख्या-युग्म का चयन कीजिए जिसमें दोनों संख्याएँ उसी प्रकार संबंधित नहीं हैं जिस प्रकार अन्य युग्मों की संख्याएँ संबंधित हैं।"
+   },
+   "o": {
+    "hi": [
+     "(2, 5)",
+     "(7, 51)",
+     "(4, 17)",
+     "(5, 26)"
+    ],
+    "en": [
+     "(2, 5)",
+     "(7, 51)",
+     "(4, 17)",
+     "(5, 26)"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the correct sequence in which the following words would appear in an English dictionary.\n1. Symbol\n2. Safety\n3. Strong\n4. Strand",
+    "hi": "उस सही क्रम का चयन कीजिए जिसमें निम्नलिखित शब्द अंग्रेज़ी शब्दकोश में आएँगे।\n1. Symbol\n2. Safety\n3. Strong\n4. Strand"
+   },
+   "o": {
+    "hi": [
+     "4, 2, 1, 3",
+     "2, 4, 1, 3",
+     "2, 4, 3, 1",
+     "1, 4, 2, 3"
+    ],
+    "en": [
+     "4, 2, 1, 3",
+     "2, 4, 1, 3",
+     "2, 4, 3, 1",
+     "1, 4, 2, 3"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n10 : 990 :: 6 : ?",
+    "hi": "उस संख्या का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है।\n10 : 990 :: 6 : ?"
+   },
+   "o": {
+    "hi": [
+     "216",
+     "211",
+     "210",
+     "209"
+    ],
+    "en": [
+     "216",
+     "211",
+     "210",
+     "209"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "en": "In a certain code language, 'PLANET' is written as '80'. How will 'VALLEY' be written in that language?",
+    "hi": "एक निश्चित कूट भाषा में 'PLANET' को '80' लिखा जाता है। उसी भाषा में 'VALLEY' को कैसे लिखा जाएगा?"
+   },
+   "o": {
+    "hi": [
+     "86",
+     "89",
+     "71",
+     "91"
+    ],
+    "en": [
+     "86",
+     "89",
+     "71",
+     "91"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd one.",
+    "hi": "निम्नलिखित चार अक्षर-समूहों में से तीन किसी प्रकार से एकसमान हैं और एक भिन्न है। भिन्न का चयन कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "DEF",
+     "QRS",
+     "NOQ",
+     "PQR"
+    ],
+    "en": [
+     "DEF",
+     "QRS",
+     "NOQ",
+     "PQR"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Three of the following four words are alike in a certain way and one is different. Select the odd one.",
+    "hi": "निम्नलिखित चार शब्दों में से तीन किसी प्रकार एक समान हैं और एक भिन्न है। भिन्न शब्द का चयन कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "कबूतर",
+     "गौरैया",
+     "कौआ",
+     "चमगादड़"
+    ],
+    "en": [
+     "Pigeon",
+     "Sparrow",
+     "Crow",
+     "Bat"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "Select the number that does NOT belong to the group of the other three. (16, 27, 144, 361)",
+    "hi": "उस संख्या का चयन कीजिए जो अन्य तीन के समूह से संबंधित नहीं है। (16, 27, 144, 361)"
+   },
+   "o": {
+    "hi": [
+     "16",
+     "361",
+     "27",
+     "144"
+    ],
+    "en": [
+     "16",
+     "361",
+     "27",
+     "144"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "en": "Five persons A, D, F, G, H sit in a row facing north. H sits somewhere to the left of G. Exactly one person sits between H and A. D sits somewhere to the left of H. F sits somewhere to the left of D. H sits somewhere to the left of A. Who sits at the extreme right end?",
+    "hi": "पाँच व्यक्ति A, D, F, G, H उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। H, G के बाईं ओर कहीं बैठा है। H और A के बीच ठीक एक व्यक्ति बैठा है। D, H के बाईं ओर कहीं बैठा है। F, D के बाईं ओर कहीं बैठा है। H, A के बाईं ओर कहीं बैठा है। सबसे दाएँ छोर पर कौन बैठा है?"
+   },
+   "o": {
+    "hi": [
+     "G",
+     "H",
+     "D",
+     "A"
+    ],
+    "en": [
+     "G",
+     "H",
+     "D",
+     "A"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Which of the following words CANNOT be formed using the letters of the given word?\nDEVELOPMENT",
+    "hi": "दिए गए शब्द के अक्षरों का प्रयोग करके निम्नलिखित में से कौन-सा शब्द नहीं बनाया जा सकता?\nDEVELOPMENT"
+   },
+   "o": {
+    "hi": [
+     "NEEDLE",
+     "LEMON",
+     "MOMENT",
+     "TEMPLE"
+    ],
+    "en": [
+     "NEEDLE",
+     "LEMON",
+     "MOMENT",
+     "TEMPLE"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "'Foehn' is a warm dry wind of the:",
+    "hi": "'फ़ॉन' कहाँ की गर्म शुष्क पवन है?"
+   },
+   "o": {
+    "hi": [
+     "आल्प्स",
+     "एंडीज़",
+     "हिमालय",
+     "रॉकी"
+    ],
+    "en": [
+     "Alps",
+     "Andes",
+     "Himalayas",
+     "Rockies"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "An electric fuse wire should have:",
+    "hi": "विद्युत फ़्यूज़ के तार में क्या होना चाहिए?"
+   },
+   "o": {
+    "hi": [
+     "निम्न प्रतिरोध और उच्च गलनांक",
+     "उच्च प्रतिरोध और निम्न गलनांक",
+     "निम्न प्रतिरोध और निम्न गलनांक",
+     "उच्च प्रतिरोध और उच्च गलनांक"
+    ],
+    "en": [
+     "Low resistance and high melting point",
+     "High resistance and low melting point",
+     "Low resistance and low melting point",
+     "High resistance and high melting point"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Which pollutant forms carboxyhaemoglobin in the blood?",
+    "hi": "कौन-सा प्रदूषक रक्त में कार्बॉक्सीहीमोग्लोबिन बनाता है?"
+   },
+   "o": {
+    "hi": [
+     "सल्फ़र डाइऑक्साइड",
+     "कार्बन डाइऑक्साइड",
+     "कार्बन मोनोऑक्साइड",
+     "नाइट्रोजन डाइऑक्साइड"
+    ],
+    "en": [
+     "Sulphur dioxide",
+     "Carbon dioxide",
+     "Carbon monoxide",
+     "Nitrogen dioxide"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Pressure cookers cook food faster because:",
+    "hi": "प्रेशर कुकर में भोजन जल्दी क्यों पकता है?"
+   },
+   "o": {
+    "hi": [
+     "अधिक दाब क्वथनांक घटा देता है",
+     "भाप ठंडी होती है",
+     "ऊष्मा धीरे नष्ट होती है",
+     "अधिक दाब जल का क्वथनांक बढ़ा देता है"
+    ],
+    "en": [
+     "Higher pressure lowers the boiling point",
+     "Steam is cooler",
+     "Heat is lost slowly",
+     "Higher pressure raises the boiling point of water"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The general formula of alkynes (one triple bond) is:",
+    "hi": "ऐल्काइन (एक त्रिबंध वाले) का सामान्य सूत्र है:"
+   },
+   "o": {
+    "hi": [
+     "CnHn",
+     "CnH2n+2",
+     "CnH2n−2",
+     "CnH2n"
+    ],
+    "en": [
+     "CnHn",
+     "CnH2n+2",
+     "CnH2n−2",
+     "CnH2n"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Unemployment that arises when workers move between jobs is called:",
+    "hi": "नौकरी बदलने के बीच होने वाली बेरोज़गारी क्या कहलाती है?"
+   },
+   "o": {
+    "hi": [
+     "मौसमी बेरोज़गारी",
+     "चक्रीय बेरोज़गारी",
+     "संरचनात्मक बेरोज़गारी",
+     "घर्षणात्मक बेरोज़गारी"
+    ],
+    "en": [
+     "Seasonal unemployment",
+     "Cyclical unemployment",
+     "Structural unemployment",
+     "Frictional unemployment"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Which is the deepest lake in the world?",
+    "hi": "विश्व की सबसे गहरी झील कौन-सी है?"
+   },
+   "o": {
+    "hi": [
+     "बैकाल झील",
+     "विक्टोरिया झील",
+     "सुपीरियर झील",
+     "कैस्पियन सागर"
+    ],
+    "en": [
+     "Lake Baikal",
+     "Lake Victoria",
+     "Lake Superior",
+     "Caspian Sea"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "The Inter-State Council is provided for under:",
+    "hi": "अंतर-राज्य परिषद का प्रावधान किस अनुच्छेद में है?"
+   },
+   "o": {
+    "hi": [
+     "अनुच्छेद 263",
+     "अनुच्छेद 249",
+     "अनुच्छेद 262",
+     "अनुच्छेद 280"
+    ],
+    "en": [
+     "Article 263",
+     "Article 249",
+     "Article 262",
+     "Article 280"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Which Mauryan ruler embraced Jainism and went to Shravanabelagola?",
+    "hi": "किस मौर्य शासक ने जैन धर्म अपनाया और श्रवणबेलगोला गए?"
+   },
+   "o": {
+    "hi": [
+     "दशरथ",
+     "अशोक",
+     "चंद्रगुप्त मौर्य",
+     "बिंदुसार"
+    ],
+    "en": [
+     "Dasharatha",
+     "Ashoka",
+     "Chandragupta Maurya",
+     "Bindusara"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The Rampa rebellion (1922-24) was led by:",
+    "hi": "रंपा विद्रोह (1922-24) का नेतृत्व किसने किया?"
+   },
+   "o": {
+    "hi": [
+     "तात्या टोपे",
+     "बिरसा मुंडा",
+     "अल्लूरी सीताराम राजू",
+     "सिद्धू मुर्मू"
+    ],
+    "en": [
+     "Tantia Tope",
+     "Birsa Munda",
+     "Alluri Sitarama Raju",
+     "Sidhu Murmu"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Double fertilisation is a characteristic feature of:",
+    "hi": "द्विनिषेचन किसकी विशेषता है?"
+   },
+   "o": {
+    "hi": [
+     "अनावृतबीजी",
+     "ब्रायोफ़ाइट",
+     "आवृतबीजी",
+     "टेरिडोफ़ाइट"
+    ],
+    "en": [
+     "Gymnosperms",
+     "Bryophytes",
+     "Angiosperms",
+     "Pteridophytes"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "The 1887 Madras session of the Indian National Congress was presided over by:",
+    "hi": "भारतीय राष्ट्रीय कांग्रेस के 1887 मद्रास अधिवेशन की अध्यक्षता किसने की?"
+   },
+   "o": {
+    "hi": [
+     "दादाभाई नौरोजी",
+     "जॉर्ज यूल",
+     "रासबिहारी घोष",
+     "बदरुद्दीन तैयबजी"
+    ],
+    "en": [
+     "Dadabhai Naoroji",
+     "George Yule",
+     "Rash Behari Ghosh",
+     "Badruddin Tyabji"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The Vernacular Press Act, 1878 was passed during the tenure of Governor-General/Viceroy:",
+    "hi": "वर्नाक्युलर प्रेस अधिनियम, 1878 किस गवर्नर-जनरल/वायसराय के कार्यकाल में पारित हुआ?"
+   },
+   "o": {
+    "hi": [
+     "लॉर्ड विलियम बेंटिक",
+     "लॉर्ड वेलेज़्ली",
+     "लॉर्ड लिटन",
+     "लॉर्ड कैनिंग"
+    ],
+    "en": [
+     "Lord William Bentinck",
+     "Lord Wellesley",
+     "Lord Lytton",
+     "Lord Canning"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The 'Mango showers' are pre-monsoon showers common in:",
+    "hi": "'आम्र वर्षा' (मैंगो शावर) किस क्षेत्र में मानसून-पूर्व वर्षा है?"
+   },
+   "o": {
+    "hi": [
+     "राजस्थान",
+     "पंजाब",
+     "केरल और कर्नाटक",
+     "असम"
+    ],
+    "en": [
+     "Rajasthan",
+     "Punjab",
+     "Kerala and Karnataka",
+     "Assam"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Which country hosted the first FIFA World Cup in 1930?",
+    "hi": "1930 का पहला फ़ीफ़ा विश्व कप किस देश ने आयोजित किया?"
+   },
+   "o": {
+    "hi": [
+     "उरुग्वे",
+     "ब्राज़ील",
+     "फ्रांस",
+     "इटली"
+    ],
+    "en": [
+     "Uruguay",
+     "Brazil",
+     "France",
+     "Italy"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "The calm belt near the equator is called the:",
+    "hi": "भूमध्य रेखा के पास का शांत पेटी क्षेत्र क्या कहलाता है?"
+   },
+   "o": {
+    "hi": [
+     "अश्व अक्षांश",
+     "गरजती चालीसा",
+     "व्यापारिक पवन पेटी",
+     "डोलड्रम"
+    ],
+    "en": [
+     "Horse latitudes",
+     "Roaring forties",
+     "Trade wind belt",
+     "Doldrums"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Birju Maharaj was a renowned exponent of:",
+    "hi": "बिरजू महाराज किस कला के प्रसिद्ध कलाकार थे?"
+   },
+   "o": {
+    "hi": [
+     "भरतनाट्यम",
+     "कथक",
+     "ओडिसी",
+     "कुचिपुड़ी"
+    ],
+    "en": [
+     "Bharatanatyam",
+     "Kathak",
+     "Odissi",
+     "Kuchipudi"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Which Kannada writer's 'Heart Lamp' won the International Booker Prize 2025?",
+    "hi": "किस कन्नड़ लेखक की 'हार्ट लैंप' ने अंतरराष्ट्रीय बुकर पुरस्कार 2025 जीता?"
+   },
+   "o": {
+    "hi": [
+     "गीतांजलि श्री",
+     "विवेक शानभाग",
+     "वैदेही",
+     "बानू मुश्ताक"
+    ],
+    "en": [
+     "Geetanjali Shree",
+     "Vivek Shanbhag",
+     "Vaidehi",
+     "Banu Mushtaq"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The National Emergency proclaimed in India in 1975 was on the ground of:",
+    "hi": "भारत में 1975 का राष्ट्रीय आपातकाल किस आधार पर घोषित हुआ?"
+   },
+   "o": {
+    "hi": [
+     "बाह्य आक्रमण",
+     "युद्ध",
+     "आंतरिक अशांति",
+     "वित्तीय अस्थिरता"
+    ],
+    "en": [
+     "External aggression",
+     "War",
+     "Internal disturbance",
+     "Financial instability"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "A Supreme Court judge can be removed by the President on the basis of:",
+    "hi": "सर्वोच्च न्यायालय के न्यायाधीश को राष्ट्रपति किस आधार पर हटा सकते हैं?"
+   },
+   "o": {
+    "hi": [
+     "केंद्रीय मंत्रिमंडल के प्रस्ताव",
+     "मुख्य न्यायाधीश के आदेश",
+     "जनमत संग्रह",
+     "संसद के दोनों सदनों द्वारा विशेष बहुमत से पारित समावेदन"
+    ],
+    "en": [
+     "A resolution of the Union Cabinet",
+     "An order of the Chief Justice",
+     "A referendum",
+     "An address by both Houses of Parliament with special majority"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Which body recommends the sharing of central taxes with the states?",
+    "hi": "केंद्रीय करों में राज्यों की हिस्सेदारी की सिफ़ारिश कौन-सी संस्था करती है?"
+   },
+   "o": {
+    "hi": [
+     "वित्त आयोग",
+     "लोक लेखा समिति",
+     "जीएसटी परिषद",
+     "नीति आयोग"
+    ],
+    "en": [
+     "Finance Commission",
+     "Public Accounts Committee",
+     "GST Council",
+     "NITI Aayog"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Which organ produces the hormone erythropoietin that stimulates RBC production?",
+    "hi": "कौन-सा अंग लाल रक्त कोशिका उत्पादन को प्रेरित करने वाला एरिथ्रोपोइटिन हॉर्मोन बनाता है?"
+   },
+   "o": {
+    "hi": [
+     "प्लीहा",
+     "हृदय",
+     "यकृत",
+     "वृक्क"
+    ],
+    "en": [
+     "Spleen",
+     "Heart",
+     "Liver",
+     "Kidney"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "'Indra-2025' was a bilateral naval exercise between India and:",
+    "hi": "'इंद्र-2025' भारत और किस देश के बीच द्विपक्षीय नौसैनिक अभ्यास था?"
+   },
+   "o": {
+    "hi": [
+     "रूस",
+     "जापान",
+     "फ़्रांस",
+     "संयुक्त राज्य अमेरिका"
+    ],
+    "en": [
+     "Russia",
+     "Japan",
+     "France",
+     "USA"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "A market dominated by a few large sellers is called:",
+    "hi": "कुछ बड़े विक्रेताओं के प्रभुत्व वाला बाज़ार क्या कहलाता है?"
+   },
+   "o": {
+    "hi": [
+     "एक-क्रेताधिकार",
+     "पूर्ण प्रतियोगिता",
+     "एकाधिकार",
+     "अल्पाधिकार"
+    ],
+    "en": [
+     "Monopsony",
+     "Perfect competition",
+     "Monopoly",
+     "Oligopoly"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Which Article of the Indian Constitution deals with Amendment of the Constitution?",
+    "hi": "भारतीय संविधान का कौन-सा अनुच्छेद संविधान में संशोधन से संबंधित है?"
+   },
+   "o": {
+    "hi": [
+     "21A",
+     "368",
+     "17",
+     "51A"
+    ],
+    "en": [
+     "21A",
+     "368",
+     "17",
+     "51A"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Find the value of (√10 + √5)² + (√10 − √5)².",
+    "hi": "(√10 + √5)² + (√10 − √5)² का मान ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "30",
+     "28",
+     "34",
+     "15"
+    ],
+    "en": [
+     "30",
+     "28",
+     "34",
+     "15"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "en": "Ramesh can complete a work in 15 days and Manoj in 45 days. In how many days will they finish it working together?",
+    "hi": "रमेश किसी काम को 15 दिन में और मनोज उसी काम को 45 दिन में पूरा कर सकता है। दोनों मिलकर वह काम कितने दिन में पूरा करेंगे?"
+   },
+   "o": {
+    "hi": [
+     "30 दिन",
+     "11.25 दिन",
+     "13.25 दिन",
+     "12.25 दिन"
+    ],
+    "en": [
+     "30 days",
+     "11.25 days",
+     "13.25 days",
+     "12.25 days"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "What is the maximum value of 5 sin θ + 12 cos θ + 3?",
+    "hi": "5 sin θ + 12 cos θ + 3 का अधिकतम मान क्या है?"
+   },
+   "o": {
+    "hi": [
+     "17",
+     "15",
+     "20",
+     "16"
+    ],
+    "en": [
+     "17",
+     "15",
+     "20",
+     "16"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "A shopkeeper claims to sell at cost price but uses a weight of 960 g instead of 1 kg. What is his gain percentage?",
+    "hi": "एक दुकानदार क्रय मूल्य पर बेचने का दावा करता है, परंतु 1 किग्रा के स्थान पर 960 ग्राम के बाट का प्रयोग करता है। उसका लाभ प्रतिशत कितना है?"
+   },
+   "o": {
+    "hi": [
+     "5 1/6%",
+     "6 2/3%",
+     "4%",
+     "4 1/6%"
+    ],
+    "en": [
+     "5 1/6%",
+     "6 2/3%",
+     "4%",
+     "4 1/6%"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "In what ratio must rice costing ₹36 per kg be mixed with rice costing ₹64 per kg so that the mixture costs ₹56 per kg?",
+    "hi": "₹36 प्रति किग्रा वाले चावल को ₹64 प्रति किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹56 प्रति किग्रा हो?"
+   },
+   "o": {
+    "hi": [
+     "2 : 6",
+     "2 : 5",
+     "5 : 2",
+     "3 : 5"
+    ],
+    "en": [
+     "2 : 6",
+     "2 : 5",
+     "5 : 2",
+     "3 : 5"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "The marked price of a cooler is ₹5300. Two successive discounts of 25% and 20% are given. What is the selling price?",
+    "hi": "एक कूलर का अंकित मूल्य ₹5300 है। उस पर 25% और 20% की दो क्रमागत छूट दी जाती हैं। विक्रय मूल्य कितना है?"
+   },
+   "o": {
+    "hi": [
+     "₹3180",
+     "₹3445",
+     "₹2915",
+     "₹3130"
+    ],
+    "en": [
+     "₹3180",
+     "₹3445",
+     "₹2915",
+     "₹3130"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "Find the mean proportional between 12 and 48.",
+    "hi": "12 और 48 का मध्यानुपाती ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "30",
+     "22",
+     "24",
+     "36"
+    ],
+    "en": [
+     "30",
+     "22",
+     "24",
+     "36"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The difference between compound interest and simple interest on a sum for 2 years at 12% per annum is ₹36. Find the sum.",
+    "hi": "किसी राशि पर 12% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ₹36 है। राशि ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "₹3500",
+     "₹1250",
+     "₹2500",
+     "₹5000"
+    ],
+    "en": [
+     "₹3500",
+     "₹1250",
+     "₹2500",
+     "₹5000"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Three bells toll at intervals of 9, 12 and 16 seconds respectively. If they toll together at 8:00 a.m., how many times will they toll together in the next 3 hours?",
+    "hi": "तीन घंटियाँ क्रमशः 9, 12 और 16 सेकंड के अंतराल पर बजती हैं। यदि वे सुबह 8:00 बजे एक साथ बजती हैं, तो अगले 3 घंटे में वे कितनी बार एक साथ बजेंगी?"
+   },
+   "o": {
+    "hi": [
+     "74",
+     "76",
+     "37",
+     "75"
+    ],
+    "en": [
+     "74",
+     "76",
+     "37",
+     "75"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "en": "Two pipes A and B can fill a tank in 8 hours and 12 hours respectively, while pipe C can empty the full tank in 12 hours. If all three are opened together, in how many hours will the tank be filled?",
+    "hi": "दो पाइप A और B एक टंकी को क्रमशः 8 घंटे और 12 घंटे में भर सकते हैं, जबकि पाइप C भरी टंकी को 12 घंटे में खाली कर सकता है। यदि तीनों एक साथ खोले जाएँ, तो टंकी कितने घंटे में भरेगी?"
+   },
+   "o": {
+    "hi": [
+     "4.8 घंटे",
+     "10 घंटे",
+     "8 घंटे",
+     "9 घंटे"
+    ],
+    "en": [
+     "4.8 hours",
+     "10 hours",
+     "8 hours",
+     "9 hours"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "An article bought for ₹1200 is sold for ₹1500. Find the gain percentage.",
+    "hi": "₹1200 में खरीदी गई एक वस्तु ₹1500 में बेची जाती है। लाभ प्रतिशत ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "27%",
+     "23%",
+     "25%",
+     "20%"
+    ],
+    "en": [
+     "27%",
+     "23%",
+     "25%",
+     "20%"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "In triangle ABC, ∠A = 47° and the exterior angle at C is 81°. Find ∠C.",
+    "hi": "त्रिभुज ABC में ∠A = 47° है और C पर बना बाह्य कोण 81° है। ∠C ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "34°",
+     "99°",
+     "133°",
+     "109°"
+    ],
+    "en": [
+     "34°",
+     "99°",
+     "133°",
+     "109°"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "en": "₹2736 is divided among three persons in the ratio 7 : 5 : 6. What is the share of the first person?",
+    "hi": "₹2736 को तीन व्यक्तियों में 7 : 5 : 6 के अनुपात में बाँटा गया। पहले व्यक्ति का हिस्सा कितना है?"
+   },
+   "o": {
+    "hi": [
+     "₹760",
+     "₹1064",
+     "₹912",
+     "₹1216"
+    ],
+    "en": [
+     "₹760",
+     "₹1064",
+     "₹912",
+     "₹1216"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "In an acute-angled triangle ABC, O is the circumcentre and ∠A = 72°. Find ∠BOC.",
+    "hi": "न्यूनकोण त्रिभुज ABC में O परिकेंद्र है और ∠A = 72° है। ∠BOC ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "144°",
+     "102°",
+     "126°",
+     "108°"
+    ],
+    "en": [
+     "144°",
+     "102°",
+     "126°",
+     "108°"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Find the area of an equilateral triangle of side 16 cm.",
+    "hi": "16 सेमी भुजा वाले समबाहु त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "128√3 सेमी²",
+     "64√3 सेमी²",
+     "64√2 सेमी²",
+     "256 सेमी²"
+    ],
+    "en": [
+     "128√3 cm²",
+     "64√3 cm²",
+     "64√2 cm²",
+     "256 cm²"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "The length of a tangent drawn from a point 29 cm away from the centre of a circle of radius 20 cm is:",
+    "hi": "20 सेमी त्रिज्या वाले वृत्त के केंद्र से 29 सेमी दूर स्थित बिंदु से खींची गई स्पर्श रेखा की लंबाई है:"
+   },
+   "o": {
+    "hi": [
+     "21 सेमी",
+     "49 सेमी",
+     "23 सेमी",
+     "9 सेमी"
+    ],
+    "en": [
+     "21 cm",
+     "49 cm",
+     "23 cm",
+     "9 cm"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "A train running at 36 km/h crosses a pole in 23 seconds. What is the length of the train?",
+    "hi": "36 किमी/घंटा की चाल से चल रही एक रेलगाड़ी एक खंभे को 23 सेकंड में पार करती है। रेलगाड़ी की लंबाई कितनी है?"
+   },
+   "o": {
+    "hi": [
+     "828 मीटर",
+     "280 मीटर",
+     "200 मीटर",
+     "230 मीटर"
+    ],
+    "en": [
+     "828 m",
+     "280 m",
+     "200 m",
+     "230 m"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Find the area of the triangle formed by the line 5x + 6y = 60 with the coordinate axes.",
+    "hi": "रेखा 5x + 6y = 60 द्वारा निर्देशांक अक्षों के साथ बनाए गए त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "63 वर्ग इकाई",
+     "22 वर्ग इकाई",
+     "120 वर्ग इकाई",
+     "60 वर्ग इकाई"
+    ],
+    "en": [
+     "63 sq units",
+     "22 sq units",
+     "120 sq units",
+     "60 sq units"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The price of an article is increased by 10% and then again by 12%. What is the net percentage increase?",
+    "hi": "एक वस्तु का मूल्य पहले 10% और फिर 12% बढ़ाया जाता है। कुल प्रतिशत वृद्धि कितनी है?"
+   },
+   "o": {
+    "hi": [
+     "26.2%",
+     "22%",
+     "23.2%",
+     "20.8%"
+    ],
+    "en": [
+     "26.2%",
+     "22%",
+     "23.2%",
+     "20.8%"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "Two cars start at the same time from two cities 440 km apart and move towards each other at 65 km/h and 45 km/h. After how many hours will they meet?",
+    "hi": "दो कारें एक साथ 440 किमी दूर स्थित दो शहरों से एक-दूसरे की ओर 65 किमी/घंटा और 45 किमी/घंटा की चाल से चलती हैं। कितने घंटे बाद वे मिलेंगी?"
+   },
+   "o": {
+    "hi": [
+     "4 घंटे",
+     "5 घंटे",
+     "6.77 घंटे",
+     "4.5 घंटे"
+    ],
+    "en": [
+     "4 hours",
+     "5 hours",
+     "6.77 hours",
+     "4.5 hours"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "en": "Find the simple interest on ₹6000 at 5% per annum for 5 years.",
+    "hi": "₹6000 पर 5% वार्षिक दर से 5 वर्ष का साधारण ब्याज ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "₹7500",
+     "₹1500",
+     "₹1800",
+     "₹1200"
+    ],
+    "en": [
+     "₹7500",
+     "₹1500",
+     "₹1800",
+     "₹1200"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "The table shows the quantity of rice (in tonnes) exported by a firm in five years.\n2018: 245  2019: 345  2020: 310  2021: 250  2022: 130\nBy how much does the total of 2018 and 2020 exceed the value in 2022?",
+    "hi": "तालिका में पाँच वर्षों में एक फर्म द्वारा निर्यात किए गए चावल की मात्रा (टन में) दर्शाई गई है।\n2018: 245  2019: 345  2020: 310  2021: 250  2022: 130\n2018 और 2020 का योग, 2022 के मान से कितना अधिक है?"
+   },
+   "o": {
+    "hi": [
+     "415",
+     "435",
+     "450",
+     "425"
+    ],
+    "en": [
+     "415",
+     "435",
+     "450",
+     "425"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "en": "What is the remainder when 13^47 is divided by 6?",
+    "hi": "13^47 को 6 से भाग देने पर शेषफल क्या होगा?"
+   },
+   "o": {
+    "hi": [
+     "2",
+     "3",
+     "1",
+     "5"
+    ],
+    "en": [
+     "2",
+     "3",
+     "1",
+     "5"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "If a + b + c = 13 and ab + bc + ca = 43, find the value of a² + b² + c².",
+    "hi": "यदि a + b + c = 13 और ab + bc + ca = 43 है, तो a² + b² + c² का मान ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "83",
+     "255",
+     "87",
+     "126"
+    ],
+    "en": [
+     "83",
+     "255",
+     "87",
+     "126"
+    ]
+   }
+  },
+  {
+   "s": "qa",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "en": "The sum of two numbers is 168 and their HCF is 14. If their LCM is 490, what is the sum of the reciprocals of the numbers?",
+    "hi": "दो संख्याओं का योग 168 और उनका म.स. 14 है। यदि उनका ल.स. 490 है, तो उनके व्युत्क्रमों का योग क्या है?"
+   },
+   "o": {
+    "hi": [
+     "1/12",
+     "6/245",
+     "12/35",
+     "18/245"
+    ],
+    "en": [
+     "1/12",
+     "6/245",
+     "12/35",
+     "18/245"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the most appropriate synonym of the given word.\nSerene",
+    "hi": "Select the most appropriate synonym of the given word.\nSerene"
+   },
+   "o": {
+    "hi": [
+     "Stormy",
+     "Composed",
+     "Frantic",
+     "Disturbed"
+    ],
+    "en": [
+     "Stormy",
+     "Composed",
+     "Frantic",
+     "Disturbed"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the most appropriate synonym of the given word.\nFragile",
+    "hi": "Select the most appropriate synonym of the given word.\nFragile"
+   },
+   "o": {
+    "hi": [
+     "Flexible",
+     "Delicate",
+     "Heavy",
+     "Sturdy"
+    ],
+    "en": [
+     "Flexible",
+     "Delicate",
+     "Heavy",
+     "Sturdy"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the most appropriate antonym of the given word.\nPermanent",
+    "hi": "Select the most appropriate antonym of the given word.\nPermanent"
+   },
+   "o": {
+    "hi": [
+     "Fixed",
+     "Temporary",
+     "Lasting",
+     "Durable"
+    ],
+    "en": [
+     "Fixed",
+     "Temporary",
+     "Lasting",
+     "Durable"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the most appropriate antonym of the given word.\nFortunate",
+    "hi": "Select the most appropriate antonym of the given word.\nFortunate"
+   },
+   "o": {
+    "hi": [
+     "Lucky",
+     "Favoured",
+     "Blessed",
+     "Unlucky"
+    ],
+    "en": [
+     "Lucky",
+     "Favoured",
+     "Blessed",
+     "Unlucky"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the most appropriate meaning of the given idiom.\nIn hot water",
+    "hi": "Select the most appropriate meaning of the given idiom.\nIn hot water"
+   },
+   "o": {
+    "hi": [
+     "In a state of confusion",
+     "In close association, usually for something wrong",
+     "In trouble",
+     "To make a bad situation worse"
+    ],
+    "en": [
+     "In a state of confusion",
+     "In close association, usually for something wrong",
+     "In trouble",
+     "To make a bad situation worse"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the most appropriate meaning of the given idiom.\nA piece of cake",
+    "hi": "Select the most appropriate meaning of the given idiom.\nA piece of cake"
+   },
+   "o": {
+    "hi": [
+     "To delay or remain undecided",
+     "To become angry",
+     "To praise oneself",
+     "Something very easy"
+    ],
+    "en": [
+     "To delay or remain undecided",
+     "To become angry",
+     "To praise oneself",
+     "Something very easy"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Select the option that can be used as a one-word substitute for the given group of words.\nA place where birds are kept",
+    "hi": "Select the option that can be used as a one-word substitute for the given group of words.\nA place where birds are kept"
+   },
+   "o": {
+    "hi": [
+     "Aviary",
+     "Posthumous",
+     "Hangar",
+     "Obsolete"
+    ],
+    "en": [
+     "Aviary",
+     "Posthumous",
+     "Hangar",
+     "Obsolete"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who knows everything",
+    "hi": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who knows everything"
+   },
+   "o": {
+    "hi": [
+     "Brittle",
+     "Agenda",
+     "Acrophobia",
+     "Omniscient"
+    ],
+    "en": [
+     "Brittle",
+     "Agenda",
+     "Acrophobia",
+     "Omniscient"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the correctly spelt word.",
+    "hi": "Select the correctly spelt word."
+   },
+   "o": {
+    "hi": [
+     "buriaucracy",
+     "bureaucraccy",
+     "bureeucracy",
+     "bureaucracy"
+    ],
+    "en": [
+     "buriaucracy",
+     "bureaucraccy",
+     "bureeucracy",
+     "bureaucracy"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Select the correctly spelt word.",
+    "hi": "Select the correctly spelt word."
+   },
+   "o": {
+    "hi": [
+     "maintenance",
+     "maintennance",
+     "meintenance",
+     "maintenence"
+    ],
+    "en": [
+     "maintenance",
+     "maintennance",
+     "meintenance",
+     "maintenence"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error.\nHe / is working / in this firm / since 2015.",
+    "hi": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error.\nHe / is working / in this firm / since 2015."
+   },
+   "o": {
+    "hi": [
+     "He",
+     "is working",
+     "in this firm",
+     "since 2015."
+    ],
+    "en": [
+     "He",
+     "is working",
+     "in this firm",
+     "since 2015."
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error.\nThough he is rich / but he / is not / happy.",
+    "hi": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error.\nThough he is rich / but he / is not / happy."
+   },
+   "o": {
+    "hi": [
+     "Though he is rich",
+     "but he",
+     "is not",
+     "happy."
+    ],
+    "en": [
+     "Though he is rich",
+     "but he",
+     "is not",
+     "happy."
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error.\nMy father / is knowing / the answer / to this question.",
+    "hi": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error.\nMy father / is knowing / the answer / to this question."
+   },
+   "o": {
+    "hi": [
+     "My father",
+     "is knowing",
+     "the answer",
+     "to this question."
+    ],
+    "en": [
+     "My father",
+     "is knowing",
+     "the answer",
+     "to this question."
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the most appropriate option to fill in the blank.\nThe more you practise, the ______ you become.",
+    "hi": "Select the most appropriate option to fill in the blank.\nThe more you practise, the ______ you become."
+   },
+   "o": {
+    "hi": [
+     "best",
+     "better",
+     "good",
+     "well"
+    ],
+    "en": [
+     "best",
+     "better",
+     "good",
+     "well"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the most appropriate option to fill in the blank.\nThe story he told was hard to ______.",
+    "hi": "Select the most appropriate option to fill in the blank.\nThe story he told was hard to ______."
+   },
+   "o": {
+    "hi": [
+     "believing",
+     "believed",
+     "believe",
+     "belief"
+    ],
+    "en": [
+     "believing",
+     "believed",
+     "believe",
+     "belief"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Select the most appropriate option to fill in the blank.\nThere is no ______ in arguing with him.",
+    "hi": "Select the most appropriate option to fill in the blank.\nThere is no ______ in arguing with him."
+   },
+   "o": {
+    "hi": [
+     "point",
+     "pointed",
+     "pointing",
+     "points"
+    ],
+    "en": [
+     "point",
+     "pointed",
+     "pointing",
+     "points"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Select the most appropriate option that can substitute the part in square brackets in the given sentence. If no substitution is required, select 'No improvement'.\nMy [brother-in-laws] are coming today.",
+    "hi": "Select the most appropriate option that can substitute the part in square brackets in the given sentence. If no substitution is required, select 'No improvement'.\nMy [brother-in-laws] are coming today."
+   },
+   "o": {
+    "hi": [
+     "brothers-in-law",
+     "brothers-in-laws",
+     "brother-in-law",
+     "No improvement"
+    ],
+    "en": [
+     "brothers-in-law",
+     "brothers-in-laws",
+     "brother-in-law",
+     "No improvement"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the most appropriate option that can substitute the part in square brackets in the given sentence. If no substitution is required, select 'No improvement'.\nThey [have reached] the airport by now.",
+    "hi": "Select the most appropriate option that can substitute the part in square brackets in the given sentence. If no substitution is required, select 'No improvement'.\nThey [have reached] the airport by now."
+   },
+   "o": {
+    "hi": [
+     "reaches",
+     "had reached",
+     "reaching",
+     "No improvement"
+    ],
+    "en": [
+     "reaches",
+     "had reached",
+     "reaching",
+     "No improvement"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the option that expresses the given sentence in passive voice.\nThe dog bit the postman.",
+    "hi": "Select the option that expresses the given sentence in passive voice.\nThe dog bit the postman."
+   },
+   "o": {
+    "hi": [
+     "The postman was bit by the dog.",
+     "The postman was bitten by the dog.",
+     "The postman had been bitten by the dog.",
+     "The postman is bitten by the dog."
+    ],
+    "en": [
+     "The postman was bit by the dog.",
+     "The postman was bitten by the dog.",
+     "The postman had been bitten by the dog.",
+     "The postman is bitten by the dog."
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the option that expresses the given sentence in indirect speech.\nThe boy said, \"I can swim across the river.\"",
+    "hi": "Select the option that expresses the given sentence in indirect speech.\nThe boy said, \"I can swim across the river.\""
+   },
+   "o": {
+    "hi": [
+     "The boy said that he can swim across the river.",
+     "The boy said that I could swim across the river.",
+     "The boy said that he could have swum across the river.",
+     "The boy said that he could swim across the river."
+    ],
+    "en": [
+     "The boy said that he can swim across the river.",
+     "The boy said that I could swim across the river.",
+     "The boy said that he could have swum across the river.",
+     "The boy said that he could swim across the river."
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 1.\nSavings are important for a secure future. A person who saves a part of his income (1)______ month is better prepared for emergencies. Banks offer various schemes that help money (2)______ over time. Young people should start saving early, as even small amounts (3)______ into a large sum after some years. At the same time, one should avoid (4)______ money on things that are not needed. Wise spending and regular saving lead to financial (5)______.",
+    "hi": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 1.\nSavings are important for a secure future. A person who saves a part of his income (1)______ month is better prepared for emergencies. Banks offer various schemes that help money (2)______ over time. Young people should start saving early, as even small amounts (3)______ into a large sum after some years. At the same time, one should avoid (4)______ money on things that are not needed. Wise spending and regular saving lead to financial (5)______."
+   },
+   "o": {
+    "hi": [
+     "each of",
+     "every",
+     "all",
+     "whole"
+    ],
+    "en": [
+     "each of",
+     "every",
+     "all",
+     "whole"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 2.\nSavings are important for a secure future. A person who saves a part of his income (1)______ month is better prepared for emergencies. Banks offer various schemes that help money (2)______ over time. Young people should start saving early, as even small amounts (3)______ into a large sum after some years. At the same time, one should avoid (4)______ money on things that are not needed. Wise spending and regular saving lead to financial (5)______.",
+    "hi": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 2.\nSavings are important for a secure future. A person who saves a part of his income (1)______ month is better prepared for emergencies. Banks offer various schemes that help money (2)______ over time. Young people should start saving early, as even small amounts (3)______ into a large sum after some years. At the same time, one should avoid (4)______ money on things that are not needed. Wise spending and regular saving lead to financial (5)______."
+   },
+   "o": {
+    "hi": [
+     "glow",
+     "grow",
+     "grown",
+     "groan"
+    ],
+    "en": [
+     "glow",
+     "grow",
+     "grown",
+     "groan"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 3.\nSavings are important for a secure future. A person who saves a part of his income (1)______ month is better prepared for emergencies. Banks offer various schemes that help money (2)______ over time. Young people should start saving early, as even small amounts (3)______ into a large sum after some years. At the same time, one should avoid (4)______ money on things that are not needed. Wise spending and regular saving lead to financial (5)______.",
+    "hi": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 3.\nSavings are important for a secure future. A person who saves a part of his income (1)______ month is better prepared for emergencies. Banks offer various schemes that help money (2)______ over time. Young people should start saving early, as even small amounts (3)______ into a large sum after some years. At the same time, one should avoid (4)______ money on things that are not needed. Wise spending and regular saving lead to financial (5)______."
+   },
+   "o": {
+    "hi": [
+     "add off",
+     "add in",
+     "add on",
+     "add up"
+    ],
+    "en": [
+     "add off",
+     "add in",
+     "add on",
+     "add up"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 4.\nSavings are important for a secure future. A person who saves a part of his income (1)______ month is better prepared for emergencies. Banks offer various schemes that help money (2)______ over time. Young people should start saving early, as even small amounts (3)______ into a large sum after some years. At the same time, one should avoid (4)______ money on things that are not needed. Wise spending and regular saving lead to financial (5)______.",
+    "hi": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 4.\nSavings are important for a secure future. A person who saves a part of his income (1)______ month is better prepared for emergencies. Banks offer various schemes that help money (2)______ over time. Young people should start saving early, as even small amounts (3)______ into a large sum after some years. At the same time, one should avoid (4)______ money on things that are not needed. Wise spending and regular saving lead to financial (5)______."
+   },
+   "o": {
+    "hi": [
+     "waiting",
+     "wishing",
+     "wasting",
+     "washing"
+    ],
+    "en": [
+     "waiting",
+     "wishing",
+     "wasting",
+     "washing"
+    ]
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 5.\nSavings are important for a secure future. A person who saves a part of his income (1)______ month is better prepared for emergencies. Banks offer various schemes that help money (2)______ over time. Young people should start saving early, as even small amounts (3)______ into a large sum after some years. At the same time, one should avoid (4)______ money on things that are not needed. Wise spending and regular saving lead to financial (5)______.",
+    "hi": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 5.\nSavings are important for a secure future. A person who saves a part of his income (1)______ month is better prepared for emergencies. Banks offer various schemes that help money (2)______ over time. Young people should start saving early, as even small amounts (3)______ into a large sum after some years. At the same time, one should avoid (4)______ money on things that are not needed. Wise spending and regular saving lead to financial (5)______."
+   },
+   "o": {
+    "hi": [
+     "wisdom",
+     "freedom",
+     "fiefdom",
+     "kingdom"
+    ],
+    "en": [
+     "wisdom",
+     "freedom",
+     "fiefdom",
+     "kingdom"
+    ]
+   }
+  }
+ ]
+}
