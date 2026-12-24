@@ -56,6 +56,10 @@
      "27",
      "25"
     ]
+   },
+   "sol": {
+    "en": "After changing the signs: 20 + 16 − 10 ÷ 12 × 18 = 21.",
+    "hi": "चिह्न बदलने पर: 20 + 16 − 10 ÷ 12 × 18 = 21।"
    }
   },
   {
@@ -79,6 +83,10 @@
      "Marigold",
      "Rose"
     ]
+   },
+   "sol": {
+    "en": "Lotus, marigold and rose are flowers; banyan is a tree.",
+    "hi": "कमल, गेंदा और गुलाब फूल हैं; बरगद एक वृक्ष है।"
    }
   },
   {
@@ -102,6 +110,10 @@
      "Only II is true",
      "Only I is true"
     ]
+   },
+   "sol": {
+    "en": "From the statement: S ≥ Q, so I is not definite; S ≥ J, so II is not definite.",
+    "hi": "कथन से: S ≥ Q, अतः I निश्चित नहीं; S ≥ J, अतः II निश्चित नहीं।"
    }
   },
   {
@@ -125,6 +137,10 @@
      "14 km",
      "11 km"
     ]
+   },
+   "sol": {
+    "en": "Path: 12 km East, then 12 km North, then 12 km West. Net position from the start: 12 km North.",
+    "hi": "मार्ग: 12 किमी पूर्व, फिर 12 किमी उत्तर, फिर 12 किमी पश्चिम। आरंभ से कुल स्थिति: 12 किमी उत्तर।"
    }
   },
   {
@@ -148,6 +164,10 @@
      "37",
      "39"
     ]
+   },
+   "sol": {
+    "en": "Total = 21 + 18 − 1 = 38.",
+    "hi": "कुल = 21 + 18 − 1 = 38।"
    }
   },
   {
@@ -171,6 +191,10 @@
      "2",
      "5"
     ]
+   },
+   "sol": {
+    "en": "'71' occurs 4 times. In 1 of them the next digit is 4, so the count is 4 − 1 = 3.",
+    "hi": "'71' कुल 4 बार आता है। इनमें से 1 बार अगला अंक 4 है, अतः संख्या = 4 − 1 = 3।"
    }
   },
   {
@@ -194,6 +218,10 @@
      "116",
      "111"
     ]
+   },
+   "sol": {
+    "en": "Add reverse letter positions (A = 26, B = 25, …, Z = 1): INDIA = 98. GARDEN = 20 + 26 + 9 + 23 + 22 + 13 = 113.",
+    "hi": "अक्षरों के उल्टे स्थान जोड़ें (A = 26, B = 25, …, Z = 1): INDIA = 98। GARDEN = 20 + 26 + 9 + 23 + 22 + 13 = 113।"
    }
   },
   {
@@ -217,6 +245,10 @@
      "Helpful",
      "Kind"
     ]
+   },
+   "sol": {
+    "en": "The words are opposites. Generous means giving freely; its opposite is miserly.",
+    "hi": "दोनों शब्द विपरीतार्थक हैं। उदार का विपरीत कंजूस है।"
    }
   },
   {
@@ -240,6 +272,10 @@
      "LCORVT",
      "TVROCK"
     ]
+   },
+   "sol": {
+    "en": "Letters move +1 and +2 alternately: EAGLE → FCHNF. So KANPUR → LCORVT.",
+    "hi": "अक्षर बारी-बारी से +1 और +2 चलते हैं: EAGLE → FCHNF। अतः KANPUR → LCORVT।"
    }
   },
   {
@@ -263,6 +299,10 @@
      "JM",
      "MM"
     ]
+   },
+   "sol": {
+    "en": "Letter 1: +2 each time; letter 2: −1 each time. Series: CQ, EP, GO, IN, KM.",
+    "hi": "अक्षर 1: +2 (हर बार); अक्षर 2: −1 (हर बार)। श्रृंखला: CQ, EP, GO, IN, KM।"
    }
   },
   {
@@ -286,6 +326,10 @@
      "CFA",
      "ZEB"
     ]
+   },
+   "sol": {
+    "en": "Each letter moves −2: JNH → HLF, so BGD → ZEB.",
+    "hi": "प्रत्येक अक्षर −2 चलता है: JNH → HLF, अतः BGD → ZEB।"
    }
   },
   {
@@ -309,6 +353,10 @@
      "2:55",
      "9:25"
     ]
+   },
+   "sol": {
+    "en": "Mirror time = 11:60 − given time = 11:60 − 2:05 = 9:55.",
+    "hi": "दर्पण समय = 11:60 − दिया गया समय = 11:60 − 2:05 = 9:55।"
    }
   },
   {
@@ -332,6 +380,10 @@
      "Lungs",
      "Heart"
     ]
+   },
+   "sol": {
+    "en": "A fish breathes through gills; a human breathes through lungs.",
+    "hi": "मछली गलफड़ों से साँस लेती है; मनुष्य फेफड़ों से।"
    }
   },
   {
@@ -355,6 +407,10 @@
      "Rapid",
      "Rescue"
     ]
+   },
+   "sol": {
+    "en": "Dictionary order: Rabbit → Rapid → Remedy → Rescue → Rocket. So Rapid comes second.",
+    "hi": "शब्दकोश क्रम: Rabbit → Rapid → Remedy → Rescue → Rocket। अतः दूसरे स्थान पर Rapid है।"
    }
   },
   {
@@ -378,6 +434,10 @@
      "33",
      "39"
     ]
+   },
+   "sol": {
+    "en": "Differences: +7, +13, +19, +25, +31; they change by 6 each time. Series: 19, 26, 39, 58, 83, 114.",
+    "hi": "अंतर: +7, +13, +19, +25, +31; हर बार अंतर में 6 का बदलाव है। श्रृंखला: 19, 26, 39, 58, 83, 114।"
    }
   },
   {
@@ -401,6 +461,10 @@
      "49",
      "56"
     ]
+   },
+   "sol": {
+    "en": "Third number = first² + second. So ? = 7² + 7 = 56.",
+    "hi": "तीसरी संख्या = पहली² + दूसरी। अतः ? = 7² + 7 = 56।"
    }
   },
   {
@@ -424,6 +488,10 @@
      "(4, 17)",
      "(5, 26)"
     ]
+   },
+   "sol": {
+    "en": "In the other pairs the second number is n² + 1. For 7 it should be 50, not 51.",
+    "hi": "अन्य युग्मों में दूसरी संख्या n² + 1 है। 7 के लिए यह 50 होनी चाहिए, 51 नहीं।"
    }
   },
   {
@@ -447,6 +515,10 @@
      "2, 4, 3, 1",
      "1, 4, 2, 3"
     ]
+   },
+   "sol": {
+    "en": "Dictionary order: Safety → Strand → Strong → Symbol. Sequence: 2, 4, 3, 1.",
+    "hi": "शब्दकोश क्रम: Safety → Strand → Strong → Symbol। क्रम: 2, 4, 3, 1।"
    }
   },
   {
@@ -454,22 +526,26 @@
    "d": "m",
    "a": 2,
    "q": {
-    "en": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n10 : 990 :: 6 : ?",
-    "hi": "उस संख्या का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है।\n10 : 990 :: 6 : ?"
+    "en": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n11 : 144 :: 6 : ?",
+    "hi": "उस संख्या का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है।\n11 : 144 :: 6 : ?"
    },
    "o": {
     "hi": [
-     "216",
-     "211",
-     "210",
-     "209"
+     "48",
+     "55",
+     "49",
+     "50"
     ],
     "en": [
-     "216",
-     "211",
-     "210",
-     "209"
+     "48",
+     "55",
+     "49",
+     "50"
     ]
+   },
+   "sol": {
+    "en": "Rule: n → (n + 1)². For 11: 144; for 6: 49.",
+    "hi": "नियम: n → (n + 1)²। 11 के लिए 144; 6 के लिए 49।"
    }
   },
   {
@@ -493,6 +569,10 @@
      "71",
      "91"
     ]
+   },
+   "sol": {
+    "en": "Sum of letter positions + 2 × number of letters: PLANET = 68 + 12 = 80. VALLEY = 77 + 12 = 89.",
+    "hi": "अक्षर स्थानों का योग + 2 × अक्षरों की संख्या: PLANET = 68 + 12 = 80। VALLEY = 77 + 12 = 89।"
    }
   },
   {
@@ -516,6 +596,10 @@
      "NOQ",
      "PQR"
     ]
+   },
+   "sol": {
+    "en": "In the others the gaps between letters are +1, +1; in NOQ they are +1, +2.",
+    "hi": "अन्य समूहों में अक्षरों का अंतर +1, +1 है; NOQ में +1, +2 है।"
    }
   },
   {
@@ -539,6 +623,10 @@
      "Crow",
      "Bat"
     ]
+   },
+   "sol": {
+    "en": "Pigeon, sparrow and crow are birds; a bat is a mammal.",
+    "hi": "कबूतर, गौरैया और कौआ पक्षी हैं; चमगादड़ स्तनधारी है।"
    }
   },
   {
@@ -562,6 +650,10 @@
      "27",
      "144"
     ]
+   },
+   "sol": {
+    "en": "16 = 4², 361 = 19², 144 = 12² are perfect squares; 27 is not.",
+    "hi": "16 = 4², 361 = 19², 144 = 12² पूर्ण वर्ग हैं; 27 नहीं है।"
    }
   },
   {
@@ -585,6 +677,10 @@
      "D",
      "A"
     ]
+   },
+   "sol": {
+    "en": "The only order that fits all the clues (left to right) is F – D – H – G – A. So A sits at the extreme right end.",
+    "hi": "सभी शर्तों को पूरा करने वाला एकमात्र क्रम (बाएँ से दाएँ): F – D – H – G – A। अतः उत्तर A है।"
    }
   },
   {
@@ -608,6 +704,10 @@
      "MOMENT",
      "TEMPLE"
     ]
+   },
+   "sol": {
+    "en": "MOMENT needs 2 Ms, but DEVELOPMENT has only 1.",
+    "hi": "MOMENT में 2 बार M चाहिए, जबकि DEVELOPMENT में M केवल 1 बार है।"
    }
   },
   {
@@ -631,6 +731,10 @@
      "Himalayas",
      "Rockies"
     ]
+   },
+   "sol": {
+    "en": "Foehn is a warm, dry wind that descends the northern slopes of the Alps.",
+    "hi": "फॉन आल्प्स के उत्तरी ढालों पर उतरने वाली गर्म, शुष्क हवा है।"
    }
   },
   {
@@ -654,6 +758,10 @@
      "Low resistance and low melting point",
      "High resistance and high melting point"
     ]
+   },
+   "sol": {
+    "en": "A fuse must heat up and melt quickly when the current is too high, so it needs high resistance and a low melting point.",
+    "hi": "अधिक धारा पर फ्यूज को जल्दी गर्म होकर पिघलना होता है, इसलिए प्रतिरोध अधिक और गलनांक कम रखा जाता है।"
    }
   },
   {
@@ -677,6 +785,10 @@
      "Carbon monoxide",
      "Nitrogen dioxide"
     ]
+   },
+   "sol": {
+    "en": "Carbon monoxide binds to haemoglobin much more strongly than oxygen and forms carboxyhaemoglobin.",
+    "hi": "कार्बन मोनोऑक्साइड हीमोग्लोबिन से ऑक्सीजन की तुलना में अधिक मज़बूती से जुड़कर कार्बोक्सीहीमोग्लोबिन बनाती है।"
    }
   },
   {
@@ -700,6 +812,10 @@
      "Heat is lost slowly",
      "Higher pressure raises the boiling point of water"
     ]
+   },
+   "sol": {
+    "en": "At higher pressure water boils above 100 °C, so food cooks at a higher temperature.",
+    "hi": "अधिक दाब पर पानी 100 °C से ऊपर उबलता है, इसलिए भोजन अधिक ताप पर जल्दी पकता है।"
    }
   },
   {
@@ -723,6 +839,10 @@
      "CnH2n−2",
      "CnH2n"
     ]
+   },
+   "sol": {
+    "en": "A triple bond removes four hydrogens from CnH2n+2, giving CnH2n−2; for example, ethyne C₂H₂.",
+    "hi": "त्रि-आबंध के कारण CnH2n+2 से चार हाइड्रोजन घटकर CnH2n−2 बनता है; जैसे एथाइन C₂H₂।"
    }
   },
   {
@@ -746,6 +866,10 @@
      "Structural unemployment",
      "Frictional unemployment"
     ]
+   },
+   "sol": {
+    "en": "Frictional unemployment is the short gap while a worker moves from one job to another.",
+    "hi": "एक नौकरी छोड़कर दूसरी मिलने के बीच की अल्पकालिक बेरोज़गारी घर्षणात्मक कहलाती है।"
    }
   },
   {
@@ -769,6 +893,10 @@
      "Lake Superior",
      "Caspian Sea"
     ]
+   },
+   "sol": {
+    "en": "Lake Baikal in Russia is about 1,640 m deep, the deepest in the world.",
+    "hi": "रूस की बैकाल झील लगभग 1,640 मीटर गहरी है, जो विश्व में सबसे अधिक है।"
    }
   },
   {
@@ -792,6 +920,10 @@
      "Article 262",
      "Article 280"
     ]
+   },
+   "sol": {
+    "en": "Article 263 allows the President to set up an Inter-State Council.",
+    "hi": "अनुच्छेद 263 राष्ट्रपति को अंतर-राज्य परिषद गठित करने का अधिकार देता है।"
    }
   },
   {
@@ -815,6 +947,10 @@
      "Chandragupta Maurya",
      "Bindusara"
     ]
+   },
+   "sol": {
+    "en": "Chandragupta Maurya went to Shravanabelagola with the Jain monk Bhadrabahu.",
+    "hi": "चंद्रगुप्त मौर्य जैन मुनि भद्रबाहु के साथ श्रवणबेलगोला गए थे।"
    }
   },
   {
@@ -838,6 +974,10 @@
      "Alluri Sitarama Raju",
      "Sidhu Murmu"
     ]
+   },
+   "sol": {
+    "en": "Alluri Sitarama Raju led the tribal Rampa rebellion in the Godavari agency area.",
+    "hi": "अल्लूरी सीताराम राजू ने गोदावरी एजेंसी क्षेत्र में आदिवासी रंपा विद्रोह का नेतृत्व किया।"
    }
   },
   {
@@ -861,6 +1001,10 @@
      "Angiosperms",
      "Pteridophytes"
     ]
+   },
+   "sol": {
+    "en": "In angiosperms one male gamete fuses with the egg and the other with the polar nuclei.",
+    "hi": "आवृतबीजी में एक नर युग्मक अंड से और दूसरा ध्रुवीय केंद्रकों से मिलता है, यही द्विनिषेचन है।"
    }
   },
   {
@@ -884,6 +1028,10 @@
      "Rash Behari Ghosh",
      "Badruddin Tyabji"
     ]
+   },
+   "sol": {
+    "en": "Badruddin Tyabji presided at Madras in 1887 and was the first Muslim president of the Congress.",
+    "hi": "बदरुद्दीन तैयबजी 1887 के मद्रास अधिवेशन के अध्यक्ष और कांग्रेस के पहले मुस्लिम अध्यक्ष थे।"
    }
   },
   {
@@ -907,6 +1055,10 @@
      "Lord Lytton",
      "Lord Canning"
     ]
+   },
+   "sol": {
+    "en": "Lord Lytton (1876-80) passed it to control Indian-language newspapers; Lord Ripon later repealed it.",
+    "hi": "लॉर्ड लिटन (1876-80) ने भारतीय भाषाओं के अख़बारों पर नियंत्रण हेतु इसे पारित किया; लॉर्ड रिपन ने इसे हटाया।"
    }
   },
   {
@@ -930,6 +1082,10 @@
      "Kerala and Karnataka",
      "Assam"
     ]
+   },
+   "sol": {
+    "en": "These pre-monsoon showers in Kerala and coastal Karnataka help mangoes ripen.",
+    "hi": "केरल और तटीय कर्नाटक की यह मानसून-पूर्व वर्षा आम को पकने में मदद करती है।"
    }
   },
   {
@@ -953,6 +1109,10 @@
      "France",
      "Italy"
     ]
+   },
+   "sol": {
+    "en": "Uruguay hosted the first FIFA World Cup in 1930 and also won it.",
+    "hi": "उरुग्वे ने 1930 में पहला फीफा विश्व कप आयोजित किया और जीता भी।"
    }
   },
   {
@@ -976,6 +1136,10 @@
      "Trade wind belt",
      "Doldrums"
     ]
+   },
+   "sol": {
+    "en": "The doldrums are the low-pressure belt near the equator where surface winds are weak.",
+    "hi": "विषुवत रेखा के पास की निम्न दाब पेटी, जहाँ हवाएँ मंद होती हैं, डोलड्रम कहलाती है।"
    }
   },
   {
@@ -999,6 +1163,10 @@
      "Odissi",
      "Kuchipudi"
     ]
+   },
+   "sol": {
+    "en": "Pandit Birju Maharaj was a Kathak master of the Lucknow gharana.",
+    "hi": "पंडित बिरजू महाराज कथक के लखनऊ घराने के महान कलाकार थे।"
    }
   },
   {
@@ -1022,6 +1190,10 @@
      "Vaidehi",
      "Banu Mushtaq"
     ]
+   },
+   "sol": {
+    "en": "Banu Mushtaq's 'Heart Lamp', translated by Deepa Bhasthi, won the prize in 2025.",
+    "hi": "बानू मुश्ताक की 'हार्ट लैंप' (अनुवाद: दीपा भास्ती) ने 2025 का पुरस्कार जीता।"
    }
   },
   {
@@ -1045,6 +1217,10 @@
      "Internal disturbance",
      "Financial instability"
     ]
+   },
+   "sol": {
+    "en": "The 1975 Emergency cited 'internal disturbance'; the 44th Amendment later replaced it with 'armed rebellion'.",
+    "hi": "1975 का आपातकाल 'आंतरिक अशांति' के आधार पर था; 44वें संशोधन ने इसे 'सशस्त्र विद्रोह' से बदला।"
    }
   },
   {
@@ -1068,6 +1244,10 @@
      "A referendum",
      "An address by both Houses of Parliament with special majority"
     ]
+   },
+   "sol": {
+    "en": "Under Article 124(4), both Houses must pass the address by a special majority in the same session.",
+    "hi": "अनुच्छेद 124(4) के अनुसार दोनों सदन एक ही सत्र में विशेष बहुमत से समावेदन पारित करते हैं।"
    }
   },
   {
@@ -1091,6 +1271,10 @@
      "GST Council",
      "NITI Aayog"
     ]
+   },
+   "sol": {
+    "en": "The Finance Commission, set up under Article 280, recommends how taxes are shared.",
+    "hi": "अनुच्छेद 280 के तहत गठित वित्त आयोग करों के बँटवारे की सिफ़ारिश करता है।"
    }
   },
   {
@@ -1114,6 +1298,10 @@
      "Liver",
      "Kidney"
     ]
+   },
+   "sol": {
+    "en": "The kidneys release erythropoietin when oxygen in the blood is low.",
+    "hi": "रक्त में ऑक्सीजन कम होने पर वृक्क एरिथ्रोपोइटिन छोड़ते हैं।"
    }
   },
   {
@@ -1137,6 +1325,10 @@
      "France",
      "USA"
     ]
+   },
+   "sol": {
+    "en": "INDRA is the India-Russia exercise series; its 2025 naval edition was held off Chennai.",
+    "hi": "इंद्र भारत और रूस का अभ्यास है; 2025 का नौसैनिक संस्करण चेन्नई के पास हुआ।"
    }
   },
   {
@@ -1160,6 +1352,10 @@
      "Monopoly",
      "Oligopoly"
     ]
+   },
+   "sol": {
+    "en": "Oligopoly means a few large sellers control most of the market.",
+    "hi": "अल्पाधिकार में कुछ बड़े विक्रेता बाज़ार के अधिकांश भाग पर नियंत्रण रखते हैं।"
    }
   },
   {
@@ -1183,98 +1379,10 @@
      "17",
      "51A"
     ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Find the value of (√10 + √5)² + (√10 − √5)².",
-    "hi": "(√10 + √5)² + (√10 − √5)² का मान ज्ञात कीजिए।"
    },
-   "o": {
-    "hi": [
-     "30",
-     "28",
-     "34",
-     "15"
-    ],
-    "en": [
-     "30",
-     "28",
-     "34",
-     "15"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "en": "Ramesh can complete a work in 15 days and Manoj in 45 days. In how many days will they finish it working together?",
-    "hi": "रमेश किसी काम को 15 दिन में और मनोज उसी काम को 45 दिन में पूरा कर सकता है। दोनों मिलकर वह काम कितने दिन में पूरा करेंगे?"
-   },
-   "o": {
-    "hi": [
-     "30 दिन",
-     "11.25 दिन",
-     "13.25 दिन",
-     "12.25 दिन"
-    ],
-    "en": [
-     "30 days",
-     "11.25 days",
-     "13.25 days",
-     "12.25 days"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "What is the maximum value of 5 sin θ + 12 cos θ + 3?",
-    "hi": "5 sin θ + 12 cos θ + 3 का अधिकतम मान क्या है?"
-   },
-   "o": {
-    "hi": [
-     "17",
-     "15",
-     "20",
-     "16"
-    ],
-    "en": [
-     "17",
-     "15",
-     "20",
-     "16"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "A shopkeeper claims to sell at cost price but uses a weight of 960 g instead of 1 kg. What is his gain percentage?",
-    "hi": "एक दुकानदार क्रय मूल्य पर बेचने का दावा करता है, परंतु 1 किग्रा के स्थान पर 960 ग्राम के बाट का प्रयोग करता है। उसका लाभ प्रतिशत कितना है?"
-   },
-   "o": {
-    "hi": [
-     "5 1/6%",
-     "6 2/3%",
-     "4%",
-     "4 1/6%"
-    ],
-    "en": [
-     "5 1/6%",
-     "6 2/3%",
-     "4%",
-     "4 1/6%"
-    ]
+   "sol": {
+    "en": "Article 368 in Part XX gives Parliament the power to amend the Constitution.",
+    "hi": "भाग XX का अनुच्छेद 368 संसद को संविधान संशोधन की शक्ति देता है।"
    }
   },
   {
@@ -1282,114 +1390,134 @@
    "d": "m",
    "a": 1,
    "q": {
-    "en": "In what ratio must rice costing ₹36 per kg be mixed with rice costing ₹64 per kg so that the mixture costs ₹56 per kg?",
-    "hi": "₹36 प्रति किग्रा वाले चावल को ₹64 प्रति किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹56 प्रति किग्रा हो?"
+    "en": "A mixture of 32 litres contains milk and water in the ratio 3 : 1. How much water must be added to make the ratio 2 : 3?",
+    "hi": "32 लीटर मिश्रण में दूध और पानी का अनुपात 3 : 1 है। अनुपात 2 : 3 करने के लिए कितना पानी मिलाना होगा?"
    },
    "o": {
     "hi": [
-     "2 : 6",
-     "2 : 5",
-     "5 : 2",
-     "3 : 5"
+     "33 लीटर",
+     "28 लीटर",
+     "36 लीटर",
+     "30 लीटर"
     ],
     "en": [
-     "2 : 6",
-     "2 : 5",
-     "5 : 2",
-     "3 : 5"
+     "33 litres",
+     "28 litres",
+     "36 litres",
+     "30 litres"
     ]
+   },
+   "sol": {
+    "en": "Milk = 24 L, water = 8 L. 24/(8 + x) = 2/3 gives x = 28 L.",
+    "hi": "दूध = 24 ली, पानी = 8 ली। 24/(8 + x) = 2/3 से x = 28 ली।"
    }
   },
   {
    "s": "qa",
    "d": "m",
+   "a": 1,
+   "q": {
+    "en": "The average weight of 22 persons increases by 3 kg when one of them weighing 41 kg is replaced by a new person. The weight of the new person is:",
+    "hi": "22 व्यक्तियों में से 41 किग्रा वज़न वाले एक व्यक्ति के स्थान पर नए व्यक्ति के आने से औसत वज़न 3 किग्रा बढ़ जाता है। नए व्यक्ति का वज़न है:"
+   },
+   "o": {
+    "hi": [
+     "103 किग्रा",
+     "107 किग्रा",
+     "112 किग्रा",
+     "25 किग्रा"
+    ],
+    "en": [
+     "103 kg",
+     "107 kg",
+     "112 kg",
+     "25 kg"
+    ]
+   },
+   "sol": {
+    "en": "Total weight rises by 22 × 3 = 66 kg. New person = 41 + 66 = 107 kg.",
+    "hi": "कुल वज़न में वृद्धि = 22 × 3 = 66 किग्रा। नया व्यक्ति = 41 + 66 = 107 किग्रा।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "h",
    "a": 0,
    "q": {
-    "en": "The marked price of a cooler is ₹5300. Two successive discounts of 25% and 20% are given. What is the selling price?",
-    "hi": "एक कूलर का अंकित मूल्य ₹5300 है। उस पर 25% और 20% की दो क्रमागत छूट दी जाती हैं। विक्रय मूल्य कितना है?"
+    "en": "If sec θ + tan θ = 4, then find the value of sin θ.",
+    "hi": "यदि sec θ + tan θ = 4 है, तो sin θ का मान ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "₹3180",
-     "₹3445",
-     "₹2915",
-     "₹3130"
+     "15/17",
+     "15/8",
+     "17/8",
+     "8/17"
     ],
     "en": [
-     "₹3180",
-     "₹3445",
-     "₹2915",
-     "₹3130"
+     "15/17",
+     "15/8",
+     "17/8",
+     "8/17"
     ]
+   },
+   "sol": {
+    "en": "sec θ − tan θ = 1/4. Adding and subtracting: sec θ = 17/8, tan θ = 15/8. So sin θ = 15/17.",
+    "hi": "sec θ − tan θ = 1/4। जोड़ने और घटाने पर: sec θ = 17/8, tan θ = 15/8। अतः sin θ = 15/17।"
    }
   },
   {
    "s": "qa",
-   "d": "e",
-   "a": 2,
+   "d": "h",
+   "a": 0,
    "q": {
-    "en": "Find the mean proportional between 12 and 48.",
-    "hi": "12 और 48 का मध्यानुपाती ज्ञात कीजिए।"
+    "en": "In an election between two candidates, 5% of the votes polled were invalid. The winner got 52% of the valid votes and won by 627 votes. Find the total number of votes polled.",
+    "hi": "दो उम्मीदवारों के बीच चुनाव में डाले गए मतों में से 5% अमान्य थे। विजेता को वैध मतों के 52% मत मिले और वह 627 मतों से जीता। डाले गए कुल मत ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "30",
-     "22",
-     "24",
-     "36"
+     "16500",
+     "17000",
+     "15675",
+     "16000"
     ],
     "en": [
-     "30",
-     "22",
-     "24",
-     "36"
+     "16500",
+     "17000",
+     "15675",
+     "16000"
     ]
+   },
+   "sol": {
+    "en": "Margin = 52% − 48% = 4% of valid votes, so valid votes = 627 × 100/4 = 15675. Total = 15675 × 100/95 = 16500.",
+    "hi": "अंतर = 52% − 48% = वैध मतों का 4%, अतः वैध मत = 627 × 100/4 = 15675। कुल = 15675 × 100/95 = 16500।"
    }
   },
   {
    "s": "qa",
-   "d": "m",
-   "a": 2,
+   "d": "h",
+   "a": 1,
    "q": {
-    "en": "The difference between compound interest and simple interest on a sum for 2 years at 12% per annum is ₹36. Find the sum.",
-    "hi": "किसी राशि पर 12% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ₹36 है। राशि ज्ञात कीजिए।"
+    "en": "Two pipes A and B can fill a tank in 15 minutes and 45 minutes respectively. Both are opened together, but A is closed after 8 minutes. In how much time in all will the tank be full?",
+    "hi": "दो पाइप A और B एक टंकी को क्रमशः 15 मिनट और 45 मिनट में भर सकते हैं। दोनों साथ खोले जाते हैं, परंतु 8 मिनट बाद A बंद कर दिया जाता है। टंकी कुल कितने समय में भरेगी?"
    },
    "o": {
     "hi": [
-     "₹3500",
-     "₹1250",
-     "₹2500",
-     "₹5000"
+     "23 मिनट",
+     "21 मिनट",
+     "13 मिनट",
+     "29 मिनट"
     ],
     "en": [
-     "₹3500",
-     "₹1250",
-     "₹2500",
-     "₹5000"
+     "23 minutes",
+     "21 minutes",
+     "13 minutes",
+     "29 minutes"
     ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Three bells toll at intervals of 9, 12 and 16 seconds respectively. If they toll together at 8:00 a.m., how many times will they toll together in the next 3 hours?",
-    "hi": "तीन घंटियाँ क्रमशः 9, 12 और 16 सेकंड के अंतराल पर बजती हैं। यदि वे सुबह 8:00 बजे एक साथ बजती हैं, तो अगले 3 घंटे में वे कितनी बार एक साथ बजेंगी?"
    },
-   "o": {
-    "hi": [
-     "74",
-     "76",
-     "37",
-     "75"
-    ],
-    "en": [
-     "74",
-     "76",
-     "37",
-     "75"
-    ]
+   "sol": {
+    "en": "A fills 8/15 of the tank. B must fill the remaining 7/15, which takes 7/15 × 45 = 21 minutes. B runs the whole time, so total = 21 minutes.",
+    "hi": "A टंकी का 8/15 भाग भरता है। शेष 7/15 भाग B भरता है, जिसमें 7/15 × 45 = 21 मिनट लगते हैं। B पूरे समय खुला है, अतः कुल = 21 मिनट।"
    }
   },
   {
@@ -1397,91 +1525,26 @@
    "d": "h",
    "a": 2,
    "q": {
-    "en": "Two pipes A and B can fill a tank in 8 hours and 12 hours respectively, while pipe C can empty the full tank in 12 hours. If all three are opened together, in how many hours will the tank be filled?",
-    "hi": "दो पाइप A और B एक टंकी को क्रमशः 8 घंटे और 12 घंटे में भर सकते हैं, जबकि पाइप C भरी टंकी को 12 घंटे में खाली कर सकता है। यदि तीनों एक साथ खोले जाएँ, तो टंकी कितने घंटे में भरेगी?"
+    "en": "If (x + 2) is a factor of x³ − kx² + 6x + 64, then the value of k is:",
+    "hi": "यदि (x + 2), x³ − kx² + 6x + 64 का एक गुणनखंड है, तो k का मान है:"
    },
    "o": {
     "hi": [
-     "4.8 घंटे",
-     "10 घंटे",
-     "8 घंटे",
-     "9 घंटे"
+     "14",
+     "10",
+     "11",
+     "13"
     ],
     "en": [
-     "4.8 hours",
-     "10 hours",
-     "8 hours",
-     "9 hours"
+     "14",
+     "10",
+     "11",
+     "13"
     ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "en": "An article bought for ₹1200 is sold for ₹1500. Find the gain percentage.",
-    "hi": "₹1200 में खरीदी गई एक वस्तु ₹1500 में बेची जाती है। लाभ प्रतिशत ज्ञात कीजिए।"
    },
-   "o": {
-    "hi": [
-     "27%",
-     "23%",
-     "25%",
-     "20%"
-    ],
-    "en": [
-     "27%",
-     "23%",
-     "25%",
-     "20%"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "In triangle ABC, ∠A = 47° and the exterior angle at C is 81°. Find ∠C.",
-    "hi": "त्रिभुज ABC में ∠A = 47° है और C पर बना बाह्य कोण 81° है। ∠C ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "34°",
-     "99°",
-     "133°",
-     "109°"
-    ],
-    "en": [
-     "34°",
-     "99°",
-     "133°",
-     "109°"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "en": "₹2736 is divided among three persons in the ratio 7 : 5 : 6. What is the share of the first person?",
-    "hi": "₹2736 को तीन व्यक्तियों में 7 : 5 : 6 के अनुपात में बाँटा गया। पहले व्यक्ति का हिस्सा कितना है?"
-   },
-   "o": {
-    "hi": [
-     "₹760",
-     "₹1064",
-     "₹912",
-     "₹1216"
-    ],
-    "en": [
-     "₹760",
-     "₹1064",
-     "₹912",
-     "₹1216"
-    ]
+   "sol": {
+    "en": "Put x = −2: −8 − 4k − 12 + 64 = 0, so 4k = 44 and k = 11.",
+    "hi": "x = −2 रखने पर: −8 − 4k − 12 + 64 = 0, अतः 4k = 44 और k = 11।"
    }
   },
   {
@@ -1489,114 +1552,26 @@
    "d": "m",
    "a": 0,
    "q": {
-    "en": "In an acute-angled triangle ABC, O is the circumcentre and ∠A = 72°. Find ∠BOC.",
-    "hi": "न्यूनकोण त्रिभुज ABC में O परिकेंद्र है और ∠A = 72° है। ∠BOC ज्ञात कीजिए।"
+    "en": "If x² − 13x + 1 = 0, then find the value of x³ + 1/x³.",
+    "hi": "यदि x² − 13x + 1 = 0 है, तो x³ + 1/x³ का मान ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "144°",
-     "102°",
-     "126°",
-     "108°"
+     "2158",
+     "2145",
+     "2197",
+     "2236"
     ],
     "en": [
-     "144°",
-     "102°",
-     "126°",
-     "108°"
+     "2158",
+     "2145",
+     "2197",
+     "2236"
     ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Find the area of an equilateral triangle of side 16 cm.",
-    "hi": "16 सेमी भुजा वाले समबाहु त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
    },
-   "o": {
-    "hi": [
-     "128√3 सेमी²",
-     "64√3 सेमी²",
-     "64√2 सेमी²",
-     "256 सेमी²"
-    ],
-    "en": [
-     "128√3 cm²",
-     "64√3 cm²",
-     "64√2 cm²",
-     "256 cm²"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "en": "The length of a tangent drawn from a point 29 cm away from the centre of a circle of radius 20 cm is:",
-    "hi": "20 सेमी त्रिज्या वाले वृत्त के केंद्र से 29 सेमी दूर स्थित बिंदु से खींची गई स्पर्श रेखा की लंबाई है:"
-   },
-   "o": {
-    "hi": [
-     "21 सेमी",
-     "49 सेमी",
-     "23 सेमी",
-     "9 सेमी"
-    ],
-    "en": [
-     "21 cm",
-     "49 cm",
-     "23 cm",
-     "9 cm"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "en": "A train running at 36 km/h crosses a pole in 23 seconds. What is the length of the train?",
-    "hi": "36 किमी/घंटा की चाल से चल रही एक रेलगाड़ी एक खंभे को 23 सेकंड में पार करती है। रेलगाड़ी की लंबाई कितनी है?"
-   },
-   "o": {
-    "hi": [
-     "828 मीटर",
-     "280 मीटर",
-     "200 मीटर",
-     "230 मीटर"
-    ],
-    "en": [
-     "828 m",
-     "280 m",
-     "200 m",
-     "230 m"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Find the area of the triangle formed by the line 5x + 6y = 60 with the coordinate axes.",
-    "hi": "रेखा 5x + 6y = 60 द्वारा निर्देशांक अक्षों के साथ बनाए गए त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "63 वर्ग इकाई",
-     "22 वर्ग इकाई",
-     "120 वर्ग इकाई",
-     "60 वर्ग इकाई"
-    ],
-    "en": [
-     "63 sq units",
-     "22 sq units",
-     "120 sq units",
-     "60 sq units"
-    ]
+   "sol": {
+    "en": "Dividing by x: x + 1/x = 13. x³ + 1/x³ = 13³ − 3 × 13 = 2197 − 39 = 2158.",
+    "hi": "x से भाग देने पर: x + 1/x = 13। x³ + 1/x³ = 13³ − 3 × 13 = 2197 − 39 = 2158।"
    }
   },
   {
@@ -1604,137 +1579,26 @@
    "d": "m",
    "a": 2,
    "q": {
-    "en": "The price of an article is increased by 10% and then again by 12%. What is the net percentage increase?",
-    "hi": "एक वस्तु का मूल्य पहले 10% और फिर 12% बढ़ाया जाता है। कुल प्रतिशत वृद्धि कितनी है?"
+    "en": "Find the value of tan 23° · tan 30° · tan 34° · tan 56° · tan 67°.",
+    "hi": "tan 23° · tan 30° · tan 34° · tan 56° · tan 67° का मान ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "26.2%",
-     "22%",
-     "23.2%",
-     "20.8%"
-    ],
-    "en": [
-     "26.2%",
-     "22%",
-     "23.2%",
-     "20.8%"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "en": "Two cars start at the same time from two cities 440 km apart and move towards each other at 65 km/h and 45 km/h. After how many hours will they meet?",
-    "hi": "दो कारें एक साथ 440 किमी दूर स्थित दो शहरों से एक-दूसरे की ओर 65 किमी/घंटा और 45 किमी/घंटा की चाल से चलती हैं। कितने घंटे बाद वे मिलेंगी?"
-   },
-   "o": {
-    "hi": [
-     "4 घंटे",
-     "5 घंटे",
-     "6.77 घंटे",
-     "4.5 घंटे"
-    ],
-    "en": [
-     "4 hours",
-     "5 hours",
-     "6.77 hours",
-     "4.5 hours"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "en": "Find the simple interest on ₹6000 at 5% per annum for 5 years.",
-    "hi": "₹6000 पर 5% वार्षिक दर से 5 वर्ष का साधारण ब्याज ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "₹7500",
-     "₹1500",
-     "₹1800",
-     "₹1200"
-    ],
-    "en": [
-     "₹7500",
-     "₹1500",
-     "₹1800",
-     "₹1200"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "en": "The table shows the quantity of rice (in tonnes) exported by a firm in five years.\n2018: 245  2019: 345  2020: 310  2021: 250  2022: 130\nBy how much does the total of 2018 and 2020 exceed the value in 2022?",
-    "hi": "तालिका में पाँच वर्षों में एक फर्म द्वारा निर्यात किए गए चावल की मात्रा (टन में) दर्शाई गई है।\n2018: 245  2019: 345  2020: 310  2021: 250  2022: 130\n2018 और 2020 का योग, 2022 के मान से कितना अधिक है?"
-   },
-   "o": {
-    "hi": [
-     "415",
-     "435",
-     "450",
-     "425"
-    ],
-    "en": [
-     "415",
-     "435",
-     "450",
-     "425"
-    ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "h",
-   "a": 2,
-   "q": {
-    "en": "What is the remainder when 13^47 is divided by 6?",
-    "hi": "13^47 को 6 से भाग देने पर शेषफल क्या होगा?"
-   },
-   "o": {
-    "hi": [
-     "2",
-     "3",
+     "0",
      "1",
-     "5"
+     "1/√3",
+     "√3"
     ],
     "en": [
-     "2",
-     "3",
+     "0",
      "1",
-     "5"
+     "1/√3",
+     "√3"
     ]
-   }
-  },
-  {
-   "s": "qa",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "If a + b + c = 13 and ab + bc + ca = 43, find the value of a² + b² + c².",
-    "hi": "यदि a + b + c = 13 और ab + bc + ca = 43 है, तो a² + b² + c² का मान ज्ञात कीजिए।"
    },
-   "o": {
-    "hi": [
-     "83",
-     "255",
-     "87",
-     "126"
-    ],
-    "en": [
-     "83",
-     "255",
-     "87",
-     "126"
-    ]
+   "sol": {
+    "en": "tan 23° · tan 67° = 1 and tan 34° · tan 56° = 1. So the value is tan 30° = 1/√3.",
+    "hi": "tan 23° · tan 67° = 1 और tan 34° · tan 56° = 1। अतः मान = tan 30° = 1/√3।"
    }
   },
   {
@@ -1742,22 +1606,458 @@
    "d": "h",
    "a": 1,
    "q": {
-    "en": "The sum of two numbers is 168 and their HCF is 14. If their LCM is 490, what is the sum of the reciprocals of the numbers?",
-    "hi": "दो संख्याओं का योग 168 और उनका म.स. 14 है। यदि उनका ल.स. 490 है, तो उनके व्युत्क्रमों का योग क्या है?"
+    "en": "The incomes of A and B are in the ratio 4 : 3 and their expenditures are in the ratio 3 : 1. If each saves ₹7500, what is A's income?",
+    "hi": "A और B की आय का अनुपात 4 : 3 और व्यय का अनुपात 3 : 1 है। यदि प्रत्येक ₹7500 बचाता है, तो A की आय कितनी है?"
    },
    "o": {
     "hi": [
-     "1/12",
-     "6/245",
-     "12/35",
-     "18/245"
+     "₹9000",
+     "₹12000",
+     "₹15000",
+     "₹4500"
     ],
     "en": [
-     "1/12",
-     "6/245",
-     "12/35",
-     "18/245"
+     "₹9000",
+     "₹12000",
+     "₹15000",
+     "₹4500"
     ]
+   },
+   "sol": {
+    "en": "Let incomes be 4k and 3k. (4k − 7500)/(3k − 7500) = 3/1, so k = 3000. A's income = ₹12000.",
+    "hi": "माना आय 4k और 3k हैं। (4k − 7500)/(3k − 7500) = 3/1, अतः k = 3000। A की आय = ₹12000।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Find the unit digit of 78^27 + 82^57.",
+    "hi": "78^27 + 82^57 का इकाई अंक ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "4",
+     "5",
+     "6",
+     "8"
+    ],
+    "en": [
+     "4",
+     "5",
+     "6",
+     "8"
+    ]
+   },
+   "sol": {
+    "en": "Unit digits repeat every 4 powers. 27 = 4k + 3 gives 8^3 → 2; 57 = 4k + 1 gives 2^1 → 2. 2 + 2 = 4, unit digit 4.",
+    "hi": "इकाई अंक हर 4 घात पर दोहराता है। 27 = 4k + 3 से 8^3 → 2; 57 = 4k + 1 से 2^1 → 2। 2 + 2 = 4, इकाई अंक 4।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "PA and PB are tangents drawn from an external point P to a circle with centre O. If ∠APB = 88°, then ∠AOB = ?",
+    "hi": "बाह्य बिंदु P से केंद्र O वाले वृत्त पर PA और PB स्पर्श रेखाएँ खींची गई हैं। यदि ∠APB = 88° है, तो ∠AOB = ?"
+   },
+   "o": {
+    "hi": [
+     "88°",
+     "92°",
+     "134°",
+     "46°"
+    ],
+    "en": [
+     "88°",
+     "92°",
+     "134°",
+     "46°"
+    ]
+   },
+   "sol": {
+    "en": "OA ⊥ PA and OB ⊥ PB, so ∠AOB = 180° − 88° = 92°.",
+    "hi": "OA ⊥ PA और OB ⊥ PB, अतः ∠AOB = 180° − 88° = 92°।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "en": "The radius of a cylinder is increased by 40% and its height is decreased by 25%. What is the percentage increase in its volume?",
+    "hi": "एक बेलन की त्रिज्या 40% बढ़ाई जाती है और ऊँचाई 25% घटाई जाती है। उसके आयतन में कितने प्रतिशत की वृद्धि होगी?"
+   },
+   "o": {
+    "hi": [
+     "47%",
+     "15%",
+     "51%",
+     "55%"
+    ],
+    "en": [
+     "47%",
+     "15%",
+     "51%",
+     "55%"
+    ]
+   },
+   "sol": {
+    "en": "New volume = (1.4)² × 0.75 = 1.47 times. Percentage increase = 47%.",
+    "hi": "नया आयतन = (1.4)² × 0.75 = 1.47 गुना। अतः 47% वृद्धि।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "The number of bicycles sold by two shops in four months is given below.\nMonth: Jan, Feb, Mar, Apr\nShop A: 88, 70, 86, 62\nShop B: 72, 90, 68, 70\nThe total sale of shop A is what percentage of the total sale of shop B?",
+    "hi": "चार महीनों में दो दुकानों द्वारा बेची गई साइकिलों की संख्या नीचे दी गई है।\nमाह: जन, फ़र, मार्च, अप्रैल\nदुकान A: 88, 70, 86, 62\nदुकान B: 72, 90, 68, 70\nदुकान A की कुल बिक्री, दुकान B की कुल बिक्री का कितने प्रतिशत है?"
+   },
+   "o": {
+    "hi": [
+     "107%",
+     "97%",
+     "112%",
+     "102%"
+    ],
+    "en": [
+     "107%",
+     "97%",
+     "112%",
+     "102%"
+    ]
+   },
+   "sol": {
+    "en": "A: 306, B: 300. Required % = 306/300 × 100 = 102%.",
+    "hi": "A: 306, B: 300। अभीष्ट % = 306/300 × 100 = 102%।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "I is the incentre of triangle ABC. If ∠BIC = 144°, then ∠BAC = ?",
+    "hi": "I त्रिभुज ABC का अंतःकेंद्र है। यदि ∠BIC = 144° है, तो ∠BAC = ?"
+   },
+   "o": {
+    "hi": [
+     "54°",
+     "72°",
+     "108°",
+     "36°"
+    ],
+    "en": [
+     "54°",
+     "72°",
+     "108°",
+     "36°"
+    ]
+   },
+   "sol": {
+    "en": "∠BIC = 90° + ∠A/2, so ∠A = 2 × (144° − 90°) = 108°.",
+    "hi": "∠BIC = 90° + ∠A/2, अतः ∠A = 2 × (144° − 90°) = 108°।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "A batter scores 127 runs in the 13th innings and thereby increases the average by 4. What is the average after the 13th innings?",
+    "hi": "एक बल्लेबाज़ अपनी 13वीं पारी में 127 रन बनाता है, जिससे उसका औसत 4 बढ़ जाता है। 13वीं पारी के बाद उसका औसत क्या है?"
+   },
+   "o": {
+    "hi": [
+     "84",
+     "75",
+     "79",
+     "74"
+    ],
+    "en": [
+     "84",
+     "75",
+     "79",
+     "74"
+    ]
+   },
+   "sol": {
+    "en": "Let the new average be x. 12(x − 4) + 127 = 13x, so x = 127 − 48 = 79.",
+    "hi": "माना नया औसत x है। 12(x − 4) + 127 = 13x, अतः x = 127 − 48 = 79।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "ABCD is a cyclic quadrilateral. If ∠BAC = 44° and ∠CAD = 35°, then find ∠BCD.",
+    "hi": "ABCD एक चक्रीय चतुर्भुज है। यदि ∠BAC = 44° और ∠CAD = 35° है, तो ∠BCD ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "145°",
+     "101°",
+     "136°",
+     "79°"
+    ],
+    "en": [
+     "145°",
+     "101°",
+     "136°",
+     "79°"
+    ]
+   },
+   "sol": {
+    "en": "∠BAD = 44° + 35° = 79°. Opposite angles add up to 180°, so ∠BCD = 180° − 79° = 101°.",
+    "hi": "∠BAD = 44° + 35° = 79°। सम्मुख कोणों का योग 180° होता है, अतः ∠BCD = 180° − 79° = 101°।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "en": "The angle of elevation of the top of a tower from a point on the ground is 30°. On walking 50 m towards the tower, it becomes 60°. Find the height of the tower.",
+    "hi": "भूमि के एक बिंदु से मीनार के शिखर का उन्नयन कोण 30° है। मीनार की ओर 50 मीटर चलने पर यह 60° हो जाता है। मीनार की ऊँचाई ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "50√3 मीटर",
+     "25 मीटर",
+     "50 मीटर",
+     "25√3 मीटर"
+    ],
+    "en": [
+     "50√3 m",
+     "25 m",
+     "50 m",
+     "25√3 m"
+    ]
+   },
+   "sol": {
+    "en": "h√3 − h/√3 = 50, so 2h/√3 = 50 and h = 50√3/2 = 25√3 m.",
+    "hi": "h√3 − h/√3 = 50, अतः 2h/√3 = 50 और h = 50√3/2 = 25√3 मीटर।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "en": "A sum of ₹29500 is lent in two parts, one at 7% and the other at 4% simple interest per annum. If the total interest after 1 year is ₹1360, find the part lent at 7%.",
+    "hi": "₹29500 की राशि दो भागों में उधार दी जाती है, एक भाग 7% और दूसरा 4% वार्षिक साधारण ब्याज पर। यदि 1 वर्ष बाद कुल ब्याज ₹1360 है, तो 7% पर दिया गया भाग ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "₹7000",
+     "₹6500",
+     "₹23500",
+     "₹6000"
+    ],
+    "en": [
+     "₹7000",
+     "₹6500",
+     "₹23500",
+     "₹6000"
+    ]
+   },
+   "sol": {
+    "en": "Interest for one year = ₹1360. 7x + 4(29500 − x) = 136000, so x = ₹6000.",
+    "hi": "एक वर्ष का ब्याज = ₹1360। 7x + 4(29500 − x) = 136000, अतः x = ₹6000।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "en": "In triangle ABC, DE ∥ BC with D on AB and E on AC such that AD : DB = 5 : 3. If the area of triangle ABC is 64 cm², find the area of quadrilateral DBCE.",
+    "hi": "त्रिभुज ABC में DE ∥ BC है, D भुजा AB पर और E भुजा AC पर इस प्रकार है कि AD : DB = 5 : 3। यदि त्रिभुज ABC का क्षेत्रफल 64 सेमी² है, तो चतुर्भुज DBCE का क्षेत्रफल ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "42 सेमी²",
+     "40 सेमी²",
+     "39 सेमी²",
+     "25 सेमी²"
+    ],
+    "en": [
+     "42 cm²",
+     "40 cm²",
+     "39 cm²",
+     "25 cm²"
+    ]
+   },
+   "sol": {
+    "en": "△ADE ~ △ABC, AD/AB = 5/8. Area ADE = (5/8)² × 64 = 25 cm². Quadrilateral = 64 − 25 = 39 cm².",
+    "hi": "△ADE ~ △ABC, AD/AB = 5/8। क्षेत्रफल ADE = (5/8)² × 64 = 25 सेमी²। चतुर्भुज = 64 − 25 = 39 सेमी²।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "en": "The table shows the number of watches produced and sold by a factory.\nYear: 2020, 2021, 2022, 2023, 2024\nProduced: 670, 450, 660, 400, 660\nSold: 490, 360, 480, 240, 550\nIn which year was the percentage of unsold units (out of production) the highest?",
+    "hi": "तालिका में एक कारखाने द्वारा उत्पादित और बेची गई घड़ियों की संख्या दी गई है।\nवर्ष: 2020, 2021, 2022, 2023, 2024\nउत्पादित: 670, 450, 660, 400, 660\nबिके: 490, 360, 480, 240, 550\nकिस वर्ष में (उत्पादन के सापेक्ष) न बिकी इकाइयों का प्रतिशत सबसे अधिक था?"
+   },
+   "o": {
+    "hi": [
+     "2020",
+     "2022",
+     "2023",
+     "2021"
+    ],
+    "en": [
+     "2020",
+     "2022",
+     "2023",
+     "2021"
+    ]
+   },
+   "sol": {
+    "en": "Unsold % = (Produced − Sold)/Produced × 100. 2020: 180/670 ≈ 26.9%, 2021: 90/450 ≈ 20.0%, 2022: 180/660 ≈ 27.3%, 2023: 160/400 ≈ 40.0%, 2024: 110/660 ≈ 16.7%. The highest is in 2023.",
+    "hi": "न बिकी % = (उत्पादित − बिके)/उत्पादित × 100। 2020: 180/670 ≈ 26.9%, 2021: 90/450 ≈ 20.0%, 2022: 180/660 ≈ 27.3%, 2023: 160/400 ≈ 40.0%, 2024: 110/660 ≈ 16.7%। सबसे अधिक 2023 में है।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Two numbers are in the ratio 5 : 8 and their LCM is 440. Find the sum of the numbers.",
+    "hi": "दो संख्याओं का अनुपात 5 : 8 है और उनका ल.स. 440 है। संख्याओं का योग ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "156",
+     "55",
+     "88",
+     "143"
+    ],
+    "en": [
+     "156",
+     "55",
+     "88",
+     "143"
+    ]
+   },
+   "sol": {
+    "en": "Let the numbers be 5h and 8h. LCM = 40h = 440, so h = 11. Sum = 13 × 11 = 143.",
+    "hi": "माना संख्याएँ 5h और 8h हैं। ल.स. = 40h = 440, अतः h = 11। योग = 13 × 11 = 143।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "A bag has ₹1, 50-paise and ₹2 coins in the ratio 8 : 2 : 7. If the total value is ₹1173, how many ₹2 coins are there?",
+    "hi": "एक थैले में ₹1, 50 पैसे और ₹2 के सिक्कों का अनुपात 8 : 2 : 7 है। यदि कुल मूल्य ₹1173 है, तो ₹2 के कितने सिक्के हैं?"
+   },
+   "o": {
+    "hi": [
+     "357",
+     "408",
+     "102",
+     "386"
+    ],
+    "en": [
+     "357",
+     "408",
+     "102",
+     "386"
+    ]
+   },
+   "sol": {
+    "en": "Value = 8k × 1 + 2k × 0.5 + 7k × 2 = 23k = 1173, so k = 51. Number = 7 × 51 = 357.",
+    "hi": "मूल्य = 8k × 1 + 2k × 0.5 + 7k × 2 = 23k = 1173, अतः k = 51। संख्या = 7 × 51 = 357।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "For what positive value of k does 25x² − kx + 16 = 0 have equal roots?",
+    "hi": "k के किस धनात्मक मान के लिए 25x² − kx + 16 = 0 के मूल समान होंगे?"
+   },
+   "o": {
+    "hi": [
+     "400",
+     "80",
+     "20",
+     "40"
+    ],
+    "en": [
+     "400",
+     "80",
+     "20",
+     "40"
+    ]
+   },
+   "sol": {
+    "en": "Equal roots: k² = 4 × 25 × 16 = 1600, so k = 40.",
+    "hi": "समान मूल के लिए: k² = 4 × 25 × 16 = 1600, अतः k = 40।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "en": "The sum of the length, breadth and height of a cuboid is 26 cm and its diagonal is 18 cm. Find its total surface area.",
+    "hi": "एक घनाभ की लंबाई, चौड़ाई और ऊँचाई का योग 26 सेमी और उसका विकर्ण 18 सेमी है। उसका संपूर्ण पृष्ठीय क्षेत्रफल ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "176 सेमी²",
+     "676 सेमी²",
+     "404 सेमी²",
+     "352 सेमी²"
+    ],
+    "en": [
+     "176 cm²",
+     "676 cm²",
+     "404 cm²",
+     "352 cm²"
+    ]
+   },
+   "sol": {
+    "en": "(l + b + h)² = l² + b² + h² + 2(lb + bh + hl). TSA = 26² − 18² = 676 − 324 = 352 cm².",
+    "hi": "(l + b + h)² = l² + b² + h² + 2(lb + bh + hl)। संपूर्ण पृष्ठ = 26² − 18² = 676 − 324 = 352 सेमी²।"
+   }
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "In a pie chart of a family's monthly income of ₹90000, the central angles are: Food 120°, Rent 54°, Education 42°, Travel 114°, Savings 30°. How much more is spent or kept under Food than under Rent?",
+    "hi": "एक परिवार की ₹90000 मासिक आय के पाई चार्ट में केंद्रीय कोण इस प्रकार हैं: भोजन 120°, किराया 54°, शिक्षा 42°, यात्रा 114°, बचत 30°। भोजन की राशि किराये की राशि से कितनी अधिक है?"
+   },
+   "o": {
+    "hi": [
+     "₹13500",
+     "₹16500",
+     "₹30000",
+     "₹19000"
+    ],
+    "en": [
+     "₹13500",
+     "₹16500",
+     "₹30000",
+     "₹19000"
+    ]
+   },
+   "sol": {
+    "en": "Difference of angles = 120° − 54° = 66°. Amount = 66/360 × 90000 = ₹16500.",
+    "hi": "कोणों का अंतर = 120° − 54° = 66°। राशि = 66/360 × 90000 = ₹16500।"
    }
   },
   {
@@ -1781,6 +2081,10 @@
      "Frantic",
      "Disturbed"
     ]
+   },
+   "sol": {
+    "en": "'Serene' means calm and peaceful. 'Composed' has nearly the same meaning.",
+    "hi": "'Serene' का अर्थ है शांत। 'Composed' का अर्थ लगभग समान है।"
    }
   },
   {
@@ -1804,6 +2108,10 @@
      "Heavy",
      "Sturdy"
     ]
+   },
+   "sol": {
+    "en": "'Fragile' means easily broken. 'Delicate' has nearly the same meaning.",
+    "hi": "'Fragile' का अर्थ है नाज़ुक। 'Delicate' का अर्थ लगभग समान है।"
    }
   },
   {
@@ -1827,6 +2135,10 @@
      "Lasting",
      "Durable"
     ]
+   },
+   "sol": {
+    "en": "'Permanent' means lasting for ever. 'Temporary' is its opposite.",
+    "hi": "'Permanent' का अर्थ है स्थायी। 'Temporary' इसका विपरीत है।"
    }
   },
   {
@@ -1850,6 +2162,10 @@
      "Blessed",
      "Unlucky"
     ]
+   },
+   "sol": {
+    "en": "'Fortunate' means lucky. 'Unlucky' is its opposite.",
+    "hi": "'Fortunate' का अर्थ है भाग्यशाली। 'Unlucky' इसका विपरीत है।"
    }
   },
   {
@@ -1873,6 +2189,10 @@
      "In trouble",
      "To make a bad situation worse"
     ]
+   },
+   "sol": {
+    "en": "The idiom 'In hot water' means: in trouble.",
+    "hi": "मुहावरे 'In hot water' का अर्थ है: in trouble।"
    }
   },
   {
@@ -1896,6 +2216,10 @@
      "To praise oneself",
      "Something very easy"
     ]
+   },
+   "sol": {
+    "en": "The idiom 'A piece of cake' means: something very easy.",
+    "hi": "मुहावरे 'A piece of cake' का अर्थ है: something very easy।"
    }
   },
   {
@@ -1919,6 +2243,10 @@
      "Hangar",
      "Obsolete"
     ]
+   },
+   "sol": {
+    "en": "'Aviary': a place where birds are kept.",
+    "hi": "'Aviary' का अर्थ है: a place where birds are kept।"
    }
   },
   {
@@ -1942,6 +2270,10 @@
      "Acrophobia",
      "Omniscient"
     ]
+   },
+   "sol": {
+    "en": "'Omniscient': a person who knows everything.",
+    "hi": "'Omniscient' का अर्थ है: a person who knows everything।"
    }
   },
   {
@@ -1965,6 +2297,10 @@
      "bureeucracy",
      "bureaucracy"
     ]
+   },
+   "sol": {
+    "en": "The correct spelling is 'bureaucracy'. The other three are misspelt.",
+    "hi": "सही वर्तनी 'bureaucracy' है। अन्य तीनों की वर्तनी गलत है।"
    }
   },
   {
@@ -1988,6 +2324,10 @@
      "meintenance",
      "maintenence"
     ]
+   },
+   "sol": {
+    "en": "The correct spelling is 'maintenance'. The other three are misspelt.",
+    "hi": "सही वर्तनी 'maintenance' है। अन्य तीनों की वर्तनी गलत है।"
    }
   },
   {
@@ -2011,6 +2351,10 @@
      "in this firm",
      "since 2015."
     ]
+   },
+   "sol": {
+    "en": "'Since 2015' needs the present perfect continuous: 'has been working'.",
+    "hi": "'Since 2015' के साथ present perfect continuous आता है: 'has been working'।"
    }
   },
   {
@@ -2034,6 +2378,10 @@
      "is not",
      "happy."
     ]
+   },
+   "sol": {
+    "en": "'Though' is followed by 'yet' or a comma, not by 'but'. Remove 'but'.",
+    "hi": "'Though' के साथ 'yet' या अल्पविराम आता है, 'but' नहीं।"
    }
   },
   {
@@ -2057,6 +2405,10 @@
      "the answer",
      "to this question."
     ]
+   },
+   "sol": {
+    "en": "'Know' is a stative verb and is not used in the continuous: 'knows'.",
+    "hi": "'Know' का continuous रूप नहीं होता: 'knows'।"
    }
   },
   {
@@ -2080,6 +2432,10 @@
      "good",
      "well"
     ]
+   },
+   "sol": {
+    "en": "'The more …, the better …': both parts take the comparative.",
+    "hi": "'The more …, the …' में दोनों ओर comparative आता है: 'better'।"
    }
   },
   {
@@ -2103,6 +2459,10 @@
      "believe",
      "belief"
     ]
+   },
+   "sol": {
+    "en": "A story that seems untrue is hard to 'believe'.",
+    "hi": "कहानी पर विश्वास करना कठिन था: 'believe'।"
    }
   },
   {
@@ -2126,6 +2486,10 @@
      "pointing",
      "points"
     ]
+   },
+   "sol": {
+    "en": "'There is no point in' doing something means it is useless.",
+    "hi": "'There is no point in' का अर्थ है कोई लाभ नहीं।"
    }
   },
   {
@@ -2149,6 +2513,10 @@
      "brother-in-law",
      "No improvement"
     ]
+   },
+   "sol": {
+    "en": "The main noun takes the plural: 'brothers-in-law'.",
+    "hi": "बहुवचन मुख्य संज्ञा में लगता है: 'brothers-in-law'।"
    }
   },
   {
@@ -2172,6 +2540,10 @@
      "reaching",
      "No improvement"
     ]
+   },
+   "sol": {
+    "en": "'By now' goes with the present perfect, so the sentence is correct.",
+    "hi": "'By now' के साथ present perfect सही है।"
    }
   },
   {
@@ -2195,6 +2567,10 @@
      "The postman had been bitten by the dog.",
      "The postman is bitten by the dog."
     ]
+   },
+   "sol": {
+    "en": "Simple past: 'bit' becomes 'was bitten'.",
+    "hi": "Simple past: 'bit' का passive 'was bitten'।"
    }
   },
   {
@@ -2218,6 +2594,10 @@
      "The boy said that he could have swum across the river.",
      "The boy said that he could swim across the river."
     ]
+   },
+   "sol": {
+    "en": "'Can' changes to 'could' and 'I' to 'he'.",
+    "hi": "'Can' का 'could' और 'I' का 'he' होता है।"
    }
   },
   {
@@ -2241,6 +2621,10 @@
      "all",
      "whole"
     ]
+   },
+   "sol": {
+    "en": "'Every month' shows regular saving.",
+    "hi": "'Every month' (हर महीने) नियमित बचत बताता है।"
    }
   },
   {
@@ -2264,6 +2648,10 @@
      "grown",
      "groan"
     ]
+   },
+   "sol": {
+    "en": "Money 'grows' when it earns interest.",
+    "hi": "ब्याज से धन बढ़ता है, अतः 'grow'।"
    }
   },
   {
@@ -2287,6 +2675,10 @@
      "add on",
      "add up"
     ]
+   },
+   "sol": {
+    "en": "'Add up' means to become a large total.",
+    "hi": "'Add up' का अर्थ है जुड़कर बड़ी राशि बनना।"
    }
   },
   {
@@ -2310,6 +2702,10 @@
      "wasting",
      "washing"
     ]
+   },
+   "sol": {
+    "en": "One should avoid 'wasting' money on things that are not needed.",
+    "hi": "अनावश्यक चीज़ों पर धन की बर्बादी से बचना चाहिए: 'wasting'।"
    }
   },
   {
@@ -2333,6 +2729,10 @@
      "fiefdom",
      "kingdom"
     ]
+   },
+   "sol": {
+    "en": "Saving gives 'financial freedom'.",
+    "hi": "बचत से आर्थिक स्वतंत्रता मिलती है: 'freedom'।"
    }
   }
  ]
