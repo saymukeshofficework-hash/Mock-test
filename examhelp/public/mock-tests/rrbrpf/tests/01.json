@@ -31,322 +31,23 @@
   {
    "s": "ga",
    "d": "m",
-   "a": 2,
-   "q": {
-    "en": "The RPF Act was amended in 1985 to declare the RPF as:",
-    "hi": "1985 में आरपीएफ अधिनियम में संशोधन करके आरपीएफ को क्या घोषित किया गया?"
-   },
-   "o": {
-    "hi": [
-     "गृह मंत्रालय का अर्धसैनिक बल",
-     "निजी सुरक्षा एजेंसी",
-     "संघ का सशस्त्र बल",
-     "राज्य पुलिस इकाई"
-    ],
-    "en": [
-     "a paramilitary of the Home Ministry",
-     "a private security agency",
-     "an armed force of the Union",
-     "a state police unit"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "In which year was the Ayushman Bharat - PMJAY established/launched?",
-    "hi": "आयुष्मान भारत - पीएमजेएवाई की स्थापना/शुरुआत किस वर्ष हुई?"
-   },
-   "o": {
-    "hi": [
-     "1990",
-     "1969",
-     "1951",
-     "2018"
-    ],
-    "en": [
-     "1990",
-     "1969",
-     "1951",
-     "2018"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "ISRO was established in the year:",
-    "hi": "इसरो (ISRO) की स्थापना किस वर्ष हुई?"
-   },
-   "o": {
-    "hi": [
-     "1962",
-     "1975",
-     "1969",
-     "1980"
-    ],
-    "en": [
-     "1962",
-     "1975",
-     "1969",
-     "1980"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
    "a": 0,
-   "q": {
-    "en": "The ratio of the width to the length of the National Flag of India is:",
-    "hi": "भारत के राष्ट्रीय ध्वज की चौड़ाई और लंबाई का अनुपात कितना है?"
-   },
-   "o": {
-    "hi": [
-     "2 : 3",
-     "3 : 4",
-     "3 : 5",
-     "1 : 2"
-    ],
-    "en": [
-     "2 : 3",
-     "3 : 4",
-     "3 : 5",
-     "1 : 2"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "The slogan 'Inquilab Zindabad', popular during the freedom struggle, was coined by:",
-    "hi": "स्वतंत्रता संग्राम में लोकप्रिय 'इंकलाब ज़िंदाबाद' नारा किसने गढ़ा था?"
-   },
-   "o": {
-    "hi": [
-     "चंद्रशेखर आज़ाद",
-     "राम प्रसाद बिस्मिल",
-     "मौलाना हसरत मोहानी",
-     "भगत सिंह"
-    ],
-    "en": [
-     "Chandrashekhar Azad",
-     "Ram Prasad Bismil",
-     "Maulana Hasrat Mohani",
-     "Bhagat Singh"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "On which river is the Gandhi Sagar Dam built?",
-    "hi": "गांधी सागर बाँध किस नदी पर बना है?"
-   },
-   "o": {
-    "hi": [
-     "भागीरथी",
-     "महानदी",
-     "चंबल",
-     "गंगा"
-    ],
-    "en": [
-     "Bhagirathi",
-     "Mahanadi",
-     "Chambal",
-     "Ganga"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Which of the following is credited to Wright brothers?",
-    "hi": "निम्नलिखित में से किसका श्रेय राइट बंधु को दिया जाता है?"
-   },
-   "o": {
-    "hi": [
-     "हवाई जहाज़",
-     "सार्वत्रिक गुरुत्वाकर्षण का नियम",
-     "खनिकों का सुरक्षा लैंप",
-     "प्राकृतिक चयन द्वारा विकास का सिद्धांत"
-    ],
-    "en": [
-     "aeroplane",
-     "law of universal gravitation",
-     "miners' safety lamp",
-     "theory of evolution by natural selection"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "In which state is the Vizhinjam International Seaport located?",
-    "hi": "विझिंजम अंतरराष्ट्रीय बंदरगाह किस राज्य में स्थित है?"
-   },
-   "o": {
-    "hi": [
-     "ओडिशा",
-     "केरल",
-     "गोवा",
-     "महाराष्ट्र"
-    ],
-    "en": [
-     "Odisha",
-     "Kerala",
-     "Goa",
-     "Maharashtra"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "In which year did the foundation of the All-India Muslim League take place?",
-    "hi": "अखिल भारतीय मुस्लिम लीग की स्थापना — यह किस वर्ष की घटना है?"
-   },
-   "o": {
-    "hi": [
-     "1920",
-     "1907",
-     "1906",
-     "1932"
-    ],
-    "en": [
-     "1920",
-     "1907",
-     "1906",
-     "1932"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Ayushman Bharat - PMJAY provides health cover of up to how much per family per year?",
-    "hi": "आयुष्मान भारत - पीएमजेएवाई प्रति परिवार प्रति वर्ष कितने तक का स्वास्थ्य कवर देती है?"
-   },
-   "o": {
-    "hi": [
-     "₹1 लाख",
-     "₹5 लाख",
-     "₹2 लाख",
-     "₹10 लाख"
-    ],
-    "en": [
-     "₹1 lakh",
-     "₹5 lakh",
-     "₹2 lakh",
-     "₹10 lakh"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "In 2026, the Government of India began a two-year nationwide celebration of the 200th birth anniversary of:",
-    "hi": "2026 में भारत सरकार ने किसकी 200वीं जयंती पर दो वर्षीय राष्ट्रव्यापी समारोह शुरू किया?"
-   },
-   "o": {
-    "hi": [
-     "स्वामी विवेकानंद",
-     "ईश्वरचंद्र विद्यासागर",
-     "महात्मा ज्योतिबा फुले",
-     "राजा राममोहन राय"
-    ],
-    "en": [
-     "Swami Vivekananda",
-     "Ishwar Chandra Vidyasagar",
-     "Mahatma Jyotiba Phule",
-     "Raja Ram Mohan Roy"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "The term 'Ippon' is associated with which sport?",
-    "hi": "'इप्पोन' शब्द किस खेल से संबंधित है?"
-   },
-   "o": {
-    "hi": [
-     "तैराकी",
-     "जूडो",
-     "टेनिस",
-     "मुक्केबाज़ी"
-    ],
-    "en": [
-     "Swimming",
-     "Judo",
-     "Tennis",
-     "Boxing"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "In which state is the Chitrakote Falls located?",
-    "hi": "चित्रकोट जलप्रपात किस राज्य में स्थित है?"
-   },
-   "o": {
-    "hi": [
-     "केरल",
-     "ओडिशा",
-     "मेघालय",
-     "छत्तीसगढ़"
-    ],
-    "en": [
-     "Kerala",
-     "Odisha",
-     "Meghalaya",
-     "Chhattisgarh"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 1,
    "q": {
     "en": "Who founded the Swaraj Party?",
     "hi": "स्वराज पार्टी की स्थापना किसने की?"
    },
    "o": {
     "hi": [
-     "हेनरी लुई विवियन डेरोजियो",
      "चित्तरंजन दास और मोतीलाल नेहरू",
-     "खान अब्दुल गफ्फार खान",
-     "स्वामी विवेकानंद"
+     "स्वामी विवेकानंद",
+     "हेनरी लुई विवियन डेरोजियो",
+     "खान अब्दुल गफ्फार खान"
     ],
     "en": [
-     "Henry Louis Vivian Derozio",
      "C. R. Das and Motilal Nehru",
-     "Khan Abdul Ghaffar Khan",
-     "Swami Vivekananda"
+     "Swami Vivekananda",
+     "Henry Louis Vivian Derozio",
+     "Khan Abdul Ghaffar Khan"
     ]
    }
   },
@@ -355,504 +56,21 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "In which state is the UNESCO World Heritage Site 'Mahabodhi Temple Complex' located?",
-    "hi": "यूनेस्को विश्व धरोहर स्थल 'महाबोधि मंदिर परिसर' किस राज्य में स्थित है?"
+    "en": "Where does the river Beas originate?",
+    "hi": "ब्यास नदी का उद्गम कहाँ से होता है?"
    },
    "o": {
     "hi": [
-     "पश्चिम बंगाल",
-     "सिक्किम",
-     "गुजरात",
-     "बिहार"
+     "त्र्यंबकेश्वर (नासिक)",
+     "मुलताई (बैतूल)",
+     "सिहावा (धमतरी)",
+     "ब्यास कुंड (रोहतांग के पास)"
     ],
     "en": [
-     "West Bengal",
-     "Sikkim",
-     "Gujarat",
-     "Bihar"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "In October 2026, which tiger reserve became the third home of cheetahs in Madhya Pradesh?",
-    "hi": "अक्टूबर 2026 में मध्य प्रदेश में चीतों का तीसरा आवास कौन-सा टाइगर रिज़र्व बना?"
-   },
-   "o": {
-    "hi": [
-     "पन्ना टाइगर रिज़र्व",
-     "वीरांगना दुर्गावती टाइगर रिज़र्व",
-     "रातापानी टाइगर रिज़र्व",
-     "सतपुड़ा टाइगर रिज़र्व"
-    ],
-    "en": [
-     "Panna Tiger Reserve",
-     "Veerangana Durgavati Tiger Reserve",
-     "Ratapani Tiger Reserve",
-     "Satpura Tiger Reserve"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Which lens is used to correct myopia (short-sightedness)?",
-    "hi": "निकट दृष्टि दोष (मायोपिया) को ठीक करने के लिए कौन-सा लेंस उपयोग होता है?"
-   },
-   "o": {
-    "hi": [
-     "बेलनाकार लेंस",
-     "द्विफोकसी लेंस",
-     "अवतल लेंस",
-     "उत्तल लेंस"
-    ],
-    "en": [
-     "Cylindrical lens",
-     "Bifocal lens",
-     "Concave lens",
-     "Convex lens"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "India's women's team won its first ICC Women's ODI World Cup in November 2025 by defeating:",
-    "hi": "भारतीय महिला टीम ने नवंबर 2025 में किसे हराकर अपना पहला आईसीसी महिला वनडे विश्व कप जीता?"
-   },
-   "o": {
-    "hi": [
-     "न्यूज़ीलैंड",
-     "दक्षिण अफ्रीका",
-     "ऑस्ट्रेलिया",
-     "इंग्लैंड"
-    ],
-    "en": [
-     "New Zealand",
-     "South Africa",
-     "Australia",
-     "England"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Which team won its first IPL title in 2025?",
-    "hi": "2025 में किस टीम ने अपना पहला आईपीएल खिताब जीता?"
-   },
-   "o": {
-    "hi": [
-     "पंजाब किंग्स",
-     "दिल्ली कैपिटल्स",
-     "लखनऊ सुपर जायंट्स",
-     "रॉयल चैलेंजर्स बेंगलुरु"
-    ],
-    "en": [
-     "Punjab Kings",
-     "Delhi Capitals",
-     "Lucknow Super Giants",
-     "Royal Challengers Bengaluru"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Musca domestica is the scientific name of which of the following?",
-    "hi": "Musca domestica निम्नलिखित में से किसका वैज्ञानिक नाम है?"
-   },
-   "o": {
-    "hi": [
-     "बाघ",
-     "घरेलू मक्खी",
-     "धान",
-     "मोर"
-    ],
-    "en": [
-     "tiger",
-     "housefly",
-     "rice",
-     "peacock"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Which of the following hill stations is in Arunachal Pradesh?",
-    "hi": "निम्नलिखित में से कौन-सा पर्वतीय स्थल अरुणाचल प्रदेश में है?"
-   },
-   "o": {
-    "hi": [
-     "सापुतारा",
-     "मसूरी",
-     "तवांग",
-     "कूर्ग"
-    ],
-    "en": [
-     "Saputara",
-     "Mussoorie",
-     "Tawang",
-     "Coorg"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Which of the following national parks is located in Kerala?",
-    "hi": "निम्नलिखित में से कौन-सा राष्ट्रीय उद्यान केरल में स्थित है?"
-   },
-   "o": {
-    "hi": [
-     "इंद्रावती राष्ट्रीय उद्यान",
-     "दुधवा राष्ट्रीय उद्यान",
-     "एराविकुलम राष्ट्रीय उद्यान",
-     "पन्ना राष्ट्रीय उद्यान"
-    ],
-    "en": [
-     "Indravati National Park",
-     "Dudhwa National Park",
-     "Eravikulam National Park",
-     "Panna National Park"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Which vitamin contains cobalt?",
-    "hi": "किस विटामिन में कोबाल्ट पाया जाता है?"
-   },
-   "o": {
-    "hi": [
-     "विटामिन D",
-     "विटामिन B6",
-     "विटामिन C",
-     "विटामिन B12"
-    ],
-    "en": [
-     "Vitamin D",
-     "Vitamin B6",
-     "Vitamin C",
-     "Vitamin B12"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Which of the following was written by Bharata Muni?",
-    "hi": "निम्नलिखित में से कौन-सी रचना भरत मुनि की है?"
-   },
-   "o": {
-    "hi": [
-     "आमुक्तमाल्यदा",
-     "नाट्यशास्त्र",
-     "अनहैप्पी इंडिया",
-     "विंग्स ऑफ फायर"
-    ],
-    "en": [
-     "Amuktamalyada",
-     "Natyashastra",
-     "Unhappy India",
-     "Wings of Fire"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Which writ is issued to a public official to perform a public duty?",
-    "hi": "किसी लोक अधिकारी को सार्वजनिक कर्तव्य करने का आदेश देने वाली रिट कौन-सी है?"
-   },
-   "o": {
-    "hi": [
-     "परमादेश",
-     "उत्प्रेषण",
-     "प्रतिषेध",
-     "अधिकार पृच्छा"
-    ],
-    "en": [
-     "Mandamus",
-     "Certiorari",
-     "Prohibition",
-     "Quo Warranto"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Aruna Asaf Ali is popularly known by which title?",
-    "hi": "अरुणा आसफ अली किस उपाधि से लोकप्रिय रूप से जाने जाते हैं?"
-   },
-   "o": {
-    "hi": [
-     "पंजाब केसरी",
-     "राजाजी",
-     "स्वतंत्रता आंदोलन की 'ग्रैंड ओल्ड लेडी'",
-     "भारतीय संविधान के जनक"
-    ],
-    "en": [
-     "Punjab Kesari",
-     "Rajaji",
-     "Grand Old Lady of the Independence Movement",
-     "Father of the Indian Constitution"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Who among the following is a famous Sarangi player?",
-    "hi": "निम्नलिखित में से कौन प्रसिद्ध सारंगी वादक हैं?"
-   },
-   "o": {
-    "hi": [
-     "पं. हरिप्रसाद चौरसिया",
-     "कादरी गोपालनाथ",
-     "पं. राम नारायण",
-     "पं. शिवकुमार शर्मा"
-    ],
-    "en": [
-     "Pt. Hariprasad Chaurasia",
-     "Kadri Gopalnath",
-     "Pt. Ram Narayan",
-     "Pt. Shivkumar Sharma"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Who wrote 'Satyarth Prakash'?",
-    "hi": "'सत्यार्थ प्रकाश' की रचना किसने की?"
-   },
-   "o": {
-    "hi": [
-     "गुलबदन बेगम",
-     "कृष्णदेवराय",
-     "कालिदास",
-     "स्वामी दयानंद सरस्वती"
-    ],
-    "en": [
-     "Gulbadan Begum",
-     "Krishnadevaraya",
-     "Kalidasa",
-     "Swami Dayanand Saraswati"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "In which year did the Komagata Maru incident take place?",
-    "hi": "कोमागाटा मारू घटना — यह किस वर्ष की घटना है?"
-   },
-   "o": {
-    "hi": [
-     "1931",
-     "1914",
-     "1920",
-     "1932"
-    ],
-    "en": [
-     "1931",
-     "1914",
-     "1920",
-     "1932"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "India won the ICC Men's T20 World Cup 2024 by defeating which team in the final?",
-    "hi": "भारत ने आईसीसी पुरुष टी20 विश्व कप 2024 के फाइनल में किस टीम को हराया?"
-   },
-   "o": {
-    "hi": [
-     "दक्षिण अफ्रीका",
-     "न्यूज़ीलैंड",
-     "इंग्लैंड",
-     "ऑस्ट्रेलिया"
-    ],
-    "en": [
-     "South Africa",
-     "New Zealand",
-     "England",
-     "Australia"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "On the bank of which river is Pune located?",
-    "hi": "पुणे किस नदी के तट पर स्थित है?"
-   },
-   "o": {
-    "hi": [
-     "कावेरी",
-     "ब्रह्मपुत्र",
-     "झेलम",
-     "मुला-मुठा"
-    ],
-    "en": [
-     "Kaveri",
-     "Brahmaputra",
-     "Jhelum",
-     "Mula-Mutha"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "The temple 'Tawang Monastery' is located in which state/UT?",
-    "hi": "'तवांग मठ' मंदिर किस राज्य/केंद्रशासित प्रदेश में स्थित है?"
-   },
-   "o": {
-    "hi": [
-     "अरुणाचल प्रदेश",
-     "केरल",
-     "मध्य प्रदेश",
-     "उत्तर प्रदेश"
-    ],
-    "en": [
-     "Arunachal Pradesh",
-     "Kerala",
-     "Madhya Pradesh",
-     "Uttar Pradesh"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "The Indian Constitution borrowed the feature 'parliamentary form of government' from which country's constitution?",
-    "hi": "भारतीय संविधान ने 'संसदीय शासन प्रणाली' की विशेषता किस देश के संविधान से ली है?"
-   },
-   "o": {
-    "hi": [
-     "जापान",
-     "यूनाइटेड किंगडम",
-     "फ्रांस",
-     "आयरलैंड"
-    ],
-    "en": [
-     "Japan",
-     "United Kingdom",
-     "France",
-     "Ireland"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Which of the following dams/barrages is built on the Godavari river?",
-    "hi": "निम्नलिखित में से कौन-सा बाँध/बैराज गोदावरी नदी पर बना है?"
-   },
-   "o": {
-    "hi": [
-     "पोलावरम परियोजना",
-     "मेट्टूर बाँध",
-     "फरक्का बैराज",
-     "माताटीला बाँध"
-    ],
-    "en": [
-     "Polavaram Project",
-     "Mettur Dam",
-     "Farakka Barrage",
-     "Matatila Dam"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "In which year was the Mahatma Gandhi NREGA (Act passed) established/launched?",
-    "hi": "महात्मा गांधी नरेगा (अधिनियम पारित) की स्थापना/शुरुआत किस वर्ष हुई?"
-   },
-   "o": {
-    "hi": [
-     "2014",
-     "1992",
-     "2005",
-     "2015"
-    ],
-    "en": [
-     "2014",
-     "1992",
-     "2005",
-     "2015"
-    ]
-   }
-  },
-  {
-   "s": "ga",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Which of the following organisations has its headquarters in The Hague?",
-    "hi": "निम्नलिखित में से किस संगठन का मुख्यालय द हेग में है?"
-   },
-   "o": {
-    "hi": [
-     "अंतरराष्ट्रीय न्यायालय",
-     "एशियाई अवसंरचना निवेश बैंक (AIIB)",
-     "अंतरराष्ट्रीय श्रम संगठन (ILO)",
-     "अंतरराष्ट्रीय परमाणु ऊर्जा एजेंसी (IAEA)"
-    ],
-    "en": [
-     "International Court of Justice",
-     "Asian Infrastructure Investment Bank (AIIB)",
-     "International Labour Organization (ILO)",
-     "International Atomic Energy Agency (IAEA)"
+     "Trimbakeshwar (Nashik)",
+     "Multai (Betul)",
+     "Sihawa (Dhamtari)",
+     "Beas Kund (near Rohtang)"
     ]
    }
   },
@@ -867,15 +85,15 @@
    "o": {
     "hi": [
      "चित्तरंजन लोकोमोटिव वर्क्स",
+     "बनारस लोकोमोटिव वर्क्स",
      "रेल व्हील प्लांट",
-     "इंटीग्रल कोच फैक्ट्री",
-     "बनारस लोकोमोटिव वर्क्स"
+     "इंटीग्रल कोच फैक्ट्री"
     ],
     "en": [
      "Chittaranjan Locomotive Works",
+     "Banaras Locomotive Works",
      "Rail Wheel Plant",
-     "Integral Coach Factory",
-     "Banaras Locomotive Works"
+     "Integral Coach Factory"
     ]
    }
   },
@@ -884,44 +102,67 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "How many players are there in a polo team?",
-    "hi": "पोलो टीम में कितने खिलाड़ी होते हैं?"
+    "en": "Which of the following was written by Bharata Muni?",
+    "hi": "निम्नलिखित में से कौन-सी रचना भरत मुनि की है?"
    },
    "o": {
     "hi": [
-     "5",
-     "7",
-     "6",
-     "4"
+     "विंग्स ऑफ फायर",
+     "अनहैप्पी इंडिया",
+     "आमुक्तमाल्यदा",
+     "नाट्यशास्त्र"
     ],
     "en": [
-     "5",
-     "7",
-     "6",
-     "4"
+     "Wings of Fire",
+     "Unhappy India",
+     "Amuktamalyada",
+     "Natyashastra"
     ]
    }
   },
   {
    "s": "ga",
    "d": "m",
-   "a": 1,
+   "a": 0,
    "q": {
-    "en": "Which Schedule of the Indian Constitution deals with disqualification on the ground of defection?",
-    "hi": "भारतीय संविधान की कौन-सी अनुसूची दल-बदल के आधार पर निरर्हता से संबंधित है?"
+    "en": "Which of the following national parks is located in Kerala?",
+    "hi": "निम्नलिखित में से कौन-सा राष्ट्रीय उद्यान केरल में स्थित है?"
    },
    "o": {
     "hi": [
-     "पाँचवीं",
-     "दसवीं",
-     "पहली",
-     "दूसरी"
+     "एराविकुलम राष्ट्रीय उद्यान",
+     "इंद्रावती राष्ट्रीय उद्यान",
+     "दुधवा राष्ट्रीय उद्यान",
+     "पन्ना राष्ट्रीय उद्यान"
     ],
     "en": [
-     "Fifth",
-     "Tenth",
-     "First",
-     "Second"
+     "Eravikulam National Park",
+     "Indravati National Park",
+     "Dudhwa National Park",
+     "Panna National Park"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The term 'Ippon' is associated with which sport?",
+    "hi": "'इप्पोन' शब्द किस खेल से संबंधित है?"
+   },
+   "o": {
+    "hi": [
+     "तैराकी",
+     "टेनिस",
+     "जूडो",
+     "मुक्केबाज़ी"
+    ],
+    "en": [
+     "Swimming",
+     "Tennis",
+     "Judo",
+     "Boxing"
     ]
    }
   },
@@ -930,66 +171,66 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "Which form of carbon is used as a lubricant and in pencil leads?",
-    "hi": "कार्बन का कौन-सा रूप स्नेहक के रूप में और पेंसिल की लेड में प्रयोग होता है?"
+    "en": "The temple 'Tawang Monastery' is located in which state/UT?",
+    "hi": "'तवांग मठ' मंदिर किस राज्य/केंद्रशासित प्रदेश में स्थित है?"
    },
    "o": {
     "hi": [
-     "काठ कोयला",
-     "हीरा",
-     "फुलरीन",
-     "ग्रेफाइट"
+     "केरल",
+     "मध्य प्रदेश",
+     "उत्तर प्रदेश",
+     "अरुणाचल प्रदेश"
     ],
     "en": [
-     "Charcoal",
-     "Diamond",
-     "Fullerene",
-     "Graphite"
+     "Kerala",
+     "Madhya Pradesh",
+     "Uttar Pradesh",
+     "Arunachal Pradesh"
     ]
    }
   },
   {
    "s": "ga",
    "d": "m",
-   "a": 3,
+   "a": 0,
    "q": {
-    "en": "Where does the river Beas originate?",
-    "hi": "ब्यास नदी का उद्गम कहाँ से होता है?"
+    "en": "In which state is the Vizhinjam International Seaport located?",
+    "hi": "विझिंजम अंतरराष्ट्रीय बंदरगाह किस राज्य में स्थित है?"
    },
    "o": {
     "hi": [
-     "मुलताई (बैतूल)",
-     "त्र्यंबकेश्वर (नासिक)",
-     "सिहावा (धमतरी)",
-     "ब्यास कुंड (रोहतांग के पास)"
+     "केरल",
+     "महाराष्ट्र",
+     "ओडिशा",
+     "गोवा"
     ],
     "en": [
-     "Multai (Betul)",
-     "Trimbakeshwar (Nashik)",
-     "Sihawa (Dhamtari)",
-     "Beas Kund (near Rohtang)"
+     "Kerala",
+     "Maharashtra",
+     "Odisha",
+     "Goa"
     ]
    }
   },
   {
    "s": "ga",
    "d": "m",
-   "a": 1,
+   "a": 2,
    "q": {
     "en": "In which state/UT is Namdapha National Park located?",
     "hi": "नामदफा राष्ट्रीय उद्यान किस राज्य/केंद्रशासित प्रदेश में स्थित है?"
    },
    "o": {
     "hi": [
+     "गुजरात",
      "नागालैंड",
      "अरुणाचल प्रदेश",
-     "गुजरात",
      "कर्नाटक"
     ],
     "en": [
+     "Gujarat",
      "Nagaland",
      "Arunachal Pradesh",
-     "Gujarat",
      "Karnataka"
     ]
    }
@@ -999,21 +240,44 @@
    "d": "m",
    "a": 1,
    "q": {
-    "en": "Which is the only active volcano of India?",
-    "hi": "भारत का एकमात्र सक्रिय ज्वालामुखी कौन-सा है?"
+    "en": "In which year was the Battle of Buxar fought?",
+    "hi": "बक्सर का युद्ध किस वर्ष लड़ा गया था?"
    },
    "o": {
     "hi": [
-     "बाराटांग",
-     "बैरन द्वीप",
-     "माउंट आबू",
-     "नारकोंडम"
+     "1539",
+     "1764",
+     "1565",
+     "1529"
     ],
     "en": [
-     "Baratang",
-     "Barren Island",
-     "Mount Abu",
-     "Narcondam"
+     "1539",
+     "1764",
+     "1565",
+     "1529"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Which team won its first IPL title in 2025?",
+    "hi": "2025 में किस टीम ने अपना पहला आईपीएल खिताब जीता?"
+   },
+   "o": {
+    "hi": [
+     "लखनऊ सुपर जायंट्स",
+     "पंजाब किंग्स",
+     "दिल्ली कैपिटल्स",
+     "रॉयल चैलेंजर्स बेंगलुरु"
+    ],
+    "en": [
+     "Lucknow Super Giants",
+     "Punjab Kings",
+     "Delhi Capitals",
+     "Royal Challengers Bengaluru"
     ]
    }
   },
@@ -1022,21 +286,90 @@
    "d": "m",
    "a": 0,
    "q": {
-    "en": "Weather phenomena such as clouds and rain occur mainly in which layer of the atmosphere?",
-    "hi": "बादल और वर्षा जैसी मौसमी घटनाएँ मुख्य रूप से वायुमंडल की किस परत में होती हैं?"
+    "en": "In which year was the Ayushman Bharat - PMJAY established/launched?",
+    "hi": "आयुष्मान भारत - पीएमजेएवाई की स्थापना/शुरुआत किस वर्ष हुई?"
    },
    "o": {
     "hi": [
-     "क्षोभ मंडल",
-     "बहिर्मंडल",
-     "आयन मंडल",
-     "समताप मंडल"
+     "2018",
+     "1951",
+     "1969",
+     "1990"
     ],
     "en": [
-     "Troposphere",
-     "Exosphere",
-     "Ionosphere",
-     "Stratosphere"
+     "2018",
+     "1951",
+     "1969",
+     "1990"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Who wrote 'Satyarth Prakash'?",
+    "hi": "'सत्यार्थ प्रकाश' की रचना किसने की?"
+   },
+   "o": {
+    "hi": [
+     "कृष्णदेवराय",
+     "गुलबदन बेगम",
+     "स्वामी दयानंद सरस्वती",
+     "कालिदास"
+    ],
+    "en": [
+     "Krishnadevaraya",
+     "Gulbadan Begum",
+     "Swami Dayanand Saraswati",
+     "Kalidasa"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "In which state is the UNESCO World Heritage Site 'Mahabodhi Temple Complex' located?",
+    "hi": "यूनेस्को विश्व धरोहर स्थल 'महाबोधि मंदिर परिसर' किस राज्य में स्थित है?"
+   },
+   "o": {
+    "hi": [
+     "पश्चिम बंगाल",
+     "सिक्किम",
+     "बिहार",
+     "गुजरात"
+    ],
+    "en": [
+     "West Bengal",
+     "Sikkim",
+     "Bihar",
+     "Gujarat"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "COP30, the UN climate conference of 2025, was held in which city?",
+    "hi": "2025 का संयुक्त राष्ट्र जलवायु सम्मेलन कॉप30 किस शहर में हुआ?"
+   },
+   "o": {
+    "hi": [
+     "शर्म अल-शेख (मिस्र)",
+     "बेलेम (ब्राज़ील)",
+     "दुबई (यूएई)",
+     "बाकू (अज़रबैजान)"
+    ],
+    "en": [
+     "Sharm el-Sheikh (Egypt)",
+     "Belém (Brazil)",
+     "Dubai (UAE)",
+     "Baku (Azerbaijan)"
     ]
    }
   },
@@ -1066,6 +399,397 @@
   {
    "s": "ga",
    "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Which Schedule of the Indian Constitution deals with disqualification on the ground of defection?",
+    "hi": "भारतीय संविधान की कौन-सी अनुसूची दल-बदल के आधार पर निरर्हता से संबंधित है?"
+   },
+   "o": {
+    "hi": [
+     "पहली",
+     "पाँचवीं",
+     "दसवीं",
+     "दूसरी"
+    ],
+    "en": [
+     "First",
+     "Fifth",
+     "Tenth",
+     "Second"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Which form of carbon is used as a lubricant and in pencil leads?",
+    "hi": "कार्बन का कौन-सा रूप स्नेहक के रूप में और पेंसिल की लेड में प्रयोग होता है?"
+   },
+   "o": {
+    "hi": [
+     "हीरा",
+     "फुलरीन",
+     "ग्रेफाइट",
+     "काठ कोयला"
+    ],
+    "en": [
+     "Diamond",
+     "Fullerene",
+     "Graphite",
+     "Charcoal"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "In which year was the Mahatma Gandhi NREGA (Act passed) established/launched?",
+    "hi": "महात्मा गांधी नरेगा (अधिनियम पारित) की स्थापना/शुरुआत किस वर्ष हुई?"
+   },
+   "o": {
+    "hi": [
+     "2014",
+     "2005",
+     "1992",
+     "2015"
+    ],
+    "en": [
+     "2014",
+     "2005",
+     "1992",
+     "2015"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Weather phenomena such as clouds and rain occur mainly in which layer of the atmosphere?",
+    "hi": "बादल और वर्षा जैसी मौसमी घटनाएँ मुख्य रूप से वायुमंडल की किस परत में होती हैं?"
+   },
+   "o": {
+    "hi": [
+     "बहिर्मंडल",
+     "आयन मंडल",
+     "क्षोभ मंडल",
+     "समताप मंडल"
+    ],
+    "en": [
+     "Exosphere",
+     "Ionosphere",
+     "Troposphere",
+     "Stratosphere"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Which of the following is credited to Wright brothers?",
+    "hi": "निम्नलिखित में से किसका श्रेय राइट बंधु को दिया जाता है?"
+   },
+   "o": {
+    "hi": [
+     "खनिकों का सुरक्षा लैंप",
+     "हवाई जहाज़",
+     "सार्वत्रिक गुरुत्वाकर्षण का नियम",
+     "प्राकृतिक चयन द्वारा विकास का सिद्धांत"
+    ],
+    "en": [
+     "miners' safety lamp",
+     "aeroplane",
+     "law of universal gravitation",
+     "theory of evolution by natural selection"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Which vitamin contains cobalt?",
+    "hi": "किस विटामिन में कोबाल्ट पाया जाता है?"
+   },
+   "o": {
+    "hi": [
+     "विटामिन B12",
+     "विटामिन D",
+     "विटामिन C",
+     "विटामिन B6"
+    ],
+    "en": [
+     "Vitamin B12",
+     "Vitamin D",
+     "Vitamin C",
+     "Vitamin B6"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Which is the only active volcano of India?",
+    "hi": "भारत का एकमात्र सक्रिय ज्वालामुखी कौन-सा है?"
+   },
+   "o": {
+    "hi": [
+     "माउंट आबू",
+     "बाराटांग",
+     "नारकोंडम",
+     "बैरन द्वीप"
+    ],
+    "en": [
+     "Mount Abu",
+     "Baratang",
+     "Narcondam",
+     "Barren Island"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Which of the following organisations has its headquarters in The Hague?",
+    "hi": "निम्नलिखित में से किस संगठन का मुख्यालय द हेग में है?"
+   },
+   "o": {
+    "hi": [
+     "एशियाई अवसंरचना निवेश बैंक (AIIB)",
+     "अंतरराष्ट्रीय श्रम संगठन (ILO)",
+     "अंतरराष्ट्रीय परमाणु ऊर्जा एजेंसी (IAEA)",
+     "अंतरराष्ट्रीय न्यायालय"
+    ],
+    "en": [
+     "Asian Infrastructure Investment Bank (AIIB)",
+     "International Labour Organization (ILO)",
+     "International Atomic Energy Agency (IAEA)",
+     "International Court of Justice"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "India won the ICC Men's T20 World Cup 2024 by defeating which team in the final?",
+    "hi": "भारत ने आईसीसी पुरुष टी20 विश्व कप 2024 के फाइनल में किस टीम को हराया?"
+   },
+   "o": {
+    "hi": [
+     "न्यूज़ीलैंड",
+     "दक्षिण अफ्रीका",
+     "ऑस्ट्रेलिया",
+     "इंग्लैंड"
+    ],
+    "en": [
+     "New Zealand",
+     "South Africa",
+     "Australia",
+     "England"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "In which state is the Chitrakote Falls located?",
+    "hi": "चित्रकोट जलप्रपात किस राज्य में स्थित है?"
+   },
+   "o": {
+    "hi": [
+     "ओडिशा",
+     "मेघालय",
+     "छत्तीसगढ़",
+     "केरल"
+    ],
+    "en": [
+     "Odisha",
+     "Meghalaya",
+     "Chhattisgarh",
+     "Kerala"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "How many players are there in a polo team?",
+    "hi": "पोलो टीम में कितने खिलाड़ी होते हैं?"
+   },
+   "o": {
+    "hi": [
+     "5",
+     "6",
+     "7",
+     "4"
+    ],
+    "en": [
+     "5",
+     "6",
+     "7",
+     "4"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Which lens is used to correct myopia (short-sightedness)?",
+    "hi": "निकट दृष्टि दोष (मायोपिया) को ठीक करने के लिए कौन-सा लेंस उपयोग होता है?"
+   },
+   "o": {
+    "hi": [
+     "उत्तल लेंस",
+     "अवतल लेंस",
+     "द्विफोकसी लेंस",
+     "बेलनाकार लेंस"
+    ],
+    "en": [
+     "Convex lens",
+     "Concave lens",
+     "Bifocal lens",
+     "Cylindrical lens"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Which of the following hill stations is in Arunachal Pradesh?",
+    "hi": "निम्नलिखित में से कौन-सा पर्वतीय स्थल अरुणाचल प्रदेश में है?"
+   },
+   "o": {
+    "hi": [
+     "तवांग",
+     "सापुतारा",
+     "कूर्ग",
+     "मसूरी"
+    ],
+    "en": [
+     "Tawang",
+     "Saputara",
+     "Coorg",
+     "Mussoorie"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "What is the currency of South Africa?",
+    "hi": "दक्षिण अफ्रीका की मुद्रा क्या है?"
+   },
+   "o": {
+    "hi": [
+     "रैंड",
+     "शेकेल",
+     "रूबल",
+     "वॉन"
+    ],
+    "en": [
+     "Rand",
+     "Shekel",
+     "Rouble",
+     "Won"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The Indian Constitution borrowed the feature 'parliamentary form of government' from which country's constitution?",
+    "hi": "भारतीय संविधान ने 'संसदीय शासन प्रणाली' की विशेषता किस देश के संविधान से ली है?"
+   },
+   "o": {
+    "hi": [
+     "आयरलैंड",
+     "जापान",
+     "यूनाइटेड किंगडम",
+     "फ्रांस"
+    ],
+    "en": [
+     "Ireland",
+     "Japan",
+     "United Kingdom",
+     "France"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "In October 2026, which tiger reserve became the third home of cheetahs in Madhya Pradesh?",
+    "hi": "अक्टूबर 2026 में मध्य प्रदेश में चीतों का तीसरा आवास कौन-सा टाइगर रिज़र्व बना?"
+   },
+   "o": {
+    "hi": [
+     "पन्ना टाइगर रिज़र्व",
+     "सतपुड़ा टाइगर रिज़र्व",
+     "रातापानी टाइगर रिज़र्व",
+     "वीरांगना दुर्गावती टाइगर रिज़र्व"
+    ],
+    "en": [
+     "Panna Tiger Reserve",
+     "Satpura Tiger Reserve",
+     "Ratapani Tiger Reserve",
+     "Veerangana Durgavati Tiger Reserve"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "In which year did the foundation of the All-India Muslim League take place?",
+    "hi": "अखिल भारतीय मुस्लिम लीग की स्थापना — यह किस वर्ष की घटना है?"
+   },
+   "o": {
+    "hi": [
+     "1907",
+     "1920",
+     "1906",
+     "1932"
+    ],
+    "en": [
+     "1907",
+     "1920",
+     "1906",
+     "1932"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
    "a": 0,
    "q": {
     "en": "Which Constitutional Amendment Act removed the right to property from the list of Fundamental Rights?",
@@ -1075,14 +799,14 @@
     "hi": [
      "44वाँ",
      "73वाँ",
-     "100वाँ",
-     "69वाँ"
+     "69वाँ",
+     "100वाँ"
     ],
     "en": [
      "44th",
      "73rd",
-     "100th",
-     "69th"
+     "69th",
+     "100th"
     ]
    }
   },
@@ -1091,21 +815,21 @@
    "d": "m",
    "a": 0,
    "q": {
-    "en": "In which year was the Battle of Buxar fought?",
-    "hi": "बक्सर का युद्ध किस वर्ष लड़ा गया था?"
+    "en": "Aruna Asaf Ali is popularly known by which title?",
+    "hi": "अरुणा आसफ अली किस उपाधि से लोकप्रिय रूप से जाने जाते हैं?"
    },
    "o": {
     "hi": [
-     "1764",
-     "1565",
-     "1529",
-     "1539"
+     "स्वतंत्रता आंदोलन की 'ग्रैंड ओल्ड लेडी'",
+     "पंजाब केसरी",
+     "राजाजी",
+     "भारतीय संविधान के जनक"
     ],
     "en": [
-     "1764",
-     "1565",
-     "1529",
-     "1539"
+     "Grand Old Lady of the Independence Movement",
+     "Punjab Kesari",
+     "Rajaji",
+     "Father of the Indian Constitution"
     ]
    }
   },
@@ -1114,21 +838,182 @@
    "d": "m",
    "a": 0,
    "q": {
-    "en": "COP30, the UN climate conference of 2025, was held in which city?",
-    "hi": "2025 का संयुक्त राष्ट्र जलवायु सम्मेलन कॉप30 किस शहर में हुआ?"
+    "en": "Who among the following is a famous Sarangi player?",
+    "hi": "निम्नलिखित में से कौन प्रसिद्ध सारंगी वादक हैं?"
    },
    "o": {
     "hi": [
-     "बेलेम (ब्राज़ील)",
-     "दुबई (यूएई)",
-     "शर्म अल-शेख (मिस्र)",
-     "बाकू (अज़रबैजान)"
+     "पं. राम नारायण",
+     "कादरी गोपालनाथ",
+     "पं. शिवकुमार शर्मा",
+     "पं. हरिप्रसाद चौरसिया"
     ],
     "en": [
-     "Belém (Brazil)",
-     "Dubai (UAE)",
-     "Sharm el-Sheikh (Egypt)",
-     "Baku (Azerbaijan)"
+     "Pt. Ram Narayan",
+     "Kadri Gopalnath",
+     "Pt. Shivkumar Sharma",
+     "Pt. Hariprasad Chaurasia"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "On which river is the Gandhi Sagar Dam built?",
+    "hi": "गांधी सागर बाँध किस नदी पर बना है?"
+   },
+   "o": {
+    "hi": [
+     "महानदी",
+     "चंबल",
+     "भागीरथी",
+     "गंगा"
+    ],
+    "en": [
+     "Mahanadi",
+     "Chambal",
+     "Bhagirathi",
+     "Ganga"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "In which year did the Komagata Maru incident take place?",
+    "hi": "कोमागाटा मारू घटना — यह किस वर्ष की घटना है?"
+   },
+   "o": {
+    "hi": [
+     "1932",
+     "1914",
+     "1931",
+     "1920"
+    ],
+    "en": [
+     "1932",
+     "1914",
+     "1931",
+     "1920"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Which of the following dams/barrages is built on the Godavari river?",
+    "hi": "निम्नलिखित में से कौन-सा बाँध/बैराज गोदावरी नदी पर बना है?"
+   },
+   "o": {
+    "hi": [
+     "माताटीला बाँध",
+     "पोलावरम परियोजना",
+     "मेट्टूर बाँध",
+     "फरक्का बैराज"
+    ],
+    "en": [
+     "Matatila Dam",
+     "Polavaram Project",
+     "Mettur Dam",
+     "Farakka Barrage"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "The ratio of the width to the length of the National Flag of India is:",
+    "hi": "भारत के राष्ट्रीय ध्वज की चौड़ाई और लंबाई का अनुपात कितना है?"
+   },
+   "o": {
+    "hi": [
+     "3 : 5",
+     "2 : 3",
+     "1 : 2",
+     "3 : 4"
+    ],
+    "en": [
+     "3 : 5",
+     "2 : 3",
+     "1 : 2",
+     "3 : 4"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "The RPF Act was amended in 1985 to declare the RPF as:",
+    "hi": "1985 में आरपीएफ अधिनियम में संशोधन करके आरपीएफ को क्या घोषित किया गया?"
+   },
+   "o": {
+    "hi": [
+     "राज्य पुलिस इकाई",
+     "संघ का सशस्त्र बल",
+     "गृह मंत्रालय का अर्धसैनिक बल",
+     "निजी सुरक्षा एजेंसी"
+    ],
+    "en": [
+     "a state police unit",
+     "an armed force of the Union",
+     "a paramilitary of the Home Ministry",
+     "a private security agency"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Which writ is issued to a public official to perform a public duty?",
+    "hi": "किसी लोक अधिकारी को सार्वजनिक कर्तव्य करने का आदेश देने वाली रिट कौन-सी है?"
+   },
+   "o": {
+    "hi": [
+     "परमादेश",
+     "अधिकार पृच्छा",
+     "उत्प्रेषण",
+     "प्रतिषेध"
+    ],
+    "en": [
+     "Mandamus",
+     "Quo Warranto",
+     "Certiorari",
+     "Prohibition"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "ISRO was established in the year:",
+    "hi": "इसरो (ISRO) की स्थापना किस वर्ष हुई?"
+   },
+   "o": {
+    "hi": [
+     "1969",
+     "1962",
+     "1975",
+     "1980"
+    ],
+    "en": [
+     "1969",
+     "1962",
+     "1975",
+     "1980"
     ]
    }
   },
@@ -1137,205 +1022,228 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "What is the currency of South Africa?",
-    "hi": "दक्षिण अफ्रीका की मुद्रा क्या है?"
+    "en": "India's women's team won its first ICC Women's ODI World Cup in November 2025 by defeating:",
+    "hi": "भारतीय महिला टीम ने नवंबर 2025 में किसे हराकर अपना पहला आईसीसी महिला वनडे विश्व कप जीता?"
    },
    "o": {
     "hi": [
-     "रूबल",
-     "वॉन",
-     "शेकेल",
-     "रैंड"
+     "ऑस्ट्रेलिया",
+     "इंग्लैंड",
+     "न्यूज़ीलैंड",
+     "दक्षिण अफ्रीका"
     ],
     "en": [
-     "Rouble",
-     "Won",
-     "Shekel",
-     "Rand"
+     "Australia",
+     "England",
+     "New Zealand",
+     "South Africa"
     ]
    }
   },
   {
    "s": "ga",
    "d": "m",
-   "a": 2,
+   "a": 1,
    "q": {
     "en": "Giddha is a folk dance of which state/UT?",
     "hi": "गिद्धा किस राज्य/केंद्रशासित प्रदेश का लोक नृत्य है?"
    },
    "o": {
     "hi": [
-     "हिमाचल प्रदेश",
-     "ओडिशा",
+     "जम्मू और कश्मीर",
      "पंजाब",
-     "जम्मू और कश्मीर"
+     "हिमाचल प्रदेश",
+     "ओडिशा"
     ],
     "en": [
-     "Himachal Pradesh",
-     "Odisha",
+     "Jammu and Kashmir",
      "Punjab",
-     "Jammu and Kashmir"
+     "Himachal Pradesh",
+     "Odisha"
     ]
    }
   },
   {
-   "s": "ma",
+   "s": "ga",
    "d": "m",
-   "a": 1,
+   "a": 2,
    "q": {
-    "en": "Three bells toll at intervals of 12, 18 and 24 seconds respectively. If they toll together at 8:00 a.m., how many times will they toll together in the next 1 hour(s)?",
-    "hi": "तीन घंटियाँ क्रमशः 12, 18 और 24 सेकंड के अंतराल पर बजती हैं। यदि वे सुबह 8:00 बजे एक साथ बजती हैं, तो अगले 1 घंटे में वे कितनी बार एक साथ बजेंगी?"
+    "en": "The slogan 'Inquilab Zindabad', popular during the freedom struggle, was coined by:",
+    "hi": "स्वतंत्रता संग्राम में लोकप्रिय 'इंकलाब ज़िंदाबाद' नारा किसने गढ़ा था?"
    },
    "o": {
     "hi": [
-     "49",
-     "50",
-     "51",
-     "25"
+     "चंद्रशेखर आज़ाद",
+     "भगत सिंह",
+     "मौलाना हसरत मोहानी",
+     "राम प्रसाद बिस्मिल"
     ],
     "en": [
-     "49",
-     "50",
-     "51",
-     "25"
+     "Chandrashekhar Azad",
+     "Bhagat Singh",
+     "Maulana Hasrat Mohani",
+     "Ram Prasad Bismil"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "On the bank of which river is Pune located?",
+    "hi": "पुणे किस नदी के तट पर स्थित है?"
+   },
+   "o": {
+    "hi": [
+     "झेलम",
+     "कावेरी",
+     "ब्रह्मपुत्र",
+     "मुला-मुठा"
+    ],
+    "en": [
+     "Jhelum",
+     "Kaveri",
+     "Brahmaputra",
+     "Mula-Mutha"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "In 2026, the Government of India began a two-year nationwide celebration of the 200th birth anniversary of:",
+    "hi": "2026 में भारत सरकार ने किसकी 200वीं जयंती पर दो वर्षीय राष्ट्रव्यापी समारोह शुरू किया?"
+   },
+   "o": {
+    "hi": [
+     "महात्मा ज्योतिबा फुले",
+     "राजा राममोहन राय",
+     "स्वामी विवेकानंद",
+     "ईश्वरचंद्र विद्यासागर"
+    ],
+    "en": [
+     "Mahatma Jyotiba Phule",
+     "Raja Ram Mohan Roy",
+     "Swami Vivekananda",
+     "Ishwar Chandra Vidyasagar"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Ayushman Bharat - PMJAY provides health cover of up to how much per family per year?",
+    "hi": "आयुष्मान भारत - पीएमजेएवाई प्रति परिवार प्रति वर्ष कितने तक का स्वास्थ्य कवर देती है?"
+   },
+   "o": {
+    "hi": [
+     "₹10 लाख",
+     "₹2 लाख",
+     "₹5 लाख",
+     "₹1 लाख"
+    ],
+    "en": [
+     "₹10 lakh",
+     "₹2 lakh",
+     "₹5 lakh",
+     "₹1 lakh"
+    ]
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Musca domestica is the scientific name of which of the following?",
+    "hi": "Musca domestica निम्नलिखित में से किसका वैज्ञानिक नाम है?"
+   },
+   "o": {
+    "hi": [
+     "धान",
+     "बाघ",
+     "मोर",
+     "घरेलू मक्खी"
+    ],
+    "en": [
+     "rice",
+     "tiger",
+     "peacock",
+     "housefly"
     ]
    }
   },
   {
    "s": "ma",
    "d": "m",
-   "a": 0,
+   "a": 3,
    "q": {
     "en": "The marked price of a cooler is ₹4200. Two successive discounts of 10% and 5% are given. What is the selling price?",
     "hi": "एक कूलर का अंकित मूल्य ₹4200 है। उस पर 10% और 5% की दो क्रमागत छूट दी जाती हैं। विक्रय मूल्य कितना है?"
    },
    "o": {
     "hi": [
-     "₹3591",
-     "₹3570",
+     "₹3541",
      "₹3801",
-     "₹3541"
-    ],
-    "en": [
-     "₹3591",
      "₹3570",
+     "₹3591"
+    ],
+    "en": [
+     "₹3541",
      "₹3801",
-     "₹3541"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "en": "Find the simple interest on ₹10000 at 8% per annum for 3 years.",
-    "hi": "₹10000 पर 8% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "₹12400",
-     "₹1600",
-     "₹2400",
-     "₹3200"
-    ],
-    "en": [
-     "₹12400",
-     "₹1600",
-     "₹2400",
-     "₹3200"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "h",
-   "a": 3,
-   "q": {
-    "en": "Two pipes A and B can fill a tank in 6 hours and 10 hours respectively, while pipe C can empty the full tank in 60 hours. If all three are opened together, in how many hours will the tank be filled?",
-    "hi": "दो पाइप A और B एक टंकी को क्रमशः 6 घंटे और 10 घंटे में भर सकते हैं, जबकि पाइप C भरी टंकी को 60 घंटे में खाली कर सकता है। यदि तीनों एक साथ खोले जाएँ, तो टंकी कितने घंटे में भरेगी?"
-   },
-   "o": {
-    "hi": [
-     "6 घंटे",
-     "3.75 घंटे",
-     "5 घंटे",
-     "4 घंटे"
-    ],
-    "en": [
-     "6 hours",
-     "3.75 hours",
-     "5 hours",
-     "4 hours"
+     "₹3570",
+     "₹3591"
     ]
    }
   },
   {
    "s": "ma",
    "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Find the unit digit of 47^44.",
-    "hi": "47^44 का इकाई अंक ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "6",
-     "7",
-     "5",
-     "1"
-    ],
-    "en": [
-     "6",
-     "7",
-     "5",
-     "1"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 2,
+   "a": 1,
    "q": {
     "en": "The speed of a boat in still water is 25 km/h and the speed of the stream is 5 km/h. How much time will the boat take to go 240 km downstream and come back?",
     "hi": "शांत जल में एक नाव की चाल 25 किमी/घंटा है और धारा की चाल 5 किमी/घंटा है। नाव को धारा की दिशा में 240 किमी जाने और वापस आने में कितना समय लगेगा?"
    },
    "o": {
     "hi": [
-     "19.2 घंटे",
-     "24 घंटे",
+     "12 घंटे",
      "20 घंटे",
-     "12 घंटे"
+     "24 घंटे",
+     "19.2 घंटे"
     ],
     "en": [
-     "19.2 hours",
-     "24 hours",
+     "12 hours",
      "20 hours",
-     "12 hours"
+     "24 hours",
+     "19.2 hours"
     ]
    }
   },
   {
    "s": "ma",
    "d": "m",
-   "a": 3,
+   "a": 0,
    "q": {
-    "en": "The present ages of Suresh and Mohan are in the ratio 5 : 2. After 7 years, the ratio will be 2 : 1. What is the present age of Suresh?",
-    "hi": "सुरेश और मोहन की वर्तमान आयु का अनुपात 5 : 2 है। 7 वर्ष बाद यह अनुपात 2 : 1 हो जाएगा। सुरेश की वर्तमान आयु क्या है?"
+    "en": "1 January 1967 was a Sunday. What day of the week was 1 January 1968?",
+    "hi": "1 जनवरी 1967 को रविवार था। 1 जनवरी 1968 को सप्ताह का कौन सा दिन था?"
    },
    "o": {
     "hi": [
-     "42 वर्ष",
-     "28 वर्ष",
-     "14 वर्ष",
-     "35 वर्ष"
+     "सोमवार",
+     "मंगलवार",
+     "रविवार",
+     "शनिवार"
     ],
     "en": [
-     "42 years",
-     "28 years",
-     "14 years",
-     "35 years"
+     "Monday",
+     "Tuesday",
+     "Sunday",
+     "Saturday"
     ]
    }
   },
@@ -1344,136 +1252,21 @@
    "d": "m",
    "a": 2,
    "q": {
-    "en": "Find the compound interest on ₹8000 at 15% per annum for 3 years, compounded annually.",
-    "hi": "₹8000 पर 15% वार्षिक दर से 3 वर्ष का चक्रवृद्धि ब्याज (वार्षिक संयोजित) ज्ञात कीजिए।"
+    "en": "Find the value of (5/6 + 4/3) ÷ 4/5 = ?",
+    "hi": "(5/6 + 4/3) ÷ 4/5 का मान ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "₹3600",
-     "₹12167",
-     "₹4167",
-     "₹4767"
+     "26/15",
+     "5/2",
+     "65/24",
+     "5/8"
     ],
     "en": [
-     "₹3600",
-     "₹12167",
-     "₹4167",
-     "₹4767"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Find the unit digit of 83^97.",
-    "hi": "83^97 का इकाई अंक ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "3",
-     "8",
-     "4",
-     "7"
-    ],
-    "en": [
-     "3",
-     "8",
-     "4",
-     "7"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "A train 780 m long, running at 72 km/h, crosses a platform 120 m long. How much time does it take?",
-    "hi": "780 मीटर लंबी रेलगाड़ी 72 किमी/घंटा की चाल से 120 मीटर लंबे प्लेटफॉर्म को पार करती है। इसमें कितना समय लगेगा?"
-   },
-   "o": {
-    "hi": [
-     "49 सेकंड",
-     "6 सेकंड",
-     "39 सेकंड",
-     "45 सेकंड"
-    ],
-    "en": [
-     "49 seconds",
-     "6 seconds",
-     "39 seconds",
-     "45 seconds"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "h",
-   "a": 0,
-   "q": {
-    "en": "Mohan starts a business with ₹55000. After 8 months, Ajay joins with ₹15000. Out of a total annual profit of ₹3036, what is Ajay's share?",
-    "hi": "मोहन ₹55000 लगाकर व्यापार शुरू करता है। 8 महीने बाद अजय ₹15000 लगाकर साझेदार बनता है। ₹3036 के कुल वार्षिक लाभ में अजय का हिस्सा कितना है?"
-   },
-   "o": {
-    "hi": [
-     "₹253",
-     "₹2783",
-     "₹650.57",
-     "₹506"
-    ],
-    "en": [
-     "₹253",
-     "₹2783",
-     "₹650.57",
-     "₹506"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "en": "Find the mean of: 41, 50, 31, 19, 29, 52, 34, 28, 49",
-    "hi": "निम्नलिखित का माध्य ज्ञात कीजिए: 41, 50, 31, 19, 29, 52, 34, 28, 49"
-   },
-   "o": {
-    "hi": [
-     "39",
-     "37",
-     "34",
-     "35"
-    ],
-    "en": [
-     "39",
-     "37",
-     "34",
-     "35"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "en": "Find the mean of: 39, 17, 32, 33, 9",
-    "hi": "निम्नलिखित का माध्य ज्ञात कीजिए: 39, 17, 32, 33, 9"
-   },
-   "o": {
-    "hi": [
-     "28",
-     "26",
-     "32",
-     "24"
-    ],
-    "en": [
-     "28",
-     "26",
-     "32",
-     "24"
+     "26/15",
+     "5/2",
+     "65/24",
+     "5/8"
     ]
    }
   },
@@ -1487,62 +1280,62 @@
    },
    "o": {
     "hi": [
-     "30 सेमी²",
-     "24 सेमी²",
      "40 सेमी²",
-     "48 सेमी²"
+     "24 सेमी²",
+     "48 सेमी²",
+     "30 सेमी²"
     ],
     "en": [
-     "30 cm²",
-     "24 cm²",
      "40 cm²",
-     "48 cm²"
+     "24 cm²",
+     "48 cm²",
+     "30 cm²"
     ]
    }
   },
   {
    "s": "ma",
-   "d": "e",
-   "a": 2,
+   "d": "h",
+   "a": 3,
    "q": {
-    "en": "What is the smallest digit that should replace * in 845*39 so that the number is divisible by 9?",
-    "hi": "845*39 में * के स्थान पर कौन सा सबसे छोटा अंक रखा जाए कि संख्या 9 से विभाज्य हो जाए?"
+    "en": "Mohan starts a business with ₹55000. After 8 months, Ajay joins with ₹15000. Out of a total annual profit of ₹3036, what is Ajay's share?",
+    "hi": "मोहन ₹55000 लगाकर व्यापार शुरू करता है। 8 महीने बाद अजय ₹15000 लगाकर साझेदार बनता है। ₹3036 के कुल वार्षिक लाभ में अजय का हिस्सा कितना है?"
    },
    "o": {
     "hi": [
-     "8",
-     "2",
-     "7",
-     "4"
+     "₹650.57",
+     "₹506",
+     "₹2783",
+     "₹253"
     ],
     "en": [
-     "8",
-     "2",
-     "7",
-     "4"
+     "₹650.57",
+     "₹506",
+     "₹2783",
+     "₹253"
     ]
    }
   },
   {
    "s": "ma",
-   "d": "e",
+   "d": "m",
    "a": 1,
    "q": {
-    "en": "An article bought for ₹1820 is sold for ₹2184. Find the gain percentage.",
-    "hi": "₹1820 में खरीदी गई एक वस्तु ₹2184 में बेची जाती है। लाभ प्रतिशत ज्ञात कीजिए।"
+    "en": "Find the unit digit of 83^97.",
+    "hi": "83^97 का इकाई अंक ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "16.67%",
-     "20%",
-     "22%",
-     "18%"
+     "4",
+     "3",
+     "8",
+     "7"
     ],
     "en": [
-     "16.67%",
-     "20%",
-     "22%",
-     "18%"
+     "4",
+     "3",
+     "8",
+     "7"
     ]
    }
   },
@@ -1551,90 +1344,44 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "Find the volume of a cylinder with radius 14 cm and height 15 cm. (π = 22/7)",
-    "hi": "14 सेमी त्रिज्या और 15 सेमी ऊँचाई वाले बेलन का आयतन ज्ञात कीजिए। (π = 22/7)"
+    "en": "A student needs 40% marks to pass. He got 305 marks and failed by 15 marks. What are the maximum marks?",
+    "hi": "एक विद्यार्थी को उत्तीर्ण होने के लिए 40% अंक चाहिए। उसे 305 अंक मिले और वह 15 अंकों से अनुत्तीर्ण हो गया। अधिकतम अंक कितने हैं?"
    },
    "o": {
     "hi": [
-     "3080 सेमी³",
-     "1320 सेमी³",
-     "660 सेमी³",
-     "9240 सेमी³"
+     "640",
+     "900",
+     "750",
+     "800"
     ],
     "en": [
-     "3080 cm³",
-     "1320 cm³",
-     "660 cm³",
-     "9240 cm³"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "1 January 1987 was a Thursday. What day of the week was 1 January 1988?",
-    "hi": "1 जनवरी 1987 को गुरुवार था। 1 जनवरी 1988 को सप्ताह का कौन सा दिन था?"
-   },
-   "o": {
-    "hi": [
-     "शुक्रवार",
-     "गुरुवार",
-     "बुधवार",
-     "शनिवार"
-    ],
-    "en": [
-     "Friday",
-     "Thursday",
-     "Wednesday",
-     "Saturday"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "In triangle ABC, ∠A = 49° and the exterior angle at C is 108°. Find ∠C.",
-    "hi": "त्रिभुज ABC में ∠A = 49° है और C पर बना बाह्य कोण 108° है। ∠C ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "59°",
-     "18°",
-     "72°",
-     "131°"
-    ],
-    "en": [
-     "59°",
-     "18°",
-     "72°",
-     "131°"
+     "640",
+     "900",
+     "750",
+     "800"
     ]
    }
   },
   {
    "s": "ma",
    "d": "h",
-   "a": 2,
+   "a": 0,
    "q": {
     "en": "Naresh starts a business with ₹35000. After 8 months, Raju joins with ₹15000. Out of a total annual profit of ₹2744, what is Raju's share?",
     "hi": "नरेश ₹35000 लगाकर व्यापार शुरू करता है। 8 महीने बाद राजू ₹15000 लगाकर साझेदार बनता है। ₹2744 के कुल वार्षिक लाभ में राजू का हिस्सा कितना है?"
    },
    "o": {
     "hi": [
-     "₹686",
-     "₹823.2",
      "₹343",
-     "₹2401"
+     "₹823.2",
+     "₹2401",
+     "₹686"
     ],
     "en": [
-     "₹686",
-     "₹823.2",
      "₹343",
-     "₹2401"
+     "₹823.2",
+     "₹2401",
+     "₹686"
     ]
    }
   },
@@ -1648,15 +1395,15 @@
    },
    "o": {
     "hi": [
-     "68",
-     "33",
      "12",
+     "33",
+     "68",
      "40"
     ],
     "en": [
-     "68",
-     "33",
      "12",
+     "33",
+     "68",
      "40"
     ]
    }
@@ -1664,161 +1411,23 @@
   {
    "s": "ma",
    "d": "e",
-   "a": 2,
+   "a": 1,
    "q": {
-    "en": "Sohan can complete a work in 60 days and Suresh in 15 days. In how many days will they finish it working together?",
-    "hi": "सोहन किसी काम को 60 दिन में और सुरेश उसी काम को 15 दिन में पूरा कर सकता है। दोनों मिलकर वह काम कितने दिन में पूरा करेंगे?"
+    "en": "Manoj can complete a work in 6 days and Deepak in 10 days. In how many days will they finish it working together?",
+    "hi": "मनोज किसी काम को 6 दिन में और दीपक उसी काम को 10 दिन में पूरा कर सकता है। दोनों मिलकर वह काम कितने दिन में पूरा करेंगे?"
    },
    "o": {
     "hi": [
-     "37.5 दिन",
-     "13 दिन",
-     "12 दिन",
-     "45 दिन"
+     "4 दिन",
+     "3.75 दिन",
+     "8 दिन",
+     "4.75 दिन"
     ],
     "en": [
-     "37.5 days",
-     "13 days",
-     "12 days",
-     "45 days"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "en": "₹2775 is divided among three persons in the ratio 3 : 5 : 7. What is the share of the first person?",
-    "hi": "₹2775 को तीन व्यक्तियों में 3 : 5 : 7 के अनुपात में बाँटा गया। पहले व्यक्ति का हिस्सा कितना है?"
-   },
-   "o": {
-    "hi": [
-     "₹555",
-     "₹925",
-     "₹1295",
-     "₹740"
-    ],
-    "en": [
-     "₹555",
-     "₹925",
-     "₹1295",
-     "₹740"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "The average age of 33 students of a class is 14 years. When the teacher's age is included, the average increases by 1 year. What is the teacher's age?",
-    "hi": "एक कक्षा के 33 विद्यार्थियों की औसत आयु 14 वर्ष है। शिक्षक की आयु जोड़ने पर औसत 1 वर्ष बढ़ जाता है। शिक्षक की आयु कितनी है?"
-   },
-   "o": {
-    "hi": [
-     "15 वर्ष",
-     "47 वर्ष",
-     "48 वर्ष",
-     "49 वर्ष"
-    ],
-    "en": [
-     "15 years",
-     "47 years",
-     "48 years",
-     "49 years"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Find the value of (5/6 + 4/3) ÷ 4/5 = ?",
-    "hi": "(5/6 + 4/3) ÷ 4/5 का मान ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "26/15",
-     "5/2",
-     "5/8",
-     "65/24"
-    ],
-    "en": [
-     "26/15",
-     "5/2",
-     "5/8",
-     "65/24"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "en": "Find the mean proportional between 3 and 75.",
-    "hi": "3 और 75 का मध्यानुपाती ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "15",
-     "18",
-     "13",
-     "39"
-    ],
-    "en": [
-     "15",
-     "18",
-     "13",
-     "39"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "A student needs 35% marks to pass. He got 117 marks and failed by 23 marks. What are the maximum marks?",
-    "hi": "एक विद्यार्थी को उत्तीर्ण होने के लिए 35% अंक चाहिए। उसे 117 अंक मिले और वह 23 अंकों से अनुत्तीर्ण हो गया। अधिकतम अंक कितने हैं?"
-   },
-   "o": {
-    "hi": [
-     "350",
-     "280",
-     "400",
-     "500"
-    ],
-    "en": [
-     "350",
-     "280",
-     "400",
-     "500"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "In what ratio must rice costing ₹56 per kg be mixed with rice costing ₹66 per kg so that the mixture costs ₹58 per kg?",
-    "hi": "₹56 प्रति किग्रा वाले चावल को ₹66 प्रति किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹58 प्रति किग्रा हो?"
-   },
-   "o": {
-    "hi": [
-     "1 : 4",
-     "4 : 2",
-     "5 : 1",
-     "4 : 1"
-    ],
-    "en": [
-     "1 : 4",
-     "4 : 2",
-     "5 : 1",
-     "4 : 1"
+     "4 days",
+     "3.75 days",
+     "8 days",
+     "4.75 days"
     ]
    }
   },
@@ -1832,14 +1441,14 @@
    },
    "o": {
     "hi": [
-     "123",
      "119",
+     "123",
      "155",
      "95"
     ],
     "en": [
-     "123",
      "119",
+     "123",
      "155",
      "95"
     ]
@@ -1850,44 +1459,44 @@
    "d": "m",
    "a": 0,
    "q": {
-    "en": "A student needs 40% marks to pass. He got 305 marks and failed by 15 marks. What are the maximum marks?",
-    "hi": "एक विद्यार्थी को उत्तीर्ण होने के लिए 40% अंक चाहिए। उसे 305 अंक मिले और वह 15 अंकों से अनुत्तीर्ण हो गया। अधिकतम अंक कितने हैं?"
+    "en": "In triangle ABC, ∠A = 49° and the exterior angle at C is 108°. Find ∠C.",
+    "hi": "त्रिभुज ABC में ∠A = 49° है और C पर बना बाह्य कोण 108° है। ∠C ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "800",
-     "900",
-     "640",
-     "750"
+     "72°",
+     "59°",
+     "18°",
+     "131°"
     ],
     "en": [
-     "800",
-     "900",
-     "640",
-     "750"
+     "72°",
+     "59°",
+     "18°",
+     "131°"
     ]
    }
   },
   {
    "s": "ma",
-   "d": "e",
-   "a": 1,
+   "d": "m",
+   "a": 0,
    "q": {
-    "en": "An article bought for ₹200 is sold for ₹230. Find the gain percentage.",
-    "hi": "₹200 में खरीदी गई एक वस्तु ₹230 में बेची जाती है। लाभ प्रतिशत ज्ञात कीजिए।"
+    "en": "From a point 33 m away from the foot of a tower, the angle of elevation of its top is 60°. Find the height of the tower.",
+    "hi": "एक मीनार के पाद से 33 मीटर दूर एक बिंदु से उसके शिखर का उन्नयन कोण 60° है। मीनार की ऊँचाई ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "13%",
-     "15%",
-     "17%",
-     "13.04%"
+     "33√3 मीटर",
+     "33 मीटर",
+     "33/√3 मीटर",
+     "66 मीटर"
     ],
     "en": [
-     "13%",
-     "15%",
-     "17%",
-     "13.04%"
+     "33√3 m",
+     "33 m",
+     "33/√3 m",
+     "66 m"
     ]
    }
   },
@@ -1902,14 +1511,14 @@
    "o": {
     "hi": [
      "10",
-     "14",
      "22",
+     "14",
      "11"
     ],
     "en": [
      "10",
-     "14",
      "22",
+     "14",
      "11"
     ]
    }
@@ -1919,273 +1528,457 @@
    "d": "m",
    "a": 2,
    "q": {
-    "en": "From a point 33 m away from the foot of a tower, the angle of elevation of its top is 60°. Find the height of the tower.",
-    "hi": "एक मीनार के पाद से 33 मीटर दूर एक बिंदु से उसके शिखर का उन्नयन कोण 60° है। मीनार की ऊँचाई ज्ञात कीजिए।"
+    "en": "In what ratio must rice costing ₹56 per kg be mixed with rice costing ₹66 per kg so that the mixture costs ₹58 per kg?",
+    "hi": "₹56 प्रति किग्रा वाले चावल को ₹66 प्रति किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹58 प्रति किग्रा हो?"
    },
    "o": {
     "hi": [
-     "33/√3 मीटर",
-     "66 मीटर",
-     "33√3 मीटर",
-     "33 मीटर"
+     "1 : 4",
+     "5 : 1",
+     "4 : 1",
+     "4 : 2"
     ],
     "en": [
-     "33/√3 m",
-     "66 m",
-     "33√3 m",
-     "33 m"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "1 January 1967 was a Sunday. What day of the week was 1 January 1968?",
-    "hi": "1 जनवरी 1967 को रविवार था। 1 जनवरी 1968 को सप्ताह का कौन सा दिन था?"
-   },
-   "o": {
-    "hi": [
-     "मंगलवार",
-     "शनिवार",
-     "रविवार",
-     "सोमवार"
-    ],
-    "en": [
-     "Tuesday",
-     "Saturday",
-     "Sunday",
-     "Monday"
+     "1 : 4",
+     "5 : 1",
+     "4 : 1",
+     "4 : 2"
     ]
    }
   },
   {
    "s": "ma",
    "d": "e",
-   "a": 0,
-   "q": {
-    "en": "Manoj can complete a work in 6 days and Deepak in 10 days. In how many days will they finish it working together?",
-    "hi": "मनोज किसी काम को 6 दिन में और दीपक उसी काम को 10 दिन में पूरा कर सकता है। दोनों मिलकर वह काम कितने दिन में पूरा करेंगे?"
-   },
-   "o": {
-    "hi": [
-     "3.75 दिन",
-     "4.75 दिन",
-     "4 दिन",
-     "8 दिन"
-    ],
-    "en": [
-     "3.75 days",
-     "4.75 days",
-     "4 days",
-     "8 days"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
    "a": 1,
    "q": {
-    "en": "Consider the numbers: 107 847 578 893 892. If the digits of each number are reversed, which number (as originally given) will become the smallest?",
-    "hi": "संख्याओं पर विचार कीजिए: 107 847 578 893 892। यदि प्रत्येक संख्या के अंकों को उलट दिया जाए, तो कौन सी (मूल रूप से दी गई) संख्या सबसे छोटी हो जाएगी?"
-   },
-   "o": {
-    "hi": [
-     "893",
-     "892",
-     "107",
-     "847"
-    ],
-    "en": [
-     "893",
-     "892",
-     "107",
-     "847"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "en": "Which letter of the English alphabet is 8th to the right of the 3rd letter from the left?",
-    "hi": "अंग्रेजी वर्णमाला में बाएँ से 3वें अक्षर के दाएँ 8वाँ अक्षर कौन सा है?"
-   },
-   "o": {
-    "hi": [
-     "M",
-     "K",
-     "J",
-     "L"
-    ],
-    "en": [
-     "M",
-     "K",
-     "J",
-     "L"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Select the number that can replace the question mark (?) in the following table, where each row follows the same rule.\nRows: 10, 4, 24 | 11, 9, 31 | 6, 6, ?",
-    "hi": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी? प्रत्येक पंक्ति एक ही नियम का पालन करती है।\nपंक्तियाँ: 10, 4, 24 | 11, 9, 31 | 6, 6, ?"
+    "en": "Find the mean proportional between 3 and 75.",
+    "hi": "3 और 75 का मध्यानुपाती ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
      "18",
-     "36",
-     "12",
-     "20"
-    ],
-    "en": [
-     "18",
-     "36",
-     "12",
-     "20"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n4 : 25 :: 7 : ?",
-    "hi": "उस संख्या का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है।\n4 : 25 :: 7 : ?"
-   },
-   "o": {
-    "hi": [
-     "65",
-     "71",
-     "64",
-     "63"
-    ],
-    "en": [
-     "65",
-     "71",
-     "64",
-     "63"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "en": "Which letter of the English alphabet is 8th to the left of the 5th letter from the right?",
-    "hi": "अंग्रेजी वर्णमाला में दाएँ से 5वें अक्षर के बाएँ 8वाँ अक्षर कौन सा है?"
-   },
-   "o": {
-    "hi": [
-     "N",
-     "O",
-     "P",
-     "M"
-    ],
-    "en": [
-     "N",
-     "O",
-     "P",
-     "M"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 0,
-   "q": {
-    "en": "In a certain code, 'DOCTOR' is coded as 81. How will 'MIRROR' be coded in the same code?",
-    "hi": "एक निश्चित कूट में 'DOCTOR' को 81 के रूप में कूटबद्ध किया जाता है। उसी कूट में 'MIRROR' को कैसे कूटबद्ध किया जाएगा?"
-   },
-   "o": {
-    "hi": [
-     "97",
-     "95",
-     "103",
-     "100"
-    ],
-    "en": [
-     "97",
-     "95",
-     "103",
-     "100"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd one.",
-    "hi": "निम्नलिखित चार अक्षर-समूहों में से तीन किसी प्रकार से एकसमान हैं और एक भिन्न है। भिन्न का चयन कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "VWX",
-     "KLM",
-     "TUV",
-     "OPS"
-    ],
-    "en": [
-     "VWX",
-     "KLM",
-     "TUV",
-     "OPS"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first.\nDCL : CBK :: AGD : ?",
-    "hi": "उस विकल्प का चयन कीजिए जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले से संबंधित है।\nDCL : CBK :: AGD : ?"
-   },
-   "o": {
-    "hi": [
-     "BEY",
-     "YEB",
-     "ZFC",
-     "BHE"
-    ],
-    "en": [
-     "BEY",
-     "YEB",
-     "ZFC",
-     "BHE"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 0,
-   "q": {
-    "en": "If '+' means '+', '−' means '÷', '×' means '×', '÷' means '−', then what will be the value of the following expression?\n2 × 20 − 10 ÷ 12 + 19",
-    "hi": "यदि '+' का अर्थ '+' है, '−' का अर्थ '÷' है, '×' का अर्थ '×' है, '÷' का अर्थ '−' है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n2 × 20 − 10 ÷ 12 + 19"
-   },
-   "o": {
-    "hi": [
-     "11",
      "15",
-     "17",
+     "39",
+     "13"
+    ],
+    "en": [
+     "18",
+     "15",
+     "39",
+     "13"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "An article bought for ₹1820 is sold for ₹2184. Find the gain percentage.",
+    "hi": "₹1820 में खरीदी गई एक वस्तु ₹2184 में बेची जाती है। लाभ प्रतिशत ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "18%",
+     "22%",
+     "16.67%",
+     "20%"
+    ],
+    "en": [
+     "18%",
+     "22%",
+     "16.67%",
+     "20%"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "How many factors does 40 have?",
+    "hi": "40 के कितने गुणनखंड (भाजक) हैं?"
+   },
+   "o": {
+    "hi": [
+     "9",
+     "8",
+     "7",
+     "4"
+    ],
+    "en": [
+     "9",
+     "8",
+     "7",
+     "4"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Find the volume of a cylinder with radius 14 cm and height 15 cm. (π = 22/7)",
+    "hi": "14 सेमी त्रिज्या और 15 सेमी ऊँचाई वाले बेलन का आयतन ज्ञात कीजिए। (π = 22/7)"
+   },
+   "o": {
+    "hi": [
+     "3080 सेमी³",
+     "9240 सेमी³",
+     "660 सेमी³",
+     "1320 सेमी³"
+    ],
+    "en": [
+     "3080 cm³",
+     "9240 cm³",
+     "660 cm³",
+     "1320 cm³"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "Find the simple interest on ₹10000 at 8% per annum for 3 years.",
+    "hi": "₹10000 पर 8% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "₹3200",
+     "₹12400",
+     "₹2400",
+     "₹1600"
+    ],
+    "en": [
+     "₹3200",
+     "₹12400",
+     "₹2400",
+     "₹1600"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "1 January 1987 was a Thursday. What day of the week was 1 January 1988?",
+    "hi": "1 जनवरी 1987 को गुरुवार था। 1 जनवरी 1988 को सप्ताह का कौन सा दिन था?"
+   },
+   "o": {
+    "hi": [
+     "गुरुवार",
+     "बुधवार",
+     "शुक्रवार",
+     "शनिवार"
+    ],
+    "en": [
+     "Thursday",
+     "Wednesday",
+     "Friday",
+     "Saturday"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Find the unit digit of 47^44.",
+    "hi": "47^44 का इकाई अंक ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "6",
+     "1",
+     "5",
+     "7"
+    ],
+    "en": [
+     "6",
+     "1",
+     "5",
+     "7"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Three bells toll at intervals of 12, 18 and 24 seconds respectively. If they toll together at 8:00 a.m., how many times will they toll together in the next 1 hour(s)?",
+    "hi": "तीन घंटियाँ क्रमशः 12, 18 और 24 सेकंड के अंतराल पर बजती हैं। यदि वे सुबह 8:00 बजे एक साथ बजती हैं, तो अगले 1 घंटे में वे कितनी बार एक साथ बजेंगी?"
+   },
+   "o": {
+    "hi": [
+     "50",
+     "25",
+     "51",
+     "49"
+    ],
+    "en": [
+     "50",
+     "25",
+     "51",
+     "49"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "Find the mean of: 41, 50, 31, 19, 29, 52, 34, 28, 49",
+    "hi": "निम्नलिखित का माध्य ज्ञात कीजिए: 41, 50, 31, 19, 29, 52, 34, 28, 49"
+   },
+   "o": {
+    "hi": [
+     "35",
+     "34",
+     "37",
+     "39"
+    ],
+    "en": [
+     "35",
+     "34",
+     "37",
+     "39"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "What is the angle between the hour hand and the minute hand of a clock at 2:25?",
+    "hi": "2:25 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच कितना कोण होगा?"
+   },
+   "o": {
+    "hi": [
+     "77.5°",
+     "90°",
+     "80°",
+     "282.5°"
+    ],
+    "en": [
+     "77.5°",
+     "90°",
+     "80°",
+     "282.5°"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "en": "An article bought for ₹200 is sold for ₹230. Find the gain percentage.",
+    "hi": "₹200 में खरीदी गई एक वस्तु ₹230 में बेची जाती है। लाभ प्रतिशत ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "17%",
+     "15%",
+     "13.04%",
+     "13%"
+    ],
+    "en": [
+     "17%",
+     "15%",
+     "13.04%",
+     "13%"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "en": "Two pipes A and B can fill a tank in 6 hours and 10 hours respectively, while pipe C can empty the full tank in 60 hours. If all three are opened together, in how many hours will the tank be filled?",
+    "hi": "दो पाइप A और B एक टंकी को क्रमशः 6 घंटे और 10 घंटे में भर सकते हैं, जबकि पाइप C भरी टंकी को 60 घंटे में खाली कर सकता है। यदि तीनों एक साथ खोले जाएँ, तो टंकी कितने घंटे में भरेगी?"
+   },
+   "o": {
+    "hi": [
+     "3.75 घंटे",
+     "5 घंटे",
+     "4 घंटे",
+     "6 घंटे"
+    ],
+    "en": [
+     "3.75 hours",
+     "5 hours",
+     "4 hours",
+     "6 hours"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The present ages of Suresh and Mohan are in the ratio 5 : 2. After 7 years, the ratio will be 2 : 1. What is the present age of Suresh?",
+    "hi": "सुरेश और मोहन की वर्तमान आयु का अनुपात 5 : 2 है। 7 वर्ष बाद यह अनुपात 2 : 1 हो जाएगा। सुरेश की वर्तमान आयु क्या है?"
+   },
+   "o": {
+    "hi": [
+     "42 वर्ष",
+     "14 वर्ष",
+     "35 वर्ष",
+     "28 वर्ष"
+    ],
+    "en": [
+     "42 years",
+     "14 years",
+     "35 years",
+     "28 years"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "The average age of 33 students of a class is 14 years. When the teacher's age is included, the average increases by 1 year. What is the teacher's age?",
+    "hi": "एक कक्षा के 33 विद्यार्थियों की औसत आयु 14 वर्ष है। शिक्षक की आयु जोड़ने पर औसत 1 वर्ष बढ़ जाता है। शिक्षक की आयु कितनी है?"
+   },
+   "o": {
+    "hi": [
+     "47 वर्ष",
+     "49 वर्ष",
+     "15 वर्ष",
+     "48 वर्ष"
+    ],
+    "en": [
+     "47 years",
+     "49 years",
+     "15 years",
+     "48 years"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "A student needs 35% marks to pass. He got 117 marks and failed by 23 marks. What are the maximum marks?",
+    "hi": "एक विद्यार्थी को उत्तीर्ण होने के लिए 35% अंक चाहिए। उसे 117 अंक मिले और वह 23 अंकों से अनुत्तीर्ण हो गया। अधिकतम अंक कितने हैं?"
+   },
+   "o": {
+    "hi": [
+     "400",
+     "350",
+     "500",
+     "280"
+    ],
+    "en": [
+     "400",
+     "350",
+     "500",
+     "280"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "Sohan can complete a work in 60 days and Suresh in 15 days. In how many days will they finish it working together?",
+    "hi": "सोहन किसी काम को 60 दिन में और सुरेश उसी काम को 15 दिन में पूरा कर सकता है। दोनों मिलकर वह काम कितने दिन में पूरा करेंगे?"
+   },
+   "o": {
+    "hi": [
+     "13 दिन",
+     "37.5 दिन",
+     "12 दिन",
+     "45 दिन"
+    ],
+    "en": [
+     "13 days",
+     "37.5 days",
+     "12 days",
+     "45 days"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "₹2775 is divided among three persons in the ratio 3 : 5 : 7. What is the share of the first person?",
+    "hi": "₹2775 को तीन व्यक्तियों में 3 : 5 : 7 के अनुपात में बाँटा गया। पहले व्यक्ति का हिस्सा कितना है?"
+   },
+   "o": {
+    "hi": [
+     "₹925",
+     "₹1295",
+     "₹555",
+     "₹740"
+    ],
+    "en": [
+     "₹925",
+     "₹1295",
+     "₹555",
+     "₹740"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "A train 780 m long, running at 72 km/h, crosses a platform 120 m long. How much time does it take?",
+    "hi": "780 मीटर लंबी रेलगाड़ी 72 किमी/घंटा की चाल से 120 मीटर लंबे प्लेटफॉर्म को पार करती है। इसमें कितना समय लगेगा?"
+   },
+   "o": {
+    "hi": [
+     "6 सेकंड",
+     "49 सेकंड",
+     "39 सेकंड",
+     "45 सेकंड"
+    ],
+    "en": [
+     "6 seconds",
+     "49 seconds",
+     "39 seconds",
+     "45 seconds"
+    ]
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "What is the smallest digit that should replace * in 845*39 so that the number is divisible by 9?",
+    "hi": "845*39 में * के स्थान पर कौन सा सबसे छोटा अंक रखा जाए कि संख्या 9 से विभाज्य हो जाए?"
+   },
+   "o": {
+    "hi": [
+     "4",
+     "2",
+     "7",
      "8"
     ],
     "en": [
-     "11",
-     "15",
-     "17",
+     "4",
+     "2",
+     "7",
      "8"
     ]
    }
@@ -2193,458 +1986,343 @@
   {
    "s": "re",
    "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Manish walks 12 km towards North, then turns left and walks 9 km, then turns right and walks 9 km. In which direction is he now from the starting point?",
-    "hi": "मनीष उत्तर दिशा में 12 किमी चलता है, फिर बाएँ मुड़कर 9 किमी चलता है, फिर दाएँ मुड़कर 9 किमी चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?"
-   },
-   "o": {
-    "hi": [
-     "दक्षिण-पूर्व",
-     "उत्तर",
-     "उत्तर-पश्चिम",
-     "दक्षिण-पश्चिम"
-    ],
-    "en": [
-     "South-East",
-     "North",
-     "North-West",
-     "South-West"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
    "a": 0,
    "q": {
-    "en": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first.\nRIH : QHG :: FKQ : ?",
-    "hi": "उस विकल्प का चयन कीजिए जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले से संबंधित है।\nRIH : QHG :: FKQ : ?"
+    "en": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n9 : 80 :: 7 : ?",
+    "hi": "उस संख्या का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है।\n9 : 80 :: 7 : ?"
    },
    "o": {
     "hi": [
-     "EJP",
-     "OID",
-     "DIO",
-     "RLG"
+     "48",
+     "47",
+     "49",
+     "55"
     ],
     "en": [
-     "EJP",
-     "OID",
-     "DIO",
-     "RLG"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Select the number that can replace the question mark (?) in the following table, where each row follows the same rule.\nRows: 9, 2, ? | 10, 5, 50 | 8, 8, 64",
-    "hi": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी? प्रत्येक पंक्ति एक ही नियम का पालन करती है।\nपंक्तियाँ: 9, 2, ? | 10, 5, 50 | 8, 8, 64"
-   },
-   "o": {
-    "hi": [
-     "18",
-     "16",
-     "20",
-     "11"
-    ],
-    "en": [
-     "18",
-     "16",
-     "20",
-     "11"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "How many 5s in the following sequence are immediately preceded by 1 but NOT immediately followed by 3?\n1 1 5 1 5 1 5 3 1 5 3 5 1 7 9 1 5 5 3 8 4 9 1 1",
-    "hi": "निम्नलिखित अनुक्रम में ऐसे कितने 5 हैं जिनके ठीक पहले 1 है, परंतु ठीक बाद 3 नहीं है?\n1 1 5 1 5 1 5 3 1 5 3 5 1 7 9 1 5 5 3 8 4 9 1 1"
-   },
-   "o": {
-    "hi": [
-     "5",
-     "2",
-     "4",
-     "3"
-    ],
-    "en": [
-     "5",
-     "2",
-     "4",
-     "3"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Select the number-pair in which the two numbers are NOT related in the same way as the numbers of the other pairs.",
-    "hi": "उस संख्या-युग्म का चयन कीजिए जिसमें दोनों संख्याएँ उसी प्रकार संबंधित नहीं हैं जिस प्रकार अन्य युग्मों की संख्याएँ संबंधित हैं।"
-   },
-   "o": {
-    "hi": [
-     "(2, 5)",
-     "(10, 101)",
-     "(4, 18)",
-     "(3, 10)"
-    ],
-    "en": [
-     "(2, 5)",
-     "(10, 101)",
-     "(4, 18)",
-     "(3, 10)"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "en": "In a class of 41 students, Sunil ranks 23rd from the top. What is the rank from the bottom?",
-    "hi": "41 विद्यार्थियों की एक कक्षा में सुनील का स्थान ऊपर से 23वाँ है। नीचे से उसका स्थान क्या है?"
-   },
-   "o": {
-    "hi": [
-     "20",
-     "19",
-     "21",
-     "18"
-    ],
-    "en": [
-     "20",
-     "19",
-     "21",
-     "18"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Consider the numbers: 301 444 248 816 702. If they are arranged in ascending order, what is the sum of the digits of the middle number?",
-    "hi": "संख्याओं पर विचार कीजिए: 301 444 248 816 702। यदि इन्हें आरोही क्रम में व्यवस्थित किया जाए, तो बीच वाली संख्या के अंकों का योग क्या होगा?"
-   },
-   "o": {
-    "hi": [
-     "11",
-     "13",
-     "14",
-     "12"
-    ],
-    "en": [
-     "11",
-     "13",
-     "14",
-     "12"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Select the number-pair in which the two numbers are NOT related in the same way as the numbers of the other pairs.",
-    "hi": "उस संख्या-युग्म का चयन कीजिए जिसमें दोनों संख्याएँ उसी प्रकार संबंधित नहीं हैं जिस प्रकार अन्य युग्मों की संख्याएँ संबंधित हैं।"
-   },
-   "o": {
-    "hi": [
-     "(11, 123)",
-     "(5, 26)",
-     "(4, 17)",
-     "(7, 50)"
-    ],
-    "en": [
-     "(11, 123)",
-     "(5, 26)",
-     "(4, 17)",
-     "(7, 50)"
+     "48",
+     "47",
+     "49",
+     "55"
     ]
    }
   },
   {
    "s": "re",
    "d": "h",
-   "a": 1,
-   "q": {
-    "en": "Five persons B, C, D, E, M sit in a row facing north. Exactly one person sits between C and E. D sits next to C. Exactly one person sits between D and B. C sits somewhere to the left of M. Exactly one person sits between B and M. Who sits in the middle?",
-    "hi": "पाँच व्यक्ति B, C, D, E, M उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। C और E के बीच ठीक एक व्यक्ति बैठा है। D, C के बगल में बैठा है। D और B के बीच ठीक एक व्यक्ति बैठा है। C, M के बाईं ओर कहीं बैठा है। B और M के बीच ठीक एक व्यक्ति बैठा है। ठीक बीच में कौन बैठा है?"
-   },
-   "o": {
-    "hi": [
-     "D",
-     "B",
-     "C",
-     "E"
-    ],
-    "en": [
-     "D",
-     "B",
-     "C",
-     "E"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 2,
-   "q": {
-    "en": "Five persons C, F, L, M, P sit in a row facing north. L sits somewhere to the left of M. Exactly one person sits between L and M. Exactly one person sits between C and L. L sits somewhere to the left of P. Who sits second from the left?",
-    "hi": "पाँच व्यक्ति C, F, L, M, P उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। L, M के बाईं ओर कहीं बैठा है। L और M के बीच ठीक एक व्यक्ति बैठा है। C और L के बीच ठीक एक व्यक्ति बैठा है। L, P के बाईं ओर कहीं बैठा है। बाएँ से दूसरे स्थान पर कौन बैठा है?"
-   },
-   "o": {
-    "hi": [
-     "M",
-     "P",
-     "F",
-     "C"
-    ],
-    "en": [
-     "M",
-     "P",
-     "F",
-     "C"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Select the number that will replace the question mark (?) in the following series.\n3, 3, 6, 9, 15, ?",
-    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी?\n3, 3, 6, 9, 15, ?"
-   },
-   "o": {
-    "hi": [
-     "21",
-     "24",
-     "36",
-     "12"
-    ],
-    "en": [
-     "21",
-     "24",
-     "36",
-     "12"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
    "a": 0,
    "q": {
-    "en": "Select the number that does NOT belong to the group of the other three. (65, 100, 169, 256)",
-    "hi": "उस संख्या का चयन कीजिए जो अन्य तीन के समूह से संबंधित नहीं है। (65, 100, 169, 256)"
-   },
-   "o": {
-    "hi": [
-     "65",
-     "256",
-     "169",
-     "100"
-    ],
-    "en": [
-     "65",
-     "256",
-     "169",
-     "100"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "In a certain code language, 'JAIPUR' is written as 'TWRKCL'. How will 'STATION' be written in that language?",
-    "hi": "एक निश्चित कूट भाषा में 'JAIPUR' को 'TWRKCL' लिखा जाता है। उसी भाषा में 'STATION' को कैसे लिखा जाएगा?"
-   },
-   "o": {
-    "hi": [
-     "PQKVCVV",
-     "UVCVKQO",
-     "PQKUCVU",
-     "PQKVCVU"
-    ],
-    "en": [
-     "PQKVCVV",
-     "UVCVKQO",
-     "PQKUCVU",
-     "PQKVCVU"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Select the number that will replace the question mark (?) in the following series.\n6, ?, 14, 22, 36, 58",
-    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी?\n6, ?, 14, 22, 36, 58"
-   },
-   "o": {
-    "hi": [
-     "7",
-     "8",
-     "3",
-     "5"
-    ],
-    "en": [
-     "7",
-     "8",
-     "3",
-     "5"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Ravi walks 10 km towards West, then turns right and walks 2 km, then turns right and walks 6 km, then turns right and walks 5 km. In which direction is he now from the starting point?",
-    "hi": "रवि पश्चिम दिशा में 10 किमी चलता है, फिर दाएँ मुड़कर 2 किमी चलता है, फिर दाएँ मुड़कर 6 किमी चलता है, फिर दाएँ मुड़कर 5 किमी चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?"
-   },
-   "o": {
-    "hi": [
-     "दक्षिण-पूर्व",
-     "उत्तर-पश्चिम",
-     "दक्षिण-पश्चिम",
-     "उत्तर-पूर्व"
-    ],
-    "en": [
-     "South-East",
-     "North-West",
-     "South-West",
-     "North-East"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "In a certain code language, 'RIVER' is written as 'SHWDS'. How will 'CHAIR' be written in that language?",
-    "hi": "एक निश्चित कूट भाषा में 'RIVER' को 'SHWDS' लिखा जाता है। उसी भाषा में 'CHAIR' को कैसे लिखा जाएगा?"
-   },
-   "o": {
-    "hi": [
-     "DGBGS",
-     "DGBHS",
-     "DGBHR",
-     "SHCGD"
-    ],
-    "en": [
-     "DGBGS",
-     "DGBHS",
-     "DGBHR",
-     "SHCGD"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "How many 9s in the following sequence are immediately preceded by 3 but NOT immediately followed by 5?\n3 9 3 5 1 5 9 9 9 9 9 3 3 5 3 3 5 9 3 3 5 9 5 3",
-    "hi": "निम्नलिखित अनुक्रम में ऐसे कितने 9 हैं जिनके ठीक पहले 3 है, परंतु ठीक बाद 5 नहीं है?\n3 9 3 5 1 5 9 9 9 9 9 3 3 5 3 3 5 9 3 3 5 9 5 3"
-   },
-   "o": {
-    "hi": [
-     "3",
-     "1",
-     "4",
-     "2"
-    ],
-    "en": [
-     "3",
-     "1",
-     "4",
-     "2"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "en": "In a row of students, Priya is 12th from the left end and 15th from the right end. How many students are there in the row?",
-    "hi": "विद्यार्थियों की एक पंक्ति में प्रिया बाएँ छोर से 12वें और दाएँ छोर से 15वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?"
-   },
-   "o": {
-    "hi": [
-     "27",
-     "25",
-     "28",
-     "26"
-    ],
-    "en": [
-     "27",
-     "25",
-     "28",
-     "26"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 1,
-   "q": {
-    "en": "In a certain code, 'FLOWER' is coded as 79. How will 'CLOUD' be coded in the same code?",
-    "hi": "एक निश्चित कूट में 'FLOWER' को 79 के रूप में कूटबद्ध किया जाता है। उसी कूट में 'CLOUD' को कैसे कूटबद्ध किया जाएगा?"
-   },
-   "o": {
-    "hi": [
-     "58",
-     "55",
-     "53",
-     "60"
-    ],
-    "en": [
-     "58",
-     "55",
-     "53",
-     "60"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 2,
-   "q": {
-    "en": "Read the given statements and conclusions carefully. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s).\nStatements: 1. Some books are phones. 2. All phones are stones.\nConclusions: I. Some books are stones. II. All stones are books.",
-    "hi": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। कथनों को सत्य मानते हुए, चाहे वे सामान्य ज्ञात तथ्यों से भिन्न प्रतीत हों, निर्णय कीजिए कि कौन सा/से निष्कर्ष तार्किक रूप से अनुसरण करता/करते है/हैं।\nकथन: 1. कुछ किताबें फोन हैं। 2. सभी फोन पत्थर हैं।\nनिष्कर्ष: I. कुछ किताबें पत्थर हैं। II. सभी पत्थर किताबें हैं।"
+    "en": "Read the given statements and conclusions carefully. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s).\nStatements: 1. All boxes are books. 2. All books are stones.\nConclusions: I. All boxes are stones. II. Some stones are boxes.",
+    "hi": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। कथनों को सत्य मानते हुए, चाहे वे सामान्य ज्ञात तथ्यों से भिन्न प्रतीत हों, निर्णय कीजिए कि कौन सा/से निष्कर्ष तार्किक रूप से अनुसरण करता/करते है/हैं।\nकथन: 1. सभी डिब्बे किताबें हैं। 2. सभी किताबें पत्थर हैं।\nनिष्कर्ष: I. सभी डिब्बे पत्थर हैं। II. कुछ पत्थर डिब्बे हैं।"
    },
    "o": {
     "hi": [
      "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+     "या तो निष्कर्ष I या II अनुसरण करता है",
      "न तो निष्कर्ष I और न ही II अनुसरण करता है",
+     "केवल निष्कर्ष I अनुसरण करता है"
+    ],
+    "en": [
+     "Both conclusions I and II follow",
+     "Either conclusion I or II follows",
+     "Neither conclusion I nor II follows",
+     "Only conclusion I follows"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "How many 6s in the following sequence are immediately preceded by 7 but NOT immediately followed by 3?\n7 6 7 7 2 2 6 4 6 7 2 3 7 9 6 3 7 3 3 5 4 3 5 8",
+    "hi": "निम्नलिखित अनुक्रम में ऐसे कितने 6 हैं जिनके ठीक पहले 7 है, परंतु ठीक बाद 3 नहीं है?\n7 6 7 7 2 2 6 4 6 7 2 3 7 9 6 3 7 3 3 5 4 3 5 8"
+   },
+   "o": {
+    "hi": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "en": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the letter-cluster that can replace the question mark (?) in the following series.\nHIK, JKM, LMO, ?, PQS",
+    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सा अक्षर-समूह आएगा?\nHIK, JKM, LMO, ?, PQS"
+   },
+   "o": {
+    "hi": [
+     "NOP",
+     "MOQ",
+     "NOQ",
+     "NOS"
+    ],
+    "en": [
+     "NOP",
+     "MOQ",
+     "NOQ",
+     "NOS"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Rekha is the daughter of Ashok. Ashok is the only son of Komal. How is Komal related to Rekha?",
+    "hi": "रेखा, अशोक की पुत्री है। अशोक, कोमल का इकलौता पुत्र है। कोमल का रेखा से क्या संबंध है?"
+   },
+   "o": {
+    "hi": [
+     "बहन",
+     "दादी",
+     "बुआ",
+     "माता"
+    ],
+    "en": [
+     "Sister",
+     "Grandmother",
+     "Aunt",
+     "Mother"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "Select the number that will replace the question mark (?) in the following series.\n4, 9, 16, 25, 36, ?",
+    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी?\n4, 9, 16, 25, 36, ?"
+   },
+   "o": {
+    "hi": [
+     "49",
+     "45",
+     "65",
+     "33"
+    ],
+    "en": [
+     "49",
+     "45",
+     "65",
+     "33"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Consider the numbers: 443 947 968 233 847. If they are arranged in ascending order, what is the sum of the digits of the middle number?",
+    "hi": "संख्याओं पर विचार कीजिए: 443 947 968 233 847। यदि इन्हें आरोही क्रम में व्यवस्थित किया जाए, तो बीच वाली संख्या के अंकों का योग क्या होगा?"
+   },
+   "o": {
+    "hi": [
+     "20",
+     "18",
+     "23",
+     "19"
+    ],
+    "en": [
+     "20",
+     "18",
+     "23",
+     "19"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first.\nMNJ : KLH :: GAM : ?",
+    "hi": "उस विकल्प का चयन कीजिए जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले से संबंधित है।\nMNJ : KLH :: GAM : ?"
+   },
+   "o": {
+    "hi": [
+     "MAG",
+     "FZL",
+     "EYK",
+     "LZF"
+    ],
+    "en": [
+     "MAG",
+     "FZL",
+     "EYK",
+     "LZF"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "In a certain code language, 'KANPUR' is written as 'JZMOTQ'. How will 'SUGAR' be written in that language?",
+    "hi": "एक निश्चित कूट भाषा में 'KANPUR' को 'JZMOTQ' लिखा जाता है। उसी भाषा में 'SUGAR' को कैसे लिखा जाएगा?"
+   },
+   "o": {
+    "hi": [
+     "RTFZQ",
+     "QTFZQ",
+     "RSFZQ",
+     "QZFTS"
+    ],
+    "en": [
+     "RTFZQ",
+     "QTFZQ",
+     "RSFZQ",
+     "QZFTS"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "Which letter of the English alphabet is 8th to the left of the 3rd letter from the right?",
+    "hi": "अंग्रेजी वर्णमाला में दाएँ से 3वें अक्षर के बाएँ 8वाँ अक्षर कौन सा है?"
+   },
+   "o": {
+    "hi": [
+     "R",
+     "O",
+     "Q",
+     "P"
+    ],
+    "en": [
+     "R",
+     "O",
+     "Q",
+     "P"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "Select the number that does NOT belong to the group of the other three. (17, 29, 59, 81)",
+    "hi": "उस संख्या का चयन कीजिए जो अन्य तीन के समूह से संबंधित नहीं है। (17, 29, 59, 81)"
+   },
+   "o": {
+    "hi": [
+     "59",
+     "29",
+     "17",
+     "81"
+    ],
+    "en": [
+     "59",
+     "29",
+     "17",
+     "81"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first.\nMTB : OVD :: KLE : ?",
+    "hi": "उस विकल्प का चयन कीजिए जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले से संबंधित है।\nMTB : OVD :: KLE : ?"
+   },
+   "o": {
+    "hi": [
+     "FML",
+     "OPI",
+     "MNG",
+     "NOH"
+    ],
+    "en": [
+     "FML",
+     "OPI",
+     "MNG",
+     "NOH"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "en": "If '+' means '−', '−' means '+', '×' means '÷', '÷' means '×', then what will be the value of the following expression?\n7 + 20 ÷ 8 × 10 − 3",
+    "hi": "यदि '+' का अर्थ '−' है, '−' का अर्थ '+' है, '×' का अर्थ '÷' है, '÷' का अर्थ '×' है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n7 + 20 ÷ 8 × 10 − 3"
+   },
+   "o": {
+    "hi": [
+     "29",
+     "-6",
+     "-9",
+     "-2"
+    ],
+    "en": [
+     "29",
+     "-6",
+     "-9",
+     "-2"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Statement: K ≥ M > Q = L ≥ N\nConclusions: I. M > L  II. Q > L\nWhich of the conclusions is/are definitely true?",
+    "hi": "कथन: K ≥ M > Q = L ≥ N\nनिष्कर्ष: I. M > L  II. Q > L\nकौन सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?"
+   },
+   "o": {
+    "hi": [
+     "न तो I और न ही II सत्य है",
+     "केवल I सत्य है",
+     "केवल II सत्य है",
+     "I और II दोनों सत्य हैं"
+    ],
+    "en": [
+     "Neither I nor II is true",
+     "Only I is true",
+     "Only II is true",
+     "Both I and II are true"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "en": "Read the given statements and conclusions carefully. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s).\nStatements: 1. No dog is a cup. 2. No cup is a cat.\nConclusions: I. No dog is a cat. II. Some dogs are cats.",
+    "hi": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। कथनों को सत्य मानते हुए, चाहे वे सामान्य ज्ञात तथ्यों से भिन्न प्रतीत हों, निर्णय कीजिए कि कौन सा/से निष्कर्ष तार्किक रूप से अनुसरण करता/करते है/हैं।\nकथन: 1. कोई कुत्ता कप नहीं है। 2. कोई कप बिल्ली नहीं है।\nनिष्कर्ष: I. कोई कुत्ता बिल्ली नहीं है। II. कुछ कुत्ते बिल्लियाँ हैं।"
+   },
+   "o": {
+    "hi": [
+     "न तो निष्कर्ष I और न ही II अनुसरण करता है",
+     "या तो निष्कर्ष I या II अनुसरण करता है",
      "केवल निष्कर्ष I अनुसरण करता है",
      "केवल निष्कर्ष II अनुसरण करता है"
     ],
     "en": [
-     "Both conclusions I and II follow",
      "Neither conclusion I nor II follows",
+     "Either conclusion I or II follows",
      "Only conclusion I follows",
      "Only conclusion II follows"
     ]
@@ -2655,21 +2333,113 @@
    "d": "m",
    "a": 0,
    "q": {
-    "en": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n13 : 182 :: 8 : ?",
-    "hi": "उस संख्या का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है।\n13 : 182 :: 8 : ?"
+    "en": "Select the number that will replace the question mark (?) in the following series.\n2, 4, 6, 10, 16, ?",
+    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी?\n2, 4, 6, 10, 16, ?"
    },
    "o": {
     "hi": [
-     "72",
-     "73",
-     "80",
-     "71"
+     "26",
+     "21",
+     "22",
+     "30"
     ],
     "en": [
-     "72",
-     "73",
-     "80",
-     "71"
+     "26",
+     "21",
+     "22",
+     "30"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the letter-cluster that can replace the question mark (?) in the following series.\nFT, HS, JR, ?, NP",
+    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सा अक्षर-समूह आएगा?\nFT, HS, JR, ?, NP"
+   },
+   "o": {
+    "hi": [
+     "LS",
+     "LQ",
+     "NQ",
+     "LP"
+    ],
+    "en": [
+     "LS",
+     "LQ",
+     "NQ",
+     "LP"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "en": "Five persons A, D, E, F, M sit in a row facing north. E sits somewhere to the left of M. D sits next to M. Exactly one person sits between F and D. F sits somewhere to the left of A. M sits at one of the ends. Who sits second from the left?",
+    "hi": "पाँच व्यक्ति A, D, E, F, M उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। E, M के बाईं ओर कहीं बैठा है। D, M के बगल में बैठा है। F और D के बीच ठीक एक व्यक्ति बैठा है। F, A के बाईं ओर कहीं बैठा है। M किसी एक छोर पर बैठा है। बाएँ से दूसरे स्थान पर कौन बैठा है?"
+   },
+   "o": {
+    "hi": [
+     "E",
+     "F",
+     "M",
+     "A"
+    ],
+    "en": [
+     "E",
+     "F",
+     "M",
+     "A"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n6 : 35 :: 4 : ?",
+    "hi": "उस संख्या का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है।\n6 : 35 :: 4 : ?"
+   },
+   "o": {
+    "hi": [
+     "19",
+     "16",
+     "15",
+     "14"
+    ],
+    "en": [
+     "19",
+     "16",
+     "15",
+     "14"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the number that can replace the question mark (?) in the following table, where each row follows the same rule.\nRows: 8, 12, ? | 8, 6, 70 | 6, 3, 39",
+    "hi": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी? प्रत्येक पंक्ति एक ही नियम का पालन करती है।\nपंक्तियाँ: 8, 12, ? | 8, 6, 70 | 6, 3, 39"
+   },
+   "o": {
+    "hi": [
+     "20",
+     "77",
+     "76",
+     "96"
+    ],
+    "en": [
+     "20",
+     "77",
+     "76",
+     "96"
     ]
    }
   },
@@ -2678,67 +2448,159 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "Seema is the wife of Ashok. Ravi is the father of Ashok. Usha is the daughter of Seema. How is Ravi related to Usha?",
-    "hi": "सीमा, अशोक की पत्नी है। रवि, अशोक का पिता है। उषा, सीमा की पुत्री है। रवि का उषा से क्या संबंध है?"
+    "en": "Sunil walks 10 km towards North, then turns right and walks 9 km, then turns right and walks 10 km. How far is he from the starting point?",
+    "hi": "सुनील उत्तर दिशा में 10 किमी चलता है, फिर दाएँ मुड़कर 9 किमी चलता है, फिर दाएँ मुड़कर 10 किमी चलता है। वह आरंभिक बिंदु से कितनी दूर है?"
    },
    "o": {
     "hi": [
-     "पिता",
-     "चाचा",
-     "ससुर",
-     "दादा"
+     "10 किमी",
+     "8 किमी",
+     "11 किमी",
+     "9 किमी"
     ],
     "en": [
-     "Father",
-     "Uncle",
-     "Father-in-law",
-     "Grandfather"
+     "10 km",
+     "8 km",
+     "11 km",
+     "9 km"
     ]
    }
   },
   {
    "s": "re",
    "d": "m",
-   "a": 1,
+   "a": 0,
    "q": {
-    "en": "Statement: N ≥ T ≥ J ≥ M ≥ K\nConclusions: I. N ≥ T  II. N = M\nWhich of the conclusions is/are definitely true?",
-    "hi": "कथन: N ≥ T ≥ J ≥ M ≥ K\nनिष्कर्ष: I. N ≥ T  II. N = M\nकौन सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?"
+    "en": "Select the number-pair in which the two numbers are NOT related in the same way as the numbers of the other pairs.",
+    "hi": "उस संख्या-युग्म का चयन कीजिए जिसमें दोनों संख्याएँ उसी प्रकार संबंधित नहीं हैं जिस प्रकार अन्य युग्मों की संख्याएँ संबंधित हैं।"
    },
    "o": {
     "hi": [
-     "न तो I और न ही II सत्य है",
-     "केवल I सत्य है",
-     "I और II दोनों सत्य हैं",
-     "केवल II सत्य है"
+     "(6, 14)",
+     "(3, 9)",
+     "(8, 19)",
+     "(11, 25)"
     ],
     "en": [
-     "Neither I nor II is true",
-     "Only I is true",
-     "Both I and II are true",
-     "Only II is true"
+     "(6, 14)",
+     "(3, 9)",
+     "(8, 19)",
+     "(11, 25)"
     ]
    }
   },
   {
    "s": "re",
    "d": "m",
-   "a": 1,
+   "a": 3,
    "q": {
-    "en": "Statement: T = P ≥ L ≥ S > N\nConclusions: I. T ≥ S  II. L > N\nWhich of the conclusions is/are definitely true?",
-    "hi": "कथन: T = P ≥ L ≥ S > N\nनिष्कर्ष: I. T ≥ S  II. L > N\nकौन सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?"
+    "en": "In a certain code language, 'INDORE' is written as 'DQNCMH'. How will 'CLOUD' be written in that language?",
+    "hi": "एक निश्चित कूट भाषा में 'INDORE' को 'DQNCMH' लिखा जाता है। उसी भाषा में 'CLOUD' को कैसे लिखा जाएगा?"
    },
    "o": {
     "hi": [
-     "केवल II सत्य है",
-     "I और II दोनों सत्य हैं",
-     "केवल I सत्य है",
-     "न तो I और न ही II सत्य है"
+     "CSNKB",
+     "BTNKB",
+     "CTNLB",
+     "CTNKB"
     ],
     "en": [
-     "Only II is true",
-     "Both I and II are true",
-     "Only I is true",
-     "Neither I nor II is true"
+     "CSNKB",
+     "BTNKB",
+     "CTNLB",
+     "CTNKB"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Select the number that can replace the question mark (?) in the following table, where each row follows the same rule.\nRows: 3, 3, ? | 9, 3, 21 | 7, 2, 16",
+    "hi": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी? प्रत्येक पंक्ति एक ही नियम का पालन करती है।\nपंक्तियाँ: 3, 3, ? | 9, 3, 21 | 7, 2, 16"
+   },
+   "o": {
+    "hi": [
+     "9",
+     "6",
+     "7",
+     "11"
+    ],
+    "en": [
+     "9",
+     "6",
+     "7",
+     "11"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "en": "Five persons B, C, D, K, L sit in a row facing north. K sits at one of the ends. L sits at one of the ends. L sits next to C. L sits somewhere to the left of K. C sits next to B. Who sits in the middle?",
+    "hi": "पाँच व्यक्ति B, C, D, K, L उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। K किसी एक छोर पर बैठा है। L किसी एक छोर पर बैठा है। L, C के बगल में बैठा है। L, K के बाईं ओर कहीं बैठा है। C, B के बगल में बैठा है। ठीक बीच में कौन बैठा है?"
+   },
+   "o": {
+    "hi": [
+     "L",
+     "K",
+     "C",
+     "B"
+    ],
+    "en": [
+     "L",
+     "K",
+     "C",
+     "B"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "In a class of 49 students, Usha ranks 28th from the top. What is the rank from the bottom?",
+    "hi": "49 विद्यार्थियों की एक कक्षा में उषा का स्थान ऊपर से 28वाँ है। नीचे से उसका स्थान क्या है?"
+   },
+   "o": {
+    "hi": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ],
+    "en": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Consider the numbers: 943 563 739 686 651. If the digits of each number are reversed, which number (as originally given) will become the largest?",
+    "hi": "संख्याओं पर विचार कीजिए: 943 563 739 686 651। यदि प्रत्येक संख्या के अंकों को उलट दिया जाए, तो कौन सी (मूल रूप से दी गई) संख्या सबसे बड़ी हो जाएगी?"
+   },
+   "o": {
+    "hi": [
+     "686",
+     "563",
+     "739",
+     "651"
+    ],
+    "en": [
+     "686",
+     "563",
+     "739",
+     "651"
     ]
    }
   },
@@ -2747,21 +2609,113 @@
    "d": "h",
    "a": 0,
    "q": {
-    "en": "Read the given statements and conclusions carefully. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s).\nStatements: 1. All teachers are stones. 2. All trains are stones.\nConclusions: I. All teachers are trains. II. Some stones are trains.",
-    "hi": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। कथनों को सत्य मानते हुए, चाहे वे सामान्य ज्ञात तथ्यों से भिन्न प्रतीत हों, निर्णय कीजिए कि कौन सा/से निष्कर्ष तार्किक रूप से अनुसरण करता/करते है/हैं।\nकथन: 1. सभी शिक्षक पत्थर हैं। 2. सभी रेलगाड़ियाँ पत्थर हैं।\nनिष्कर्ष: I. सभी शिक्षक रेलगाड़ियाँ हैं। II. कुछ पत्थर रेलगाड़ियाँ हैं।"
+    "en": "In a certain code, 'RANCHI' is coded as 59. How will 'DOCTOR' be coded in the same code?",
+    "hi": "एक निश्चित कूट में 'RANCHI' को 59 के रूप में कूटबद्ध किया जाता है। उसी कूट में 'DOCTOR' को कैसे कूटबद्ध किया जाएगा?"
    },
    "o": {
     "hi": [
-     "केवल निष्कर्ष II अनुसरण करता है",
-     "न तो निष्कर्ष I और न ही II अनुसरण करता है",
-     "या तो निष्कर्ष I या II अनुसरण करता है",
-     "केवल निष्कर्ष I अनुसरण करता है"
+     "81",
+     "87",
+     "79",
+     "84"
     ],
     "en": [
-     "Only conclusion II follows",
-     "Neither conclusion I nor II follows",
-     "Either conclusion I or II follows",
-     "Only conclusion I follows"
+     "81",
+     "87",
+     "79",
+     "84"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "In a row of students, Priya is 28th from the left end and 15th from the right end. How many students are there in the row?",
+    "hi": "विद्यार्थियों की एक पंक्ति में प्रिया बाएँ छोर से 28वें और दाएँ छोर से 15वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?"
+   },
+   "o": {
+    "hi": [
+     "41",
+     "44",
+     "42",
+     "43"
+    ],
+    "en": [
+     "41",
+     "44",
+     "42",
+     "43"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Karan walks 12 km towards North, then turns left and walks 4 km, then turns left and walks 9 km, then turns left and walks 5 km. In which direction is he now from the starting point?",
+    "hi": "करन उत्तर दिशा में 12 किमी चलता है, फिर बाएँ मुड़कर 4 किमी चलता है, फिर बाएँ मुड़कर 9 किमी चलता है, फिर बाएँ मुड़कर 5 किमी चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?"
+   },
+   "o": {
+    "hi": [
+     "दक्षिण-पश्चिम",
+     "उत्तर-पश्चिम",
+     "उत्तर-पूर्व",
+     "उत्तर"
+    ],
+    "en": [
+     "South-West",
+     "North-West",
+     "North-East",
+     "North"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd one.",
+    "hi": "निम्नलिखित चार अक्षर-समूहों में से तीन किसी प्रकार से एकसमान हैं और एक भिन्न है। भिन्न का चयन कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "JKL",
+     "CDF",
+     "IJK",
+     "UVW"
+    ],
+    "en": [
+     "JKL",
+     "CDF",
+     "IJK",
+     "UVW"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "en": "If '+' means '×', '−' means '+', '×' means '÷', '÷' means '−', then what will be the value of the following expression?\n5 ÷ 17 − 18 + 8 × 6",
+    "hi": "यदि '+' का अर्थ '×' है, '−' का अर्थ '+' है, '×' का अर्थ '÷' है, '÷' का अर्थ '−' है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n5 ÷ 17 − 18 + 8 × 6"
+   },
+   "o": {
+    "hi": [
+     "18",
+     "12",
+     "9",
+     "16"
+    ],
+    "en": [
+     "18",
+     "12",
+     "9",
+     "16"
     ]
    }
   },
@@ -2770,21 +2724,67 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd one.",
-    "hi": "निम्नलिखित चार अक्षर-समूहों में से तीन किसी प्रकार से एकसमान हैं और एक भिन्न है। भिन्न का चयन कीजिए।"
+    "en": "Select the number-pair in which the two numbers are NOT related in the same way as the numbers of the other pairs.",
+    "hi": "उस संख्या-युग्म का चयन कीजिए जिसमें दोनों संख्याएँ उसी प्रकार संबंधित नहीं हैं जिस प्रकार अन्य युग्मों की संख्याएँ संबंधित हैं।"
    },
    "o": {
     "hi": [
-     "JLN",
-     "GIK",
-     "VXZ",
-     "ACF"
+     "(12, 145)",
+     "(7, 50)",
+     "(3, 10)",
+     "(6, 39)"
     ],
     "en": [
-     "JLN",
-     "GIK",
-     "VXZ",
-     "ACF"
+     "(12, 145)",
+     "(7, 50)",
+     "(3, 10)",
+     "(6, 39)"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "en": "In a certain code, 'POWER' is coded as 77. How will 'VOLTAGE' be coded in the same code?",
+    "hi": "एक निश्चित कूट में 'POWER' को 77 के रूप में कूटबद्ध किया जाता है। उसी कूट में 'VOLTAGE' को कैसे कूटबद्ध किया जाएगा?"
+   },
+   "o": {
+    "hi": [
+     "89",
+     "82",
+     "85",
+     "80"
+    ],
+    "en": [
+     "89",
+     "82",
+     "85",
+     "80"
+    ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Statement: J = P = S > N = Q\nConclusions: I. S > Q  II. J > Q\nWhich of the conclusions is/are definitely true?",
+    "hi": "कथन: J = P = S > N = Q\nनिष्कर्ष: I. S > Q  II. J > Q\nकौन सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?"
+   },
+   "o": {
+    "hi": [
+     "केवल I सत्य है",
+     "न तो I और न ही II सत्य है",
+     "केवल II सत्य है",
+     "I और II दोनों सत्य हैं"
+    ],
+    "en": [
+     "Only I is true",
+     "Neither I nor II is true",
+     "Only II is true",
+     "Both I and II are true"
     ]
    }
   }
