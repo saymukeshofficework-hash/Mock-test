@@ -30,255 +30,326 @@
  "questions": [
   {
    "s": "ma",
-   "d": "m",
-   "a": 3,
+   "d": "e",
+   "a": 0,
    "q": {
-    "en": "The salary of a worker is first increased by 50% and then decreased by 10%. What is the net percentage change in his salary?",
-    "hi": "एक कर्मचारी के वेतन में पहले 50% की वृद्धि और फिर 10% की कमी की जाती है। उसके वेतन में कुल प्रतिशत परिवर्तन कितना है?"
+    "en": "Simplify: 50% of 940 + 10% of 380 = ?",
+    "hi": "सरल कीजिए: 940 का 50% + 380 का 10% = ?"
    },
    "o": {
     "hi": [
-     "35% कमी",
-     "37% वृद्धि",
-     "40% वृद्धि",
-     "35% वृद्धि"
+     "508",
+     "518",
+     "940",
+     "498"
     ],
     "en": [
-     "35% decrease",
-     "37% increase",
-     "40% increase",
-     "35% increase"
+     "508",
+     "518",
+     "940",
+     "498"
     ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Simplify: 1 − cos² θ",
-    "hi": "सरल कीजिए: 1 − cos² θ"
    },
-   "o": {
-    "hi": [
-     "cot² θ",
-     "sin² θ",
-     "0",
-     "tan² θ"
-    ],
-    "en": [
-     "cot² θ",
-     "sin² θ",
-     "0",
-     "tan² θ"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "The present ages of Ramesh and Naresh are in the ratio 7 : 5. After 7 years, the ratio will be 4 : 3. What is the present age of Ramesh?",
-    "hi": "रमेश और नरेश की वर्तमान आयु का अनुपात 7 : 5 है। 7 वर्ष बाद यह अनुपात 4 : 3 हो जाएगा। रमेश की वर्तमान आयु क्या है?"
-   },
-   "o": {
-    "hi": [
-     "42 वर्ष",
-     "35 वर्ष",
-     "56 वर्ष",
-     "49 वर्ष"
-    ],
-    "en": [
-     "42 years",
-     "35 years",
-     "56 years",
-     "49 years"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Find the greatest number which divides 356, 160 and 188 leaving remainder 6 in each case.",
-    "hi": "वह सबसे बड़ी संख्या ज्ञात कीजिए जिससे 356, 160 और 188 को भाग देने पर प्रत्येक दशा में 6 शेष बचे।"
-   },
-   "o": {
-    "hi": [
-     "13",
-     "28",
-     "20",
-     "14"
-    ],
-    "en": [
-     "13",
-     "28",
-     "20",
-     "14"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "In what ratio must rice costing ₹58 per kg be mixed with rice costing ₹88 per kg so that the mixture costs ₹64 per kg?",
-    "hi": "₹58 प्रति किग्रा वाले चावल को ₹88 प्रति किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹64 प्रति किग्रा हो?"
-   },
-   "o": {
-    "hi": [
-     "1 : 4",
-     "4 : 1",
-     "4 : 2",
-     "5 : 1"
-    ],
-    "en": [
-     "1 : 4",
-     "4 : 1",
-     "4 : 2",
-     "5 : 1"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Find the value of (1/6 + 5/8) ÷ 1/2 = ?",
-    "hi": "(1/6 + 5/8) ÷ 1/2 का मान ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "11/12",
-     "19/12",
-     "17/12",
-     "19/6"
-    ],
-    "en": [
-     "11/12",
-     "19/12",
-     "17/12",
-     "19/6"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Three bells toll at intervals of 6, 10 and 15 seconds respectively. If they toll together at 8:00 a.m., how many times will they toll together in the next 2 hour(s)?",
-    "hi": "तीन घंटियाँ क्रमशः 6, 10 और 15 सेकंड के अंतराल पर बजती हैं। यदि वे सुबह 8:00 बजे एक साथ बजती हैं, तो अगले 2 घंटे में वे कितनी बार एक साथ बजेंगी?"
-   },
-   "o": {
-    "hi": [
-     "241",
-     "120",
-     "240",
-     "239"
-    ],
-    "en": [
-     "241",
-     "120",
-     "240",
-     "239"
-    ]
+   "sol": {
+    "en": "50% of 940 = 470; 10% of 380 = 38; total = 508.",
+    "hi": "940 का 50% = 470; 380 का 10% = 38; योग = 508।"
    }
   },
   {
    "s": "ma",
    "d": "e",
-   "a": 3,
+   "a": 1,
    "q": {
-    "en": "Find the simple interest on ₹20000 at 6% per annum for 4 years.",
-    "hi": "₹20000 पर 6% वार्षिक दर से 4 वर्ष का साधारण ब्याज ज्ञात कीजिए।"
+    "en": "Two buses start at the same time from Delhi and Lucknow, 230 km apart, towards each other at 35 km/h and 80 km/h. After how many hours will they meet?",
+    "hi": "दो बसें एक ही समय पर 230 किमी दूर स्थित दिल्ली और लखनऊ से एक-दूसरे की ओर 35 किमी/घंटा और 80 किमी/घंटा की चाल से चलती हैं। वे कितने घंटे बाद मिलेंगी?"
    },
    "o": {
     "hi": [
-     "₹3600",
-     "₹6000",
-     "₹24800",
-     "₹4800"
-    ],
-    "en": [
-     "₹3600",
-     "₹6000",
-     "₹24800",
-     "₹4800"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "In triangle ABC, ∠A = 48° and the exterior angle at C is 86°. Find ∠C.",
-    "hi": "त्रिभुज ABC में ∠A = 48° है और C पर बना बाह्य कोण 86° है। ∠C ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "94°",
-     "38°",
-     "104°",
-     "132°"
-    ],
-    "en": [
-     "94°",
-     "38°",
-     "104°",
-     "132°"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "If x + 1/x = 12, then x² + 1/x² = ?",
-    "hi": "यदि x + 1/x = 12 है, तो x² + 1/x² = ?"
-   },
-   "o": {
-    "hi": [
-     "142",
-     "144",
-     "143",
-     "146"
-    ],
-    "en": [
-     "142",
-     "144",
-     "143",
-     "146"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "h",
-   "a": 3,
-   "q": {
-    "en": "Two pipes A and B can fill a tank in 4 hours and 10 hours respectively, while pipe C can empty the full tank in 60 hours. If all three are opened together, in how many hours will the tank be filled?",
-    "hi": "दो पाइप A और B एक टंकी को क्रमशः 4 घंटे और 10 घंटे में भर सकते हैं, जबकि पाइप C भरी टंकी को 60 घंटे में खाली कर सकता है। यदि तीनों एक साथ खोले जाएँ, तो टंकी कितने घंटे में भरेगी?"
-   },
-   "o": {
-    "hi": [
-     "2.86 घंटे",
-     "5 घंटे",
      "4 घंटे",
+     "2 घंटे",
+     "5.11 घंटे",
      "3 घंटे"
     ],
     "en": [
-     "2.86 hours",
-     "5 hours",
      "4 hours",
+     "2 hours",
+     "5.11 hours",
      "3 hours"
     ]
+   },
+   "sol": {
+    "en": "Towards each other: speeds add, 35 + 80 = 115 km/h. Time = 230 ÷ 115 = 2 hours.",
+    "hi": "आमने-सामने: चालें जुड़ती हैं, 35 + 80 = 115 किमी/घंटा। समय = 230 ÷ 115 = 2 घंटे।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Simplify: (1 + tan² θ) cos² θ",
+    "hi": "सरल कीजिए: (1 + tan² θ) cos² θ"
+   },
+   "o": {
+    "hi": [
+     "1",
+     "sec θ",
+     "sin² θ",
+     "0"
+    ],
+    "en": [
+     "1",
+     "sec θ",
+     "sin² θ",
+     "0"
+    ]
+   },
+   "sol": {
+    "en": "Using identities: sec² θ · cos² θ = 1.",
+    "hi": "सर्वसमिका से: sec² θ · cos² θ = 1।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Three ribbons have lengths 456 cm, 576 cm and 936 cm. They are to be cut into pieces of equal length with nothing left over. What is the greatest possible length of each piece?",
+    "hi": "तीन फीतों की लंबाई क्रमशः 456 सेमी, 576 सेमी और 936 सेमी है। इन्हें बिना कुछ बचाए बराबर लंबाई के टुकड़ों में काटना है। प्रत्येक टुकड़े की अधिकतम लंबाई कितनी होगी?"
+   },
+   "o": {
+    "hi": [
+     "24",
+     "48",
+     "25",
+     "23"
+    ],
+    "en": [
+     "24",
+     "48",
+     "25",
+     "23"
+    ]
+   },
+   "sol": {
+    "en": "Required measure = HCF(456, 576, 936) = 24.",
+    "hi": "अभीष्ट माप = HCF(456, 576, 936) = 24।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Find the value of √0.0081 = ?",
+    "hi": "√0.0081 का मान क्या है?"
+   },
+   "o": {
+    "hi": [
+     "0.9",
+     "0.0081",
+     "0.009",
+     "0.09"
+    ],
+    "en": [
+     "0.9",
+     "0.0081",
+     "0.009",
+     "0.09"
+    ]
+   },
+   "sol": {
+    "en": "0.0081 = 81/10000, so √ = √81/100 = 9/100 = 0.09.",
+    "hi": "0.0081 = 81/10000, अतः √ = √81/100 = 9/100 = 0.09।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "Two numbers are in the ratio 5 : 8. If their difference is 9, find the smaller number.",
+    "hi": "दो संख्याएँ 5 : 8 के अनुपात में हैं। यदि उनका अंतर 9 है, तो छोटी संख्या ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "24",
+     "9",
+     "18",
+     "15"
+    ],
+    "en": [
+     "24",
+     "9",
+     "18",
+     "15"
+    ]
+   },
+   "sol": {
+    "en": "Difference of parts = 3, so one part = 9 ÷ 3 = 3. Smaller = 5 × 3 = 15.",
+    "hi": "भागों का अंतर = 3, एक भाग = 9 ÷ 3 = 3। छोटी = 5 × 3 = 15।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "What is the measure of each interior angle of a regular polygon with 18 sides?",
+    "hi": "18 भुजाओं वाले एक सम बहुभुज के प्रत्येक अंतः कोण का माप क्या है?"
+   },
+   "o": {
+    "hi": [
+     "2880°",
+     "20°",
+     "170°",
+     "160°"
+    ],
+    "en": [
+     "2880°",
+     "20°",
+     "170°",
+     "160°"
+    ]
+   },
+   "sol": {
+    "en": "Each interior angle = (n − 2) × 180°/n = 16 × 180/18 = 160°.",
+    "hi": "प्रत्येक अंतः कोण = (n − 2) × 180°/n = 16 × 180/18 = 160°।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "What is the remainder when 506 × 67 is divided by 13?",
+    "hi": "506 × 67 को 13 से भाग देने पर शेषफल क्या होगा?"
+   },
+   "o": {
+    "hi": [
+     "2",
+     "4",
+     "10",
+     "11"
+    ],
+    "en": [
+     "2",
+     "4",
+     "10",
+     "11"
+    ]
+   },
+   "sol": {
+    "en": "506 leaves 12 and 67 leaves 2 when divided by 13. 12 × 2 = 24, which leaves 11.",
+    "hi": "13 से भाग देने पर 506 का शेष 12 और 67 का शेष 2। 12 × 2 = 24, जिसका शेष 11।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "Find the circumference of a circular park of radius 7 cm. (π = 22/7)",
+    "hi": "7 सेमी त्रिज्या वाले वृत्ताकार पार्क की परिधि ज्ञात कीजिए। (π = 22/7)"
+   },
+   "o": {
+    "hi": [
+     "66 सेमी",
+     "154 सेमी",
+     "22 सेमी",
+     "44 सेमी"
+    ],
+    "en": [
+     "66 cm",
+     "154 cm",
+     "22 cm",
+     "44 cm"
+    ]
+   },
+   "sol": {
+    "en": "Circumference = 2πr = 2 × 22/7 × 7 = 44 cm.",
+    "hi": "परिधि = 2πr = 2 × 22/7 × 7 = 44 सेमी।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "If x + 1/x = 11, then x² + 1/x² = ?",
+    "hi": "यदि x + 1/x = 11 है, तो x² + 1/x² = ?"
+   },
+   "o": {
+    "hi": [
+     "123",
+     "121",
+     "120",
+     "119"
+    ],
+    "en": [
+     "123",
+     "121",
+     "120",
+     "119"
+    ]
+   },
+   "sol": {
+    "en": "Square both sides: x² + 1/x² + 2 = 121, so x² + 1/x² = 119.",
+    "hi": "दोनों पक्षों का वर्ग: x² + 1/x² + 2 = 121, अतः x² + 1/x² = 119।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "In what ratio must sugar costing ₹32 per kg be mixed with sugar costing ₹68 per kg so that the mixture costs ₹46 per kg?",
+    "hi": "₹32 प्रति किग्रा वाली चीनी को ₹68 प्रति किग्रा वाली चीनी के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹46 प्रति किग्रा हो?"
+   },
+   "o": {
+    "hi": [
+     "11 : 7",
+     "11 : 8",
+     "7 : 11",
+     "12 : 7"
+    ],
+    "en": [
+     "11 : 7",
+     "11 : 8",
+     "7 : 11",
+     "12 : 7"
+    ]
+   },
+   "sol": {
+    "en": "Alligation: (68 − 46) : (46 − 32) = 22 : 14 = 11 : 7.",
+    "hi": "मिश्रण नियम: (68 − 46) : (46 − 32) = 22 : 14 = 11 : 7।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Find the value of (1 + 1/3) ÷ 4/3 = ?",
+    "hi": "(1 + 1/3) ÷ 4/3 का मान ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "1/2",
+     "1",
+     "2",
+     "5/4"
+    ],
+    "en": [
+     "1/2",
+     "1",
+     "2",
+     "5/4"
+    ]
+   },
+   "sol": {
+    "en": "1 + 1/3 = 4/3. Dividing by 4/3 means multiplying by 3/4: 4/3 × 3/4 = 1.",
+    "hi": "1 + 1/3 = 4/3। 4/3 से भाग = 3/4 से गुणा: 4/3 × 3/4 = 1।"
    }
   },
   {
@@ -286,298 +357,107 @@
    "d": "e",
    "a": 0,
    "q": {
-    "en": "A rectangular field is 20 m long and 13 m wide. Find the cost of fencing it at ₹10 per metre.",
-    "hi": "एक आयताकार खेत 20 मीटर लंबा और 13 मीटर चौड़ा है। ₹10 प्रति मीटर की दर से उसकी बाड़ लगाने का खर्च ज्ञात कीजिए।"
+    "en": "A shopkeeper buys a cooler for ₹1820 and sells it for ₹1911. Find his gain percentage.",
+    "hi": "एक दुकानदार एक कूलर ₹1820 में खरीदकर ₹1911 में बेचता है। उसका लाभ प्रतिशत ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "₹660",
-     "₹2600",
-     "₹330",
-     "₹760"
+     "5%",
+     "7%",
+     "3%",
+     "4.76%"
     ],
     "en": [
-     "₹660",
-     "₹2600",
-     "₹330",
-     "₹760"
+     "5%",
+     "7%",
+     "3%",
+     "4.76%"
     ]
+   },
+   "sol": {
+    "en": "Gain = 91. Gain% = 91 ÷ 1820 × 100 = 5% (always on cost price).",
+    "hi": "लाभ = 91। लाभ% = 91 ÷ 1820 × 100 = 5% (सदैव क्रय मूल्य पर)।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "If a + b = 6 and ab = 2, find the value of a² + b².",
+    "hi": "यदि a + b = 6 और ab = 2 है, तो a² + b² का मान ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "32",
+     "28",
+     "34",
+     "40"
+    ],
+    "en": [
+     "32",
+     "28",
+     "34",
+     "40"
+    ]
+   },
+   "sol": {
+    "en": "a² + b² = (a + b)² − 2ab = 36 − 4 = 32.",
+    "hi": "a² + b² = (a + b)² − 2ab = 36 − 4 = 32।"
    }
   },
   {
    "s": "ma",
    "d": "h",
-   "a": 0,
-   "q": {
-    "en": "If x + y = 13 and xy = 21, find the value of x³ + y³.",
-    "hi": "यदि x + y = 13 और xy = 21 है, तो x³ + y³ का मान ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "1378",
-     "3016",
-     "2134",
-     "2176"
-    ],
-    "en": [
-     "1378",
-     "3016",
-     "2134",
-     "2176"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "en": "An article bought for ₹1300 is sold for ₹1495. Find the gain percentage.",
-    "hi": "₹1300 में खरीदी गई एक वस्तु ₹1495 में बेची जाती है। लाभ प्रतिशत ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "13%",
-     "13.04%",
-     "17%",
-     "15%"
-    ],
-    "en": [
-     "13%",
-     "13.04%",
-     "17%",
-     "15%"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Find the compound interest on ₹5000 at 20% per annum for 2 years, compounded annually.",
-    "hi": "₹5000 पर 20% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज (वार्षिक संयोजित) ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "₹2000",
-     "₹2200",
-     "₹7200",
-     "₹2700"
-    ],
-    "en": [
-     "₹2000",
-     "₹2200",
-     "₹7200",
-     "₹2700"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "What is the remainder when 898 × 12 is divided by 11?",
-    "hi": "898 × 12 को 11 से भाग देने पर शेषफल क्या होगा?"
-   },
-   "o": {
-    "hi": [
-     "6",
-     "8",
-     "5",
-     "7"
-    ],
-    "en": [
-     "6",
-     "8",
-     "5",
-     "7"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "The speed of a boat in still water is 21 km/h and the speed of the stream is 3 km/h. How much time will the boat take to go 144 km downstream and come back?",
-    "hi": "शांत जल में एक नाव की चाल 21 किमी/घंटा है और धारा की चाल 3 किमी/घंटा है। नाव को धारा की दिशा में 144 किमी जाने और वापस आने में कितना समय लगेगा?"
-   },
-   "o": {
-    "hi": [
-     "14 घंटे",
-     "18 घंटे",
-     "13.71 घंटे",
-     "8 घंटे"
-    ],
-    "en": [
-     "14 hours",
-     "18 hours",
-     "13.71 hours",
-     "8 hours"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "h",
-   "a": 1,
-   "q": {
-    "en": "Suresh starts a business with ₹25000. After 3 months, Vikas joins with ₹20000. Out of a total annual profit of ₹3976, what is Vikas's share?",
-    "hi": "सुरेश ₹25000 लगाकर व्यापार शुरू करता है। 3 महीने बाद विकास ₹20000 लगाकर साझेदार बनता है। ₹3976 के कुल वार्षिक लाभ में विकास का हिस्सा कितना है?"
-   },
-   "o": {
-    "hi": [
-     "₹1767.11",
-     "₹1491",
-     "₹2485",
-     "₹1988"
-    ],
-    "en": [
-     "₹1767.11",
-     "₹1491",
-     "₹2485",
-     "₹1988"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "What is the angle between the hour hand and the minute hand of a clock at 3:40?",
-    "hi": "3:40 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच कितना कोण होगा?"
-   },
-   "o": {
-    "hi": [
-     "230°",
-     "150°",
-     "132.5°",
-     "130°"
-    ],
-    "en": [
-     "230°",
-     "150°",
-     "132.5°",
-     "130°"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
    "a": 2,
    "q": {
-    "en": "What is the smallest digit that should replace * in 2*8162 so that the number is divisible by 9?",
-    "hi": "2*8162 में * के स्थान पर कौन सा सबसे छोटा अंक रखा जाए कि संख्या 9 से विभाज्य हो जाए?"
+    "en": "The sum of the present ages of a father and his son is 99 years. 6 years ago, their ages were in the ratio 22 : 7. What is the present age of the elder one?",
+    "hi": "एक पिता और उसके पुत्र की वर्तमान आयु का योग 99 वर्ष है। 6 वर्ष पहले उनकी आयु का अनुपात 22 : 7 था। बड़े की वर्तमान आयु क्या है?"
    },
    "o": {
     "hi": [
-     "1",
-     "3",
-     "8",
-     "9"
+     "78 वर्ष",
+     "66 वर्ष",
+     "72 वर्ष",
+     "27 वर्ष"
     ],
     "en": [
-     "1",
-     "3",
-     "8",
-     "9"
+     "78 years",
+     "66 years",
+     "72 years",
+     "27 years"
     ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "A pole 6 m high casts a shadow such that the angle of elevation of the sun is 30°. Find the length of the shadow.",
-    "hi": "6 मीटर ऊँचे खंभे की छाया इस प्रकार बनती है कि सूर्य का उन्नयन कोण 30° है। छाया की लंबाई ज्ञात कीजिए।"
    },
-   "o": {
-    "hi": [
-     "6√3 मीटर",
-     "6 मीटर",
-     "12 मीटर",
-     "6/√3 मीटर"
-    ],
-    "en": [
-     "6√3 m",
-     "6 m",
-     "12 m",
-     "6/√3 m"
-    ]
+   "sol": {
+    "en": "6 years ago the sum was 99 − 12 = 87. Elder then = 87 × 22/29 = 66. Now = 72 years.",
+    "hi": "6 वर्ष पहले योग = 99 − 12 = 87। तब बड़ा = 87 × 22/29 = 66। अब = 72 वर्ष।"
    }
   },
   {
    "s": "ma",
    "d": "e",
-   "a": 1,
-   "q": {
-    "en": "Find the total surface area of a cuboid of length 7 cm, breadth 12 cm and height 5 cm.",
-    "hi": "7 सेमी लंबाई, 12 सेमी चौड़ाई और 5 सेमी ऊँचाई वाले घनाभ का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "420 सेमी²",
-     "358 सेमी²",
-     "190 सेमी²",
-     "179 सेमी²"
-    ],
-    "en": [
-     "420 cm²",
-     "358 cm²",
-     "190 cm²",
-     "179 cm²"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "en": "₹2820 is divided among three persons in the ratio 2 : 4 : 9. What is the share of the second person?",
-    "hi": "₹2820 को तीन व्यक्तियों में 2 : 4 : 9 के अनुपात में बाँटा गया। दूसरे व्यक्ति का हिस्सा कितना है?"
-   },
-   "o": {
-    "hi": [
-     "₹940",
-     "₹1692",
-     "₹752",
-     "₹376"
-    ],
-    "en": [
-     "₹940",
-     "₹1692",
-     "₹752",
-     "₹376"
-    ]
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
    "a": 3,
    "q": {
-    "en": "Find the value of √0.0016 = ?",
-    "hi": "√0.0016 का मान क्या है?"
+    "en": "In an election among three candidates, a total of 1470 valid votes were cast in the ratio 2 : 5 : 8. How many votes did the third candidate get?",
+    "hi": "तीन उम्मीदवारों के एक चुनाव में कुल 1470 वैध मत 2 : 5 : 8 के अनुपात में पड़े। तीसरे उम्मीदवार को कितने मत मिले?"
    },
    "o": {
     "hi": [
-     "0.4",
-     "0.0016",
-     "0.004",
-     "0.04"
+     "882",
+     "196",
+     "490",
+     "784"
     ],
     "en": [
-     "0.4",
-     "0.0016",
-     "0.004",
-     "0.04"
+     "882",
+     "196",
+     "490",
+     "784"
     ]
+   },
+   "sol": {
+    "en": "Total parts = 2 + 5 + 8 = 15. One part = 1470 ÷ 15 = 98. Required = 8 × 98 = 784.",
+    "hi": "कुल भाग = 2 + 5 + 8 = 15। एक भाग = 1470 ÷ 15 = 98। अभीष्ट = 8 × 98 = 784।"
    }
   },
   {
@@ -585,45 +465,242 @@
    "d": "m",
    "a": 2,
    "q": {
-    "en": "If 7 January 2022 was a Friday, what day of the week was it 61 days later?",
-    "hi": "यदि 7 जनवरी 2022 को शुक्रवार था, तो उसके 61 दिन बाद सप्ताह का कौन सा दिन था?"
+    "en": "What is the angle between the hour hand and the minute hand of a clock at 1:00?",
+    "hi": "1:00 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच कितना कोण होगा?"
    },
    "o": {
     "hi": [
-     "शुक्रवार",
+     "330°",
+     "45°",
+     "30°",
+     "32.5°"
+    ],
+    "en": [
+     "330°",
+     "45°",
+     "30°",
+     "32.5°"
+    ]
+   },
+   "sol": {
+    "en": "Angle = |30H − 5.5M| = |30 − 0| = 30°.",
+    "hi": "कोण = |30H − 5.5M| = |30 − 0| = 30°।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "1 January 1937 was a Friday. What day of the week was 1 January 1938?",
+    "hi": "1 जनवरी 1937 को शुक्रवार था। 1 जनवरी 1938 को सप्ताह का कौन सा दिन था?"
+   },
+   "o": {
+    "hi": [
      "गुरुवार",
-     "बुधवार",
-     "मंगलवार"
+     "शनिवार",
+     "शुक्रवार",
+     "रविवार"
     ],
     "en": [
-     "Friday",
      "Thursday",
-     "Wednesday",
-     "Tuesday"
+     "Saturday",
+     "Friday",
+     "Sunday"
     ]
+   },
+   "sol": {
+    "en": "1937 is not a leap year (365 days = 1 odd day). Friday + 1 = Saturday.",
+    "hi": "1937 लीप वर्ष नहीं है (365 दिन = 1 विषम दिन)। शुक्रवार + 1 = शनिवार।"
    }
   },
   {
-   "s": "re",
-   "d": "e",
-   "a": 3,
+   "s": "ma",
+   "d": "h",
+   "a": 2,
    "q": {
-    "en": "In a class of 29 students, Harish ranks 18th from the top. What is the rank from the bottom?",
-    "hi": "29 विद्यार्थियों की एक कक्षा में हरीश का स्थान ऊपर से 18वाँ है। नीचे से उसका स्थान क्या है?"
+    "en": "Two pipes A and B can fill a tank in 10 hours and 30 hours respectively, while pipe C can empty it in 10 hours. If all three are opened together, in how many hours will it be filled?",
+    "hi": "दो पाइप A और B एक टंकी को क्रमशः 10 घंटे और 30 घंटे में भर सकते हैं, जबकि पाइप C उसे 10 घंटे में खाली कर सकता है। यदि तीनों एक साथ खोले जाएँ, तो वह कितने घंटे में भरेगी?"
    },
    "o": {
     "hi": [
-     "13",
-     "11",
-     "14",
-     "12"
+     "7.5 घंटे",
+     "32 घंटे",
+     "30 घंटे",
+     "31 घंटे"
     ],
     "en": [
-     "13",
-     "11",
-     "14",
-     "12"
+     "7.5 hours",
+     "32 hours",
+     "30 hours",
+     "31 hours"
     ]
+   },
+   "sol": {
+    "en": "Work per hour = 1/10 + 1/30 − 1/10 = 1/30. Time = 30 hours.",
+    "hi": "प्रति घंटा काम = 1/10 + 1/30 − 1/10 = 1/30। समय = 30 घंटे।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Which digit should replace * so that the number 93*090 is divisible by 11?",
+    "hi": "संख्या 93*090 को 11 से विभाज्य बनाने के लिए * के स्थान पर कौन सा अंक होगा?"
+   },
+   "o": {
+    "hi": [
+     "3",
+     "9",
+     "7",
+     "1"
+    ],
+    "en": [
+     "3",
+     "9",
+     "7",
+     "1"
+    ]
+   },
+   "sol": {
+    "en": "Rule of 11: (sum of digits at odd places) − (sum at even places) must be 0 or a multiple of 11. With * = 7: 25 − 3 = 22.",
+    "hi": "11 का नियम: (विषम स्थानों के अंकों का योग) − (सम स्थानों का योग) 0 या 11 का गुणज हो। * = 7 रखने पर: 25 − 3 = 22।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "A pole 11 m high casts a shadow such that the angle of elevation of the sun is 30°. Find the length of the shadow.",
+    "hi": "11 मीटर ऊँचे खंभे की छाया इस प्रकार बनती है कि सूर्य का उन्नयन कोण 30° है। छाया की लंबाई ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "22 मीटर",
+     "11/√3 मीटर",
+     "11√3 मीटर",
+     "11 मीटर"
+    ],
+    "en": [
+     "22 m",
+     "11/√3 m",
+     "11√3 m",
+     "11 m"
+    ]
+   },
+   "sol": {
+    "en": "tan 30° = 11/s = 1/√3, so shadow s = 11√3 m.",
+    "hi": "tan 30° = 11/s = 1/√3, अतः छाया s = 11√3 मीटर।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "A factory's output goes up by 20% in one year and down by 30% the next year. What is the overall percentage change in output?",
+    "hi": "एक कारखाने का उत्पादन एक वर्ष 20% बढ़ता है और अगले वर्ष 30% घटता है। उत्पादन में कुल प्रतिशत परिवर्तन कितना है?"
+   },
+   "o": {
+    "hi": [
+     "10% कमी",
+     "16% वृद्धि",
+     "16% कमी",
+     "14% कमी"
+    ],
+    "en": [
+     "10% decrease",
+     "16% increase",
+     "16% decrease",
+     "14% decrease"
+    ]
+   },
+   "sol": {
+    "en": "Net change = x − y − xy/100 = 20 − 30 − (20×30)/100 = -16%, i.e. 16% decrease.",
+    "hi": "कुल परिवर्तन = x − y − xy/100 = 20 − 30 − (20×30)/100 = -16%, अर्थात 16% कमी।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "Find the total surface area of a cube of edge 5 cm.",
+    "hi": "5 सेमी किनारे वाले घन का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "150 सेमी²",
+     "125 सेमी²",
+     "100 सेमी²",
+     "155 सेमी²"
+    ],
+    "en": [
+     "150 cm²",
+     "125 cm²",
+     "100 cm²",
+     "155 cm²"
+    ]
+   },
+   "sol": {
+    "en": "TSA = 6a² = 6 × 5² = 150 cm².",
+    "hi": "कुल पृष्ठ = 6a² = 6 × 5² = 150 सेमी²।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Vikas can do a piece of work in 24 days and Raju in 8 days. They work together and get ₹1888. What is Vikas's share?",
+    "hi": "विकास एक काम 24 दिन में और राजू 8 दिन में कर सकता है। दोनों मिलकर काम करते हैं और ₹1888 पाते हैं। विकास का हिस्सा कितना है?"
+   },
+   "o": {
+    "hi": [
+     "₹1416",
+     "₹944",
+     "₹531",
+     "₹472"
+    ],
+    "en": [
+     "₹1416",
+     "₹944",
+     "₹531",
+     "₹472"
+    ]
+   },
+   "sol": {
+    "en": "Wages go in the ratio of work done per day = 1/24 : 1/8 = 1 : 3. Vikas = 1888 × 8/32 = ₹472.",
+    "hi": "मजदूरी प्रतिदिन के काम के अनुपात में = 1/24 : 1/8 = 1 : 3। विकास = 1888 × 8/32 = ₹472।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Three traffic lights at different crossings change after every 5, 6 and 16 seconds respectively. If they change together at 7:00 a.m., how many times will they change together in the next 1 hour(s)?",
+    "hi": "अलग-अलग चौराहों की तीन ट्रैफिक लाइटें क्रमशः हर 5, 6 और 16 सेकंड बाद बदलती हैं। यदि वे सुबह 7:00 बजे एक साथ बदलती हैं, तो अगले 1 घंटे में वे कितनी बार एक साथ बदलेंगी?"
+   },
+   "o": {
+    "hi": [
+     "15",
+     "16",
+     "30",
+     "14"
+    ],
+    "en": [
+     "15",
+     "16",
+     "30",
+     "14"
+    ]
+   },
+   "sol": {
+    "en": "They coincide every LCM(5, 6, 16) = 240 s. In 1 h = 3600 s: 3600 ÷ 240 = 15 times (the starting moment is not counted).",
+    "hi": "वे हर LCM(5, 6, 16) = 240 सेकंड पर साथ होंगे। 1 घंटे = 3600 सेकंड: 3600 ÷ 240 = 15 बार (शुरुआती क्षण नहीं गिना गया)।"
    }
   },
   {
@@ -631,22 +708,26 @@
    "d": "m",
    "a": 0,
    "q": {
-    "en": "How many 7s in the following sequence are immediately preceded by 4 but NOT immediately followed by 8?\n9 2 4 4 7 8 4 7 1 7 8 4 8 8 4 4 5 4 7 8 9 9 8 4",
-    "hi": "निम्नलिखित अनुक्रम में ऐसे कितने 7 हैं जिनके ठीक पहले 4 है, परंतु ठीक बाद 8 नहीं है?\n9 2 4 4 7 8 4 7 1 7 8 4 8 8 4 4 5 4 7 8 9 9 8 4"
+    "en": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n5 : 19 :: 3 : ?",
+    "hi": "उस संख्या का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है।\n5 : 19 :: 3 : ?"
    },
    "o": {
     "hi": [
-     "1",
-     "2",
-     "3",
-     "4"
+     "13",
+     "12",
+     "14",
+     "16"
     ],
     "en": [
-     "1",
-     "2",
-     "3",
-     "4"
+     "13",
+     "12",
+     "14",
+     "16"
     ]
+   },
+   "sol": {
+    "en": "Rule x → 3x+4: 5 → 19. So 3 → 13.",
+    "hi": "नियम x → 3x+4: 5 → 19। अतः 3 → 13।"
    }
   },
   {
@@ -654,136 +735,102 @@
    "d": "m",
    "a": 1,
    "q": {
-    "en": "Consider the numbers: 456 696 633 737 977. If the digits of each number are reversed, which number (as originally given) will become the largest?",
-    "hi": "संख्याओं पर विचार कीजिए: 456 696 633 737 977। यदि प्रत्येक संख्या के अंकों को उलट दिया जाए, तो कौन सी (मूल रूप से दी गई) संख्या सबसे बड़ी हो जाएगी?"
+    "en": "How many 4s in the following sequence are immediately preceded by 1 but NOT immediately followed by 5?\n5 5 4 4 4 5 4 4 4 6 1 4 1 4 4 4 1 4 4 4 1 5 5 5",
+    "hi": "निम्नलिखित अनुक्रम में ऐसे कितने 4 हैं जिनके ठीक पहले 1 है, परंतु ठीक बाद 5 नहीं है?\n5 5 4 4 4 5 4 4 4 6 1 4 1 4 4 4 1 4 4 4 1 5 5 5"
    },
    "o": {
     "hi": [
-     "737",
-     "977",
-     "456",
-     "633"
+     "4",
+     "3",
+     "5",
+     "2"
     ],
     "en": [
-     "737",
-     "977",
-     "456",
-     "633"
+     "4",
+     "3",
+     "5",
+     "2"
     ]
+   },
+   "sol": {
+    "en": "Look for '1 4' not followed by 5: found at positions 12, 14, 18 of the sequence. Count = 3.",
+    "hi": "'1 4' खोजें जिसके बाद 5 न हो: अनुक्रम के स्थान 12, 14, 18 पर। गिनती = 3।"
    }
   },
   {
    "s": "re",
    "d": "m",
-   "a": 0,
+   "a": 2,
+   "q": {
+    "en": "In a certain code language, 'SUGAR' is written as 'UWICT'. How will 'PAPER' be written in that language?",
+    "hi": "एक निश्चित कूट भाषा में 'SUGAR' को 'UWICT' लिखा जाता है। उसी भाषा में 'PAPER' को कैसे लिखा जाएगा?"
+   },
+   "o": {
+    "hi": [
+     "RCRGU",
+     "SCRGT",
+     "RCRGT",
+     "RCRGS"
+    ],
+    "en": [
+     "RCRGU",
+     "SCRGT",
+     "RCRGT",
+     "RCRGS"
+    ]
+   },
+   "sol": {
+    "en": "SUGAR → UWICT: each letter moves +2. Same for PAPER → RCRGT.",
+    "hi": "SUGAR → UWICT: हर अक्षर +2 चलता है। इसी प्रकार PAPER → RCRGT।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "en": "If '+' means '−', '−' means '+', '×' means '÷', '÷' means '×', then what will be the value of the following expression?\n9 ÷ 12 × 9 − 17 + 19",
+    "hi": "यदि '+' का अर्थ '−' है, '−' का अर्थ '+' है, '×' का अर्थ '÷' है, '÷' का अर्थ '×' है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n9 ÷ 12 × 9 − 17 + 19"
+   },
+   "o": {
+    "hi": [
+     "14",
+     "7",
+     "10",
+     "16"
+    ],
+    "en": [
+     "14",
+     "7",
+     "10",
+     "16"
+    ]
+   },
+   "sol": {
+    "en": "Replace the signs: 9 × 12 ÷ 9 + 17 − 19. Do ÷ and × first, then + and −: = 10.",
+    "hi": "चिह्न बदलें: 9 × 12 ÷ 9 + 17 − 19। पहले ÷ और ×, फिर + और −: = 10।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
    "q": {
     "en": "Select the odd word: Volt, Ohm, Ampere, Kelvin",
     "hi": "बेमेल शब्द का चयन कीजिए: वोल्ट, ओम, ऐम्पियर, केल्विन"
    },
    "o": {
     "hi": [
-     "केल्विन",
+     "ऐम्पियर",
      "वोल्ट",
      "ओम",
-     "ऐम्पियर"
+     "केल्विन"
     ],
     "en": [
-     "Kelvin",
+     "Ampere",
      "Volt",
      "Ohm",
-     "Ampere"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 2,
-   "q": {
-    "en": "If '+' means '−', '−' means '+', '×' means '÷', '÷' means '×', then what will be the value of the following expression?\n18 + 12 ÷ 7 × 6 − 20",
-    "hi": "यदि '+' का अर्थ '−' है, '−' का अर्थ '+' है, '×' का अर्थ '÷' है, '÷' का अर्थ '×' है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n18 + 12 ÷ 7 × 6 − 20"
-   },
-   "o": {
-    "hi": [
-     "21",
-     "28",
-     "24",
-     "30"
-    ],
-    "en": [
-     "21",
-     "28",
-     "24",
-     "30"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "en": "Select the number that will replace the question mark (?) in the following series.\n1, 1, 2, 6, 24, ?",
-    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी?\n1, 1, 2, 6, 24, ?"
-   },
-   "o": {
-    "hi": [
-     "130",
-     "116",
-     "128",
-     "120"
-    ],
-    "en": [
-     "130",
-     "116",
-     "128",
-     "120"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "en": "Select the number that does NOT belong to the group of the other three. (27, 125, 217, 729)",
-    "hi": "उस संख्या का चयन कीजिए जो अन्य तीन के समूह से संबंधित नहीं है। (27, 125, 217, 729)"
-   },
-   "o": {
-    "hi": [
-     "729",
-     "27",
-     "125",
-     "217"
-    ],
-    "en": [
-     "729",
-     "27",
-     "125",
-     "217"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "en": "Which letter of the English alphabet is 7th to the left of the 4th letter from the right?",
-    "hi": "अंग्रेजी वर्णमाला में दाएँ से 4वें अक्षर के बाएँ 7वाँ अक्षर कौन सा है?"
-   },
-   "o": {
-    "hi": [
-     "P",
-     "R",
-     "Q",
-     "N"
-    ],
-    "en": [
-     "P",
-     "R",
-     "Q",
-     "N"
+     "Kelvin"
     ]
    }
   },
@@ -792,22 +839,53 @@
    "d": "m",
    "a": 1,
    "q": {
-    "en": "Statement: K = M > J ≥ R > P\nConclusions: I. J ≥ R  II. J > P\nWhich of the conclusions is/are definitely true?",
-    "hi": "कथन: K = M > J ≥ R > P\nनिष्कर्ष: I. J ≥ R  II. J > P\nकौन सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?"
+    "en": "Statement: R ≥ M = T > Q > K\nConclusions: I. M = T  II. M > K\nWhich of the conclusions is/are definitely true?",
+    "hi": "कथन: R ≥ M = T > Q > K\nनिष्कर्ष: I. M = T  II. M > K\nकौन सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?"
    },
    "o": {
     "hi": [
      "केवल I सत्य है",
      "I और II दोनों सत्य हैं",
-     "केवल II सत्य है",
-     "न तो I और न ही II सत्य है"
+     "न तो I और न ही II सत्य है",
+     "केवल II सत्य है"
     ],
     "en": [
      "Only I is true",
      "Both I and II are true",
-     "Only II is true",
-     "Neither I nor II is true"
+     "Neither I nor II is true",
+     "Only II is true"
     ]
+   },
+   "sol": {
+    "en": "From the chain, M = T and M > K. So I follows, II follows.",
+    "hi": "श्रृंखला से M = T और M > K। अतः I सत्य, II सत्य।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "Select the number that does NOT belong to the group of the other three. (19, 37, 59, 81)",
+    "hi": "उस संख्या का चयन कीजिए जो अन्य तीन के समूह से संबंधित नहीं है। (19, 37, 59, 81)"
+   },
+   "o": {
+    "hi": [
+     "81",
+     "19",
+     "59",
+     "37"
+    ],
+    "en": [
+     "81",
+     "19",
+     "59",
+     "37"
+    ]
+   },
+   "sol": {
+    "en": "37, 19, 59 are prime; 81 is not.",
+    "hi": "37, 19, 59 अभाज्य हैं; 81 नहीं।"
    }
   },
   {
@@ -815,252 +893,215 @@
    "d": "m",
    "a": 0,
    "q": {
-    "en": "Rohit walks 8 km towards West, then turns right and walks 10 km, then turns right and walks 4 km, then turns right and walks 4 km. In which direction is he now from the starting point?",
-    "hi": "रोहित पश्चिम दिशा में 8 किमी चलता है, फिर दाएँ मुड़कर 10 किमी चलता है, फिर दाएँ मुड़कर 4 किमी चलता है, फिर दाएँ मुड़कर 4 किमी चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?"
+    "en": "Karan walks 3 km towards South, then turns left and walks 5 km, then turns right and walks 3 km. In which direction is he now from the starting point?",
+    "hi": "करन दक्षिण दिशा में 3 किमी चलता है, फिर बाएँ मुड़कर 5 किमी चलता है, फिर दाएँ मुड़कर 3 किमी चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?"
    },
    "o": {
     "hi": [
-     "उत्तर-पश्चिम",
-     "दक्षिण-पश्चिम",
      "दक्षिण-पूर्व",
-     "उत्तर"
-    ],
-    "en": [
-     "North-West",
-     "South-West",
-     "South-East",
-     "North"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first.\nSDI : VGL :: NSK : ?",
-    "hi": "उस विकल्प का चयन कीजिए जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले से संबंधित है।\nSDI : VGL :: NSK : ?"
-   },
-   "o": {
-    "hi": [
-     "QVN",
-     "MUP",
-     "PUM",
-     "OWR"
-    ],
-    "en": [
-     "QVN",
-     "MUP",
-     "PUM",
-     "OWR"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Select the number that can replace the question mark (?) in the following table, where each row follows the same rule.\nRows: 5, 2, 10 | 4, 7, 28 | 6, 4, ?",
-    "hi": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी? प्रत्येक पंक्ति एक ही नियम का पालन करती है।\nपंक्तियाँ: 5, 2, 10 | 4, 7, 28 | 6, 4, ?"
-   },
-   "o": {
-    "hi": [
-     "26",
-     "24",
-     "10",
-     "22"
-    ],
-    "en": [
-     "26",
-     "24",
-     "10",
-     "22"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n13 : 43 :: 10 : ?",
-    "hi": "उस संख्या का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है।\n13 : 43 :: 10 : ?"
-   },
-   "o": {
-    "hi": [
-     "34",
-     "44",
-     "33",
-     "35"
-    ],
-    "en": [
-     "34",
-     "44",
-     "33",
-     "35"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Vijay walks 15 km towards North, then turns left and walks 2 km, then turns right and walks 9 km, then turns left and walks 2 km. In which direction is he now from the starting point?",
-    "hi": "विजय उत्तर दिशा में 15 किमी चलता है, फिर बाएँ मुड़कर 2 किमी चलता है, फिर दाएँ मुड़कर 9 किमी चलता है, फिर बाएँ मुड़कर 2 किमी चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?"
-   },
-   "o": {
-    "hi": [
-     "पूर्व",
-     "दक्षिण-पश्चिम",
      "उत्तर-पश्चिम",
-     "दक्षिण-पूर्व"
+     "पूर्व",
+     "दक्षिण-पश्चिम"
     ],
     "en": [
-     "East",
-     "South-West",
+     "South-East",
      "North-West",
-     "South-East"
+     "East",
+     "South-West"
     ]
+   },
+   "sol": {
+    "en": "Add up the moves: 5 km East and 6 km South from the start, so he is South-East.",
+    "hi": "चालों को जोड़ें: आरंभ से 5 किमी पूर्व और 6 किमी दक्षिण, अतः वह दक्षिण-पूर्व में है।"
    }
   },
   {
    "s": "re",
-   "d": "m",
+   "d": "e",
    "a": 3,
    "q": {
-    "en": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd one.",
-    "hi": "निम्नलिखित चार अक्षर-समूहों में से तीन किसी प्रकार से एकसमान हैं और एक भिन्न है। भिन्न का चयन कीजिए।"
+    "en": "Select the number that will replace the question mark (?) in the following series.\n23, 34, 47, 62, 79, ?",
+    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी?\n23, 34, 47, 62, 79, ?"
    },
    "o": {
     "hi": [
-     "IMQ",
-     "QUY",
-     "JNR",
-     "MQV"
+     "96",
+     "92",
+     "108",
+     "98"
     ],
     "en": [
-     "IMQ",
-     "QUY",
-     "JNR",
-     "MQV"
+     "96",
+     "92",
+     "108",
+     "98"
     ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Nisha is the mother of Ravi. Ravi is the husband of Usha. How is Nisha related to Usha?",
-    "hi": "निशा, रवि की माता है। रवि, उषा का पति है। निशा का उषा से क्या संबंध है?"
    },
-   "o": {
-    "hi": [
-     "माता",
-     "चाची",
-     "सास",
-     "ननद"
-    ],
-    "en": [
-     "Mother",
-     "Aunt",
-     "Mother-in-law",
-     "Sister-in-law"
-    ]
+   "sol": {
+    "en": "Rule: terms are n² − 2 for n = 5 to 10. Series: 23, 34, 47, 62, 79, 98. So ? = 98.",
+    "hi": "नियम: पद n² − 2 हैं, n = 5 से 10। श्रृंखला: 23, 34, 47, 62, 79, 98। अतः ? = 98।"
    }
   },
   {
    "s": "re",
    "d": "h",
-   "a": 2,
-   "q": {
-    "en": "Five persons C, H, K, L, M sit in a row facing north. K sits somewhere to the left of L. H sits somewhere to the left of C. Exactly one person sits between H and M. Exactly one person sits between K and C. K sits at one of the ends. Who sits at the extreme left end?",
-    "hi": "पाँच व्यक्ति C, H, K, L, M उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। K, L के बाईं ओर कहीं बैठा है। H, C के बाईं ओर कहीं बैठा है। H और M के बीच ठीक एक व्यक्ति बैठा है। K और C के बीच ठीक एक व्यक्ति बैठा है। K किसी एक छोर पर बैठा है। सबसे बाएँ छोर पर कौन बैठा है?"
-   },
-   "o": {
-    "hi": [
-     "C",
-     "M",
-     "K",
-     "L"
-    ],
-    "en": [
-     "C",
-     "M",
-     "K",
-     "L"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd one.",
-    "hi": "निम्नलिखित चार अक्षर-समूहों में से तीन किसी प्रकार से एकसमान हैं और एक भिन्न है। भिन्न का चयन कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "CDE",
-     "XYZ",
-     "CDF",
-     "KLM"
-    ],
-    "en": [
-     "CDE",
-     "XYZ",
-     "CDF",
-     "KLM"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "In a certain code language, 'WINDOW' is written as 'VNCMHV'. How will 'SIGNAL' be written in that language?",
-    "hi": "एक निश्चित कूट भाषा में 'WINDOW' को 'VNCMHV' लिखा जाता है। उसी भाषा में 'SIGNAL' को कैसे लिखा जाएगा?"
-   },
-   "o": {
-    "hi": [
-     "KZMFGR",
-     "KZLFHR",
-     "KZMFHR",
-     "KAMFHR"
-    ],
-    "en": [
-     "KZMFGR",
-     "KZLFHR",
-     "KZMFHR",
-     "KAMFHR"
-    ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
    "a": 1,
+   "q": {
+    "en": "In a certain code, 'MOTOR' is coded as 81. How will 'POWER' be coded in the same code?",
+    "hi": "एक निश्चित कूट में 'MOTOR' को 81 के रूप में कूटबद्ध किया जाता है। उसी कूट में 'POWER' को कैसे कूटबद्ध किया जाएगा?"
+   },
+   "o": {
+    "hi": [
+     "75",
+     "77",
+     "80",
+     "82"
+    ],
+    "en": [
+     "75",
+     "77",
+     "80",
+     "82"
+    ]
+   },
+   "sol": {
+    "en": "Rule: sum of letter positions (A = 1 … Z = 26): MOTOR = 81. POWER = 77.",
+    "hi": "नियम: अक्षरों के स्थानों का योग (A = 1 … Z = 26): MOTOR = 81। POWER = 77।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "en": "Read the given statements and conclusions carefully. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s).\nStatements: 1. Some dogs are keys. 2. Some keys are stones.\nConclusions: I. Some dogs are stones. II. No dog is a stone.",
+    "hi": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। कथनों को सत्य मानते हुए, चाहे वे सामान्य ज्ञात तथ्यों से भिन्न प्रतीत हों, निर्णय कीजिए कि कौन सा/से निष्कर्ष तार्किक रूप से अनुसरण करता/करते है/हैं।\nकथन: 1. कुछ कुत्ते चाबियाँ हैं। 2. कुछ चाबियाँ पत्थर हैं।\nनिष्कर्ष: I. कुछ कुत्ते पत्थर हैं। II. कोई कुत्ता पत्थर नहीं है।"
+   },
+   "o": {
+    "hi": [
+     "या तो निष्कर्ष I या II अनुसरण करता है",
+     "केवल निष्कर्ष II अनुसरण करता है",
+     "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+     "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+    ],
+    "en": [
+     "Either conclusion I or II follows",
+     "Only conclusion II follows",
+     "Both conclusions I and II follow",
+     "Neither conclusion I nor II follows"
+    ]
+   },
+   "sol": {
+    "en": "No direct link between dogs and stones. 'Some dogs are stones' and 'No dogs is stones' are a complementary pair, so either one follows.",
+    "hi": "कुत्ते और पत्थर में सीधा संबंध नहीं। 'कुछ कुत्ते, पत्थर हैं' और 'कोई कुत्ते, पत्थर नहीं' पूरक युग्म हैं, अतः या तो एक अनुसरण करता है।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the letter-cluster that can replace the question mark (?) in the following series.\nLMO, NOQ, PQS, ?, TUW",
+    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सा अक्षर-समूह आएगा?\nLMO, NOQ, PQS, ?, TUW"
+   },
+   "o": {
+    "hi": [
+     "RST",
+     "RRU",
+     "RSU",
+     "RTU"
+    ],
+    "en": [
+     "RST",
+     "RRU",
+     "RSU",
+     "RTU"
+    ]
+   },
+   "sol": {
+    "en": "each cluster is (x, x+1, x+3) and x moves +2. Series: LMO, NOQ, PQS, RSU, TUW. So ? = RSU.",
+    "hi": "हर समूह (x, x+1, x+3) है और x हर बार +2 चलता है। श्रृंखला: LMO, NOQ, PQS, RSU, TUW। अतः ? = RSU।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
    "q": {
     "en": "Select the number-pair in which the two numbers are NOT related in the same way as the numbers of the other pairs.",
     "hi": "उस संख्या-युग्म का चयन कीजिए जिसमें दोनों संख्याएँ उसी प्रकार संबंधित नहीं हैं जिस प्रकार अन्य युग्मों की संख्याएँ संबंधित हैं।"
    },
    "o": {
     "hi": [
-     "(9, 82)",
-     "(5, 28)",
-     "(2, 5)",
-     "(8, 65)"
+     "(6, 35)",
+     "(9, 81)",
+     "(4, 16)",
+     "(11, 121)"
     ],
     "en": [
-     "(9, 82)",
-     "(5, 28)",
-     "(2, 5)",
-     "(8, 65)"
+     "(6, 35)",
+     "(9, 81)",
+     "(4, 16)",
+     "(11, 121)"
     ]
+   },
+   "sol": {
+    "en": "In the other pairs second = first². For 6 it should be 36, not 35.",
+    "hi": "अन्य युग्मों में दूसरी = पहली²। 6 के लिए 36 होना चाहिए, 35 नहीं।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "A cube is painted on all its faces and then cut into 27 identical small cubes. How many small cubes have no face painted?",
+    "hi": "एक घन के सभी फलकों को रंगकर उसे 27 समान छोटे घनों में काटा जाता है। कितने छोटे घनों का कोई भी फलक रंगा हुआ नहीं है?"
+   },
+   "o": {
+    "hi": [
+     "6",
+     "8",
+     "1",
+     "12"
+    ],
+    "en": [
+     "6",
+     "8",
+     "1",
+     "12"
+    ]
+   },
+   "sol": {
+    "en": "Each edge has n = 3 cubes. no face: (n − 2)³ = 1³ = 1.",
+    "hi": "हर किनारे पर n = 3 घन। कोई फलक नहीं: (n − 2)³ = 1³ = 1।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "Which letter of the English alphabet is 8th to the left of the 3rd letter from the right?",
+    "hi": "अंग्रेजी वर्णमाला में दाएँ से 3वें अक्षर के बाएँ 8वाँ अक्षर कौन सा है?"
+   },
+   "o": {
+    "hi": [
+     "N",
+     "R",
+     "Q",
+     "P"
+    ],
+    "en": [
+     "N",
+     "R",
+     "Q",
+     "P"
+    ]
+   },
+   "sol": {
+    "en": "3rd from right = position 24 = X. 8 to its left: 24 − 8 = 16 = P.",
+    "hi": "दाएँ से 3वाँ = स्थान 24 = X। उसके बाएँ 8वाँ: 24 − 8 = 16 = P।"
    }
   },
   {
@@ -1068,45 +1109,26 @@
    "d": "h",
    "a": 3,
    "q": {
-    "en": "In a certain code, 'WHEEL' is coded as 82. How will 'PUNE' be coded in the same code?",
-    "hi": "एक निश्चित कूट में 'WHEEL' को 82 के रूप में कूटबद्ध किया जाता है। उसी कूट में 'PUNE' को कैसे कूटबद्ध किया जाएगा?"
+    "en": "Five persons B, D, G, H, K sit in a row facing north. B sits somewhere to the left of H. B sits somewhere to the left of K. K sits somewhere to the left of G. H sits somewhere to the left of K. D sits somewhere to the left of H. D sits at one of the ends. Who sits second from the right?",
+    "hi": "पाँच व्यक्ति B, D, G, H, K उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। B, H के बाईं ओर कहीं बैठा है। B, K के बाईं ओर कहीं बैठा है। K, G के बाईं ओर कहीं बैठा है। H, K के बाईं ओर कहीं बैठा है। D, H के बाईं ओर कहीं बैठा है। D किसी एक छोर पर बैठा है। दाएँ से दूसरे स्थान पर कौन बैठा है?"
    },
    "o": {
     "hi": [
-     "55",
-     "50",
-     "56",
-     "52"
+     "B",
+     "H",
+     "G",
+     "K"
     ],
     "en": [
-     "55",
-     "50",
-     "56",
-     "52"
+     "B",
+     "H",
+     "G",
+     "K"
     ]
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 1,
-   "q": {
-    "en": "Read the given statements and conclusions carefully. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s).\nStatements: 1. All rivers are chairs. 2. Some chairs are birds.\nConclusions: I. Some rivers are birds. II. Some chairs are rivers.",
-    "hi": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। कथनों को सत्य मानते हुए, चाहे वे सामान्य ज्ञात तथ्यों से भिन्न प्रतीत हों, निर्णय कीजिए कि कौन सा/से निष्कर्ष तार्किक रूप से अनुसरण करता/करते है/हैं।\nकथन: 1. सभी नदियाँ कुर्सियाँ हैं। 2. कुछ कुर्सियाँ पक्षी हैं।\nनिष्कर्ष: I. कुछ नदियाँ पक्षी हैं। II. कुछ कुर्सियाँ नदियाँ हैं।"
    },
-   "o": {
-    "hi": [
-     "केवल निष्कर्ष I अनुसरण करता है",
-     "केवल निष्कर्ष II अनुसरण करता है",
-     "न तो निष्कर्ष I और न ही II अनुसरण करता है",
-     "या तो निष्कर्ष I या II अनुसरण करता है"
-    ],
-    "en": [
-     "Only conclusion I follows",
-     "Only conclusion II follows",
-     "Neither conclusion I nor II follows",
-     "Either conclusion I or II follows"
-    ]
+   "sol": {
+    "en": "Only one order fits all the clues (left to right): D B H K G. So K sits second from the right.",
+    "hi": "सभी शर्तें केवल एक क्रम में पूरी होती हैं (बाएँ से दाएँ): D B H K G। अतः दाएँ से दूसरे स्थान पर K है।"
    }
   },
   {
@@ -1114,28 +1136,32 @@
    "d": "m",
    "a": 1,
    "q": {
-    "en": "A cube is painted on all its faces and then cut into 343 identical small cubes. How many small cubes have exactly 1 face(s) painted?",
-    "hi": "एक घन के सभी फलकों को रंगकर उसे 343 समान छोटे घनों में काटा जाता है। कितने छोटे घनों के ठीक 1 फलक रंगे हुए हैं?"
+    "en": "Select the number that can replace the question mark (?) in the following table, where each row follows the same rule.\nRows: 6, 4, ? | 10, 12, 112 | 4, 8, 24",
+    "hi": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी? प्रत्येक पंक्ति एक ही नियम का पालन करती है।\nपंक्तियाँ: 6, 4, ? | 10, 12, 112 | 4, 8, 24"
    },
    "o": {
     "hi": [
-     "60",
-     "150",
-     "125",
-     "8"
+     "10",
+     "40",
+     "24",
+     "41"
     ],
     "en": [
-     "60",
-     "150",
-     "125",
-     "8"
+     "10",
+     "40",
+     "24",
+     "41"
     ]
+   },
+   "sol": {
+    "en": "Third = a² + b (e.g. 10, 12 → 112). For 6, 4: 40.",
+    "hi": "तीसरी = a² + b (जैसे 10, 12 → 112)। 6, 4 के लिए: 40।"
    }
   },
   {
    "s": "re",
    "d": "e",
-   "a": 3,
+   "a": 2,
    "q": {
     "en": "Which Venn diagram best represents the relationship between: Engine Driver, Railway Employee, Human being?",
     "hi": "कौन सा वेन आरेख इनके बीच संबंध को सबसे अच्छा दर्शाता है: इंजन चालक, रेलवे कर्मचारी, मनुष्य?"
@@ -1143,16 +1169,151 @@
    "o": {
     "hi": [
      "तीन अलग-अलग वृत्त",
-     "तीसरे के अंदर दो परस्पर व्यापी वृत्त",
      "तीन परस्पर व्यापी वृत्त",
-     "तीन संकेंद्रित वृत्त"
+     "तीन संकेंद्रित वृत्त",
+     "तीसरे के अंदर दो परस्पर व्यापी वृत्त"
     ],
     "en": [
      "Three separate circles",
-     "Two overlapping circles inside a third",
      "Three mutually overlapping circles",
-     "Three concentric circles"
+     "Three concentric circles",
+     "Two overlapping circles inside a third"
     ]
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "In a row of students, Geeta is 25th from the left end and 16th from the right end. How many students are there in the row?",
+    "hi": "विद्यार्थियों की एक पंक्ति में गीता बाएँ छोर से 25वें और दाएँ छोर से 16वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?"
+   },
+   "o": {
+    "hi": [
+     "40",
+     "42",
+     "41",
+     "39"
+    ],
+    "en": [
+     "40",
+     "42",
+     "41",
+     "39"
+    ]
+   },
+   "sol": {
+    "en": "Total = left + right − 1 = 25 + 16 − 1 = 40.",
+    "hi": "कुल = बाएँ + दाएँ − 1 = 25 + 16 − 1 = 40।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first.\nDFC : HJG :: UNQ : ?",
+    "hi": "उस विकल्प का चयन कीजिए जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले से संबंधित है।\nDFC : HJG :: UNQ : ?"
+   },
+   "o": {
+    "hi": [
+     "TQX",
+     "YRU",
+     "ATW",
+     "WTA"
+    ],
+    "en": [
+     "TQX",
+     "YRU",
+     "ATW",
+     "WTA"
+    ]
+   },
+   "sol": {
+    "en": "DFC → HJG: each letter moves +4. UNQ → YRU.",
+    "hi": "DFC → HJG: हर अक्षर +4 चलता है। UNQ → YRU।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Karan walks 8 km towards West, then turns left and walks 3 km, then turns left and walks 2 km, then turns right and walks 8 km. In which direction is he now from the starting point?",
+    "hi": "करन पश्चिम दिशा में 8 किमी चलता है, फिर बाएँ मुड़कर 3 किमी चलता है, फिर बाएँ मुड़कर 2 किमी चलता है, फिर दाएँ मुड़कर 8 किमी चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?"
+   },
+   "o": {
+    "hi": [
+     "उत्तर-पूर्व",
+     "पूर्व",
+     "पश्चिम",
+     "दक्षिण-पश्चिम"
+    ],
+    "en": [
+     "North-East",
+     "East",
+     "West",
+     "South-West"
+    ]
+   },
+   "sol": {
+    "en": "Add up the moves: 6 km West and 11 km South from the start, so he is South-West.",
+    "hi": "चालों को जोड़ें: आरंभ से 6 किमी पश्चिम और 11 किमी दक्षिण, अतः वह दक्षिण-पश्चिम में है।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the number that can replace the question mark (?) in the following table, where each row follows the same rule.\nRows: 2, 5, ? | 4, 3, 19 | 5, 7, 32",
+    "hi": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी? प्रत्येक पंक्ति एक ही नियम का पालन करती है।\nपंक्तियाँ: 2, 5, ? | 4, 3, 19 | 5, 7, 32"
+   },
+   "o": {
+    "hi": [
+     "7",
+     "9",
+     "10",
+     "14"
+    ],
+    "en": [
+     "7",
+     "9",
+     "10",
+     "14"
+    ]
+   },
+   "sol": {
+    "en": "Third = a² + b (e.g. 4, 3 → 19). For 2, 5: 9.",
+    "hi": "तीसरी = a² + b (जैसे 4, 3 → 19)। 2, 5 के लिए: 9।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd one.",
+    "hi": "निम्नलिखित चार अक्षर-समूहों में से तीन किसी प्रकार से एकसमान हैं और एक भिन्न है। भिन्न का चयन कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "QTY",
+     "ADG",
+     "KNQ",
+     "ORU"
+    ],
+    "en": [
+     "QTY",
+     "ADG",
+     "KNQ",
+     "ORU"
+    ]
+   },
+   "sol": {
+    "en": "In KNQ, ADG, ORU the letters move +3, +3. In QTY they move +3, +5.",
+    "hi": "KNQ, ADG, ORU में अक्षर +3, +3 चलते हैं। QTY में +3, +5।"
    }
   },
   {
@@ -1160,45 +1321,107 @@
    "d": "m",
    "a": 2,
    "q": {
-    "en": "Select the letter-cluster that can replace the question mark (?) in the following series.\nCDF, FGI, IJL, LMO, ?",
-    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सा अक्षर-समूह आएगा?\nCDF, FGI, IJL, LMO, ?"
+    "en": "Consider the numbers: 892 416 809 343 125. If they are arranged in ascending order, what is the sum of the digits of the middle number?",
+    "hi": "संख्याओं पर विचार कीजिए: 892 416 809 343 125। यदि इन्हें आरोही क्रम में व्यवस्थित किया जाए, तो बीच वाली संख्या के अंकों का योग क्या होगा?"
    },
    "o": {
     "hi": [
-     "PPR",
-     "OQR",
-     "OPR",
-     "QPR"
+     "17",
+     "10",
+     "11",
+     "12"
     ],
     "en": [
-     "PPR",
-     "OQR",
-     "OPR",
-     "QPR"
+     "17",
+     "10",
+     "11",
+     "12"
     ]
+   },
+   "sol": {
+    "en": "Ascending: 125, 343, 416, 809, 892. Middle = 416; digit sum = 4 + 1 + 6 = 11.",
+    "hi": "आरोही: 125, 343, 416, 809, 892। बीच वाली = 416; अंकों का योग = 4 + 1 + 6 = 11।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Rohit is the father of Vijay. Amit is the brother of Rohit. Rita is the sister of Vijay. How is Amit related to Rita?",
+    "hi": "रोहित, विजय का पिता है। अमित, रोहित का भाई है। रीता, विजय की बहन है। अमित का रीता से क्या संबंध है?"
+   },
+   "o": {
+    "hi": [
+     "दादा",
+     "पिता",
+     "चाचा",
+     "भाई"
+    ],
+    "en": [
+     "Grandfather",
+     "Father",
+     "Uncle",
+     "Brother"
+    ]
+   },
+   "sol": {
+    "en": "Rita is Rohit's daughter and Amit is Rohit's brother, so Amit is her uncle (father's brother).",
+    "hi": "रीता, रोहित की पुत्री है और अमित, रोहित का भाई है, अतः अमित उसका चाचा है।"
    }
   },
   {
    "s": "gs",
-   "d": "m",
-   "a": 0,
+   "d": "e",
+   "a": 1,
    "q": {
-    "en": "The neutron was discovered by:",
-    "hi": "न्यूट्रॉन की खोज किसने की?"
+    "en": "A force of 40 N moves an object through 10 m in the direction of the force. How much work is done?",
+    "hi": "40 N का बल किसी वस्तु को बल की दिशा में 10 m विस्थापित करता है। कितना कार्य किया गया?"
    },
    "o": {
     "hi": [
-     "जेम्स चैडविक",
-     "गोल्डस्टीन",
-     "रदरफोर्ड",
-     "जे. जे. थॉमसन"
+     "4 J",
+     "400 J",
+     "800 J",
+     "50 J"
     ],
     "en": [
-     "James Chadwick",
-     "Goldstein",
-     "Rutherford",
-     "J. J. Thomson"
+     "4 J",
+     "400 J",
+     "800 J",
+     "50 J"
     ]
+   },
+   "sol": {
+    "en": "Use W = F × d. Answer = 400 J.",
+    "hi": "सूत्र W = F × d लगाएँ। उत्तर = 400 J।"
+   }
+  },
+  {
+   "s": "gs",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "en": "How much work is done in moving a charge of 5 C across a potential difference of 12 V?",
+    "hi": "12 V विभवांतर के बीच 5 C आवेश को ले जाने में कितना कार्य होगा?"
+   },
+   "o": {
+    "hi": [
+     "120 J",
+     "60 J",
+     "17 J",
+     "2.4 J"
+    ],
+    "en": [
+     "120 J",
+     "60 J",
+     "17 J",
+     "2.4 J"
+    ]
+   },
+   "sol": {
+    "en": "Use W = Q × V. Answer = 60 J.",
+    "hi": "सूत्र W = Q × V लगाएँ। उत्तर = 60 J।"
    }
   },
   {
@@ -1211,14 +1434,14 @@
    },
    "o": {
     "hi": [
-     "ब्राउनी गति",
      "रमन प्रभाव",
+     "ब्राउनी गति",
      "टिंडल प्रभाव",
      "प्रकाश-विद्युत प्रभाव"
     ],
     "en": [
-     "Brownian motion",
      "Raman effect",
+     "Brownian motion",
      "Tyndall effect",
      "Photoelectric effect"
     ]
@@ -1227,46 +1450,73 @@
   {
    "s": "gs",
    "d": "m",
-   "a": 1,
+   "a": 2,
    "q": {
-    "en": "The focal length of a plane mirror is:",
-    "hi": "समतल दर्पण की फोकस दूरी होती है:"
+    "en": "The neutron was discovered by:",
+    "hi": "न्यूट्रॉन की खोज किसने की?"
    },
    "o": {
     "hi": [
-     "शून्य",
-     "अनंत",
-     "एक मीटर",
-     "उसकी लंबाई के बराबर"
+     "रदरफोर्ड",
+     "जे. जे. थॉमसन",
+     "जेम्स चैडविक",
+     "गोल्डस्टीन"
     ],
     "en": [
-     "Zero",
-     "Infinite",
-     "One metre",
-     "Equal to its length"
+     "Rutherford",
+     "J. J. Thomson",
+     "James Chadwick",
+     "Goldstein"
     ]
    }
   },
   {
    "s": "gs",
    "d": "e",
-   "a": 0,
+   "a": 1,
    "q": {
-    "en": "A force of 50 N moves an object through 4 m in the direction of the force. How much work is done?",
-    "hi": "50 N का बल किसी वस्तु को बल की दिशा में 4 m विस्थापित करता है। कितना कार्य किया गया?"
+    "en": "A potential difference of 60 V is applied across a resistor of 40 Ω. What current flows through it?",
+    "hi": "40 Ω के प्रतिरोधक के सिरों पर 60 V का विभवांतर लगाया गया है। उसमें कितनी धारा प्रवाहित होगी?"
    },
    "o": {
     "hi": [
-     "200 J",
-     "12.5 J",
-     "400 J",
-     "54 J"
+     "0.67 A",
+     "1.5 A",
+     "2400 A",
+     "2.5 A"
     ],
     "en": [
-     "200 J",
-     "12.5 J",
-     "400 J",
-     "54 J"
+     "0.67 A",
+     "1.5 A",
+     "2400 A",
+     "2.5 A"
+    ]
+   },
+   "sol": {
+    "en": "Use I = V/R. Answer = 1.5 A.",
+    "hi": "सूत्र I = V/R लगाएँ। उत्तर = 1.5 A।"
+   }
+  },
+  {
+   "s": "gs",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "In humans, fertilisation normally takes place in the:",
+    "hi": "मनुष्य में निषेचन सामान्यतः कहाँ होता है?"
+   },
+   "o": {
+    "hi": [
+     "गर्भाशय",
+     "अंडवाहिनी",
+     "योनि",
+     "अंडाशय"
+    ],
+    "en": [
+     "Uterus",
+     "Fallopian tube",
+     "Vagina",
+     "Ovary"
     ]
    }
   },
@@ -1275,44 +1525,21 @@
    "d": "m",
    "a": 1,
    "q": {
-    "en": "Which metal does NOT react with dilute HCl to give hydrogen?",
-    "hi": "कौन सी धातु तनु HCl से क्रिया करके हाइड्रोजन नहीं देती?"
+    "en": "Which substance is added to LPG to detect leakage by smell?",
+    "hi": "रिसाव का पता गंध से लगाने के लिए LPG में कौन सा पदार्थ मिलाया जाता है?"
    },
    "o": {
     "hi": [
-     "मैग्नीशियम",
-     "तांबा",
-     "जस्ता",
-     "लोहा"
+     "अमोनिया",
+     "एथिल मर्केप्टन",
+     "क्लोरीन",
+     "मेथनॉल"
     ],
     "en": [
-     "Magnesium",
-     "Copper",
-     "Zinc",
-     "Iron"
-    ]
-   }
-  },
-  {
-   "s": "gs",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Which disease is caused by deficiency of niacin (vitamin B3)?",
-    "hi": "नियासिन (विटामिन B3) की कमी से कौन सा रोग होता है?"
-   },
-   "o": {
-    "hi": [
-     "स्कर्वी",
-     "पेलाग्रा",
-     "रिकेट्स",
-     "बेरी-बेरी"
-    ],
-    "en": [
-     "Scurvy",
-     "Pellagra",
-     "Rickets",
-     "Beriberi"
+     "Ammonia",
+     "Ethyl mercaptan",
+     "Chlorine",
+     "Methanol"
     ]
    }
   },
@@ -1327,15 +1554,161 @@
    "o": {
     "hi": [
      "ब्यूटेन",
+     "मीथेन",
      "एथिलीन",
-     "हाइड्रोजन",
-     "मीथेन"
+     "हाइड्रोजन"
     ],
     "en": [
      "Butane",
+     "Methane",
      "Ethylene",
+     "Hydrogen"
+    ]
+   }
+  },
+  {
+   "s": "gs",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Which disease is caused by deficiency of niacin (vitamin B3)?",
+    "hi": "नियासिन (विटामिन B3) की कमी से कौन सा रोग होता है?"
+   },
+   "o": {
+    "hi": [
+     "पेलाग्रा",
+     "बेरी-बेरी",
+     "रिकेट्स",
+     "स्कर्वी"
+    ],
+    "en": [
+     "Pellagra",
+     "Beriberi",
+     "Rickets",
+     "Scurvy"
+    ]
+   }
+  },
+  {
+   "s": "gs",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "A car starts from rest and accelerates uniformly at 2 m/s². How much distance will it cover in 8 s?",
+    "hi": "एक कार विराम से चलकर 2 m/s² के एकसमान त्वरण से गति करती है। 8 s में वह कितनी दूरी तय करेगी?"
+   },
+   "o": {
+    "hi": [
+     "128 m",
+     "72 m",
+     "64 m",
+     "16 m"
+    ],
+    "en": [
+     "128 m",
+     "72 m",
+     "64 m",
+     "16 m"
+    ]
+   },
+   "sol": {
+    "en": "Use s = ut + ½at². Answer = 64 m.",
+    "hi": "सूत्र s = ut + ½at² लगाएँ। उत्तर = 64 m।"
+   }
+  },
+  {
+   "s": "gs",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "What is the weight of a body of mass 10 kg on the Moon? (Take g on Earth = 10 m/s² and g on Moon = g/6)",
+    "hi": "10 kg द्रव्यमान की वस्तु का चंद्रमा पर भार कितना होगा? (पृथ्वी पर g = 10 m/s² तथा चंद्रमा पर g/6 लें)"
+   },
+   "o": {
+    "hi": [
+     "1.67 N",
+     "100 N",
+     "16.67 N",
+     "600 N"
+    ],
+    "en": [
+     "1.67 N",
+     "100 N",
+     "16.67 N",
+     "600 N"
+    ]
+   },
+   "sol": {
+    "en": "Use weight on the Moon = mg/6. Answer = 16.67 N.",
+    "hi": "सूत्र चंद्रमा पर भार = mg/6 लगाएँ। उत्तर = 16.67 N।"
+   }
+  },
+  {
+   "s": "gs",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Which gas is used in advertisement signboard lights for a reddish-orange glow?",
+    "hi": "विज्ञापन बोर्ड की बत्तियों में लाल-नारंगी चमक के लिए कौन सी गैस प्रयुक्त होती है?"
+   },
+   "o": {
+    "hi": [
+     "हीलियम",
+     "नियॉन",
+     "हाइड्रोजन",
+     "ऑक्सीजन"
+    ],
+    "en": [
+     "Helium",
+     "Neon",
      "Hydrogen",
-     "Methane"
+     "Oxygen"
+    ]
+   }
+  },
+  {
+   "s": "gs",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Animals store excess glucose in the liver as:",
+    "hi": "जंतु अतिरिक्त ग्लूकोज़ को यकृत में किस रूप में संग्रह करते हैं?"
+   },
+   "o": {
+    "hi": [
+     "मंड",
+     "ग्लाइकोजन",
+     "सेलुलोज़",
+     "काइटिन"
+    ],
+    "en": [
+     "Starch",
+     "Glycogen",
+     "Cellulose",
+     "Chitin"
+    ]
+   }
+  },
+  {
+   "s": "gs",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Electrolysis of water is a:",
+    "hi": "जल का विद्युत अपघटन है:"
+   },
+   "o": {
+    "hi": [
+     "अपघटन अभिक्रिया",
+     "संयोजन अभिक्रिया",
+     "विस्थापन अभिक्रिया",
+     "उदासीनीकरण"
+    ],
+    "en": [
+     "Decomposition reaction",
+     "Combination reaction",
+     "Displacement reaction",
+     "Neutralisation"
     ]
    }
   },
@@ -1349,16 +1722,62 @@
    },
    "o": {
     "hi": [
-     "स्थिर आवेश",
-     "प्रत्यावर्ती धारा",
      "दिष्ट धारा",
-     "AC और DC दोनों समान रूप से"
+     "प्रत्यावर्ती धारा",
+     "AC और DC दोनों समान रूप से",
+     "स्थिर आवेश"
     ],
     "en": [
-     "Static charge",
-     "Alternating current",
      "Direct current",
-     "Both AC and DC equally"
+     "Alternating current",
+     "Both AC and DC equally",
+     "Static charge"
+    ]
+   }
+  },
+  {
+   "s": "gs",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Which metal does NOT react with dilute HCl to give hydrogen?",
+    "hi": "कौन सी धातु तनु HCl से क्रिया करके हाइड्रोजन नहीं देती?"
+   },
+   "o": {
+    "hi": [
+     "लोहा",
+     "मैग्नीशियम",
+     "जस्ता",
+     "तांबा"
+    ],
+    "en": [
+     "Iron",
+     "Magnesium",
+     "Zinc",
+     "Copper"
+    ]
+   }
+  },
+  {
+   "s": "gs",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Sulphuric acid is manufactured by the:",
+    "hi": "सल्फ्यूरिक अम्ल किस प्रक्रम से बनाया जाता है?"
+   },
+   "o": {
+    "hi": [
+     "संपर्क प्रक्रम",
+     "ओस्टवाल्ड प्रक्रम",
+     "क्लोर-क्षार प्रक्रम",
+     "हैबर प्रक्रम"
+    ],
+    "en": [
+     "Contact process",
+     "Ostwald process",
+     "Chlor-alkali process",
+     "Haber process"
     ]
    }
   },
@@ -1366,45 +1785,22 @@
    "s": "gs",
    "d": "m",
    "a": 1,
-   "q": {
-    "en": "Electrolysis of water is a:",
-    "hi": "जल का विद्युत अपघटन है:"
-   },
-   "o": {
-    "hi": [
-     "उदासीनीकरण",
-     "अपघटन अभिक्रिया",
-     "संयोजन अभिक्रिया",
-     "विस्थापन अभिक्रिया"
-    ],
-    "en": [
-     "Neutralisation",
-     "Decomposition reaction",
-     "Combination reaction",
-     "Displacement reaction"
-    ]
-   }
-  },
-  {
-   "s": "gs",
-   "d": "m",
-   "a": 2,
    "q": {
     "en": "Amoeba reproduces by:",
     "hi": "अमीबा किसके द्वारा जनन करता है?"
    },
    "o": {
     "hi": [
-     "मुकुलन",
      "खंडन",
      "द्विविभाजन",
-     "बीजाणु निर्माण"
+     "बीजाणु निर्माण",
+     "मुकुलन"
     ],
     "en": [
-     "Budding",
      "Fragmentation",
      "Binary fission",
-     "Spore formation"
+     "Spore formation",
+     "Budding"
     ]
    }
   },
@@ -1413,21 +1809,21 @@
    "d": "m",
    "a": 2,
    "q": {
-    "en": "How much heat is needed to raise the temperature of 0.5 kg of water by 25 °C? (specific heat of water = 4200 J/kg °C)",
-    "hi": "0.5 kg जल का ताप 25 °C बढ़ाने के लिए कितनी ऊष्मा चाहिए? (जल की विशिष्ट ऊष्मा = 4200 J/kg °C)"
+    "en": "The focal length of a plane mirror is:",
+    "hi": "समतल दर्पण की फोकस दूरी होती है:"
    },
    "o": {
     "hi": [
-     "5250 J",
-     "2100 J",
-     "52500 J",
-     "105000 J"
+     "शून्य",
+     "एक मीटर",
+     "अनंत",
+     "उसकी लंबाई के बराबर"
     ],
     "en": [
-     "5250 J",
-     "2100 J",
-     "52500 J",
-     "105000 J"
+     "Zero",
+     "One metre",
+     "Infinite",
+     "Equal to its length"
     ]
    }
   },
@@ -1436,67 +1832,44 @@
    "d": "m",
    "a": 1,
    "q": {
-    "en": "At what temperature do the Celsius and Fahrenheit scales read the same?",
-    "hi": "किस ताप पर सेल्सियस और फारेनहाइट पैमाने समान पाठ्यांक देते हैं?"
+    "en": "Excretion in Amoeba takes place by:",
+    "hi": "अमीबा में उत्सर्जन किसके द्वारा होता है?"
    },
    "o": {
     "hi": [
-     "−273°",
-     "−40°",
-     "0°",
-     "100°"
+     "वृक्क",
+     "शरीर सतह से विसरण",
+     "फेफड़े",
+     "क्लोम"
     ],
     "en": [
-     "−273°",
-     "−40°",
-     "0°",
-     "100°"
+     "Kidneys",
+     "Diffusion through body surface",
+     "Lungs",
+     "Gills"
     ]
    }
   },
   {
    "s": "gs",
    "d": "m",
-   "a": 2,
+   "a": 3,
    "q": {
-    "en": "Which substance is added to LPG to detect leakage by smell?",
-    "hi": "रिसाव का पता गंध से लगाने के लिए LPG में कौन सा पदार्थ मिलाया जाता है?"
+    "en": "The slope of a distance-time graph gives:",
+    "hi": "दूरी-समय ग्राफ की ढलान (प्रवणता) क्या बताती है?"
    },
    "o": {
     "hi": [
-     "मेथनॉल",
-     "क्लोरीन",
-     "एथिल मर्केप्टन",
-     "अमोनिया"
+     "बल",
+     "त्वरण",
+     "विस्थापन",
+     "चाल"
     ],
     "en": [
-     "Methanol",
-     "Chlorine",
-     "Ethyl mercaptan",
-     "Ammonia"
-    ]
-   }
-  },
-  {
-   "s": "gs",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Cactus has spines instead of leaves to:",
-    "hi": "कैक्टस में पत्तियों के स्थान पर काँटे होते हैं ताकि:"
-   },
-   "o": {
-    "hi": [
-     "कीट आकर्षित हों",
-     "अधिक भोजन बने",
-     "जल की हानि कम हो",
-     "अधिक जल अवशोषित हो"
-    ],
-    "en": [
-     "Attract insects",
-     "Make more food",
-     "Reduce water loss",
-     "Absorb more water"
+     "Force",
+     "Acceleration",
+     "Displacement",
+     "Speed"
     ]
    }
   },
@@ -1510,14 +1883,14 @@
    },
    "o": {
     "hi": [
-     "मोनोसाइट",
      "श्वेत रक्त कोशिकाएँ",
+     "मोनोसाइट",
      "लाल रक्त कोशिकाएँ",
      "लिम्फोसाइट"
     ],
     "en": [
-     "Monocytes",
      "White blood cells",
+     "Monocytes",
      "Red blood cells",
      "Lymphocytes"
     ]
@@ -1526,23 +1899,23 @@
   {
    "s": "gs",
    "d": "m",
-   "a": 0,
+   "a": 3,
    "q": {
-    "en": "Animals store excess glucose in the liver as:",
-    "hi": "जंतु अतिरिक्त ग्लूकोज़ को यकृत में किस रूप में संग्रह करते हैं?"
+    "en": "At what temperature do the Celsius and Fahrenheit scales read the same?",
+    "hi": "किस ताप पर सेल्सियस और फारेनहाइट पैमाने समान पाठ्यांक देते हैं?"
    },
    "o": {
     "hi": [
-     "ग्लाइकोजन",
-     "मंड",
-     "काइटिन",
-     "सेलुलोज़"
+     "−273°",
+     "0°",
+     "100°",
+     "−40°"
     ],
     "en": [
-     "Glycogen",
-     "Starch",
-     "Chitin",
-     "Cellulose"
+     "−273°",
+     "0°",
+     "100°",
+     "−40°"
     ]
    }
   },
@@ -1551,136 +1924,21 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "How many moles are present in 200 g of CaCO₃? (molar mass = 100 g/mol)",
-    "hi": "200 g CaCO₃ में कितने मोल हैं? (मोलर द्रव्यमान = 100 g/mol)"
+    "en": "Cactus has spines instead of leaves to:",
+    "hi": "कैक्टस में पत्तियों के स्थान पर काँटे होते हैं ताकि:"
    },
    "o": {
     "hi": [
-     "3 मोल",
-     "200 मोल",
-     "4 मोल",
-     "2 मोल"
+     "कीट आकर्षित हों",
+     "अधिक जल अवशोषित हो",
+     "अधिक भोजन बने",
+     "जल की हानि कम हो"
     ],
     "en": [
-     "3 mol",
-     "200 mol",
-     "4 mol",
-     "2 mol"
-    ]
-   }
-  },
-  {
-   "s": "gs",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Which gas is used in advertisement signboard lights for a reddish-orange glow?",
-    "hi": "विज्ञापन बोर्ड की बत्तियों में लाल-नारंगी चमक के लिए कौन सी गैस प्रयुक्त होती है?"
-   },
-   "o": {
-    "hi": [
-     "ऑक्सीजन",
-     "हीलियम",
-     "हाइड्रोजन",
-     "नियॉन"
-    ],
-    "en": [
-     "Oxygen",
-     "Helium",
-     "Hydrogen",
-     "Neon"
-    ]
-   }
-  },
-  {
-   "s": "gs",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Excretion in Amoeba takes place by:",
-    "hi": "अमीबा में उत्सर्जन किसके द्वारा होता है?"
-   },
-   "o": {
-    "hi": [
-     "शरीर सतह से विसरण",
-     "क्लोम",
-     "वृक्क",
-     "फेफड़े"
-    ],
-    "en": [
-     "Diffusion through body surface",
-     "Gills",
-     "Kidneys",
-     "Lungs"
-    ]
-   }
-  },
-  {
-   "s": "gs",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "In humans, fertilisation normally takes place in the:",
-    "hi": "मनुष्य में निषेचन सामान्यतः कहाँ होता है?"
-   },
-   "o": {
-    "hi": [
-     "अंडाशय",
-     "अंडवाहिनी",
-     "योनि",
-     "गर्भाशय"
-    ],
-    "en": [
-     "Ovary",
-     "Fallopian tube",
-     "Vagina",
-     "Uterus"
-    ]
-   }
-  },
-  {
-   "s": "gs",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "en": "An object of mass 790 g has a volume of 200 cm³. What is its density?",
-    "hi": "790 g द्रव्यमान की एक वस्तु का आयतन 200 cm³ है। उसका घनत्व कितना है?"
-   },
-   "o": {
-    "hi": [
-     "3.95 g/cm³",
-     "0.25 g/cm³",
-     "158000 g/cm³",
-     "4.95 g/cm³"
-    ],
-    "en": [
-     "3.95 g/cm³",
-     "0.25 g/cm³",
-     "158000 g/cm³",
-     "4.95 g/cm³"
-    ]
-   }
-  },
-  {
-   "s": "gs",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "The slope of a distance-time graph gives:",
-    "hi": "दूरी-समय ग्राफ की ढलान (प्रवणता) क्या बताती है?"
-   },
-   "o": {
-    "hi": [
-     "चाल",
-     "बल",
-     "त्वरण",
-     "विस्थापन"
-    ],
-    "en": [
-     "Speed",
-     "Force",
-     "Acceleration",
-     "Displacement"
+     "Attract insects",
+     "Absorb more water",
+     "Make more food",
+     "Reduce water loss"
     ]
    }
   },
@@ -1695,61 +1953,15 @@
    "o": {
     "hi": [
      "वाट",
-     "लक्स",
      "ल्यूमेन",
+     "लक्स",
      "कैंडेला"
     ],
     "en": [
      "Watt",
-     "Lux",
      "Lumen",
+     "Lux",
      "Candela"
-    ]
-   }
-  },
-  {
-   "s": "gs",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Sulphuric acid is manufactured by the:",
-    "hi": "सल्फ्यूरिक अम्ल किस प्रक्रम से बनाया जाता है?"
-   },
-   "o": {
-    "hi": [
-     "क्लोर-क्षार प्रक्रम",
-     "ओस्टवाल्ड प्रक्रम",
-     "संपर्क प्रक्रम",
-     "हैबर प्रक्रम"
-    ],
-    "en": [
-     "Chlor-alkali process",
-     "Ostwald process",
-     "Contact process",
-     "Haber process"
-    ]
-   }
-  },
-  {
-   "s": "gs",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "en": "What force is required to give a mass of 100 kg an acceleration of 3 m/s²?",
-    "hi": "100 kg द्रव्यमान को 3 m/s² का त्वरण देने के लिए कितने बल की आवश्यकता होगी?"
-   },
-   "o": {
-    "hi": [
-     "33.33 N",
-     "103 N",
-     "300 N",
-     "600 N"
-    ],
-    "en": [
-     "33.33 N",
-     "103 N",
-     "300 N",
-     "600 N"
     ]
    }
   }

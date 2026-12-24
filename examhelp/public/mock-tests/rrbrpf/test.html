@@ -1248,6 +1248,7 @@ const UI = {
 					}</span><span class="rtag ${tag}">${tl}</span></summary>
    <div class="rqtext">${item.q[lang]}</div>
    ${opts}
+   ${item.sol ? `<div class="rsol"><b>${lang === "hi" ? "हल:" : "Solution:"}</b> ${item.sol[lang] || item.sol.en || ""}</div>` : ""}
   </details>`;
 				});
 

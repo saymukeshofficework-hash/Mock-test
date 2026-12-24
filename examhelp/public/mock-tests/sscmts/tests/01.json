@@ -37,191 +37,56 @@
  "questions": [
   {
    "s": "ma",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Find the greatest number which divides 235, 242 and 214 leaving remainder 4 in each case.",
-    "hi": "वह सबसे बड़ी संख्या ज्ञात कीजिए जिससे 235, 242 और 214 को भाग देने पर प्रत्येक दशा में 4 शेष बचे।"
-   },
-   "o": {
-    "hi": [
-     "10",
-     "7",
-     "11",
-     "14"
-    ],
-    "en": [
-     "10",
-     "7",
-     "11",
-     "14"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (B) 7",
-    "en": "Correct answer: (B) 7"
-   }
-  },
-  {
-   "s": "ma",
    "d": "e",
    "a": 2,
    "q": {
-    "en": "Simplify: 220 ÷ 4 × 9 + 10² − 28 + 6 = ?",
-    "hi": "सरल कीजिए: 220 ÷ 4 × 9 + 10² − 28 + 6 = ?"
+    "en": "The sum of 4 consecutive even numbers is 116. What is the largest of them?",
+    "hi": "4 क्रमागत सम संख्याओं का योग 116 है। उनमें सबसे बड़ी संख्या कौन सी है?"
    },
    "o": {
     "hi": [
-     "558",
-     "570",
-     "573",
-     "564"
+     "34",
+     "30",
+     "32",
+     "26"
     ],
     "en": [
-     "558",
-     "570",
-     "573",
-     "564"
+     "34",
+     "30",
+     "32",
+     "26"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) 573",
-    "en": "Correct answer: (C) 573"
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "The marked price of a cooler is ₹5500. Two successive discounts of 20% and 20% are given. What is the selling price?",
-    "hi": "एक कूलर का अंकित मूल्य ₹5500 है। उस पर 20% और 20% की दो क्रमागत छूट दी जाती हैं। विक्रय मूल्य कितना है?"
-   },
-   "o": {
-    "hi": [
-     "₹3300",
-     "₹3470",
-     "₹3795",
-     "₹3520"
-    ],
-    "en": [
-     "₹3300",
-     "₹3470",
-     "₹3795",
-     "₹3520"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) ₹3520",
-    "en": "Correct answer: (D) ₹3520"
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "In what ratio must rice costing ₹20 per kg be mixed with rice costing ₹72 per kg so that the mixture costs ₹58 per kg?",
-    "hi": "₹20 प्रति किग्रा वाले चावल को ₹72 प्रति किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹58 प्रति किग्रा हो?"
-   },
-   "o": {
-    "hi": [
-     "7 : 20",
-     "7 : 19",
-     "19 : 7",
-     "8 : 19"
-    ],
-    "en": [
-     "7 : 20",
-     "7 : 19",
-     "19 : 7",
-     "8 : 19"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (B) 7 : 19",
-    "en": "Correct answer: (B) 7 : 19"
+    "en": "Average = 116 ÷ 4 = 29 is the middle value. The numbers are 26, 28, 30, 32; largest = 32.",
+    "hi": "औसत = 116 ÷ 4 = 29 बीच का मान है। संख्याएँ 26, 28, 30, 32; सबसे बड़ी = 32।"
    }
   },
   {
    "s": "ma",
    "d": "h",
-   "a": 1,
-   "q": {
-    "en": "Raju starts a business with ₹15000. After 4 months, Ramesh joins with ₹55000. Out of a total annual profit of ₹17980, what is Ramesh's share?",
-    "hi": "राजू ₹15000 लगाकर व्यापार शुरू करता है। 4 महीने बाद रमेश ₹55000 लगाकर साझेदार बनता है। ₹17980 के कुल वार्षिक लाभ में रमेश का हिस्सा कितना है?"
-   },
-   "o": {
-    "hi": [
-     "₹14127.14",
-     "₹12760",
-     "₹5220",
-     "₹13340"
-    ],
-    "en": [
-     "₹14127.14",
-     "₹12760",
-     "₹5220",
-     "₹13340"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (B) ₹12760",
-    "en": "Correct answer: (B) ₹12760"
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
    "a": 0,
    "q": {
-    "en": "The present ages of Kishan and Gopal are in the ratio 5 : 3. After 9 years, the ratio will be 4 : 3. What is the present age of Kishan?",
-    "hi": "किशन और गोपाल की वर्तमान आयु का अनुपात 5 : 3 है। 9 वर्ष बाद यह अनुपात 4 : 3 हो जाएगा। किशन की वर्तमान आयु क्या है?"
+    "en": "The sum of the present ages of a father and his son is 30 years. 8 years ago, their ages were in the ratio 5 : 2. What is the present age of the elder one?",
+    "hi": "एक पिता और उसके पुत्र की वर्तमान आयु का योग 30 वर्ष है। 8 वर्ष पहले उनकी आयु का अनुपात 5 : 2 था। बड़े की वर्तमान आयु क्या है?"
    },
    "o": {
     "hi": [
-     "15 वर्ष",
-     "24 वर्ष",
-     "9 वर्ष",
+     "18 वर्ष",
+     "10 वर्ष",
+     "26 वर्ष",
      "12 वर्ष"
     ],
     "en": [
-     "15 years",
-     "24 years",
-     "9 years",
+     "18 years",
+     "10 years",
+     "26 years",
      "12 years"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (A) 15 वर्ष",
-    "en": "Correct answer: (A) 15 years"
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "en": "₹1377 is divided among three persons in the ratio 3 : 6 : 8. What is the share of the first person?",
-    "hi": "₹1377 को तीन व्यक्तियों में 3 : 6 : 8 के अनुपात में बाँटा गया। पहले व्यक्ति का हिस्सा कितना है?"
-   },
-   "o": {
-    "hi": [
-     "₹324",
-     "₹648",
-     "₹243",
-     "₹486"
-    ],
-    "en": [
-     "₹324",
-     "₹648",
-     "₹243",
-     "₹486"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (C) ₹243",
-    "en": "Correct answer: (C) ₹243"
+    "en": "8 years ago the sum was 30 − 16 = 14. Elder then = 14 × 5/7 = 10. Now = 18 years.",
+    "hi": "8 वर्ष पहले योग = 30 − 16 = 14। तब बड़ा = 14 × 5/7 = 10। अब = 18 वर्ष।"
    }
   },
   {
@@ -229,53 +94,26 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "A sum amounts to ₹4480 in 3 years at 4% per annum simple interest. Find the sum.",
-    "hi": "कोई धनराशि 4% वार्षिक साधारण ब्याज की दर से 3 वर्ष में ₹4480 हो जाती है। वह धनराशि ज्ञात कीजिए।"
+    "en": "A boat covers 92 km downstream in 4 hours and 78 km upstream in 6 hours. What is the speed in still water?",
+    "hi": "एक नाव धारा की दिशा में 92 किमी 4 घंटे में और धारा के विरुद्ध 78 किमी 6 घंटे में तय करती है। शांत जल में चाल क्या है?"
    },
    "o": {
     "hi": [
-     "₹4160",
-     "₹4240",
-     "₹3840",
-     "₹4000"
+     "23 किमी/घंटा",
+     "13 किमी/घंटा",
+     "5 किमी/घंटा",
+     "18 किमी/घंटा"
     ],
     "en": [
-     "₹4160",
-     "₹4240",
-     "₹3840",
-     "₹4000"
+     "23 km/h",
+     "13 km/h",
+     "5 km/h",
+     "18 km/h"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (D) ₹4000",
-    "en": "Correct answer: (D) ₹4000"
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "A train 280 m long, running at 36 km/h, crosses a platform 120 m long. How much time does it take?",
-    "hi": "280 मीटर लंबी रेलगाड़ी 36 किमी/घंटा की चाल से 120 मीटर लंबे प्लेटफॉर्म को पार करती है। इसमें कितना समय लगेगा?"
-   },
-   "o": {
-    "hi": [
-     "40 सेकंड",
-     "28 सेकंड",
-     "12 सेकंड",
-     "44 सेकंड"
-    ],
-    "en": [
-     "40 seconds",
-     "28 seconds",
-     "12 seconds",
-     "44 seconds"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (A) 40 सेकंड",
-    "en": "Correct answer: (A) 40 seconds"
+    "en": "Downstream = 23, upstream = 13 km/h. Still water speed = (23 + 13)/2 = 18 km/h.",
+    "hi": "धारा के साथ = 23, विरुद्ध = 13 किमी/घंटा। शांत जल में चाल = (23 + 13)/2 = 18 किमी/घंटा।"
    }
   },
   {
@@ -283,26 +121,107 @@
    "d": "m",
    "a": 2,
    "q": {
-    "en": "The price of an article is increased by 10% and then again by 20%. What is the net percentage increase?",
-    "hi": "एक वस्तु का मूल्य पहले 10% और फिर 20% बढ़ाया जाता है। कुल प्रतिशत वृद्धि कितनी है?"
+    "en": "Ajay, Sohan and Manoj can complete a work alone in 20, 60 and 30 days respectively. In how many days will they complete it working together?",
+    "hi": "अजय, सोहन और मनोज अकेले किसी काम को क्रमशः 20, 60 और 30 दिनों में पूरा कर सकते हैं। तीनों मिलकर उसे कितने दिनों में पूरा करेंगे?"
    },
    "o": {
     "hi": [
-     "28%",
-     "35%",
-     "32%",
-     "30%"
+     "11 दिन",
+     "21/2 दिन",
+     "10 दिन",
+     "20 दिन"
     ],
     "en": [
-     "28%",
-     "35%",
-     "32%",
-     "30%"
+     "11 days",
+     "21/2 days",
+     "10 days",
+     "20 days"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) 32%",
-    "en": "Correct answer: (C) 32%"
+    "hi": "सही उत्तर: (C) 10 दिन",
+    "en": "Correct answer: (C) 10 days"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "How many zeros are there at the end of 457! (factorial 457)?",
+    "hi": "457! (457 के क्रमगुणित) के अंत में कितने शून्य हैं?"
+   },
+   "o": {
+    "hi": [
+     "112",
+     "91",
+     "111",
+     "113"
+    ],
+    "en": [
+     "112",
+     "91",
+     "111",
+     "113"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 112",
+    "en": "Correct answer: (A) 112"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "Two cars start at the same time from two cities 500 km apart and move towards each other at 50 km/h and 75 km/h. After how many hours will they meet?",
+    "hi": "दो कारें एक साथ 500 किमी दूर स्थित दो शहरों से एक-दूसरे की ओर 50 किमी/घंटा और 75 किमी/घंटा की चाल से चलती हैं। कितने घंटे बाद वे मिलेंगी?"
+   },
+   "o": {
+    "hi": [
+     "6.67 घंटे",
+     "4.5 घंटे",
+     "5 घंटे",
+     "4 घंटे"
+    ],
+    "en": [
+     "6.67 hours",
+     "4.5 hours",
+     "5 hours",
+     "4 hours"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) 4 घंटे",
+    "en": "Correct answer: (D) 4 hours"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The population of a town increases by 40% in the first year and decreases by 10% in the second year. What is the net percentage change over the two years?",
+    "hi": "एक कस्बे की जनसंख्या पहले वर्ष 40% बढ़ती है और दूसरे वर्ष 10% घटती है। दो वर्षों में कुल प्रतिशत परिवर्तन कितना है?"
+   },
+   "o": {
+    "hi": [
+     "26% कमी",
+     "28% वृद्धि",
+     "26% वृद्धि",
+     "30% वृद्धि"
+    ],
+    "en": [
+     "26% decrease",
+     "28% increase",
+     "26% increase",
+     "30% increase"
+    ]
+   },
+   "sol": {
+    "en": "Net change = x − y − xy/100 = 40 − 10 − (40×10)/100 = 26%, i.e. 26% increase.",
+    "hi": "कुल परिवर्तन = x − y − xy/100 = 40 − 10 − (40×10)/100 = 26%, अर्थात 26% वृद्धि।"
    }
   },
   {
@@ -310,80 +229,26 @@
    "d": "m",
    "a": 1,
    "q": {
-    "en": "The average weight of 12 workers increases by 3 kg when one of them weighing 60 kg is replaced by a new worker. What is the weight of the new worker?",
-    "hi": "12 कर्मचारियों का औसत वजन 3 किग्रा बढ़ जाता है जब उनमें से 60 किग्रा वजन वाले एक कर्मचारी के स्थान पर एक नया कर्मचारी आता है। नए कर्मचारी का वजन कितना है?"
+    "en": "The table shows the quantity of rice (in tonnes) exported by a firm in five years.\n2016: 125  2017: 245  2018: 395  2019: 270  2020: 210\nWhat is the percentage increase from 2016 to 2017?",
+    "hi": "तालिका में पाँच वर्षों में एक फर्म द्वारा निर्यात किए गए चावल की मात्रा (टन में) दर्शाई गई है।\n2016: 125  2017: 245  2018: 395  2019: 270  2020: 210\n2016 से 2017 तक कितने प्रतिशत वृद्धि हुई?"
    },
    "o": {
     "hi": [
-     "63 किग्रा",
-     "96 किग्रा",
-     "24 किग्रा",
-     "108 किग्रा"
+     "48.98%",
+     "96%",
+     "98%",
+     "101%"
     ],
     "en": [
-     "63 kg",
-     "96 kg",
-     "24 kg",
-     "108 kg"
+     "48.98%",
+     "96%",
+     "98%",
+     "101%"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (B) 96 किग्रा",
-    "en": "Correct answer: (B) 96 kg"
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "en": "Find: √3481 + √2500 = ?",
-    "hi": "मान ज्ञात कीजिए: √3481 + √2500 = ?"
-   },
-   "o": {
-    "hi": [
-     "111",
-     "107",
-     "119",
-     "109"
-    ],
-    "en": [
-     "111",
-     "107",
-     "119",
-     "109"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) 109",
-    "en": "Correct answer: (D) 109"
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "en": "Find the mean of: 53, 7, 20, 35, 48, 51, 56, 44, 28",
-    "hi": "निम्नलिखित का माध्य ज्ञात कीजिए: 53, 7, 20, 35, 48, 51, 56, 44, 28"
-   },
-   "o": {
-    "hi": [
-     "36",
-     "44",
-     "40",
-     "38"
-    ],
-    "en": [
-     "36",
-     "44",
-     "40",
-     "38"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) 38",
-    "en": "Correct answer: (D) 38"
+    "hi": "सही उत्तर: (B) 96%",
+    "en": "Correct answer: (B) 96%"
    }
   },
   {
@@ -391,53 +256,80 @@
    "d": "e",
    "a": 0,
    "q": {
-    "en": "The HCF and LCM of two numbers are 15 and 825 respectively. If one number is 165, find the other.",
-    "hi": "दो संख्याओं का म.स. 15 और ल.स. 825 है। यदि एक संख्या 165 है, तो दूसरी संख्या ज्ञात कीजिए।"
+    "en": "The HCF of two numbers is 5 and their LCM is 275. If one of the numbers is 55, find the other.",
+    "hi": "दो संख्याओं का HCF 5 और LCM 275 है। यदि एक संख्या 55 है, तो दूसरी संख्या ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "75",
+     "25",
+     "30",
      "55",
-     "90",
-     "150"
+     "220"
     ],
     "en": [
-     "75",
+     "25",
+     "30",
      "55",
-     "90",
-     "150"
+     "220"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (A) 75",
-    "en": "Correct answer: (A) 75"
+    "en": "Product of numbers = HCF × LCM. Other = 5 × 275 ÷ 55 = 25.",
+    "hi": "संख्याओं का गुणनफल = HCF × LCM। दूसरी = 5 × 275 ÷ 55 = 25।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "en": "A shopkeeper buys a mobile phone for ₹240 and sells it for ₹204. Find his loss percentage.",
+    "hi": "एक दुकानदार एक मोबाइल फोन ₹240 में खरीदकर ₹204 में बेचता है। उसका हानि प्रतिशत ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "17.65%",
+     "15%",
+     "17%",
+     "13%"
+    ],
+    "en": [
+     "17.65%",
+     "15%",
+     "17%",
+     "13%"
+    ]
+   },
+   "sol": {
+    "en": "Loss = 36. Loss% = 36 ÷ 240 × 100 = 15% (always on cost price).",
+    "hi": "हानि = 36। हानि% = 36 ÷ 240 × 100 = 15% (सदैव क्रय मूल्य पर)।"
    }
   },
   {
    "s": "ma",
    "d": "m",
-   "a": 2,
+   "a": 3,
    "q": {
-    "en": "Three bells toll at intervals of 9, 15 and 20 seconds respectively. If they toll together at 8:00 a.m., how many times will they toll together in the next 1 hour(s)?",
-    "hi": "तीन घंटियाँ क्रमशः 9, 15 और 20 सेकंड के अंतराल पर बजती हैं। यदि वे सुबह 8:00 बजे एक साथ बजती हैं, तो अगले 1 घंटे में वे कितनी बार एक साथ बजेंगी?"
+    "en": "In what ratio must coffee powder costing ₹32 per kg be mixed with coffee powder costing ₹80 per kg so that the mixture costs ₹38 per kg?",
+    "hi": "₹32 प्रति किग्रा वाले कॉफी पाउडर को ₹80 प्रति किग्रा वाले कॉफी पाउडर के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹38 प्रति किग्रा हो?"
    },
    "o": {
     "hi": [
-     "19",
-     "10",
-     "20",
-     "21"
+     "7 : 2",
+     "1 : 7",
+     "8 : 1",
+     "7 : 1"
     ],
     "en": [
-     "19",
-     "10",
-     "20",
-     "21"
+     "7 : 2",
+     "1 : 7",
+     "8 : 1",
+     "7 : 1"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) 20",
-    "en": "Correct answer: (C) 20"
+    "en": "Alligation: (80 − 38) : (38 − 32) = 42 : 6 = 7 : 1.",
+    "hi": "मिश्रण नियम: (80 − 38) : (38 − 32) = 42 : 6 = 7 : 1।"
    }
   },
   {
@@ -445,26 +337,80 @@
    "d": "e",
    "a": 3,
    "q": {
-    "en": "Two cars start at the same time from two cities 375 km apart and move towards each other at 45 km/h and 80 km/h. After how many hours will they meet?",
-    "hi": "दो कारें एक साथ 375 किमी दूर स्थित दो शहरों से एक-दूसरे की ओर 45 किमी/घंटा और 80 किमी/घंटा की चाल से चलती हैं। कितने घंटे बाद वे मिलेंगी?"
+    "en": "Find the simple interest on ₹6500 at 9% per annum for 2 years.",
+    "hi": "₹6500 पर 9% वार्षिक दर से 2 वर्ष का साधारण ब्याज ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "4.69 घंटे",
-     "3.5 घंटे",
-     "4 घंटे",
-     "3 घंटे"
+     "₹585",
+     "₹1755",
+     "₹7670",
+     "₹1170"
     ],
     "en": [
-     "4.69 hours",
-     "3.5 hours",
-     "4 hours",
-     "3 hours"
+     "₹585",
+     "₹1755",
+     "₹7670",
+     "₹1170"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (D) 3 घंटे",
-    "en": "Correct answer: (D) 3 hours"
+    "en": "SI = P × R × T / 100 = 6500 × 9 × 2 / 100 = ₹1170.",
+    "hi": "साधारण ब्याज = P × R × T / 100 = 6500 × 9 × 2 / 100 = ₹1170।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "Simplify: 102 ÷ 6 × 2 + 10² − 32 + 6 = ?",
+    "hi": "सरल कीजिए: 102 ÷ 6 × 2 + 10² − 32 + 6 = ?"
+   },
+   "o": {
+    "hi": [
+     "108",
+     "96",
+     "93",
+     "114"
+    ],
+    "en": [
+     "108",
+     "96",
+     "93",
+     "114"
+    ]
+   },
+   "sol": {
+    "en": "Division and multiplication from left to right: 102 ÷ 6 = 17, × 2 = 34. 10² = 100. So 34 + 100 − 32 + 6 = 108.",
+    "hi": "भाग और गुणा बाएँ से दाएँ: 102 ÷ 6 = 17, × 2 = 34। 10² = 100। अतः 34 + 100 − 32 + 6 = 108।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "Find the fourth proportional to 6, 12 and 5.",
+    "hi": "6, 12 और 5 का चतुर्थानुपाती ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "15",
+     "11",
+     "10",
+     "12"
+    ],
+    "en": [
+     "15",
+     "11",
+     "10",
+     "12"
+    ]
+   },
+   "sol": {
+    "en": "6 : 12 = 5 : x, so x = (12 × 5) ÷ 6 = 10.",
+    "hi": "6 : 12 = 5 : x, अतः x = (12 × 5) ÷ 6 = 10।"
    }
   },
   {
@@ -472,107 +418,404 @@
    "d": "m",
    "a": 0,
    "q": {
-    "en": "Which digit should replace * so that the number 9*4923 is divisible by 11?",
-    "hi": "संख्या 9*4923 को 11 से विभाज्य बनाने के लिए * के स्थान पर कौन सा अंक होगा?"
+    "en": "Find the unit digit of 9^109.",
+    "hi": "9^109 का इकाई अंक ज्ञात कीजिए।"
    },
    "o": {
     "hi": [
-     "3",
-     "5",
-     "7",
-     "9"
-    ],
-    "en": [
-     "3",
-     "5",
-     "7",
-     "9"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (A) 3",
-    "en": "Correct answer: (A) 3"
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "A student needs 35% marks to pass. He got 142 marks and failed by 33 marks. What are the maximum marks?",
-    "hi": "एक विद्यार्थी को उत्तीर्ण होने के लिए 35% अंक चाहिए। उसे 142 अंक मिले और वह 33 अंकों से अनुत्तीर्ण हो गया। अधिकतम अंक कितने हैं?"
-   },
-   "o": {
-    "hi": [
-     "350",
-     "600",
-     "500",
-     "450"
-    ],
-    "en": [
-     "350",
-     "600",
-     "500",
-     "450"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (C) 500",
-    "en": "Correct answer: (C) 500"
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Ajay, Naresh and Suresh can complete a work alone in 15, 30 and 10 days respectively. In how many days will they complete it working together?",
-    "hi": "अजय, नरेश और सुरेश अकेले किसी काम को क्रमशः 15, 30 और 10 दिनों में पूरा कर सकते हैं। तीनों मिलकर उसे कितने दिनों में पूरा करेंगे?"
-   },
-   "o": {
-    "hi": [
-     "6 दिन",
-     "10 दिन",
-     "5 दिन",
-     "11/2 दिन"
-    ],
-    "en": [
-     "6 days",
-     "10 days",
-     "5 days",
-     "11/2 days"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (C) 5 दिन",
-    "en": "Correct answer: (C) 5 days"
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Find the unit digit of 97^98.",
-    "hi": "97^98 का इकाई अंक ज्ञात कीजिए।"
-   },
-   "o": {
-    "hi": [
-     "2",
-     "3",
      "9",
-     "4"
+     "1",
+     "5",
+     "7"
     ],
     "en": [
-     "2",
-     "3",
      "9",
-     "4"
+     "1",
+     "5",
+     "7"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) 9",
-    "en": "Correct answer: (C) 9"
+    "en": "Unit digits of powers of 9 repeat in a cycle of 4: 9, 1, 9, 1. 109 ÷ 4 leaves 1, so take power 1: unit digit 9.",
+    "hi": "9 की घातों के इकाई अंक 4 के चक्र में दोहराते हैं: 9, 1, 9, 1। 109 ÷ 4 का शेष 1, अतः घात 1 लें: इकाई अंक 9।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "A rectangular lawn 60 m × 19 m has a path 3 m wide all around it on the outside. Find the area of the path.",
+    "hi": "60 मीटर × 19 मीटर के एक आयताकार लॉन के चारों ओर बाहर की तरफ 3 मीटर चौड़ा रास्ता है। रास्ते का क्षेत्रफल ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "546 मीटर²",
+     "474 मीटर²",
+     "510 मीटर²",
+     "246 मीटर²"
+    ],
+    "en": [
+     "546 m²",
+     "474 m²",
+     "510 m²",
+     "246 m²"
+    ]
+   },
+   "sol": {
+    "en": "Outer = 66 × 25 = 1650. Lawn = 1140. Path = 510 m².",
+    "hi": "बाहरी = 66 × 25 = 1650। लॉन = 1140। रास्ता = 510 मीटर²।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "The HCF and LCM of two numbers are 6 and 330 respectively. If one number is 66, find the other.",
+    "hi": "दो संख्याओं का म.स. 6 और ल.स. 330 है। यदि एक संख्या 66 है, तो दूसरी संख्या ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "30",
+     "60",
+     "55",
+     "36"
+    ],
+    "en": [
+     "30",
+     "60",
+     "55",
+     "36"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 30",
+    "en": "Correct answer: (A) 30"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "A train running at 108 km/h crosses a signal post in 24 seconds. What is the length of the train?",
+    "hi": "108 किमी/घंटा की चाल से चल रही एक रेलगाड़ी एक सिग्नल खंभे को 24 सेकंड में पार करती है। रेलगाड़ी की लंबाई कितनी है?"
+   },
+   "o": {
+    "hi": [
+     "2592 मीटर",
+     "690 मीटर",
+     "770 मीटर",
+     "720 मीटर"
+    ],
+    "en": [
+     "2592 m",
+     "690 m",
+     "770 m",
+     "720 m"
+    ]
+   },
+   "sol": {
+    "en": "108 km/h = 108 × 5/18 = 30 m/s. Length = 30 × 24 = 720 m.",
+    "hi": "108 किमी/घंटा = 108 × 5/18 = 30 मीटर/सेकंड। लंबाई = 30 × 24 = 720 मीटर।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "Find the total surface area of a cuboid of length 17 cm, breadth 11 cm and height 6 cm.",
+    "hi": "17 सेमी लंबाई, 11 सेमी चौड़ाई और 6 सेमी ऊँचाई वाले घनाभ का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "355 सेमी²",
+     "336 सेमी²",
+     "1122 सेमी²",
+     "710 सेमी²"
+    ],
+    "en": [
+     "355 cm²",
+     "336 cm²",
+     "1122 cm²",
+     "710 cm²"
+    ]
+   },
+   "sol": {
+    "en": "TSA = 2(lb + bh + hl) = 2(187 + 66 + 102) = 710 cm².",
+    "hi": "कुल पृष्ठ = 2(lb + bh + hl) = 2(187 + 66 + 102) = 710 सेमी²।"
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "In an election among three candidates, a total of 4120 valid votes were cast in the ratio 9 : 5 : 6. How many votes did the third candidate get?",
+    "hi": "तीन उम्मीदवारों के एक चुनाव में कुल 4120 वैध मत 9 : 5 : 6 के अनुपात में पड़े। तीसरे उम्मीदवार को कितने मत मिले?"
+   },
+   "o": {
+    "hi": [
+     "1030",
+     "1854",
+     "1442",
+     "1236"
+    ],
+    "en": [
+     "1030",
+     "1854",
+     "1442",
+     "1236"
+    ]
+   },
+   "sol": {
+    "en": "Total parts = 9 + 5 + 6 = 20. One part = 4120 ÷ 20 = 206. Required = 6 × 206 = 1236.",
+    "hi": "कुल भाग = 9 + 5 + 6 = 20। एक भाग = 4120 ÷ 20 = 206। अभीष्ट = 6 × 206 = 1236।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the number-pair in which the two numbers are NOT related in the same way as the numbers of the other pairs.",
+    "hi": "उस संख्या-युग्म का चयन कीजिए जिसमें दोनों संख्याएँ उसी प्रकार संबंधित नहीं हैं जिस प्रकार अन्य युग्मों की संख्याएँ संबंधित हैं।"
+   },
+   "o": {
+    "hi": [
+     "(11, 121)",
+     "(6, 36)",
+     "(3, 11)",
+     "(7, 49)"
+    ],
+    "en": [
+     "(11, 121)",
+     "(6, 36)",
+     "(3, 11)",
+     "(7, 49)"
+    ]
+   },
+   "sol": {
+    "en": "In the other pairs second = first². For 3 it should be 9, not 11.",
+    "hi": "अन्य युग्मों में दूसरी = पहली²। 3 के लिए 9 होना चाहिए, 11 नहीं।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Consider the numbers: 351 605 875 148 167. If the digits of each number are reversed, which number (as originally given) will become the largest?",
+    "hi": "संख्याओं पर विचार कीजिए: 351 605 875 148 167। यदि प्रत्येक संख्या के अंकों को उलट दिया जाए, तो कौन सी (मूल रूप से दी गई) संख्या सबसे बड़ी हो जाएगी?"
+   },
+   "o": {
+    "hi": [
+     "875",
+     "148",
+     "351",
+     "605"
+    ],
+    "en": [
+     "875",
+     "148",
+     "351",
+     "605"
+    ]
+   },
+   "sol": {
+    "en": "Reversed: 153 506 578 841 761. Largest is 841, which came from 148.",
+    "hi": "उलटने पर: 153 506 578 841 761। सबसे बड़ी 841 है, जो 148 से बनी।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Statement: T > R > N = M ≥ P\nConclusions: I. R = P  II. N > M\nWhich of the conclusions is/are definitely true?",
+    "hi": "कथन: T > R > N = M ≥ P\nनिष्कर्ष: I. R = P  II. N > M\nकौन सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?"
+   },
+   "o": {
+    "hi": [
+     "केवल I सत्य है",
+     "न तो I और न ही II सत्य है",
+     "केवल II सत्य है",
+     "I और II दोनों सत्य हैं"
+    ],
+    "en": [
+     "Only I is true",
+     "Neither I nor II is true",
+     "Only II is true",
+     "Both I and II are true"
+    ]
+   },
+   "sol": {
+    "en": "From the chain, R > P and N = M. So I does not follow, II does not follow.",
+    "hi": "श्रृंखला से R > P और N = M। अतः I निश्चित नहीं, II निश्चित नहीं।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "A clock shows the time 10:15. What time will its mirror image (mirror placed vertically) show?",
+    "hi": "एक घड़ी 10:15 का समय दिखा रही है। उसके दर्पण प्रतिबिंब (दर्पण ऊर्ध्वाधर रखा गया) में कौन-सा समय दिखेगा?"
+   },
+   "o": {
+    "hi": [
+     "1:15",
+     "1:45",
+     "2:45",
+     "2:15"
+    ],
+    "en": [
+     "1:15",
+     "1:45",
+     "2:45",
+     "2:15"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) 1:45",
+    "en": "Correct answer: (B) 1:45"
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "en": "Read the given statements and conclusions carefully. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s).\nStatements: 1. No river is a book. 2. No book is a doctor.\nConclusions: I. No river is a doctor. II. Some rivers are doctors.",
+    "hi": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। कथनों को सत्य मानते हुए, चाहे वे सामान्य ज्ञात तथ्यों से भिन्न प्रतीत हों, निर्णय कीजिए कि कौन सा/से निष्कर्ष तार्किक रूप से अनुसरण करता/करते है/हैं।\nकथन: 1. कोई नदी किताब नहीं है। 2. कोई किताब डॉक्टर नहीं है।\nनिष्कर्ष: I. कोई नदी डॉक्टर नहीं है। II. कुछ नदियाँ डॉक्टर हैं।"
+   },
+   "o": {
+    "hi": [
+     "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+     "या तो निष्कर्ष I या II अनुसरण करता है",
+     "न तो निष्कर्ष I और न ही II अनुसरण करता है",
+     "केवल निष्कर्ष II अनुसरण करता है"
+    ],
+    "en": [
+     "Both conclusions I and II follow",
+     "Either conclusion I or II follows",
+     "Neither conclusion I nor II follows",
+     "Only conclusion II follows"
+    ]
+   },
+   "sol": {
+    "en": "Nothing links rivers and doctors. The two conclusions form a complementary pair, so either one follows.",
+    "hi": "नदियाँ और डॉक्टर में कोई संबंध नहीं। दोनों निष्कर्ष पूरक युग्म हैं, अतः या तो एक अनुसरण करता है।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Select the number that can replace the question mark (?) in the following table, where each row follows the same rule.\nRows: 10, 12, 32 | 11, 12, 34 | 11, 2, ?",
+    "hi": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी? प्रत्येक पंक्ति एक ही नियम का पालन करती है।\nपंक्तियाँ: 10, 12, 32 | 11, 12, 34 | 11, 2, ?"
+   },
+   "o": {
+    "hi": [
+     "24",
+     "13",
+     "22",
+     "26"
+    ],
+    "en": [
+     "24",
+     "13",
+     "22",
+     "26"
+    ]
+   },
+   "sol": {
+    "en": "Third = 2a + b (e.g. 10, 12 → 32). For 11, 2: 24.",
+    "hi": "तीसरी = 2a + b (जैसे 10, 12 → 32)। 11, 2 के लिए: 24।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "Select the number that does NOT belong to the group of the other three. (8, 125, 126, 729)",
+    "hi": "उस संख्या का चयन कीजिए जो अन्य तीन के समूह से संबंधित नहीं है। (8, 125, 126, 729)"
+   },
+   "o": {
+    "hi": [
+     "729",
+     "125",
+     "126",
+     "8"
+    ],
+    "en": [
+     "729",
+     "125",
+     "126",
+     "8"
+    ]
+   },
+   "sol": {
+    "en": "125, 8, 729 are perfect cubes; 126 is not.",
+    "hi": "125, 8, 729 पूर्ण घन हैं; 126 नहीं।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Ravi walks 12 km towards North, then turns right and walks 5 km, then turns right and walks 4 km. In which direction is he now from the starting point?",
+    "hi": "रवि उत्तर दिशा में 12 किमी चलता है, फिर दाएँ मुड़कर 5 किमी चलता है, फिर दाएँ मुड़कर 4 किमी चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?"
+   },
+   "o": {
+    "hi": [
+     "दक्षिण-पश्चिम",
+     "उत्तर-पूर्व",
+     "उत्तर-पश्चिम",
+     "दक्षिण"
+    ],
+    "en": [
+     "South-West",
+     "North-East",
+     "North-West",
+     "South"
+    ]
+   },
+   "sol": {
+    "en": "Add up the moves: 5 km East and 8 km North from the start, so he is North-East.",
+    "hi": "चालों को जोड़ें: आरंभ से 5 किमी पूर्व और 8 किमी उत्तर, अतः वह उत्तर-पूर्व में है।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "en": "If '+' means '−', '−' means '+', '×' means '÷', '÷' means '×', then what will be the value of the following expression?\n18 ÷ 16 + 19 × 19 − 7",
+    "hi": "यदि '+' का अर्थ '−' है, '−' का अर्थ '+' है, '×' का अर्थ '÷' है, '÷' का अर्थ '×' है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n18 ÷ 16 + 19 × 19 − 7"
+   },
+   "o": {
+    "hi": [
+     "294",
+     "298",
+     "291",
+     "300"
+    ],
+    "en": [
+     "294",
+     "298",
+     "291",
+     "300"
+    ]
+   },
+   "sol": {
+    "en": "Replace the signs: 18 × 16 − 19 ÷ 19 + 7. Do ÷ and × first, then + and −: = 294.",
+    "hi": "चिह्न बदलें: 18 × 16 − 19 ÷ 19 + 7। पहले ÷ और ×, फिर + और −: = 294।"
    }
   },
   {
@@ -580,269 +823,242 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "Select the number that can replace the question mark (?) in the following table, where each row follows the same rule.\nRows: 10, 12, ? | 8, 5, 40 | 4, 10, 40",
-    "hi": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी? प्रत्येक पंक्ति एक ही नियम का पालन करती है।\nपंक्तियाँ: 10, 12, ? | 8, 5, 40 | 4, 10, 40"
+    "en": "In a certain code language, 'STONE' is written as 'FOPUT'. How will 'PENCIL' be written in that language?",
+    "hi": "एक निश्चित कूट भाषा में 'STONE' को 'FOPUT' लिखा जाता है। उसी भाषा में 'PENCIL' को कैसे लिखा जाएगा?"
    },
    "o": {
     "hi": [
-     "122",
-     "22",
-     "118",
-     "120"
+     "MIDOFQ",
+     "LJDOFQ",
+     "MKDOFQ",
+     "MJDOFQ"
     ],
     "en": [
-     "122",
-     "22",
-     "118",
-     "120"
+     "MIDOFQ",
+     "LJDOFQ",
+     "MKDOFQ",
+     "MJDOFQ"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (D) 120",
-    "en": "Correct answer: (D) 120"
+    "en": "STONE → FOPUT: write the word in reverse, then move each letter +1. Same for PENCIL → MJDOFQ.",
+    "hi": "STONE → FOPUT: शब्द को उल्टा लिखकर हर अक्षर +1 चलाएँ। इसी प्रकार PENCIL → MJDOFQ।"
    }
   },
   {
    "s": "re",
    "d": "e",
-   "a": 0,
+   "a": 3,
    "q": {
     "en": "In a row of students, Manish is 24th from the left end and 13th from the right end. How many students are there in the row?",
     "hi": "विद्यार्थियों की एक पंक्ति में मनीष बाएँ छोर से 24वें और दाएँ छोर से 13वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?"
    },
    "o": {
     "hi": [
-     "36",
-     "37",
      "38",
-     "35"
-    ],
-    "en": [
-     "36",
      "37",
+     "35",
+     "36"
+    ],
+    "en": [
      "38",
-     "35"
+     "37",
+     "35",
+     "36"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (A) 36",
-    "en": "Correct answer: (A) 36"
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 1,
-   "q": {
-    "en": "Select the set in which the numbers are related in the same way as are the numbers of the following sets.\n(4, 4, 16), (12, 3, 30)",
-    "hi": "उस समुच्चय का चयन कीजिए जिसमें संख्याएँ उसी प्रकार संबंधित हैं जिस प्रकार निम्नलिखित समुच्चयों की संख्याएँ संबंधित हैं।\n(4, 4, 16), (12, 3, 30)"
-   },
-   "o": {
-    "hi": [
-     "(3, 5, 17)",
-     "(10, 8, 36)",
-     "(4, 5, 21)",
-     "(7, 3, 19)"
-    ],
-    "en": [
-     "(3, 5, 17)",
-     "(10, 8, 36)",
-     "(4, 5, 21)",
-     "(7, 3, 19)"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (B) (10, 8, 36)",
-    "en": "Correct answer: (B) (10, 8, 36)"
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 0,
-   "q": {
-    "en": "In a certain code language, 'OBLIGE' is written as '62'. How will 'VOYAGE' be written in that language?",
-    "hi": "एक निश्चित कूट भाषा में 'OBLIGE' को '62' लिखा जाता है। उसी भाषा में 'VOYAGE' को कैसे लिखा जाएगा?"
-   },
-   "o": {
-    "hi": [
-     "87",
-     "69",
-     "84",
-     "89"
-    ],
-    "en": [
-     "87",
-     "69",
-     "84",
-     "89"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (A) 87",
-    "en": "Correct answer: (A) 87"
+    "en": "Total = left + right − 1 = 24 + 13 − 1 = 36.",
+    "hi": "कुल = बाएँ + दाएँ − 1 = 24 + 13 − 1 = 36।"
    }
   },
   {
    "s": "re",
    "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n8 : 513 :: 5 : ?",
-    "hi": "उस संख्या का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है।\n8 : 513 :: 5 : ?"
-   },
-   "o": {
-    "hi": [
-     "126",
-     "131",
-     "127",
-     "125"
-    ],
-    "en": [
-     "126",
-     "131",
-     "127",
-     "125"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (A) 126",
-    "en": "Correct answer: (A) 126"
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Which word will come first if the following words are arranged in the order in which they appear in an English dictionary?\nAccount, Accurate, Accent, Access, Accept",
-    "hi": "यदि निम्नलिखित शब्दों को अंग्रेज़ी शब्दकोश में आने वाले क्रम में व्यवस्थित किया जाए, तो कौन-सा शब्द पहले स्थान पर आएगा?\nAccount, Accurate, Accent, Access, Accept"
-   },
-   "o": {
-    "hi": [
-     "Account",
-     "Accept",
-     "Access",
-     "Accent"
-    ],
-    "en": [
-     "Account",
-     "Accept",
-     "Access",
-     "Accent"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) Accent",
-    "en": "Correct answer: (D) Accent"
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
    "a": 2,
    "q": {
-    "en": "If '+' means '+', '−' means '÷', '×' means '−', '÷' means '×', then what will be the value of the following expression?\n16 × 8 − 2 + 8 ÷ 4",
-    "hi": "यदि '+' का अर्थ '+' है, '−' का अर्थ '÷' है, '×' का अर्थ '−' है, '÷' का अर्थ '×' है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n16 × 8 − 2 + 8 ÷ 4"
+    "en": "Select the number that will replace the question mark (?) in the following series.\n1, 4, 5, 9, 14, ?",
+    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी?\n1, 4, 5, 9, 14, ?"
    },
    "o": {
     "hi": [
-     "48",
-     "41",
-     "44",
-     "128"
+     "18",
+     "27",
+     "23",
+     "20"
     ],
     "en": [
-     "48",
-     "41",
-     "44",
-     "128"
+     "18",
+     "27",
+     "23",
+     "20"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) 44",
-    "en": "Correct answer: (C) 44"
+    "en": "Rule: each term is the sum of the two before it. Series: 1, 4, 5, 9, 14, 23. So ? = 23.",
+    "hi": "नियम: हर पद पिछले दो पदों का योग है। श्रृंखला: 1, 4, 5, 9, 14, 23। अतः ? = 23।"
    }
   },
   {
    "s": "re",
    "d": "m",
    "a": 1,
+   "q": {
+    "en": "Select the correct sequence in which the following words would appear in an English dictionary.\n1. Dairy\n2. Decent\n3. Distant\n4. Display",
+    "hi": "उस सही क्रम का चयन कीजिए जिसमें निम्नलिखित शब्द अंग्रेज़ी शब्दकोश में आएँगे।\n1. Dairy\n2. Decent\n3. Distant\n4. Display"
+   },
+   "o": {
+    "hi": [
+     "3, 2, 4, 1",
+     "1, 2, 4, 3",
+     "2, 1, 3, 4",
+     "3, 2, 1, 4"
+    ],
+    "en": [
+     "3, 2, 4, 1",
+     "1, 2, 4, 3",
+     "2, 1, 3, 4",
+     "3, 2, 1, 4"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) 1, 2, 4, 3",
+    "en": "Correct answer: (B) 1, 2, 4, 3"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Which of the following words CANNOT be formed using the letters of the given word?\nORGANISATION",
+    "hi": "दिए गए शब्द के अक्षरों का प्रयोग करके निम्नलिखित में से कौन-सा शब्द नहीं बनाया जा सकता?\nORGANISATION"
+   },
+   "o": {
+    "hi": [
+     "SPRING",
+     "ORIGIN",
+     "GIANT",
+     "ORGAN"
+    ],
+    "en": [
+     "SPRING",
+     "ORIGIN",
+     "GIANT",
+     "ORGAN"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) SPRING",
+    "en": "Correct answer: (A) SPRING"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Select the letter-cluster that can replace the question mark (?) in the following series.\nFY, ?, LS, OP, RM",
+    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सा अक्षर-समूह आएगा?\nFY, ?, LS, OP, RM"
+   },
+   "o": {
+    "hi": [
+     "KV",
+     "JV",
+     "IV",
+     "IX"
+    ],
+    "en": [
+     "KV",
+     "JV",
+     "IV",
+     "IX"
+    ]
+   },
+   "sol": {
+    "en": "first letters move +3, second letters move −3. Series: FY, IV, LS, OP, RM. So ? = IV.",
+    "hi": "पहला अक्षर +3, दूसरा अक्षर −3 चलता है। श्रृंखला: FY, IV, LS, OP, RM। अतः ? = IV।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "en": "Select the set in which the numbers are related in the same way as are the numbers of the following sets.\n(10, 4, 38), (4, 3, 18)",
+    "hi": "उस समुच्चय का चयन कीजिए जिसमें संख्याएँ उसी प्रकार संबंधित हैं जिस प्रकार निम्नलिखित समुच्चयों की संख्याएँ संबंधित हैं।\n(10, 4, 38), (4, 3, 18)"
+   },
+   "o": {
+    "hi": [
+     "(5, 8, 29)",
+     "(10, 3, 37)",
+     "(3, 4, 20)",
+     "(5, 4, 23)"
+    ],
+    "en": [
+     "(5, 8, 29)",
+     "(10, 3, 37)",
+     "(3, 4, 20)",
+     "(5, 4, 23)"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) (5, 4, 23)",
+    "en": "Correct answer: (D) (5, 4, 23)"
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "en": "Five persons E, F, H, K, M sit in a row facing north. E sits somewhere to the left of M. Exactly one person sits between F and M. H sits somewhere to the left of M. M sits somewhere to the left of K. E sits next to M. K sits at one of the ends. Who sits at the extreme left end?",
+    "hi": "पाँच व्यक्ति E, F, H, K, M उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। E, M के बाईं ओर कहीं बैठा है। F और M के बीच ठीक एक व्यक्ति बैठा है। H, M के बाईं ओर कहीं बैठा है। M, K के बाईं ओर कहीं बैठा है। E, M के बगल में बैठा है। K किसी एक छोर पर बैठा है। सबसे बाएँ छोर पर कौन बैठा है?"
+   },
+   "o": {
+    "hi": [
+     "H",
+     "M",
+     "E",
+     "K"
+    ],
+    "en": [
+     "H",
+     "M",
+     "E",
+     "K"
+    ]
+   },
+   "sol": {
+    "en": "Only one order fits all the clues (left to right): H F E M K. So H sits at the extreme left end.",
+    "hi": "सभी शर्तें केवल एक क्रम में पूरी होती हैं (बाएँ से दाएँ): H F E M K। अतः सबसे बाएँ छोर पर H है।"
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
    "q": {
     "en": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the odd one.",
     "hi": "निम्नलिखित चार अक्षर-समूहों में से तीन किसी प्रकार से एकसमान हैं और एक भिन्न है। भिन्न का चयन कीजिए।"
    },
    "o": {
     "hi": [
-     "AEI",
      "NRX",
      "DHL",
+     "AEI",
      "NRV"
     ],
     "en": [
-     "AEI",
      "NRX",
      "DHL",
+     "AEI",
      "NRV"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (B) NRX",
-    "en": "Correct answer: (B) NRX"
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Pointing to a photograph, Karan said, \"His mother is the only daughter of my mother.\" How is Karan related to the boy in the photograph?",
-    "hi": "एक तस्वीर की ओर इशारा करते हुए करन ने कहा, \"इसकी माता मेरी माता की इकलौती पुत्री है।\" करन का तस्वीर वाले लड़के से क्या संबंध है?"
-   },
-   "o": {
-    "hi": [
-     "पिता",
-     "भाई",
-     "चचेरा भाई",
-     "मामा"
-    ],
-    "en": [
-     "Father",
-     "Brother",
-     "Cousin",
-     "Maternal uncle"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) मामा",
-    "en": "Correct answer: (D) Maternal uncle"
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Select the correct sequence in which the following words would appear in an English dictionary.\n1. Series\n2. Secret\n3. Summit\n4. Silver",
-    "hi": "उस सही क्रम का चयन कीजिए जिसमें निम्नलिखित शब्द अंग्रेज़ी शब्दकोश में आएँगे।\n1. Series\n2. Secret\n3. Summit\n4. Silver"
-   },
-   "o": {
-    "hi": [
-     "2, 4, 1, 3",
-     "2, 1, 4, 3",
-     "3, 2, 1, 4",
-     "1, 4, 3, 2"
-    ],
-    "en": [
-     "2, 4, 1, 3",
-     "2, 1, 4, 3",
-     "3, 2, 1, 4",
-     "1, 4, 3, 2"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (B) 2, 1, 4, 3",
-    "en": "Correct answer: (B) 2, 1, 4, 3"
+    "en": "In DHL, NRV, AEI the letters move +4, +4. In NRX they move +4, +6.",
+    "hi": "DHL, NRV, AEI में अक्षर +4, +4 चलते हैं। NRX में +4, +6।"
    }
   },
   {
@@ -850,107 +1066,26 @@
    "d": "h",
    "a": 3,
    "q": {
-    "en": "Read the given statements and conclusions carefully. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s).\nStatements: 1. All tables are lamps. 2. Some lamps are trains.\nConclusions: I. Some tables are trains. II. Some lamps are tables.",
-    "hi": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। कथनों को सत्य मानते हुए, चाहे वे सामान्य ज्ञात तथ्यों से भिन्न प्रतीत हों, निर्णय कीजिए कि कौन सा/से निष्कर्ष तार्किक रूप से अनुसरण करता/करते है/हैं।\nकथन: 1. सभी मेज़ें दीपक हैं। 2. कुछ दीपक रेलगाड़ियाँ हैं।\nनिष्कर्ष: I. कुछ मेज़ें रेलगाड़ियाँ हैं। II. कुछ दीपक मेज़ें हैं।"
+    "en": "In a certain code language, 'OBLIGE' is written as '62'. How will 'VOYAGE' be written in that language?",
+    "hi": "एक निश्चित कूट भाषा में 'OBLIGE' को '62' लिखा जाता है। उसी भाषा में 'VOYAGE' को कैसे लिखा जाएगा?"
    },
    "o": {
     "hi": [
-     "या तो निष्कर्ष I या II अनुसरण करता है",
-     "केवल निष्कर्ष I अनुसरण करता है",
-     "न तो निष्कर्ष I और न ही II अनुसरण करता है",
-     "केवल निष्कर्ष II अनुसरण करता है"
+     "89",
+     "69",
+     "84",
+     "87"
     ],
     "en": [
-     "Either conclusion I or II follows",
-     "Only conclusion I follows",
-     "Neither conclusion I nor II follows",
-     "Only conclusion II follows"
+     "89",
+     "69",
+     "84",
+     "87"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (D) केवल निष्कर्ष II अनुसरण करता है",
-    "en": "Correct answer: (D) Only conclusion II follows"
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 1,
-   "q": {
-    "en": "In a certain code, 'TABLE' is coded as 45. How will 'RAILWAY' be coded in the same code?",
-    "hi": "एक निश्चित कूट में 'TABLE' को 45 के रूप में कूटबद्ध किया जाता है। उसी कूट में 'RAILWAY' को कैसे कूटबद्ध किया जाएगा?"
-   },
-   "o": {
-    "hi": [
-     "94",
-     "96",
-     "103",
-     "99"
-    ],
-    "en": [
-     "94",
-     "96",
-     "103",
-     "99"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (B) 96",
-    "en": "Correct answer: (B) 96"
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Harish walks 8 km towards South, then turns left and walks 6 km, then turns right and walks 6 km, then turns right and walks 5 km. In which direction is he now from the starting point?",
-    "hi": "हरीश दक्षिण दिशा में 8 किमी चलता है, फिर बाएँ मुड़कर 6 किमी चलता है, फिर दाएँ मुड़कर 6 किमी चलता है, फिर दाएँ मुड़कर 5 किमी चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?"
-   },
-   "o": {
-    "hi": [
-     "उत्तर-पश्चिम",
-     "पूर्व",
-     "दक्षिण-पश्चिम",
-     "दक्षिण-पूर्व"
-    ],
-    "en": [
-     "North-West",
-     "East",
-     "South-West",
-     "South-East"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) दक्षिण-पूर्व",
-    "en": "Correct answer: (D) South-East"
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Consider the numbers: 177 662 842 349 466. If the digits of each number are reversed, which number (as originally given) will become the smallest?",
-    "hi": "संख्याओं पर विचार कीजिए: 177 662 842 349 466। यदि प्रत्येक संख्या के अंकों को उलट दिया जाए, तो कौन सी (मूल रूप से दी गई) संख्या सबसे छोटी हो जाएगी?"
-   },
-   "o": {
-    "hi": [
-     "842",
-     "177",
-     "466",
-     "662"
-    ],
-    "en": [
-     "842",
-     "177",
-     "466",
-     "662"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (A) 842",
-    "en": "Correct answer: (A) 842"
+    "hi": "सही उत्तर: (D) 87",
+    "en": "Correct answer: (D) 87"
    }
   },
   {
@@ -958,161 +1093,215 @@
    "d": "m",
    "a": 2,
    "q": {
-    "en": "How many 3s in the following sequence are immediately preceded by 4 but NOT immediately followed by 2?\n2 4 3 3 2 3 4 2 7 2 4 2 4 2 5 2 2 2 4 2 6 3 2 4",
-    "hi": "निम्नलिखित अनुक्रम में ऐसे कितने 3 हैं जिनके ठीक पहले 4 है, परंतु ठीक बाद 2 नहीं है?\n2 4 3 3 2 3 4 2 7 2 4 2 4 2 5 2 2 2 4 2 6 3 2 4"
+    "en": "Which word will come first if the following words are arranged in the order in which they appear in an English dictionary?\nDeclare, Detail, Depart, Develop, During",
+    "hi": "यदि निम्नलिखित शब्दों को अंग्रेज़ी शब्दकोश में आने वाले क्रम में व्यवस्थित किया जाए, तो कौन-सा शब्द पहले स्थान पर आएगा?\nDeclare, Detail, Depart, Develop, During"
    },
    "o": {
     "hi": [
-     "3",
-     "2",
-     "1",
-     "4"
+     "During",
+     "Develop",
+     "Declare",
+     "Detail"
     ],
     "en": [
-     "3",
-     "2",
-     "1",
-     "4"
+     "During",
+     "Develop",
+     "Declare",
+     "Detail"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) 1",
-    "en": "Correct answer: (C) 1"
+    "hi": "सही उत्तर: (C) Declare",
+    "en": "Correct answer: (C) Declare"
    }
   },
   {
-   "s": "re",
+   "s": "gk",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "Which metal is commonly used to make the filament of an electric bulb?",
+    "hi": "विद्युत बल्ब का तंतु (फिलामेंट) बनाने में सामान्यतः किस धातु का प्रयोग होता है?"
+   },
+   "o": {
+    "hi": [
+     "तांबा",
+     "नाइक्रोम",
+     "एल्युमिनियम",
+     "टंगस्टन"
+    ],
+    "en": [
+     "Copper",
+     "Nichrome",
+     "Aluminium",
+     "Tungsten"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) टंगस्टन",
+    "en": "Correct answer: (D) Tungsten"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Amjad Ali Khan is a maestro of the:",
+    "hi": "अमजद अली खान किस वाद्य के उस्ताद हैं?"
+   },
+   "o": {
+    "hi": [
+     "सरोद",
+     "तबला",
+     "सितार",
+     "शहनाई"
+    ],
+    "en": [
+     "Sarod",
+     "Tabla",
+     "Sitar",
+     "Shehnai"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) सरोद",
+    "en": "Correct answer: (A) Sarod"
+   }
+  },
+  {
+   "s": "gk",
    "d": "m",
    "a": 1,
    "q": {
-    "en": "Select the number that can replace the question mark (?) in the following series.\n24, 32, 43, ?, 74, 94",
-    "hi": "उस संख्या का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आ सकती है।\n24, 32, 43, ?, 74, 94"
+    "en": "Article 72 of the Indian Constitution is related to:",
+    "hi": "भारतीय संविधान का अनुच्छेद 72 किससे संबंधित है?"
    },
    "o": {
     "hi": [
-     "63",
-     "57",
-     "60",
-     "54"
+     "भारत का नियंत्रक एवं महालेखा परीक्षक",
+     "राष्ट्रपति की क्षमादान शक्ति",
+     "निर्वाचन आयोग",
+     "वित्त आयोग"
     ],
     "en": [
-     "63",
-     "57",
-     "60",
-     "54"
+     "Comptroller and Auditor General of India",
+     "Pardoning power of the President",
+     "Election Commission",
+     "Finance Commission"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (B) 57",
-    "en": "Correct answer: (B) 57"
+    "hi": "सही उत्तर: (B) राष्ट्रपति की क्षमादान शक्ति",
+    "en": "Correct answer: (B) Pardoning power of the President"
    }
   },
   {
-   "s": "re",
+   "s": "gk",
    "d": "m",
-   "a": 0,
+   "a": 1,
    "q": {
-    "en": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first.\nNQL : LOJ :: ADC : ?",
-    "hi": "उस विकल्प का चयन कीजिए जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले से संबंधित है।\nNQL : LOJ :: ADC : ?"
+    "en": "Krishnadevaraya was the most famous ruler of which empire?",
+    "hi": "कृष्णदेवराय किस साम्राज्य के सबसे प्रसिद्ध शासक थे?"
    },
    "o": {
     "hi": [
-     "YBA",
-     "BCZ",
-     "ADC",
-     "XAZ"
+     "चोल",
+     "विजयनगर",
+     "काकतीय",
+     "होयसल"
     ],
     "en": [
-     "YBA",
-     "BCZ",
-     "ADC",
-     "XAZ"
+     "Chola",
+     "Vijayanagara",
+     "Kakatiya",
+     "Hoysala"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (A) YBA",
-    "en": "Correct answer: (A) YBA"
+    "hi": "सही उत्तर: (B) विजयनगर",
+    "en": "Correct answer: (B) Vijayanagara"
    }
   },
   {
-   "s": "re",
+   "s": "gk",
    "d": "m",
-   "a": 3,
-   "q": {
-    "en": "A clock shows the time 3:40. What time will its mirror image (mirror placed vertically) show?",
-    "hi": "एक घड़ी 3:40 का समय दिखा रही है। उसके दर्पण प्रतिबिंब (दर्पण ऊर्ध्वाधर रखा गया) में कौन-सा समय दिखेगा?"
-   },
-   "o": {
-    "hi": [
-     "9:40",
-     "9:20",
-     "8:50",
-     "8:20"
-    ],
-    "en": [
-     "9:40",
-     "9:20",
-     "8:50",
-     "8:20"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) 8:20",
-    "en": "Correct answer: (D) 8:20"
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
    "a": 2,
    "q": {
-    "en": "Five persons A, B, F, G, K sit in a row facing north. K sits somewhere to the left of A. G sits at one of the ends. B sits somewhere to the left of K. B sits next to F. G sits next to B. Who sits second from the left?",
-    "hi": "पाँच व्यक्ति A, B, F, G, K उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। K, A के बाईं ओर कहीं बैठा है। G किसी एक छोर पर बैठा है। B, K के बाईं ओर कहीं बैठा है। B, F के बगल में बैठा है। G, B के बगल में बैठा है। बाएँ से दूसरे स्थान पर कौन बैठा है?"
+    "en": "The Strait of Gibraltar connects the Mediterranean Sea with the:",
+    "hi": "जिब्राल्टर जलडमरूमध्य भूमध्य सागर को किससे जोड़ता है?"
    },
    "o": {
     "hi": [
-     "F",
-     "K",
-     "B",
-     "A"
+     "लाल सागर",
+     "काला सागर",
+     "अटलांटिक महासागर",
+     "हिंद महासागर"
     ],
     "en": [
-     "F",
-     "K",
-     "B",
-     "A"
+     "Red Sea",
+     "Black Sea",
+     "Atlantic Ocean",
+     "Indian Ocean"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) B",
-    "en": "Correct answer: (C) B"
+    "hi": "सही उत्तर: (C) अटलांटिक महासागर",
+    "en": "Correct answer: (C) Atlantic Ocean"
    }
   },
   {
-   "s": "re",
+   "s": "gk",
    "d": "m",
    "a": 0,
    "q": {
-    "en": "Statement: M ≥ L ≥ T > P ≥ N\nConclusions: I. M ≥ T  II. L = P\nWhich of the conclusions is/are definitely true?",
-    "hi": "कथन: M ≥ L ≥ T > P ≥ N\nनिष्कर्ष: I. M ≥ T  II. L = P\nकौन सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?"
+    "en": "What was the capital of the Kakatiyas?",
+    "hi": "काकतीय की राजधानी क्या थी?"
    },
    "o": {
     "hi": [
-     "केवल I सत्य है",
-     "केवल II सत्य है",
-     "I और II दोनों सत्य हैं",
-     "न तो I और न ही II सत्य है"
+     "वारंगल",
+     "मान्यखेट",
+     "हम्पी",
+     "द्वारसमुद्र"
     ],
     "en": [
-     "Only I is true",
-     "Only II is true",
-     "Both I and II are true",
-     "Neither I nor II is true"
+     "Warangal",
+     "Manyakheta",
+     "Hampi",
+     "Dwarasamudra"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (A) केवल I सत्य है",
-    "en": "Correct answer: (A) Only I is true"
+    "hi": "सही उत्तर: (A) वारंगल",
+    "en": "Correct answer: (A) Warangal"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Sound waves in air are:",
+    "hi": "वायु में ध्वनि तरंगें किस प्रकार की होती हैं?"
+   },
+   "o": {
+    "hi": [
+     "अनुदैर्ध्य",
+     "विद्युत-चुंबकीय",
+     "केवल स्थिर",
+     "अनुप्रस्थ"
+    ],
+    "en": [
+     "Longitudinal",
+     "Electromagnetic",
+     "Stationary only",
+     "Transverse"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) अनुदैर्ध्य",
+    "en": "Correct answer: (A) Longitudinal"
    }
   },
   {
@@ -1120,26 +1309,350 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "Sound waves in air are:",
-    "hi": "वायु में ध्वनि तरंगें किस प्रकार की होती हैं?"
+    "en": "The body that recommends MSP for crops to the government is:",
+    "hi": "फसलों के MSP की सिफारिश सरकार को कौन-सी संस्था करती है?"
    },
    "o": {
     "hi": [
-     "अनुप्रस्थ",
-     "विद्युत-चुंबकीय",
-     "केवल स्थिर",
-     "अनुदैर्ध्य"
+     "भारतीय खाद्य निगम",
+     "नाबार्ड",
+     "वित्त आयोग",
+     "कृषि लागत एवं मूल्य आयोग"
     ],
     "en": [
-     "Transverse",
-     "Electromagnetic",
-     "Stationary only",
-     "Longitudinal"
+     "Food Corporation of India",
+     "NABARD",
+     "Finance Commission",
+     "Commission for Agricultural Costs and Prices"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (D) अनुदैर्ध्य",
-    "en": "Correct answer: (D) Longitudinal"
+    "hi": "सही उत्तर: (D) कृषि लागत एवं मूल्य आयोग",
+    "en": "Correct answer: (D) Commission for Agricultural Costs and Prices"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Which of the following lakes is located in Manipur?",
+    "hi": "निम्नलिखित में से कौन-सी झील मणिपुर में स्थित है?"
+   },
+   "o": {
+    "hi": [
+     "सुखना झील",
+     "वुलर झील",
+     "पैंगोंग त्सो",
+     "लोकटक झील"
+    ],
+    "en": [
+     "Sukhna lake",
+     "Wular lake",
+     "Pangong Tso",
+     "Loktak lake"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) लोकटक झील",
+    "en": "Correct answer: (D) Loktak lake"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Which day is observed on 25 January?",
+    "hi": "25 जनवरी को कौन-सा दिवस मनाया जाता है?"
+   },
+   "o": {
+    "hi": [
+     "राष्ट्रीय अंतरिक्ष दिवस",
+     "राष्ट्रीय गणित दिवस",
+     "राष्ट्रीय हथकरघा दिवस",
+     "राष्ट्रीय मतदाता दिवस"
+    ],
+    "en": [
+     "National Space Day",
+     "National Mathematics Day",
+     "National Handloom Day",
+     "National Voters' Day"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) राष्ट्रीय मतदाता दिवस",
+    "en": "Correct answer: (D) National Voters' Day"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The concept of 'Rule of Law' in the Indian Constitution is taken from:",
+    "hi": "भारतीय संविधान में 'विधि का शासन' की अवधारणा कहाँ से ली गई है?"
+   },
+   "o": {
+    "hi": [
+     "कनाडा",
+     "अमेरिका",
+     "ब्रिटेन",
+     "आयरलैंड"
+    ],
+    "en": [
+     "Canada",
+     "USA",
+     "Britain",
+     "Ireland"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) ब्रिटेन",
+    "en": "Correct answer: (C) Britain"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "The 'lead' in a pencil is actually made of:",
+    "hi": "पेंसिल की 'लेड' वास्तव में किससे बनी होती है?"
+   },
+   "o": {
+    "hi": [
+     "ग्रेफाइट",
+     "सीसा",
+     "चारकोल",
+     "सिलिकॉन"
+    ],
+    "en": [
+     "Graphite",
+     "Lead",
+     "Charcoal",
+     "Silicon"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) ग्रेफाइट",
+    "en": "Correct answer: (A) Graphite"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Raipur is the capital of which state?",
+    "hi": "रायपुर किस राज्य की राजधानी है?"
+   },
+   "o": {
+    "hi": [
+     "सिक्किम",
+     "मेघालय",
+     "छत्तीसगढ़",
+     "उत्तराखंड"
+    ],
+    "en": [
+     "Sikkim",
+     "Meghalaya",
+     "Chhattisgarh",
+     "Uttarakhand"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) छत्तीसगढ़",
+    "en": "Correct answer: (C) Chhattisgarh"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "The hill station Munnar is located in which state?",
+    "hi": "पर्वतीय स्थल मुन्नार किस राज्य में स्थित है?"
+   },
+   "o": {
+    "hi": [
+     "केरल",
+     "हिमाचल प्रदेश",
+     "महाराष्ट्र",
+     "तमिलनाडु"
+    ],
+    "en": [
+     "Kerala",
+     "Himachal Pradesh",
+     "Maharashtra",
+     "Tamil Nadu"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) केरल",
+    "en": "Correct answer: (A) Kerala"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Which club won the UEFA Champions League 2024-25 final in May 2025?",
+    "hi": "मई 2025 में UEFA चैंपियंस लीग 2024-25 का फ़ाइनल किस क्लब ने जीता?"
+   },
+   "o": {
+    "hi": [
+     "इंटर मिलान",
+     "बार्सिलोना",
+     "रियल मैड्रिड",
+     "पेरिस सेंट-जर्मेन"
+    ],
+    "en": [
+     "Inter Milan",
+     "Barcelona",
+     "Real Madrid",
+     "Paris Saint-Germain"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) पेरिस सेंट-जर्मेन",
+    "en": "Correct answer: (D) Paris Saint-Germain"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Which international day is observed on 1 December?",
+    "hi": "1 दिसंबर को कौन-सा अंतरराष्ट्रीय दिवस मनाया जाता है?"
+   },
+   "o": {
+    "hi": [
+     "पृथ्वी दिवस",
+     "विश्व एड्स दिवस",
+     "विश्व जल दिवस",
+     "अंतरराष्ट्रीय मातृभाषा दिवस"
+    ],
+    "en": [
+     "Earth Day",
+     "World AIDS Day",
+     "World Water Day",
+     "International Mother Language Day"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) विश्व एड्स दिवस",
+    "en": "Correct answer: (B) World AIDS Day"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "The words 'Socialist' and 'Secular' were added to the Preamble by the:",
+    "hi": "'समाजवादी' और 'पंथनिरपेक्ष' शब्द प्रस्तावना में किस संशोधन से जोड़े गए?"
+   },
+   "o": {
+    "hi": [
+     "42वाँ संशोधन",
+     "पहला संशोधन",
+     "44वाँ संशोधन",
+     "73वाँ संशोधन"
+    ],
+    "en": [
+     "42nd Amendment",
+     "1st Amendment",
+     "44th Amendment",
+     "73rd Amendment"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 42वाँ संशोधन",
+    "en": "Correct answer: (A) 42nd Amendment"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "The G20 Leaders' Summit 2025 was held in which country?",
+    "hi": "G20 शिखर सम्मेलन 2025 किस देश में आयोजित हुआ?"
+   },
+   "o": {
+    "hi": [
+     "ब्राज़ील",
+     "भारत",
+     "इंडोनेशिया",
+     "दक्षिण अफ्रीका"
+    ],
+    "en": [
+     "Brazil",
+     "India",
+     "Indonesia",
+     "South Africa"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) दक्षिण अफ्रीका",
+    "en": "Correct answer: (D) South Africa"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Who founded the Khudai Khidmatgar?",
+    "hi": "खुदाई खिदमतगार की स्थापना किसने की?"
+   },
+   "o": {
+    "hi": [
+     "खान अब्दुल गफ्फार खान",
+     "गोपाल कृष्ण गोखले",
+     "सुभाष चंद्र बोस",
+     "स्वामी विवेकानंद"
+    ],
+    "en": [
+     "Khan Abdul Ghaffar Khan",
+     "Gopal Krishna Gokhale",
+     "Subhas Chandra Bose",
+     "Swami Vivekananda"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) खान अब्दुल गफ्फार खान",
+    "en": "Correct answer: (A) Khan Abdul Ghaffar Khan"
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Who invented the telephone?",
+    "hi": "टेलीफ़ोन का आविष्कार किसने किया?"
+   },
+   "o": {
+    "hi": [
+     "जॉन लोगी बेयर्ड",
+     "जेम्स वाट",
+     "अलेक्ज़ेंडर ग्राहम बेल",
+     "थॉमस एडिसन"
+    ],
+    "en": [
+     "John Logie Baird",
+     "James Watt",
+     "Alexander Graham Bell",
+     "Thomas Edison"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) अलेक्ज़ेंडर ग्राहम बेल",
+    "en": "Correct answer: (C) Alexander Graham Bell"
    }
   },
   {
@@ -1154,14 +1667,14 @@
     "hi": [
      "चार",
      "तीन",
-     "पाँच",
-     "दो"
+     "दो",
+     "पाँच"
     ],
     "en": [
      "Four",
      "Three",
-     "Five",
-     "Two"
+     "Two",
+     "Five"
     ]
    },
    "sol": {
@@ -1172,622 +1685,109 @@
   {
    "s": "gk",
    "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Which club won the UEFA Champions League 2024-25 final in May 2025?",
-    "hi": "मई 2025 में UEFA चैंपियंस लीग 2024-25 का फ़ाइनल किस क्लब ने जीता?"
-   },
-   "o": {
-    "hi": [
-     "रियल मैड्रिड",
-     "इंटर मिलान",
-     "बार्सिलोना",
-     "पेरिस सेंट-जर्मेन"
-    ],
-    "en": [
-     "Real Madrid",
-     "Inter Milan",
-     "Barcelona",
-     "Paris Saint-Germain"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) पेरिस सेंट-जर्मेन",
-    "en": "Correct answer: (D) Paris Saint-Germain"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Krishnadevaraya was the most famous ruler of which empire?",
-    "hi": "कृष्णदेवराय किस साम्राज्य के सबसे प्रसिद्ध शासक थे?"
-   },
-   "o": {
-    "hi": [
-     "होयसल",
-     "काकतीय",
-     "चोल",
-     "विजयनगर"
-    ],
-    "en": [
-     "Hoysala",
-     "Kakatiya",
-     "Chola",
-     "Vijayanagara"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) विजयनगर",
-    "en": "Correct answer: (D) Vijayanagara"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Article 72 of the Indian Constitution is related to:",
-    "hi": "भारतीय संविधान का अनुच्छेद 72 किससे संबंधित है?"
-   },
-   "o": {
-    "hi": [
-     "भारत का नियंत्रक एवं महालेखा परीक्षक",
-     "निर्वाचन आयोग",
-     "राष्ट्रपति की क्षमादान शक्ति",
-     "वित्त आयोग"
-    ],
-    "en": [
-     "Comptroller and Auditor General of India",
-     "Election Commission",
-     "Pardoning power of the President",
-     "Finance Commission"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (C) राष्ट्रपति की क्षमादान शक्ति",
-    "en": "Correct answer: (C) Pardoning power of the President"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Raipur is the capital of which state?",
-    "hi": "रायपुर किस राज्य की राजधानी है?"
-   },
-   "o": {
-    "hi": [
-     "मेघालय",
-     "सिक्किम",
-     "उत्तराखंड",
-     "छत्तीसगढ़"
-    ],
-    "en": [
-     "Meghalaya",
-     "Sikkim",
-     "Uttarakhand",
-     "Chhattisgarh"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) छत्तीसगढ़",
-    "en": "Correct answer: (D) Chhattisgarh"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "The hill station Munnar is located in which state?",
-    "hi": "पर्वतीय स्थल मुन्नार किस राज्य में स्थित है?"
-   },
-   "o": {
-    "hi": [
-     "केरल",
-     "महाराष्ट्र",
-     "तमिलनाडु",
-     "हिमाचल प्रदेश"
-    ],
-    "en": [
-     "Kerala",
-     "Maharashtra",
-     "Tamil Nadu",
-     "Himachal Pradesh"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (A) केरल",
-    "en": "Correct answer: (A) Kerala"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
    "a": 1,
-   "q": {
-    "en": "The Strait of Gibraltar connects the Mediterranean Sea with the:",
-    "hi": "जिब्राल्टर जलडमरूमध्य भूमध्य सागर को किससे जोड़ता है?"
-   },
-   "o": {
-    "hi": [
-     "लाल सागर",
-     "अटलांटिक महासागर",
-     "काला सागर",
-     "हिंद महासागर"
-    ],
-    "en": [
-     "Red Sea",
-     "Atlantic Ocean",
-     "Black Sea",
-     "Indian Ocean"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (B) अटलांटिक महासागर",
-    "en": "Correct answer: (B) Atlantic Ocean"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "Which of the following lakes is located in Manipur?",
-    "hi": "निम्नलिखित में से कौन-सी झील मणिपुर में स्थित है?"
-   },
-   "o": {
-    "hi": [
-     "पैंगोंग त्सो",
-     "लोकटक झील",
-     "वुलर झील",
-     "सुखना झील"
-    ],
-    "en": [
-     "Pangong Tso",
-     "Loktak lake",
-     "Wular lake",
-     "Sukhna lake"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (B) लोकटक झील",
-    "en": "Correct answer: (B) Loktak lake"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "The 'lead' in a pencil is actually made of:",
-    "hi": "पेंसिल की 'लेड' वास्तव में किससे बनी होती है?"
-   },
-   "o": {
-    "hi": [
-     "ग्रेफाइट",
-     "सिलिकॉन",
-     "सीसा",
-     "चारकोल"
-    ],
-    "en": [
-     "Graphite",
-     "Silicon",
-     "Lead",
-     "Charcoal"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (A) ग्रेफाइट",
-    "en": "Correct answer: (A) Graphite"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "en": "What was the capital of the Kakatiyas?",
-    "hi": "काकतीय की राजधानी क्या थी?"
-   },
-   "o": {
-    "hi": [
-     "द्वारसमुद्र",
-     "वारंगल",
-     "मान्यखेट",
-     "हम्पी"
-    ],
-    "en": [
-     "Dwarasamudra",
-     "Warangal",
-     "Manyakheta",
-     "Hampi"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (B) वारंगल",
-    "en": "Correct answer: (B) Warangal"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "The body that recommends MSP for crops to the government is:",
-    "hi": "फसलों के MSP की सिफारिश सरकार को कौन-सी संस्था करती है?"
-   },
-   "o": {
-    "hi": [
-     "वित्त आयोग",
-     "भारतीय खाद्य निगम",
-     "नाबार्ड",
-     "कृषि लागत एवं मूल्य आयोग"
-    ],
-    "en": [
-     "Finance Commission",
-     "Food Corporation of India",
-     "NABARD",
-     "Commission for Agricultural Costs and Prices"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) कृषि लागत एवं मूल्य आयोग",
-    "en": "Correct answer: (D) Commission for Agricultural Costs and Prices"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 3,
    "q": {
     "en": "The energy stored in a dry cell is:",
     "hi": "शुष्क सेल में संचित ऊर्जा होती है:"
    },
    "o": {
     "hi": [
-     "ध्वनि ऊर्जा",
-     "नाभिकीय ऊर्जा",
      "गतिज ऊर्जा",
-     "रासायनिक ऊर्जा"
+     "रासायनिक ऊर्जा",
+     "नाभिकीय ऊर्जा",
+     "ध्वनि ऊर्जा"
     ],
     "en": [
-     "Sound energy",
-     "Nuclear energy",
      "Kinetic energy",
-     "Chemical energy"
+     "Chemical energy",
+     "Nuclear energy",
+     "Sound energy"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (D) रासायनिक ऊर्जा",
-    "en": "Correct answer: (D) Chemical energy"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Amjad Ali Khan is a maestro of the:",
-    "hi": "अमजद अली खान किस वाद्य के उस्ताद हैं?"
-   },
-   "o": {
-    "hi": [
-     "सरोद",
-     "सितार",
-     "तबला",
-     "शहनाई"
-    ],
-    "en": [
-     "Sarod",
-     "Sitar",
-     "Tabla",
-     "Shehnai"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (A) सरोद",
-    "en": "Correct answer: (A) Sarod"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "The G20 Leaders' Summit 2025 was held in which country?",
-    "hi": "G20 शिखर सम्मेलन 2025 किस देश में आयोजित हुआ?"
-   },
-   "o": {
-    "hi": [
-     "दक्षिण अफ्रीका",
-     "भारत",
-     "ब्राज़ील",
-     "इंडोनेशिया"
-    ],
-    "en": [
-     "South Africa",
-     "India",
-     "Brazil",
-     "Indonesia"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (A) दक्षिण अफ्रीका",
-    "en": "Correct answer: (A) South Africa"
+    "hi": "सही उत्तर: (B) रासायनिक ऊर्जा",
+    "en": "Correct answer: (B) Chemical energy"
    }
   },
   {
    "s": "gk",
    "d": "m",
    "a": 2,
-   "q": {
-    "en": "The concept of 'Rule of Law' in the Indian Constitution is taken from:",
-    "hi": "भारतीय संविधान में 'विधि का शासन' की अवधारणा कहाँ से ली गई है?"
-   },
-   "o": {
-    "hi": [
-     "आयरलैंड",
-     "अमेरिका",
-     "ब्रिटेन",
-     "कनाडा"
-    ],
-    "en": [
-     "Ireland",
-     "USA",
-     "Britain",
-     "Canada"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (C) ब्रिटेन",
-    "en": "Correct answer: (C) Britain"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 0,
    "q": {
     "en": "Loudness of sound is measured in:",
     "hi": "ध्वनि की प्रबलता किसमें मापी जाती है?"
    },
    "o": {
     "hi": [
-     "डेसिबल",
+     "हर्ट्ज़",
      "न्यूटन",
-     "पास्कल",
-     "हर्ट्ज़"
+     "डेसिबल",
+     "पास्कल"
     ],
     "en": [
-     "Decibel",
+     "Hertz",
      "Newton",
-     "Pascal",
-     "Hertz"
+     "Decibel",
+     "Pascal"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (A) डेसिबल",
-    "en": "Correct answer: (A) Decibel"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Which international day is observed on 1 December?",
-    "hi": "1 दिसंबर को कौन-सा अंतरराष्ट्रीय दिवस मनाया जाता है?"
-   },
-   "o": {
-    "hi": [
-     "पृथ्वी दिवस",
-     "विश्व जल दिवस",
-     "अंतरराष्ट्रीय मातृभाषा दिवस",
-     "विश्व एड्स दिवस"
-    ],
-    "en": [
-     "Earth Day",
-     "World Water Day",
-     "International Mother Language Day",
-     "World AIDS Day"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) विश्व एड्स दिवस",
-    "en": "Correct answer: (D) World AIDS Day"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Who founded the Khudai Khidmatgar?",
-    "hi": "खुदाई खिदमतगार की स्थापना किसने की?"
-   },
-   "o": {
-    "hi": [
-     "खान अब्दुल गफ्फार खान",
-     "स्वामी विवेकानंद",
-     "गोपाल कृष्ण गोखले",
-     "सुभाष चंद्र बोस"
-    ],
-    "en": [
-     "Khan Abdul Ghaffar Khan",
-     "Swami Vivekananda",
-     "Gopal Krishna Gokhale",
-     "Subhas Chandra Bose"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (A) खान अब्दुल गफ्फार खान",
-    "en": "Correct answer: (A) Khan Abdul Ghaffar Khan"
+    "hi": "सही उत्तर: (C) डेसिबल",
+    "en": "Correct answer: (C) Decibel"
    }
   },
   {
    "s": "gk",
    "d": "m",
    "a": 1,
-   "q": {
-    "en": "The words 'Socialist' and 'Secular' were added to the Preamble by the:",
-    "hi": "'समाजवादी' और 'पंथनिरपेक्ष' शब्द प्रस्तावना में किस संशोधन से जोड़े गए?"
-   },
-   "o": {
-    "hi": [
-     "73वाँ संशोधन",
-     "42वाँ संशोधन",
-     "पहला संशोधन",
-     "44वाँ संशोधन"
-    ],
-    "en": [
-     "73rd Amendment",
-     "42nd Amendment",
-     "1st Amendment",
-     "44th Amendment"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (B) 42वाँ संशोधन",
-    "en": "Correct answer: (B) 42nd Amendment"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "en": "Which metal is commonly used to make the filament of an electric bulb?",
-    "hi": "विद्युत बल्ब का तंतु (फिलामेंट) बनाने में सामान्यतः किस धातु का प्रयोग होता है?"
-   },
-   "o": {
-    "hi": [
-     "नाइक्रोम",
-     "टंगस्टन",
-     "एल्युमिनियम",
-     "तांबा"
-    ],
-    "en": [
-     "Nichrome",
-     "Tungsten",
-     "Aluminium",
-     "Copper"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (B) टंगस्टन",
-    "en": "Correct answer: (B) Tungsten"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "en": "Teflon is a polymer of:",
-    "hi": "टेफ़्लॉन किसका बहुलक है?"
-   },
-   "o": {
-    "hi": [
-     "टेट्राफ़्लुओरोएथिलीन",
-     "स्टाइरीन",
-     "आइसोप्रीन",
-     "विनाइल क्लोराइड"
-    ],
-    "en": [
-     "Tetrafluoroethylene",
-     "Styrene",
-     "Isoprene",
-     "Vinyl chloride"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (A) टेट्राफ़्लुओरोएथिलीन",
-    "en": "Correct answer: (A) Tetrafluoroethylene"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 2,
    "q": {
     "en": "A bank that is the lender of last resort in India is:",
     "hi": "भारत में 'अंतिम ऋणदाता' कौन-सा बैंक है?"
    },
    "o": {
     "hi": [
-     "भारतीय स्टेट बैंक",
      "नाबार्ड",
      "भारतीय रिज़र्व बैंक",
-     "एक्ज़िम बैंक"
+     "एक्ज़िम बैंक",
+     "भारतीय स्टेट बैंक"
     ],
     "en": [
-     "State Bank of India",
      "NABARD",
      "Reserve Bank of India",
-     "Exim Bank"
+     "Exim Bank",
+     "State Bank of India"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) भारतीय रिज़र्व बैंक",
-    "en": "Correct answer: (C) Reserve Bank of India"
+    "hi": "सही उत्तर: (B) भारतीय रिज़र्व बैंक",
+    "en": "Correct answer: (B) Reserve Bank of India"
    }
   },
   {
    "s": "gk",
    "d": "m",
-   "a": 0,
+   "a": 1,
    "q": {
-    "en": "Which day is observed on 25 January?",
-    "hi": "25 जनवरी को कौन-सा दिवस मनाया जाता है?"
+    "en": "Teflon is a polymer of:",
+    "hi": "टेफ़्लॉन किसका बहुलक है?"
    },
    "o": {
     "hi": [
-     "राष्ट्रीय मतदाता दिवस",
-     "राष्ट्रीय हथकरघा दिवस",
-     "राष्ट्रीय गणित दिवस",
-     "राष्ट्रीय अंतरिक्ष दिवस"
+     "विनाइल क्लोराइड",
+     "टेट्राफ़्लुओरोएथिलीन",
+     "स्टाइरीन",
+     "आइसोप्रीन"
     ],
     "en": [
-     "National Voters' Day",
-     "National Handloom Day",
-     "National Mathematics Day",
-     "National Space Day"
+     "Vinyl chloride",
+     "Tetrafluoroethylene",
+     "Styrene",
+     "Isoprene"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (A) राष्ट्रीय मतदाता दिवस",
-    "en": "Correct answer: (A) National Voters' Day"
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "en": "Who invented the telephone?",
-    "hi": "टेलीफ़ोन का आविष्कार किसने किया?"
-   },
-   "o": {
-    "hi": [
-     "थॉमस एडिसन",
-     "जॉन लोगी बेयर्ड",
-     "अलेक्ज़ेंडर ग्राहम बेल",
-     "जेम्स वाट"
-    ],
-    "en": [
-     "Thomas Edison",
-     "John Logie Baird",
-     "Alexander Graham Bell",
-     "James Watt"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (C) अलेक्ज़ेंडर ग्राहम बेल",
-    "en": "Correct answer: (C) Alexander Graham Bell"
+    "hi": "सही उत्तर: (B) टेट्राफ़्लुओरोएथिलीन",
+    "en": "Correct answer: (B) Tetrafluoroethylene"
    }
   },
   {
@@ -1802,14 +1802,14 @@
     "hi": [
      "Blame",
      "Protect",
-     "Attack",
-     "Ignore"
+     "Ignore",
+     "Attack"
     ],
     "en": [
      "Blame",
      "Protect",
-     "Attack",
-     "Ignore"
+     "Ignore",
+     "Attack"
     ]
    },
    "sol": {
@@ -1828,14 +1828,14 @@
    "o": {
     "hi": [
      "Refuse",
-     "Welcome",
      "Approve",
+     "Welcome",
      "Accept"
     ],
     "en": [
      "Refuse",
-     "Welcome",
      "Approve",
+     "Welcome",
      "Accept"
     ]
    },
@@ -1847,55 +1847,55 @@
   {
    "s": "en",
    "d": "m",
-   "a": 2,
+   "a": 3,
    "q": {
     "en": "Select the most appropriate antonym of the given word.\nWild",
     "hi": "Select the most appropriate antonym of the given word.\nWild"
    },
    "o": {
     "hi": [
-     "Fierce",
+     "Savage",
      "Free",
-     "Tame",
-     "Savage"
+     "Fierce",
+     "Tame"
     ],
     "en": [
-     "Fierce",
+     "Savage",
      "Free",
-     "Tame",
-     "Savage"
+     "Fierce",
+     "Tame"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) Tame",
-    "en": "Correct answer: (C) Tame"
+    "hi": "सही उत्तर: (D) Tame",
+    "en": "Correct answer: (D) Tame"
    }
   },
   {
    "s": "en",
    "d": "m",
-   "a": 2,
+   "a": 0,
    "q": {
     "en": "Select the most appropriate antonym of the given word.\nLazy",
     "hi": "Select the most appropriate antonym of the given word.\nLazy"
    },
    "o": {
     "hi": [
-     "Slow",
-     "Sleepy",
      "Industrious",
-     "Idle"
+     "Slow",
+     "Idle",
+     "Sleepy"
     ],
     "en": [
-     "Slow",
-     "Sleepy",
      "Industrious",
-     "Idle"
+     "Slow",
+     "Idle",
+     "Sleepy"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) Industrious",
-    "en": "Correct answer: (C) Industrious"
+    "hi": "सही उत्तर: (A) Industrious",
+    "en": "Correct answer: (A) Industrious"
    }
   },
   {
@@ -1908,16 +1908,16 @@
    },
    "o": {
     "hi": [
-     "Feeling sad and depressed",
+     "To rain very heavily",
      "Secretly; in private",
      "Completely in love",
-     "To rain very heavily"
+     "Feeling sad and depressed"
     ],
     "en": [
-     "Feeling sad and depressed",
+     "To rain very heavily",
      "Secretly; in private",
      "Completely in love",
-     "To rain very heavily"
+     "Feeling sad and depressed"
     ]
    },
    "sol": {
@@ -1935,15 +1935,15 @@
    },
    "o": {
     "hi": [
-     "To find a hidden meaning",
-     "To run away",
      "To stop working for the day",
+     "To run away",
+     "To find a hidden meaning",
      "To get the most attention and praise"
     ],
     "en": [
-     "To find a hidden meaning",
-     "To run away",
      "To stop working for the day",
+     "To run away",
+     "To find a hidden meaning",
      "To get the most attention and praise"
     ]
    },
@@ -1955,28 +1955,28 @@
   {
    "s": "en",
    "d": "m",
-   "a": 0,
+   "a": 3,
    "q": {
     "en": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who catches fish",
     "hi": "Select the option that can be used as a one-word substitute for the given group of words.\nA person who catches fish"
    },
    "o": {
     "hi": [
-     "Fisherman",
-     "Sculptor",
      "Dermatologist",
-     "Telescope"
+     "Telescope",
+     "Sculptor",
+     "Fisherman"
     ],
     "en": [
-     "Fisherman",
-     "Sculptor",
      "Dermatologist",
-     "Telescope"
+     "Telescope",
+     "Sculptor",
+     "Fisherman"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (A) Fisherman",
-    "en": "Correct answer: (A) Fisherman"
+    "hi": "सही उत्तर: (D) Fisherman",
+    "en": "Correct answer: (D) Fisherman"
    }
   },
   {
@@ -1989,48 +1989,21 @@
    },
    "o": {
     "hi": [
-     "Chemist",
-     "Cartographer",
      "Sculptor",
-     "Winery"
+     "Cartographer",
+     "Winery",
+     "Chemist"
     ],
     "en": [
-     "Chemist",
-     "Cartographer",
      "Sculptor",
-     "Winery"
+     "Cartographer",
+     "Winery",
+     "Chemist"
     ]
    },
    "sol": {
     "hi": "सही उत्तर: (B) Cartographer",
     "en": "Correct answer: (B) Cartographer"
-   }
-  },
-  {
-   "s": "en",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "en": "Select the correctly spelt word.",
-    "hi": "Select the correctly spelt word."
-   },
-   "o": {
-    "hi": [
-     "buseness",
-     "businness",
-     "bosiness",
-     "business"
-    ],
-    "en": [
-     "buseness",
-     "businness",
-     "bosiness",
-     "business"
-    ]
-   },
-   "sol": {
-    "hi": "सही उत्तर: (D) business",
-    "en": "Correct answer: (D) business"
    }
   },
   {
@@ -2043,21 +2016,48 @@
    },
    "o": {
     "hi": [
-     "scissorrs",
-     "sccissors",
+     "buseness",
+     "bosiness",
+     "business",
+     "businness"
+    ],
+    "en": [
+     "buseness",
+     "bosiness",
+     "business",
+     "businness"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) business",
+    "en": "Correct answer: (C) business"
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Select the correctly spelt word.",
+    "hi": "Select the correctly spelt word."
+   },
+   "o": {
+    "hi": [
      "scissors",
+     "sccissors",
+     "scissorrs",
      "scessors"
     ],
     "en": [
-     "scissorrs",
-     "sccissors",
      "scissors",
+     "sccissors",
+     "scissorrs",
      "scessors"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) scissors",
-    "en": "Correct answer: (C) scissors"
+    "hi": "सही उत्तर: (A) scissors",
+    "en": "Correct answer: (A) scissors"
    }
   },
   {
@@ -2152,15 +2152,15 @@
    "o": {
     "hi": [
      "by",
-     "from",
+     "since",
      "for",
-     "since"
+     "from"
     ],
     "en": [
      "by",
-     "from",
+     "since",
      "for",
-     "since"
+     "from"
     ]
    },
    "sol": {
@@ -2171,82 +2171,82 @@
   {
    "s": "en",
    "d": "m",
-   "a": 2,
+   "a": 0,
    "q": {
     "en": "Select the most appropriate option to fill in the blank.\nHe has a good knowledge ______ history.",
     "hi": "Select the most appropriate option to fill in the blank.\nHe has a good knowledge ______ history."
    },
    "o": {
     "hi": [
-     "in",
-     "about",
      "of",
-     "on"
+     "about",
+     "on",
+     "in"
     ],
     "en": [
-     "in",
-     "about",
      "of",
-     "on"
+     "about",
+     "on",
+     "in"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) of",
-    "en": "Correct answer: (C) of"
+    "hi": "सही उत्तर: (A) of",
+    "en": "Correct answer: (A) of"
    }
   },
   {
    "s": "en",
    "d": "m",
-   "a": 3,
+   "a": 1,
    "q": {
     "en": "Select the most appropriate option to fill in the blank.\nHe was absent ______ school yesterday.",
     "hi": "Select the most appropriate option to fill in the blank.\nHe was absent ______ school yesterday."
    },
    "o": {
     "hi": [
-     "in",
      "to",
+     "from",
      "at",
-     "from"
+     "in"
     ],
     "en": [
-     "in",
      "to",
+     "from",
      "at",
-     "from"
+     "in"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (D) from",
-    "en": "Correct answer: (D) from"
+    "hi": "सही उत्तर: (B) from",
+    "en": "Correct answer: (B) from"
    }
   },
   {
    "s": "en",
    "d": "m",
-   "a": 0,
+   "a": 2,
    "q": {
     "en": "Select the most appropriate option that can substitute the part in square brackets in the given sentence. If no substitution is required, select 'No improvement'.\nI [am knowing] the answer.",
     "hi": "Select the most appropriate option that can substitute the part in square brackets in the given sentence. If no substitution is required, select 'No improvement'.\nI [am knowing] the answer."
    },
    "o": {
     "hi": [
-     "know",
      "knew",
      "have know",
+     "know",
      "No improvement"
     ],
     "en": [
-     "know",
      "knew",
      "have know",
+     "know",
      "No improvement"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (A) know",
-    "en": "Correct answer: (A) know"
+    "hi": "सही उत्तर: (C) know",
+    "en": "Correct answer: (C) know"
    }
   },
   {
@@ -2260,14 +2260,14 @@
    "o": {
     "hi": [
      "live in",
-     "living at",
      "lived on",
+     "living at",
      "No improvement"
     ],
     "en": [
      "live in",
-     "living at",
      "lived on",
+     "living at",
      "No improvement"
     ]
    },
@@ -2279,55 +2279,55 @@
   {
    "s": "en",
    "d": "m",
-   "a": 2,
+   "a": 1,
    "q": {
     "en": "Select the option that expresses the given sentence in passive voice.\nThe teacher was checking the copies.",
     "hi": "Select the option that expresses the given sentence in passive voice.\nThe teacher was checking the copies."
    },
    "o": {
     "hi": [
-     "The copies had been checked by the teacher.",
      "The copies are being checked by the teacher.",
      "The copies were being checked by the teacher.",
-     "The copies were checked by the teacher."
+     "The copies were checked by the teacher.",
+     "The copies had been checked by the teacher."
     ],
     "en": [
-     "The copies had been checked by the teacher.",
      "The copies are being checked by the teacher.",
      "The copies were being checked by the teacher.",
-     "The copies were checked by the teacher."
+     "The copies were checked by the teacher.",
+     "The copies had been checked by the teacher."
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) The copies were being checked by the teacher.",
-    "en": "Correct answer: (C) The copies were being checked by the teacher."
+    "hi": "सही उत्तर: (B) The copies were being checked by the teacher.",
+    "en": "Correct answer: (B) The copies were being checked by the teacher."
    }
   },
   {
    "s": "en",
    "d": "m",
-   "a": 1,
+   "a": 2,
    "q": {
     "en": "Select the option that expresses the given sentence in indirect speech.\nThe boy said, \"I was watching TV.\"",
     "hi": "Select the option that expresses the given sentence in indirect speech.\nThe boy said, \"I was watching TV.\""
    },
    "o": {
     "hi": [
+     "The boy said that I had been watching TV.",
      "The boy said that he was watching TV now.",
      "The boy said that he had been watching TV.",
-     "The boy said that he is watching TV.",
-     "The boy said that I had been watching TV."
+     "The boy said that he is watching TV."
     ],
     "en": [
+     "The boy said that I had been watching TV.",
      "The boy said that he was watching TV now.",
      "The boy said that he had been watching TV.",
-     "The boy said that he is watching TV.",
-     "The boy said that I had been watching TV."
+     "The boy said that he is watching TV."
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (B) The boy said that he had been watching TV.",
-    "en": "Correct answer: (B) The boy said that he had been watching TV."
+    "hi": "सही उत्तर: (C) The boy said that he had been watching TV.",
+    "en": "Correct answer: (C) The boy said that he had been watching TV."
    }
   },
   {
@@ -2341,15 +2341,15 @@
    "o": {
     "hi": [
      "carries",
+     "carried",
      "carrying",
-     "carry",
-     "carried"
+     "carry"
     ],
     "en": [
      "carries",
+     "carried",
      "carrying",
-     "carry",
-     "carried"
+     "carry"
     ]
    },
    "sol": {
@@ -2360,7 +2360,7 @@
   {
    "s": "en",
    "d": "m",
-   "a": 3,
+   "a": 2,
    "q": {
     "en": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 2.\nThe Indian Railways is one of the largest railway networks in the world. Every day it (1)______ crores of passengers and huge amounts of goods. Trains connect big cities with small (2)______ in every part of the country. For poor people, train travel is the cheapest way to (3)______ long distances. In recent years many stations have been modernised and new fast trains have been (4)______. Passengers should keep the trains clean and should not (5)______ public property.",
     "hi": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 2.\nThe Indian Railways is one of the largest railway networks in the world. Every day it (1)______ crores of passengers and huge amounts of goods. Trains connect big cities with small (2)______ in every part of the country. For poor people, train travel is the cheapest way to (3)______ long distances. In recent years many stations have been modernised and new fast trains have been (4)______. Passengers should keep the trains clean and should not (5)______ public property."
@@ -2369,100 +2369,100 @@
     "hi": [
      "teams",
      "tunes",
-     "tons",
-     "towns"
+     "towns",
+     "tons"
     ],
     "en": [
      "teams",
      "tunes",
-     "tons",
-     "towns"
+     "towns",
+     "tons"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (D) towns",
-    "en": "Correct answer: (D) towns"
+    "hi": "सही उत्तर: (C) towns",
+    "en": "Correct answer: (C) towns"
    }
   },
   {
    "s": "en",
    "d": "m",
-   "a": 2,
+   "a": 3,
    "q": {
     "en": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 3.\nThe Indian Railways is one of the largest railway networks in the world. Every day it (1)______ crores of passengers and huge amounts of goods. Trains connect big cities with small (2)______ in every part of the country. For poor people, train travel is the cheapest way to (3)______ long distances. In recent years many stations have been modernised and new fast trains have been (4)______. Passengers should keep the trains clean and should not (5)______ public property.",
     "hi": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 3.\nThe Indian Railways is one of the largest railway networks in the world. Every day it (1)______ crores of passengers and huge amounts of goods. Trains connect big cities with small (2)______ in every part of the country. For poor people, train travel is the cheapest way to (3)______ long distances. In recent years many stations have been modernised and new fast trains have been (4)______. Passengers should keep the trains clean and should not (5)______ public property."
    },
    "o": {
     "hi": [
-     "uncover",
      "recover",
-     "cover",
-     "discover"
+     "discover",
+     "uncover",
+     "cover"
     ],
     "en": [
-     "uncover",
      "recover",
-     "cover",
-     "discover"
+     "discover",
+     "uncover",
+     "cover"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) cover",
-    "en": "Correct answer: (C) cover"
+    "hi": "सही उत्तर: (D) cover",
+    "en": "Correct answer: (D) cover"
    }
   },
   {
    "s": "en",
    "d": "m",
-   "a": 2,
+   "a": 1,
    "q": {
     "en": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 4.\nThe Indian Railways is one of the largest railway networks in the world. Every day it (1)______ crores of passengers and huge amounts of goods. Trains connect big cities with small (2)______ in every part of the country. For poor people, train travel is the cheapest way to (3)______ long distances. In recent years many stations have been modernised and new fast trains have been (4)______. Passengers should keep the trains clean and should not (5)______ public property.",
     "hi": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 4.\nThe Indian Railways is one of the largest railway networks in the world. Every day it (1)______ crores of passengers and huge amounts of goods. Trains connect big cities with small (2)______ in every part of the country. For poor people, train travel is the cheapest way to (3)______ long distances. In recent years many stations have been modernised and new fast trains have been (4)______. Passengers should keep the trains clean and should not (5)______ public property."
    },
    "o": {
     "hi": [
-     "induced",
      "produced",
      "introduced",
-     "reduced"
+     "reduced",
+     "induced"
     ],
     "en": [
-     "induced",
      "produced",
      "introduced",
-     "reduced"
+     "reduced",
+     "induced"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (C) introduced",
-    "en": "Correct answer: (C) introduced"
+    "hi": "सही उत्तर: (B) introduced",
+    "en": "Correct answer: (B) introduced"
    }
   },
   {
    "s": "en",
    "d": "m",
-   "a": 0,
+   "a": 3,
    "q": {
     "en": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 5.\nThe Indian Railways is one of the largest railway networks in the world. Every day it (1)______ crores of passengers and huge amounts of goods. Trains connect big cities with small (2)______ in every part of the country. For poor people, train travel is the cheapest way to (3)______ long distances. In recent years many stations have been modernised and new fast trains have been (4)______. Passengers should keep the trains clean and should not (5)______ public property.",
     "hi": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in blank number 5.\nThe Indian Railways is one of the largest railway networks in the world. Every day it (1)______ crores of passengers and huge amounts of goods. Trains connect big cities with small (2)______ in every part of the country. For poor people, train travel is the cheapest way to (3)______ long distances. In recent years many stations have been modernised and new fast trains have been (4)______. Passengers should keep the trains clean and should not (5)______ public property."
    },
    "o": {
     "hi": [
-     "damage",
+     "manage",
      "package",
      "image",
-     "manage"
+     "damage"
     ],
     "en": [
-     "damage",
+     "manage",
      "package",
      "image",
-     "manage"
+     "damage"
     ]
    },
    "sol": {
-    "hi": "सही उत्तर: (A) damage",
-    "en": "Correct answer: (A) damage"
+    "hi": "सही उत्तर: (D) damage",
+    "en": "Correct answer: (D) damage"
    }
   }
  ]

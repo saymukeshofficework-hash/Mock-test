@@ -1261,7 +1261,7 @@ const UI = {
 					}</span><span class="rtag ${tag}">${tl}</span></summary>
    <div class="rqtext">${item.q[lang]}</div>
    ${opts}
-   <div class="rsol"><b>${u.solution}</b> ${item.sol[lang]}</div>
+   ${item.sol ? `<div class="rsol"><b>${u.solution}</b> ${item.sol[lang] || item.sol.en || ""}</div>` : ""}
   </details>`;
 				});
 
