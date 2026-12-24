@@ -707,21 +707,21 @@
    "d": "m",
    "a": 2,
    "q": {
-    "en": "The general formula of alkanes is:",
-    "hi": "ऐल्केन का सामान्य सूत्र क्या है?"
+    "en": "The general formula of alkynes (one triple bond) is:",
+    "hi": "ऐल्काइन (एक त्रिबंध वाले) का सामान्य सूत्र है:"
    },
    "o": {
     "hi": [
-     "CnH2n",
      "CnHn",
      "CnH2n+2",
-     "CnH2n−2"
+     "CnH2n−2",
+     "CnH2n"
     ],
     "en": [
-     "CnH2n",
      "CnHn",
      "CnH2n+2",
-     "CnH2n−2"
+     "CnH2n−2",
+     "CnH2n"
     ]
    }
   },
@@ -1374,21 +1374,21 @@
    "d": "m",
    "a": 3,
    "q": {
-    "en": "Three bells toll at intervals of 8, 12 and 30 seconds respectively. If they toll together at 8:00 a.m., how many times will they toll together in the next 1 hour(s)?",
-    "hi": "तीन घंटियाँ क्रमशः 8, 12 और 30 सेकंड के अंतराल पर बजती हैं। यदि वे सुबह 8:00 बजे एक साथ बजती हैं, तो अगले 1 घंटे में वे कितनी बार एक साथ बजेंगी?"
+    "en": "Three bells toll at intervals of 9, 12 and 16 seconds respectively. If they toll together at 8:00 a.m., how many times will they toll together in the next 3 hours?",
+    "hi": "तीन घंटियाँ क्रमशः 9, 12 और 16 सेकंड के अंतराल पर बजती हैं। यदि वे सुबह 8:00 बजे एक साथ बजती हैं, तो अगले 3 घंटे में वे कितनी बार एक साथ बजेंगी?"
    },
    "o": {
     "hi": [
-     "15",
-     "29",
-     "31",
-     "30"
+     "74",
+     "76",
+     "37",
+     "75"
     ],
     "en": [
-     "15",
-     "29",
-     "31",
-     "30"
+     "74",
+     "76",
+     "37",
+     "75"
     ]
    }
   },
@@ -1397,21 +1397,21 @@
    "d": "h",
    "a": 2,
    "q": {
-    "en": "Two pipes A and B can fill a tank in 15 hours and 30 hours respectively, while pipe C can empty the full tank in 30 hours. If all three are opened together, in how many hours will the tank be filled?",
-    "hi": "दो पाइप A और B एक टंकी को क्रमशः 15 घंटे और 30 घंटे में भर सकते हैं, जबकि पाइप C भरी टंकी को 30 घंटे में खाली कर सकता है। यदि तीनों एक साथ खोले जाएँ, तो टंकी कितने घंटे में भरेगी?"
+    "en": "Two pipes A and B can fill a tank in 8 hours and 12 hours respectively, while pipe C can empty the full tank in 12 hours. If all three are opened together, in how many hours will the tank be filled?",
+    "hi": "दो पाइप A और B एक टंकी को क्रमशः 8 घंटे और 12 घंटे में भर सकते हैं, जबकि पाइप C भरी टंकी को 12 घंटे में खाली कर सकता है। यदि तीनों एक साथ खोले जाएँ, तो टंकी कितने घंटे में भरेगी?"
    },
    "o": {
     "hi": [
+     "4.8 घंटे",
      "10 घंटे",
-     "16 घंटे",
-     "15 घंटे",
-     "17 घंटे"
+     "8 घंटे",
+     "9 घंटे"
     ],
     "en": [
+     "4.8 hours",
      "10 hours",
-     "16 hours",
-     "15 hours",
-     "17 hours"
+     "8 hours",
+     "9 hours"
     ]
    }
   },
