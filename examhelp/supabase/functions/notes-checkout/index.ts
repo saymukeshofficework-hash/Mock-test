@@ -147,6 +147,41 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     downloadName: "",
     title: "SSC CGL टियर-1 — 25 मॉक टेस्ट / SSC CGL Tier-I — 25 Mock Tests",
   },
+  "rrbpara-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "rrbpara", // private bucket "tests": rrbpara/02.json … rrbpara/25.json; test 1 is public
+    downloadName: "",
+    title: "RRB पैरामेडिकल (नर्सिंग सुपरिंटेंडेंट) — 25 मॉक टेस्ट / RRB Paramedical (Nursing Superintendent) — 25 Mock Tests",
+  },
+  "sscchsl-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "sscchsl", // private bucket "tests": sscchsl/02.json … sscchsl/25.json; test 1 is public
+    downloadName: "",
+    title: "SSC CHSL टियर-1 — 25 मॉक टेस्ट / SSC CHSL Tier-I — 25 Mock Tests",
+  },
+  "forest-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "forest", // private bucket "tests": forest/02.json … forest/25.json; test 1 is public
+    downloadName: "",
+    title: "MP वनरक्षक / जेल प्रहरी — 25 मॉक टेस्ट / MP Forest Guard / Jail Prahari — 25 Mock Tests",
+  },
+  "tetv3-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "tetv3", // private bucket "tests": tetv3/02.json … tetv3/25.json; test 1 is public
+    downloadName: "",
+    title: "MP TET वर्ग-3 — 25 मॉक टेस्ट / MP TET Varg-3 — 25 Mock Tests",
+  },
+  "tetv2-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "tetv2", // private bucket "tests": tetv2/02.json … tetv2/25.json; test 1 is public
+    downloadName: "",
+    title: "MP TET वर्ग-2 — 25 मॉक टेस्ट / MP TET Varg-2 — 25 Mock Tests",
+  },
   "sscmts-tests": {
     amount: 9900,
     kind: "tests",
