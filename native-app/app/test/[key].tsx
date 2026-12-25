@@ -343,6 +343,13 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   useEffect(() => { scroller.current?.scrollTo({ y: 0, animated: false }); }, [cur]);
 
   const q = test.questions[cur]!;
+  // The subject strip keeps the running subject's name in view.
+  const tabs = useRef<ScrollView>(null);
+  const tabX = useRef<number[]>([]);
+  useEffect(() => {
+    const id = setTimeout(() => tabs.current?.scrollTo({ x: Math.max(0, (tabX.current[q.section] ?? 0) - space.lg), animated: true }), 50);
+    return () => clearTimeout(id);
+  }, [q.section, lang]);
   const states = useMemo(() => test.questions.map((_, i) => qState(answers[i] !== null && answers[i] !== undefined, !!visited[i], !!marked[i])), [answers, visited, marked, test.questions]);
   const counts = useMemo(() => ({
     answered: answers.filter((a) => a !== null && a !== undefined).length,
@@ -433,13 +440,13 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
       </View>
 
       {test.sections.length > 1 ? (
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, borderBottomWidth: 1, borderBottomColor: c.border, backgroundColor: c.card }} contentContainerStyle={{ paddingHorizontal: space.sm }}>
+        <ScrollView ref={tabs} horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, flexShrink: 0, borderBottomWidth: 1, borderBottomColor: c.border, backgroundColor: c.card }} contentContainerStyle={{ paddingHorizontal: space.sm }}>
           {test.sections.map((_, si) => {
             if (partSections && !partSections.includes(si)) return null;
             const firstQ = test.questions.findIndex((x) => x.section === si);
             const active = q.section === si;
             return (
-              <Pressable key={si} onPress={() => firstQ >= 0 && go(firstQ)} style={{ paddingHorizontal: 12, paddingVertical: 10, borderBottomWidth: 3, borderBottomColor: active ? c.accent : "transparent" }}>
+              <Pressable key={si} onLayout={(e) => { tabX.current[si] = e.nativeEvent.layout.x; }} onPress={() => firstQ >= 0 && go(firstQ)} style={{ paddingHorizontal: 12, paddingVertical: 10, borderBottomWidth: 3, borderBottomColor: active ? c.accent : "transparent" }}>
                 <Txt w={active ? "semibold" : "regular"} size={13} color={active ? c.accent : c.muted}>{sectionName(si)}</Txt>
               </Pressable>
             );
