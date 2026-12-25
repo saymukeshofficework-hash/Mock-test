@@ -1,0 +1,2795 @@
+{
+ "test": 1,
+ "exam": "ssc-chsl",
+ "title": {
+  "hi": "SSC CHSL टियर-1 — मॉक टेस्ट 1",
+  "en": "SSC CHSL Tier-I — Mock Test 1"
+ },
+ "minutes": 60,
+ "marks": {
+  "c": 2,
+  "w": -0.5
+ },
+ "sections": [
+  {
+   "key": "en",
+   "label": {
+    "hi": "अंग्रेज़ी भाषा",
+    "en": "English Language"
+   }
+  },
+  {
+   "key": "re",
+   "label": {
+    "hi": "सामान्य बुद्धि",
+    "en": "General Intelligence"
+   }
+  },
+  {
+   "key": "qa",
+   "label": {
+    "hi": "मात्रात्मक योग्यता",
+    "en": "Quantitative Aptitude"
+   }
+  },
+  {
+   "key": "ga",
+   "label": {
+    "hi": "सामान्य जागरूकता",
+    "en": "General Awareness"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "d": "e",
+   "a": 1,
+   "q": {
+    "en": "Identify the segment that contains a grammatical error:\nNeither the canal engineers / nor the irrigation officer / have submitted the / revised river survey.",
+    "hi": "Identify the segment that contains a grammatical error:\nNeither the canal engineers / nor the irrigation officer / have submitted the / revised river survey."
+   },
+   "o": {
+    "en": [
+     "Neither the canal engineers",
+     "have submitted the",
+     "nor the irrigation officer",
+     "revised river survey."
+    ],
+    "hi": [
+     "Neither the canal engineers",
+     "have submitted the",
+     "nor the irrigation officer",
+     "revised river survey."
+    ]
+   },
+   "sol": {
+    "en": "With 'neither...nor', the verb agrees with the nearer subject ('the irrigation officer', singular), so 'has submitted' should be used instead of 'have submitted'.",
+    "hi": "'Neither...nor' के साथ क्रिया निकटतम कर्ता ('the irrigation officer', एकवचन) के अनुसार आती है, अतः 'have submitted' के स्थान पर 'has submitted' होना चाहिए।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Identify the segment that contains a grammatical error:\nBy the time the monsoon arrived, / the villagers already / had dug three / check dams across the stream.",
+    "hi": "Identify the segment that contains a grammatical error:\nBy the time the monsoon arrived, / the villagers already / had dug three / check dams across the stream."
+   },
+   "o": {
+    "en": [
+     "By the time the monsoon arrived,",
+     "the villagers already",
+     "had dug three",
+     "check dams across the stream."
+    ],
+    "hi": [
+     "By the time the monsoon arrived,",
+     "the villagers already",
+     "had dug three",
+     "check dams across the stream."
+    ]
+   },
+   "sol": {
+    "en": "The adverb 'already' should be placed between the auxiliary 'had' and the past participle 'dug', reading 'had already dug'.",
+    "hi": "क्रिया-विशेषण 'already' का सही स्थान सहायक क्रिया 'had' और मुख्य क्रिया 'dug' के बीच होता है, अर्थात् 'had already dug'।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Choose the most appropriate word to fill in the blank:\nBecause the river embankment was ________ after days of heavy rain, engineers placed sandbags along the weak curve.",
+    "hi": "Choose the most appropriate word to fill in the blank:\nBecause the river embankment was ________ after days of heavy rain, engineers placed sandbags along the weak curve."
+   },
+   "o": {
+    "en": [
+     "buoyant",
+     "precarious",
+     "serene",
+     "mundane"
+    ],
+    "hi": [
+     "buoyant",
+     "precarious",
+     "serene",
+     "mundane"
+    ]
+   },
+   "sol": {
+    "en": "'Precarious' means dangerously unstable or insecure, which fits an embankment weakened by heavy rain.",
+    "hi": "'Precarious' का अर्थ अस्थिर या असुरक्षित होता है, जो भारी वर्षा से कमजोर हुए तटबंध के लिए सबसे उपयुक्त है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "Choose the most appropriate word to fill in the blank:\nThe hydrologist warned that dumping untreated factory waste would ________ the downstream drinking supply.",
+    "hi": "Choose the most appropriate word to fill in the blank:\nThe hydrologist warned that dumping untreated factory waste would ________ the downstream drinking supply."
+   },
+   "o": {
+    "en": [
+     "purify",
+     "replenish",
+     "contaminate",
+     "preserve"
+    ],
+    "hi": [
+     "purify",
+     "replenish",
+     "contaminate",
+     "preserve"
+    ]
+   },
+   "sol": {
+    "en": "'Contaminate' means to make impure by adding harmful substances, matching untreated factory waste entering water.",
+    "hi": "'Contaminate' का अर्थ प्रदूषित या अशुद्ध करना होता है, जो अनुपचारित औद्योगिक कचरे के जल में मिलने के संदर्भ में सही है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "Select the most appropriate SYNONYM of the given word:\nMEANDER",
+    "hi": "Select the most appropriate SYNONYM of the given word:\nMEANDER"
+   },
+   "o": {
+    "en": [
+     "Freeze",
+     "Halt",
+     "Plunge",
+     "Wind"
+    ],
+    "hi": [
+     "Freeze",
+     "Halt",
+     "Plunge",
+     "Wind"
+    ]
+   },
+   "sol": {
+    "en": "'Meander' means to follow a winding, curving course, as a slow river does across a plain.",
+    "hi": "'Meander' का अर्थ घुमावदार या टेढ़े-मेढ़े मार्ग पर बहना होता है, जिसका समानार्थी 'Wind' है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Select the most appropriate SYNONYM of the given word:\nTURBID",
+    "hi": "Select the most appropriate SYNONYM of the given word:\nTURBID"
+   },
+   "o": {
+    "en": [
+     "Muddy",
+     "Clear",
+     "Rapid",
+     "Shallow"
+    ],
+    "hi": [
+     "Muddy",
+     "Clear",
+     "Rapid",
+     "Shallow"
+    ]
+   },
+   "sol": {
+    "en": "'Turbid' describes liquid that is cloudy, thick, or opaque with suspended silt; 'muddy' is the closest synonym.",
+    "hi": "'Turbid' का अर्थ गाद के कारण गंदला या धुंधला होता है, जिसका सबसे सटीक समानार्थी 'Muddy' है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the most appropriate ANTONYM of the given word:\nPERENNIAL",
+    "hi": "Select the most appropriate ANTONYM of the given word:\nPERENNIAL"
+   },
+   "o": {
+    "en": [
+     "Enduring",
+     "Ephemeral",
+     "Constant",
+     "Continuous"
+    ],
+    "hi": [
+     "Enduring",
+     "Ephemeral",
+     "Constant",
+     "Continuous"
+    ]
+   },
+   "sol": {
+    "en": "'Perennial' means lasting all year or indefinitely (like snow-fed rivers). Its antonym is 'ephemeral', meaning short-lived.",
+    "hi": "'Perennial' का अर्थ वर्षभर या स्थायी रूप से बहने वाला होता है, जिसका विलोम 'Ephemeral' (अल्पकालिक) है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "Select the most appropriate ANTONYM of the given word:\nCONFLUENCE",
+    "hi": "Select the most appropriate ANTONYM of the given word:\nCONFLUENCE"
+   },
+   "o": {
+    "en": [
+     "Divergence",
+     "Merger",
+     "Union",
+     "Junction"
+    ],
+    "hi": [
+     "Divergence",
+     "Merger",
+     "Union",
+     "Junction"
+    ]
+   },
+   "sol": {
+    "en": "'Confluence' is the meeting or flowing together of two rivers. Its opposite is 'divergence', meaning splitting apart.",
+    "hi": "'Confluence' का अर्थ दो नदियों का संगम या मिलना है, जबकि 'Divergence' का अर्थ अलग-अलग दिशाओं में बँटना है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "Select the INCORRECTLY spelt word:",
+    "hi": "Select the INCORRECTLY spelt word:"
+   },
+   "o": {
+    "en": [
+     "Aquaduct",
+     "Reservoir",
+     "Tributary",
+     "Estuary"
+    ],
+    "hi": [
+     "Aquaduct",
+     "Reservoir",
+     "Tributary",
+     "Estuary"
+    ]
+   },
+   "sol": {
+    "en": "The correct spelling is 'aqueduct' (with an 'e', from Latin aqua + ducere), not 'aquaduct'.",
+    "hi": "सही वर्तनी 'aqueduct' होती है ('a' के बजाय 'e'), 'aquaduct' अशुद्ध है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "h",
+   "a": 0,
+   "q": {
+    "en": "Select the CORRECTLY spelt word:",
+    "hi": "Select the CORRECTLY spelt word:"
+   },
+   "o": {
+    "en": [
+     "Alluvial",
+     "Irigation",
+     "Siltasion",
+     "Floodgait"
+    ],
+    "hi": [
+     "Alluvial",
+     "Irigation",
+     "Siltasion",
+     "Floodgait"
+    ]
+   },
+   "sol": {
+    "en": "'Alluvial' is correctly spelt. The others should be 'irrigation', 'siltation', and 'floodgate'.",
+    "hi": "'Alluvial' की वर्तनी बिल्कुल सही है। अन्य शब्दों की सही वर्तनी 'irrigation', 'siltation' और 'floodgate' है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the most appropriate meaning of the given idiom:\nTest the waters",
+    "hi": "Select the most appropriate meaning of the given idiom:\nTest the waters"
+   },
+   "o": {
+    "en": [
+     "Measure the depth of a lake",
+     "Swim against a strong current",
+     "Waste effort on a lost cause",
+     "Gauge reactions before committing"
+    ],
+    "hi": [
+     "Measure the depth of a lake",
+     "Swim against a strong current",
+     "Waste effort on a lost cause",
+     "Gauge reactions before committing"
+    ]
+   },
+   "sol": {
+    "en": "'Test the waters' means to try something cautiously to see how people respond before taking full action.",
+    "hi": "'Test the waters' मुहावरे का अर्थ किसी बड़े कदम से पहले सावधानीपूर्वक स्थिति या लोगों की प्रतिक्रिया परखना है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "h",
+   "a": 1,
+   "q": {
+    "en": "Select the most appropriate meaning of the given idiom:\nStill waters run deep",
+    "hi": "Select the most appropriate meaning of the given idiom:\nStill waters run deep"
+   },
+   "o": {
+    "en": [
+     "Lakes are safer than rivers",
+     "Quiet people often have great depth",
+     "Calm places attract tourists",
+     "Quiet rivers flood more often"
+    ],
+    "hi": [
+     "Lakes are safer than rivers",
+     "Quiet people often have great depth",
+     "Calm places attract tourists",
+     "Quiet rivers flood more often"
+    ]
+   },
+   "sol": {
+    "en": "The proverb means that someone who appears quiet or reserved often possesses strong intellect, feelings, or character.",
+    "hi": "इस लोकोक्ति का अर्थ है कि शांत स्वभाव वाले व्यक्ति में प्रायः गहरी समझ, क्षमता या भाव छिपे होते हैं।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the option that can be used as a one-word substitute for the given group of words:\nA broad mouth of a river where the tide meets the stream",
+    "hi": "Select the option that can be used as a one-word substitute for the given group of words:\nA broad mouth of a river where the tide meets the stream"
+   },
+   "o": {
+    "en": [
+     "Oasis",
+     "Aquifer",
+     "Lagoon",
+     "Estuary"
+    ],
+    "hi": [
+     "Oasis",
+     "Aquifer",
+     "Lagoon",
+     "Estuary"
+    ]
+   },
+   "sol": {
+    "en": "An 'estuary' is the tidal mouth of a large river where fresh river water meets salty seawater.",
+    "hi": "नदी का वह चौड़ा मुहाना जहाँ ताजा नदी जल और समुद्री ज्वार मिलते हैं, 'Estuary' (ज्वारनदमुख) कहलाता है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "h",
+   "a": 3,
+   "q": {
+    "en": "Select the option that can be used as a one-word substitute for the given group of words:\nAn underground layer of rock that holds and transmits water",
+    "hi": "Select the option that can be used as a one-word substitute for the given group of words:\nAn underground layer of rock that holds and transmits water"
+   },
+   "o": {
+    "en": [
+     "Catchment",
+     "Delta",
+     "Watershed",
+     "Aquifer"
+    ],
+    "hi": [
+     "Catchment",
+     "Delta",
+     "Watershed",
+     "Aquifer"
+    ]
+   },
+   "sol": {
+    "en": "An 'aquifer' is a permeable underground rock or sand layer capable of storing and yielding groundwater.",
+    "hi": "भूमि के नीचे जल धारण और प्रवाहित करने वाली चट्टानी परत को 'Aquifer' (जलभृत) कहा जाता है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the most appropriate option to improve the bracketed segment:\nThe boatman rowed harder (for reaching) the western bank before dusk.",
+    "hi": "Select the most appropriate option to improve the bracketed segment:\nThe boatman rowed harder (for reaching) the western bank before dusk."
+   },
+   "o": {
+    "en": [
+     "so that reaching",
+     "for reach",
+     "to reaching",
+     "in order to reach"
+    ],
+    "hi": [
+     "so that reaching",
+     "for reach",
+     "to reaching",
+     "in order to reach"
+    ]
+   },
+   "sol": {
+    "en": "Purpose before a verb is expressed with an infinitive phrase: 'in order to reach' (or simply 'to reach').",
+    "hi": "उद्देश्य दर्शाने के लिए क्रिया के साथ 'in order to reach' (अनिश्चितकालिक रूप) का प्रयोग व्याकरणिक रूप से शुद्ध है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the most appropriate option to improve the bracketed segment:\nHardly had the sluice gate opened (than water rushed) into the dry channel.",
+    "hi": "Select the most appropriate option to improve the bracketed segment:\nHardly had the sluice gate opened (than water rushed) into the dry channel."
+   },
+   "o": {
+    "en": [
+     "then water rushed",
+     "and water rushed",
+     "so water rushed",
+     "when water rushed"
+    ],
+    "hi": [
+     "then water rushed",
+     "and water rushed",
+     "so water rushed",
+     "when water rushed"
+    ]
+   },
+   "sol": {
+    "en": "The correlative pair for 'hardly...had' is 'when', not 'than' (which pairs with 'no sooner').",
+    "hi": "'Hardly...had' के साथ सही संयोजक युग्म 'when' होता है, 'than' नहीं।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "Select the option that expresses the given sentence in passive voice:\nThe local council repaired the stone weir last summer.",
+    "hi": "Select the option that expresses the given sentence in passive voice:\nThe local council repaired the stone weir last summer."
+   },
+   "o": {
+    "en": [
+     "The stone weir had repaired by the local council last summer.",
+     "The stone weir is repaired by the local council last summer.",
+     "The stone weir was repaired by the local council last summer.",
+     "The stone weir has been repaired by the local council last summer."
+    ],
+    "hi": [
+     "The stone weir had repaired by the local council last summer.",
+     "The stone weir is repaired by the local council last summer.",
+     "The stone weir was repaired by the local council last summer.",
+     "The stone weir has been repaired by the local council last summer."
+    ]
+   },
+   "sol": {
+    "en": "Simple past active ('repaired') converts to simple past passive ('was repaired' + past participle).",
+    "hi": "सामान्य भूतकाल के कर्तृवाच्य ('repaired') को कर्मवाच्य में बदलने पर 'was repaired' का प्रयोग होता है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the option that expresses the given sentence in active voice:\nFresh silt samples are being collected by the river team every morning.",
+    "hi": "Select the option that expresses the given sentence in active voice:\nFresh silt samples are being collected by the river team every morning."
+   },
+   "o": {
+    "en": [
+     "The river team collected fresh silt samples every morning.",
+     "The river team will collect fresh silt samples every morning.",
+     "The river team has collected fresh silt samples every morning.",
+     "The river team is collecting fresh silt samples every morning."
+    ],
+    "hi": [
+     "The river team collected fresh silt samples every morning.",
+     "The river team will collect fresh silt samples every morning.",
+     "The river team has collected fresh silt samples every morning.",
+     "The river team is collecting fresh silt samples every morning."
+    ]
+   },
+   "sol": {
+    "en": "Present continuous passive ('are being collected') converts to present continuous active ('is collecting' for singular 'team').",
+    "hi": "वर्तमान अपूर्ण कर्मवाच्य ('are being collected') को कर्तृवाच्य में बदलने पर एकवचन 'team' के साथ 'is collecting' आता है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Select the option that expresses the given sentence in indirect speech:\nThe guide said to us, \"The river rises steeply after June.\"",
+    "hi": "Select the option that expresses the given sentence in indirect speech:\nThe guide said to us, \"The river rises steeply after June.\""
+   },
+   "o": {
+    "en": [
+     "The guide told us that the river rises steeply after June.",
+     "The guide asked us if the river rises steeply after June.",
+     "The guide told us that the river rose steeply after June.",
+     "The guide ordered us that the river rises steeply after June."
+    ],
+    "hi": [
+     "The guide told us that the river rises steeply after June.",
+     "The guide asked us if the river rises steeply after June.",
+     "The guide told us that the river rose steeply after June.",
+     "The guide ordered us that the river rises steeply after June."
+    ]
+   },
+   "sol": {
+    "en": "A general, recurring natural fact keeps its present simple tense ('rises') in indirect speech.",
+    "hi": "स्थायी या नियमित प्राकृतिक तथ्य अप्रत्यक्ष कथन में भी सामान्य वर्तमान काल ('rises') में ही रहता है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "h",
+   "a": 2,
+   "q": {
+    "en": "Sentences of a paragraph are given below in jumbled order. Arrange them to form a coherent paragraph:\nA. As they slowed on the flat plains, these streams dropped layers of rich silt.\nB. Centuries ago, young mountain rivers carved narrow valleys through hard rock.\nC. Today, millions of farmers cultivate crops on those very alluvial deposits.\nD. Over time, those deposits merged into broad, fertile river basins.",
+    "hi": "Sentences of a paragraph are given below in jumbled order. Arrange them to form a coherent paragraph:\nA. As they slowed on the flat plains, these streams dropped layers of rich silt.\nB. Centuries ago, young mountain rivers carved narrow valleys through hard rock.\nC. Today, millions of farmers cultivate crops on those very alluvial deposits.\nD. Over time, those deposits merged into broad, fertile river basins."
+   },
+   "o": {
+    "en": [
+     "BCAD",
+     "ABDC",
+     "BADC",
+     "DBAC"
+    ],
+    "hi": [
+     "BCAD",
+     "ABDC",
+     "BADC",
+     "DBAC"
+    ]
+   },
+   "sol": {
+    "en": "B introduces mountain rivers first; A follows with slowing and dropping silt; D explains those deposits forming basins; C concludes with present-day farming.",
+    "hi": "सही क्रम B-A-D-C है: पहले पर्वतीय नदियों की उत्पत्ति (B), फिर गाद का जमाव (A), उसके बाद मैदानों का निर्माण (D), और अंत में वर्तमान खेती (C)।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "e",
+   "a": 1,
+   "q": {
+    "en": "Read the passage carefully and answer the questions that follow:\nBefore concrete embankments existed, seasonal rivers across the central plateau regularly spilled over their low banks after heavy monsoon showers. Although residents occasionally had to move livestock to higher ground, these brief floods left behind fresh mineral-rich loam that revitalised fields without chemical fertilisers. Today, modern towns favour rigid concrete walls to stop every overflow, yet hydrologists observe that narrow walled channels force water to move faster and strike downstream towns harder. Restoring small grassy floodplains beside urban rivers allows excess rainwater to spread gently, recharge depleted wells, and shelter migratory waterbirds during winter.\n\nQuestion: What beneficial effect did brief seasonal floods have in the past?",
+    "hi": "Read the passage carefully and answer the questions that follow:\nBefore concrete embankments existed, seasonal rivers across the central plateau regularly spilled over their low banks after heavy monsoon showers. Although residents occasionally had to move livestock to higher ground, these brief floods left behind fresh mineral-rich loam that revitalised fields without chemical fertilisers. Today, modern towns favour rigid concrete walls to stop every overflow, yet hydrologists observe that narrow walled channels force water to move faster and strike downstream towns harder. Restoring small grassy floodplains beside urban rivers allows excess rainwater to spread gently, recharge depleted wells, and shelter migratory waterbirds during winter.\n\nQuestion: What beneficial effect did brief seasonal floods have in the past?"
+   },
+   "o": {
+    "en": [
+     "They kept concrete walls from cracking",
+     "They deposited fertile mineral-rich soil",
+     "They eliminated the need for livestock",
+     "They prevented monsoon showers altogether"
+    ],
+    "hi": [
+     "They kept concrete walls from cracking",
+     "They deposited fertile mineral-rich soil",
+     "They eliminated the need for livestock",
+     "They prevented monsoon showers altogether"
+    ]
+   },
+   "sol": {
+    "en": "The passage states that brief floods 'left behind fresh mineral-rich loam that revitalised fields without chemical fertilisers'.",
+    "hi": "गद्यांश के अनुसार अस्थायी बाढ़ से खेतों में खनिज-समृद्ध उपजाऊ मिट्टी जमा होती थी।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "Based on the above passage, what drawback do hydrologists notice about rigid concrete river walls?",
+    "hi": "Based on the above passage, what drawback do hydrologists notice about rigid concrete river walls?"
+   },
+   "o": {
+    "en": [
+     "They speed up flow and hit downstream harder",
+     "They attract too many migratory birds",
+     "They turn monsoon rain into dry loam",
+     "They recharge wells faster than needed"
+    ],
+    "hi": [
+     "They speed up flow and hit downstream harder",
+     "They attract too many migratory birds",
+     "They turn monsoon rain into dry loam",
+     "They recharge wells faster than needed"
+    ]
+   },
+   "sol": {
+    "en": "The passage notes that narrow walled channels 'force water to move faster and strike downstream towns harder'.",
+    "hi": "गद्यांश के अनुसार संकरी कंक्रीट दीवारें जल की गति बढ़ाती हैं जिससे निचले क्षेत्रों में अधिक दबाव पड़ता है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Based on the above passage, which measure helps recharge depleted wells near towns?",
+    "hi": "Based on the above passage, which measure helps recharge depleted wells near towns?"
+   },
+   "o": {
+    "en": [
+     "Building taller concrete embankments",
+     "Adding chemical fertilisers near banks",
+     "Restoring small grassy floodplains",
+     "Moving livestock into narrow channels"
+    ],
+    "hi": [
+     "Building taller concrete embankments",
+     "Adding chemical fertilisers near banks",
+     "Restoring small grassy floodplains",
+     "Moving livestock into narrow channels"
+    ]
+   },
+   "sol": {
+    "en": "The final sentence directly states that restoring small grassy floodplains lets rainwater 'recharge depleted wells'.",
+    "hi": "गद्यांश के अंतिम वाक्य में स्पष्ट है कि छोटे घासयुक्त बाढ़ मैदानों को बहाल करने से भूजल और कुएँ पुनः भरते हैं।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Based on the above passage, what does the word 'revitalised' most nearly mean?",
+    "hi": "Based on the above passage, what does the word 'revitalised' most nearly mean?"
+   },
+   "o": {
+    "en": [
+     "Abandoned completely",
+     "Flooded permanently",
+     "Restored to freshness and vigour",
+     "Damaged structurally"
+    ],
+    "hi": [
+     "Abandoned completely",
+     "Flooded permanently",
+     "Restored to freshness and vigour",
+     "Damaged structurally"
+    ]
+   },
+   "sol": {
+    "en": "'Revitalised' means gave new life, strength, or fertility back to the fields.",
+    "hi": "'Revitalised' का अर्थ पुनः जीवन, शक्ति या उपजाऊपन लौटाना होता है।"
+   },
+   "s": "en"
+  },
+  {
+   "d": "h",
+   "a": 2,
+   "q": {
+    "en": "Based on the above passage, what is the central idea of the author?",
+    "hi": "Based on the above passage, what is the central idea of the author?"
+   },
+   "o": {
+    "en": [
+     "Monsoon rainfall on plateaus has ended in modern times",
+     "Cities should drain all seasonal rivers before winter begins",
+     "Working with natural floodplains is wiser than sealing rivers in concrete",
+     "Migratory waterbirds damage urban concrete embankments"
+    ],
+    "hi": [
+     "Monsoon rainfall on plateaus has ended in modern times",
+     "Cities should drain all seasonal rivers before winter begins",
+     "Working with natural floodplains is wiser than sealing rivers in concrete",
+     "Migratory waterbirds damage urban concrete embankments"
+    ]
+   },
+   "sol": {
+    "en": "The author contrasts past natural floodplains with rigid concrete walls and concludes that restoring small grassy floodplains benefits towns, wells, and wildlife.",
+    "hi": "लेखक का मुख्य विचार यह है कि नदियों को कंक्रीट में बंद करने की अपेक्षा प्राकृतिक बाढ़ मैदानों के साथ तालमेल अधिक समझदारीपूर्ण है।"
+   },
+   "s": "en"
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "en": "In a certain code language, 'LEADER' is written as '57'. How will 'FAMOUS' be written in that language?",
+    "hi": "एक निश्चित कूट भाषा में 'LEADER' को '57' लिखा जाता है। उसी भाषा में 'FAMOUS' को कैसे लिखा जाएगा?"
+   },
+   "o": {
+    "hi": [
+     "89",
+     "69",
+     "84",
+     "87"
+    ],
+    "en": [
+     "89",
+     "69",
+     "84",
+     "87"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) 87",
+    "en": "Correct answer: (D) 87"
+   },
+   "src": "word_value"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the number that can replace the question mark (?) in the following table, where each row follows the same rule.\nRows: 3, 3, ? | 7, 12, 61 | 4, 5, 21",
+    "hi": "निम्नलिखित तालिका में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी? प्रत्येक पंक्ति एक ही नियम का पालन करती है।\nपंक्तियाँ: 3, 3, ? | 7, 12, 61 | 4, 5, 21"
+   },
+   "o": {
+    "hi": [
+     "13",
+     "6",
+     "9",
+     "12"
+    ],
+    "en": [
+     "13",
+     "6",
+     "9",
+     "12"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) 12। तीसरी = a² + b (जैसे 7, 12 → 61)। 3, 3 के लिए: 12।",
+    "en": "Correct answer: (D) 12. Third = a² + b (e.g. 7, 12 → 61). For 3, 3: 12."
+   },
+   "src": "grid"
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "en": "In a certain code, 'LOCO' is coded as 49. How will 'BREAD' be coded in the same code?",
+    "hi": "एक निश्चित कूट में 'LOCO' को 49 के रूप में कूटबद्ध किया जाता है। उसी कूट में 'BREAD' को कैसे कूटबद्ध किया जाएगा?"
+   },
+   "o": {
+    "hi": [
+     "35",
+     "40",
+     "33",
+     "38"
+    ],
+    "en": [
+     "35",
+     "40",
+     "33",
+     "38"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 35। नियम: अक्षरों के स्थानों का योग + अक्षरों की संख्या: LOCO = 45 + 4 = 49। BREAD = 30 + 5 = 35।",
+    "en": "Correct answer: (A) 35. Rule: sum of letter positions + number of letters: LOCO = 45 + 4 = 49. BREAD = 30 + 5 = 35."
+   },
+   "src": "num_coding"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Statement: S > P = J = T ≥ N\nConclusions: I. J = N  II. J = T\nWhich of the conclusions is/are definitely true?",
+    "hi": "कथन: S > P = J = T ≥ N\nनिष्कर्ष: I. J = N  II. J = T\nकौन सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?"
+   },
+   "o": {
+    "hi": [
+     "केवल I सत्य है",
+     "I और II दोनों सत्य हैं",
+     "न तो I और न ही II सत्य है",
+     "केवल II सत्य है"
+    ],
+    "en": [
+     "Only I is true",
+     "Both I and II are true",
+     "Neither I nor II is true",
+     "Only II is true"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) केवल II सत्य है। श्रृंखला से J ≥ N और J = T। अतः I निश्चित नहीं, II सत्य।",
+    "en": "Correct answer: (D) Only II is true. From the chain, J ≥ N and J = T. So I does not follow, II follows."
+   },
+   "src": "inequality"
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "en": "Which letter of the English alphabet is 9th to the right of the 9th letter from the left?",
+    "hi": "अंग्रेजी वर्णमाला में बाएँ से 9वें अक्षर के दाएँ 9वाँ अक्षर कौन सा है?"
+   },
+   "o": {
+    "hi": [
+     "Q",
+     "R",
+     "T",
+     "S"
+    ],
+    "en": [
+     "Q",
+     "R",
+     "T",
+     "S"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) R। बाएँ से 9वाँ = I। उसके दाएँ 9वाँ: स्थान 9 + 9 = 18 = R।",
+    "en": "Correct answer: (B) R. 9th from left = I. 9 to its right: position 9 + 9 = 18 = R."
+   },
+   "src": "alpha_pos"
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "In a class of 42 students, Ashok ranks 30th from the top. What is the rank from the bottom?",
+    "hi": "42 विद्यार्थियों की एक कक्षा में अशोक का स्थान ऊपर से 30वाँ है। नीचे से उसका स्थान क्या है?"
+   },
+   "o": {
+    "hi": [
+     "13",
+     "12",
+     "15",
+     "14"
+    ],
+    "en": [
+     "13",
+     "12",
+     "15",
+     "14"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 13। नीचे से स्थान = कुल − ऊपर से + 1 = 42 − 30 + 1 = 13।",
+    "en": "Correct answer: (A) 13. Rank from bottom = total − top + 1 = 42 − 30 + 1 = 13."
+   },
+   "src": "ranking"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "A cube is painted on all its faces and then cut into 27 identical small cubes. How many small cubes have exactly 3 face(s) painted?",
+    "hi": "एक घन के सभी फलकों को रंगकर उसे 27 समान छोटे घनों में काटा जाता है। कितने छोटे घनों के ठीक 3 फलक रंगे हुए हैं?"
+   },
+   "o": {
+    "hi": [
+     "12",
+     "1",
+     "6",
+     "8"
+    ],
+    "en": [
+     "12",
+     "1",
+     "6",
+     "8"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) 8। हर किनारे पर n = 3 घन। 3 फलक: केवल 8 कोने वाले घन = 8।",
+    "en": "Correct answer: (D) 8. Each edge has n = 3 cubes. 3 faces: only the 8 corner cubes = 8."
+   },
+   "src": "cube"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Vijay walks 8 km towards West, then turns left and walks 10 km, then turns left and walks 2 km, then turns right and walks 2 km. In which direction is he now from the starting point?",
+    "hi": "विजय पश्चिम दिशा में 8 किमी चलता है, फिर बाएँ मुड़कर 10 किमी चलता है, फिर बाएँ मुड़कर 2 किमी चलता है, फिर दाएँ मुड़कर 2 किमी चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?"
+   },
+   "o": {
+    "hi": [
+     "उत्तर-पूर्व",
+     "पूर्व",
+     "दक्षिण-पूर्व",
+     "दक्षिण-पश्चिम"
+    ],
+    "en": [
+     "North-East",
+     "East",
+     "South-East",
+     "South-West"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) दक्षिण-पश्चिम। चालों को जोड़ें: आरंभ से 6 किमी पश्चिम और 12 किमी दक्षिण, अतः वह दक्षिण-पश्चिम में है।",
+    "en": "Correct answer: (D) South-West. Add up the moves: 6 km West and 12 km South from the start, so he is South-West."
+   },
+   "src": "direction"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the correct sequence in which the following words would appear in an English dictionary.\n1. Hunger\n2. Husband\n3. Helmet\n4. Harbour",
+    "hi": "उस सही क्रम का चयन कीजिए जिसमें निम्नलिखित शब्द अंग्रेज़ी शब्दकोश में आएँगे।\n1. Hunger\n2. Husband\n3. Helmet\n4. Harbour"
+   },
+   "o": {
+    "hi": [
+     "4, 1, 2, 3",
+     "4, 3, 1, 2",
+     "3, 2, 1, 4",
+     "4, 1, 3, 2"
+    ],
+    "en": [
+     "4, 1, 2, 3",
+     "4, 3, 1, 2",
+     "3, 2, 1, 4",
+     "4, 1, 3, 2"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) 4, 3, 1, 2",
+    "en": "Correct answer: (B) 4, 3, 1, 2"
+   },
+   "src": "dict_seq"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "How many 4s in the following sequence are immediately preceded by 1 but NOT immediately followed by 9?\n9 4 4 9 1 1 9 5 1 1 4 1 9 4 1 9 9 9 4 1 1 9 5 9",
+    "hi": "निम्नलिखित अनुक्रम में ऐसे कितने 4 हैं जिनके ठीक पहले 1 है, परंतु ठीक बाद 9 नहीं है?\n9 4 4 9 1 1 9 5 1 1 4 1 9 4 1 9 9 9 4 1 1 9 5 9"
+   },
+   "o": {
+    "hi": [
+     "1",
+     "3",
+     "4",
+     "2"
+    ],
+    "en": [
+     "1",
+     "3",
+     "4",
+     "2"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 1। '1 4' खोजें जिसके बाद 9 न हो: अनुक्रम के स्थान 11 पर। गिनती = 1।",
+    "en": "Correct answer: (A) 1. Look for '1 4' not followed by 9: found at positions 11 of the sequence. Count = 1."
+   },
+   "src": "counting"
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "en": "Five persons E, G, H, M, P sit in a row facing north. E sits next to H. M sits somewhere to the left of P. M sits at one of the ends. Exactly one person sits between M and E. M sits somewhere to the left of H. M sits next to G. Who sits second from the right?",
+    "hi": "पाँच व्यक्ति E, G, H, M, P उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। E, H के बगल में बैठा है। M, P के बाईं ओर कहीं बैठा है। M किसी एक छोर पर बैठा है। M और E के बीच ठीक एक व्यक्ति बैठा है। M, H के बाईं ओर कहीं बैठा है। M, G के बगल में बैठा है। दाएँ से दूसरे स्थान पर कौन बैठा है?"
+   },
+   "o": {
+    "hi": [
+     "H",
+     "M",
+     "G",
+     "P"
+    ],
+    "en": [
+     "H",
+     "M",
+     "G",
+     "P"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) H। सभी शर्तें केवल एक क्रम में पूरी होती हैं (बाएँ से दाएँ): M G E H P। अतः दाएँ से दूसरे स्थान पर H है।",
+    "en": "Correct answer: (A) H. Only one order fits all the clues (left to right): M G E H P. So H sits second from the right."
+   },
+   "src": "seating"
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "en": "Select the set in which the numbers are related in the same way as are the numbers of the following sets.\n(14, 6, 160), (4, 3, 7)",
+    "hi": "उस समुच्चय का चयन कीजिए जिसमें संख्याएँ उसी प्रकार संबंधित हैं जिस प्रकार निम्नलिखित समुच्चयों की संख्याएँ संबंधित हैं।\n(14, 6, 160), (4, 3, 7)"
+   },
+   "o": {
+    "hi": [
+     "(12, 5, 121)",
+     "(9, 4, 63)",
+     "(13, 3, 160)",
+     "(10, 7, 52)"
+    ],
+    "en": [
+     "(12, 5, 121)",
+     "(9, 4, 63)",
+     "(13, 3, 160)",
+     "(10, 7, 52)"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) (13, 3, 160)",
+    "en": "Correct answer: (C) (13, 3, 160)"
+   },
+   "src": "triplet_set"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first.\nCRB : DSC :: QDB : ?",
+    "hi": "उस विकल्प का चयन कीजिए जो तीसरे अक्षर-समूह से उसी प्रकार संबंधित है जिस प्रकार दूसरा अक्षर-समूह पहले से संबंधित है।\nCRB : DSC :: QDB : ?"
+   },
+   "o": {
+    "hi": [
+     "SFD",
+     "DFS",
+     "EGT",
+     "REC"
+    ],
+    "en": [
+     "SFD",
+     "DFS",
+     "EGT",
+     "REC"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) REC। CRB → DSC: हर अक्षर +1 चलता है। QDB → REC।",
+    "en": "Correct answer: (D) REC. CRB → DSC: each letter moves +1. QDB → REC."
+   },
+   "src": "letter_analogy"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the number that can replace the question mark (?) in the following series.\n4, 7, 14, ?, 40, 59",
+    "hi": "उस संख्या का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आ सकती है।\n4, 7, 14, ?, 40, 59"
+   },
+   "o": {
+    "hi": [
+     "33",
+     "25",
+     "21",
+     "29"
+    ],
+    "en": [
+     "33",
+     "25",
+     "21",
+     "29"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) 25",
+    "en": "Correct answer: (B) 25"
+   },
+   "src": "pair_series"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Consider the numbers: 434 874 464 722 778. If the digits of each number are reversed, which number (as originally given) will become the largest?",
+    "hi": "संख्याओं पर विचार कीजिए: 434 874 464 722 778। यदि प्रत्येक संख्या के अंकों को उलट दिया जाए, तो कौन सी (मूल रूप से दी गई) संख्या सबसे बड़ी हो जाएगी?"
+   },
+   "o": {
+    "hi": [
+     "722",
+     "874",
+     "778",
+     "464"
+    ],
+    "en": [
+     "722",
+     "874",
+     "778",
+     "464"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) 778। उलटने पर: 434 478 464 227 877। सबसे बड़ी 877 है, जो 778 से बनी।",
+    "en": "Correct answer: (C) 778. Reversed: 434 478 464 227 877. Largest is 877, which came from 778."
+   },
+   "src": "digit_rev"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Sunil is the brother of Karan. Karan is the son of Usha. Usha is the wife of Rohit. How is Sunil related to Rohit?",
+    "hi": "सुनील, करन का भाई है। करन, उषा का पुत्र है। उषा, रोहित की पत्नी है। सुनील का रोहित से क्या संबंध है?"
+   },
+   "o": {
+    "hi": [
+     "भाई",
+     "पुत्र",
+     "पिता",
+     "भतीजा"
+    ],
+    "en": [
+     "Brother",
+     "Son",
+     "Father",
+     "Nephew"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) पुत्र। करन, रोहित (उषा के पति) का पुत्र है और सुनील उसका भाई है, अतः सुनील, रोहित का पुत्र है।",
+    "en": "Correct answer: (B) Son. Karan is a son of Rohit (husband of Usha), and Sunil is Karan's brother, so Sunil is Rohit's son."
+   },
+   "src": "blood"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Select the number that is related to the third number in the same way as the second number is related to the first number.\n12 : 1716 :: 6 : ?",
+    "hi": "उस संख्या का चयन कीजिए जो तीसरी संख्या से उसी प्रकार संबंधित है जिस प्रकार दूसरी संख्या पहली संख्या से संबंधित है।\n12 : 1716 :: 6 : ?"
+   },
+   "o": {
+    "hi": [
+     "216",
+     "211",
+     "209",
+     "210"
+    ],
+    "en": [
+     "216",
+     "211",
+     "209",
+     "210"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) 210। नियम x → x³−x: 12 → 1716। अतः 6 → 210।",
+    "en": "Correct answer: (D) 210. Rule x → x³−x: 12 → 1716. So 6 → 210."
+   },
+   "src": "num_analogy"
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "en": "If '+' means '÷', '−' means '×', '×' means '−', '÷' means '+', then what will be the value of the following expression?\n3 × 13 ÷ 13 − 12 + 3",
+    "hi": "यदि '+' का अर्थ '÷' है, '−' का अर्थ '×' है, '×' का अर्थ '−' है, '÷' का अर्थ '+' है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n3 × 13 ÷ 13 − 12 + 3"
+   },
+   "o": {
+    "hi": [
+     "42",
+     "46",
+     "39",
+     "51"
+    ],
+    "en": [
+     "42",
+     "46",
+     "39",
+     "51"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 42। चिह्न बदलें: 3 − 13 + 13 × 12 ÷ 3। पहले ÷ और ×, फिर + और −: = 42।",
+    "en": "Correct answer: (A) 42. Replace the signs: 3 − 13 + 13 × 12 ÷ 3. Do ÷ and × first, then + and −: = 42."
+   },
+   "src": "math_ops"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Select the letter-cluster that can replace the question mark (?) in the following series.\nHIK, LMO, PQS, TUW, ?",
+    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सा अक्षर-समूह आएगा?\nHIK, LMO, PQS, TUW, ?"
+   },
+   "o": {
+    "hi": [
+     "YYA",
+     "XYA",
+     "XYB",
+     "XYC"
+    ],
+    "en": [
+     "YYA",
+     "XYA",
+     "XYB",
+     "XYC"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) XYA। हर समूह (x, x+1, x+3) है और x हर बार +4 चलता है। श्रृंखला: HIK, LMO, PQS, TUW, XYA। अतः ? = XYA।",
+    "en": "Correct answer: (B) XYA. each cluster is (x, x+1, x+3) and x moves +4. Series: HIK, LMO, PQS, TUW, XYA. So ? = XYA."
+   },
+   "src": "letter_series"
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "en": "Read the given statements and conclusions carefully. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s).\nStatements: 1. All trains are teachers. 2. Some teachers are birds.\nConclusions: I. Some trains are birds. II. Some teachers are trains.",
+    "hi": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। कथनों को सत्य मानते हुए, चाहे वे सामान्य ज्ञात तथ्यों से भिन्न प्रतीत हों, निर्णय कीजिए कि कौन सा/से निष्कर्ष तार्किक रूप से अनुसरण करता/करते है/हैं।\nकथन: 1. सभी रेलगाड़ियाँ शिक्षक हैं। 2. कुछ शिक्षक पक्षी हैं।\nनिष्कर्ष: I. कुछ रेलगाड़ियाँ पक्षी हैं। II. कुछ शिक्षक रेलगाड़ियाँ हैं।"
+   },
+   "o": {
+    "hi": [
+     "केवल निष्कर्ष II अनुसरण करता है",
+     "केवल निष्कर्ष I अनुसरण करता है",
+     "न तो निष्कर्ष I और न ही II अनुसरण करता है",
+     "निष्कर्ष I और II दोनों अनुसरण करते हैं"
+    ],
+    "en": [
+     "Only conclusion II follows",
+     "Only conclusion I follows",
+     "Neither conclusion I nor II follows",
+     "Both conclusions I and II follow"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) केवल निष्कर्ष II अनुसरण करता है। रेलगाड़ियाँ और पक्षी जुड़े नहीं, पर सभी रेलगाड़ियाँ, शिक्षक हैं से कुछ शिक्षक, रेलगाड़ियाँ हैं।",
+    "en": "Correct answer: (A) Only conclusion II follows. trains and birds are not linked, but all trains are teachers gives some teachers are trains."
+   },
+   "src": "syllogism"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "In a certain code language, 'RIVER' is written as 'SHWDS'. How will 'TUNNEL' be written in that language?",
+    "hi": "एक निश्चित कूट भाषा में 'RIVER' को 'SHWDS' लिखा जाता है। उसी भाषा में 'TUNNEL' को कैसे लिखा जाएगा?"
+   },
+   "o": {
+    "hi": [
+     "KFLOTU",
+     "UTNMFK",
+     "UTOMFK",
+     "TTOMFK"
+    ],
+    "en": [
+     "KFLOTU",
+     "UTNMFK",
+     "UTOMFK",
+     "TTOMFK"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) UTOMFK। RIVER → SHWDS: विषम स्थान के अक्षर +1, सम स्थान के −1 चलते हैं। इसी प्रकार TUNNEL → UTOMFK।",
+    "en": "Correct answer: (C) UTOMFK. RIVER → SHWDS: letters at odd places move +1, at even places −1. Same for TUNNEL → UTOMFK."
+   },
+   "src": "coding"
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "Select the number that will replace the question mark (?) in the following series.\n34, 47, 62, 79, 98, ?",
+    "hi": "निम्नलिखित श्रृंखला में प्रश्न चिह्न (?) के स्थान पर कौन सी संख्या आएगी?\n34, 47, 62, 79, 98, ?"
+   },
+   "o": {
+    "hi": [
+     "117",
+     "113",
+     "121",
+     "119"
+    ],
+    "en": [
+     "117",
+     "113",
+     "121",
+     "119"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) 119। नियम: पद n² − 2 हैं, n = 6 से 11। श्रृंखला: 34, 47, 62, 79, 98, 119। अतः ? = 119।",
+    "en": "Correct answer: (D) 119. Rule: terms are n² − 2 for n = 6 to 11. Series: 34, 47, 62, 79, 98, 119. So ? = 119."
+   },
+   "src": "num_series"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Which word will come third if the following words are arranged in the order in which they appear in an English dictionary?\nBallet, Bamboo, Barrel, Banner, Battle",
+    "hi": "यदि निम्नलिखित शब्दों को अंग्रेज़ी शब्दकोश में आने वाले क्रम में व्यवस्थित किया जाए, तो कौन-सा शब्द तीसरे स्थान पर आएगा?\nBallet, Bamboo, Barrel, Banner, Battle"
+   },
+   "o": {
+    "hi": [
+     "Ballet",
+     "Bamboo",
+     "Barrel",
+     "Banner"
+    ],
+    "en": [
+     "Ballet",
+     "Bamboo",
+     "Barrel",
+     "Banner"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) Banner",
+    "en": "Correct answer: (D) Banner"
+   },
+   "src": "dict_order"
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "Select the number that does NOT belong to the group of the other three. (11, 19, 47, 63)",
+    "hi": "उस संख्या का चयन कीजिए जो अन्य तीन के समूह से संबंधित नहीं है। (11, 19, 47, 63)"
+   },
+   "o": {
+    "hi": [
+     "63",
+     "11",
+     "19",
+     "47"
+    ],
+    "en": [
+     "63",
+     "11",
+     "19",
+     "47"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 63। 11, 47, 19 अभाज्य हैं; 63 नहीं।",
+    "en": "Correct answer: (A) 63. 11, 47, 19 are prime; 63 is not."
+   },
+   "src": "odd_num"
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "A clock shows the time 9:05. What time will its mirror image (mirror placed vertically) show?",
+    "hi": "एक घड़ी 9:05 का समय दिखा रही है। उसके दर्पण प्रतिबिंब (दर्पण ऊर्ध्वाधर रखा गया) में कौन-सा समय दिखेगा?"
+   },
+   "o": {
+    "hi": [
+     "3:05",
+     "2:55",
+     "3:55",
+     "2:25"
+    ],
+    "en": [
+     "3:05",
+     "2:55",
+     "3:55",
+     "2:25"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) 2:55",
+    "en": "Correct answer: (B) 2:55"
+   },
+   "src": "mirror_clock"
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "Find: √4096 + √784 = ?",
+    "hi": "मान ज्ञात कीजिए: √4096 + √784 = ?"
+   },
+   "o": {
+    "hi": [
+     "94",
+     "90",
+     "92",
+     "102"
+    ],
+    "en": [
+     "94",
+     "90",
+     "92",
+     "102"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) 92। √4096 = 64, √784 = 28। योग = 92।",
+    "en": "Correct answer: (C) 92. √4096 = 64, √784 = 28. Sum = 92."
+   },
+   "src": "sqroot"
+  },
+  {
+   "s": "qa",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "en": "The sum of two numbers is 112 and their HCF is 8. If their LCM is 264, what is the sum of the reciprocals of the numbers?",
+    "hi": "दो संख्याओं का योग 112 और उनका म.स. 8 है। यदि उनका ल.स. 264 है, तो उनके व्युत्क्रमों का योग क्या है?"
+   },
+   "o": {
+    "hi": [
+     "7/132",
+     "14/33",
+     "1/14",
+     "17/132"
+    ],
+    "en": [
+     "7/132",
+     "14/33",
+     "1/14",
+     "17/132"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 7/132",
+    "en": "Correct answer: (A) 7/132"
+   },
+   "src": "hcf_lcm_rule"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "Find the area of an equilateral triangle of side 10 cm.",
+    "hi": "10 सेमी भुजा वाले समबाहु त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "50√3 सेमी²",
+     "25√3 सेमी²",
+     "100 सेमी²",
+     "25√2 सेमी²"
+    ],
+    "en": [
+     "50√3 cm²",
+     "25√3 cm²",
+     "100 cm²",
+     "25√2 cm²"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) 25√3 सेमी²",
+    "en": "Correct answer: (B) 25√3 cm²"
+   },
+   "src": "rhombus_eq"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "How many zeros are there at the end of 126! (factorial 126)?",
+    "hi": "126! (126 के क्रमगुणित) के अंत में कितने शून्य हैं?"
+   },
+   "o": {
+    "hi": [
+     "30",
+     "32",
+     "25",
+     "31"
+    ],
+    "en": [
+     "30",
+     "32",
+     "25",
+     "31"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) 31",
+    "en": "Correct answer: (D) 31"
+   },
+   "src": "trailing_zeros"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "What is the angle between the hour hand and the minute hand of a clock at 7:00?",
+    "hi": "7:00 बजे घड़ी की घंटे की सुई और मिनट की सुई के बीच कितना कोण होगा?"
+   },
+   "o": {
+    "hi": [
+     "210°",
+     "152.5°",
+     "150°",
+     "165°"
+    ],
+    "en": [
+     "210°",
+     "152.5°",
+     "150°",
+     "165°"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) 150°। कोण = |30H − 5.5M| = |210 − 0| = 210°; छोटा कोण 360 − 210 = 150°।",
+    "en": "Correct answer: (C) 150°. Angle = |30H − 5.5M| = |210 − 0| = 210°; the smaller angle is 360 − 210 = 150°."
+   },
+   "src": "clock"
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "Two cars start at the same time from two cities 725 km apart and move towards each other at 80 km/h and 65 km/h. After how many hours will they meet?",
+    "hi": "दो कारें एक साथ 725 किमी दूर स्थित दो शहरों से एक-दूसरे की ओर 80 किमी/घंटा और 65 किमी/घंटा की चाल से चलती हैं। कितने घंटे बाद वे मिलेंगी?"
+   },
+   "o": {
+    "hi": [
+     "5 घंटे",
+     "9.06 घंटे",
+     "5.5 घंटे",
+     "6 घंटे"
+    ],
+    "en": [
+     "5 hours",
+     "9.06 hours",
+     "5.5 hours",
+     "6 hours"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 5 घंटे",
+    "en": "Correct answer: (A) 5 hours"
+   },
+   "src": "meeting"
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "The sum of 3 consecutive numbers is 66. What is the largest of them?",
+    "hi": "3 क्रमागत संख्याओं का योग 66 है। उनमें सबसे बड़ी संख्या कौन सी है?"
+   },
+   "o": {
+    "hi": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ],
+    "en": [
+     "24",
+     "21",
+     "23",
+     "22"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) 23। औसत = 66 ÷ 3 = 22 बीच का मान है। संख्याएँ 21, 22, 23; सबसे बड़ी = 23।",
+    "en": "Correct answer: (C) 23. Average = 66 ÷ 3 = 22 is the middle value. The numbers are 21, 22, 23; largest = 23."
+   },
+   "src": "consecutive"
+  },
+  {
+   "s": "qa",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "en": "If x + y = 5 and xy = 3, find the value of x³ + y³.",
+    "hi": "यदि x + y = 5 और xy = 3 है, तो x³ + y³ का मान ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "116",
+     "80",
+     "170",
+     "122"
+    ],
+    "en": [
+     "116",
+     "80",
+     "170",
+     "122"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) 80। x³ + y³ = (x + y)³ − 3xy(x + y) = 125 − 3 × 3 × 5 = 80।",
+    "en": "Correct answer: (B) 80. x³ + y³ = (x + y)³ − 3xy(x + y) = 125 − 3 × 3 × 5 = 80."
+   },
+   "src": "algebra_sq"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "If sec θ + tan θ = 4/3, then sec θ − tan θ = ?",
+    "hi": "यदि sec θ + tan θ = 4/3 है, तो sec θ − tan θ = ?"
+   },
+   "o": {
+    "hi": [
+     "25/24",
+     "4/3",
+     "7/24",
+     "3/4"
+    ],
+    "en": [
+     "25/24",
+     "4/3",
+     "7/24",
+     "3/4"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) 3/4",
+    "en": "Correct answer: (D) 3/4"
+   },
+   "src": "trig_sec_tan"
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "en": "Two buses start at the same time from Jaipur and Kota, 680 km apart, towards each other at 30 km/h and 55 km/h. After how many hours will they meet?",
+    "hi": "दो बसें एक ही समय पर 680 किमी दूर स्थित जयपुर और कोटा से एक-दूसरे की ओर 30 किमी/घंटा और 55 किमी/घंटा की चाल से चलती हैं। वे कितने घंटे बाद मिलेंगी?"
+   },
+   "o": {
+    "hi": [
+     "8 घंटे",
+     "16 घंटे",
+     "27.2 घंटे",
+     "9 घंटे"
+    ],
+    "en": [
+     "8 hours",
+     "16 hours",
+     "27.2 hours",
+     "9 hours"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 8 घंटे। आमने-सामने: चालें जुड़ती हैं, 30 + 55 = 85 किमी/घंटा। समय = 680 ÷ 85 = 8 घंटे।",
+    "en": "Correct answer: (A) 8 hours. Towards each other: speeds add, 30 + 55 = 85 km/h. Time = 680 ÷ 85 = 8 hours."
+   },
+   "src": "meet_time"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "A 90 litre mixture contains milk and water in the ratio 7 : 3. If 15 litres of water is added, what will be the new ratio of milk to water?",
+    "hi": "90 लीटर मिश्रण में दूध और पानी का अनुपात 7 : 3 है। यदि इसमें 15 लीटर पानी मिलाया जाए, तो दूध और पानी का नया अनुपात क्या होगा?"
+   },
+   "o": {
+    "hi": [
+     "2 : 3",
+     "3 : 2",
+     "7 : 4",
+     "4 : 2"
+    ],
+    "en": [
+     "2 : 3",
+     "3 : 2",
+     "7 : 4",
+     "4 : 2"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) 3 : 2। दूध = 63 लीटर, पानी = 27 लीटर। मिलाने के बाद पानी = 42 लीटर। अनुपात = 63 : 42 = 3 : 2।",
+    "en": "Correct answer: (B) 3 : 2. Milk = 63 L, water = 27 L. After adding: water = 42 L. Ratio = 63 : 42 = 3 : 2."
+   },
+   "src": "mixture"
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "en": "A prize of ₹1717 is shared by three students in the ratio 5 : 9 : 3. How much does the second student get?",
+    "hi": "₹1717 का पुरस्कार तीन विद्यार्थियों में 5 : 9 : 3 के अनुपात में बाँटा गया। दूसरे विद्यार्थी को कितना मिला?"
+   },
+   "o": {
+    "hi": [
+     "₹1010",
+     "₹505",
+     "₹303",
+     "₹909"
+    ],
+    "en": [
+     "₹1010",
+     "₹505",
+     "₹303",
+     "₹909"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) ₹909। कुल भाग = 5 + 9 + 3 = 17। एक भाग = 1717 ÷ 17 = 101। अभीष्ट = 9 × 101 = 909।",
+    "en": "Correct answer: (D) ₹909. Total parts = 5 + 9 + 3 = 17. One part = 1717 ÷ 17 = 101. Required = 9 × 101 = 909."
+   },
+   "src": "ratio_divide"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "Which digit should replace * so that the number 5*0579 is divisible by 11?",
+    "hi": "संख्या 5*0579 को 11 से विभाज्य बनाने के लिए * के स्थान पर कौन सा अंक होगा?"
+   },
+   "o": {
+    "hi": [
+     "1",
+     "3",
+     "9",
+     "5"
+    ],
+    "en": [
+     "1",
+     "3",
+     "9",
+     "5"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) 9। 11 का नियम: (विषम स्थानों के अंकों का योग) − (सम स्थानों का योग) 0 या 11 का गुणज हो। * = 9 रखने पर: 12 − 23 = -11।",
+    "en": "Correct answer: (C) 9. Rule of 11: (sum of digits at odd places) − (sum at even places) must be 0 or a multiple of 11. With * = 9: 12 − 23 = -11."
+   },
+   "src": "divisibility"
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "en": "If 24% of a number is 144, what is the number?",
+    "hi": "यदि किसी संख्या का 24% 144 है, तो वह संख्या क्या है?"
+   },
+   "o": {
+    "hi": [
+     "34.56",
+     "600",
+     "580",
+     "620"
+    ],
+    "en": [
+     "34.56",
+     "600",
+     "580",
+     "620"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) 600। संख्या = 144 × 100 ÷ 24 = 600।",
+    "en": "Correct answer: (B) 600. Number = 144 × 100 ÷ 24 = 600."
+   },
+   "src": "pct_marks"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Vikas, Vinod and Suresh can complete a work alone in 10, 30 and 15 days respectively. In how many days will they complete it working together?",
+    "hi": "विकास, विनोद और सुरेश अकेले किसी काम को क्रमशः 10, 30 और 15 दिनों में पूरा कर सकते हैं। तीनों मिलकर उसे कितने दिनों में पूरा करेंगे?"
+   },
+   "o": {
+    "hi": [
+     "11/2 दिन",
+     "6 दिन",
+     "10 दिन",
+     "5 दिन"
+    ],
+    "en": [
+     "11/2 days",
+     "6 days",
+     "10 days",
+     "5 days"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) 5 दिन",
+    "en": "Correct answer: (D) 5 days"
+   },
+   "src": "work_three"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "In an acute-angled triangle ABC, H is the orthocentre and ∠A = 84°. Find ∠BHC.",
+    "hi": "न्यूनकोण त्रिभुज ABC में H लंबकेंद्र है और ∠A = 84° है। ∠BHC ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "96°",
+     "168°",
+     "48°",
+     "132°"
+    ],
+    "en": [
+     "96°",
+     "168°",
+     "48°",
+     "132°"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 96°",
+    "en": "Correct answer: (A) 96°"
+   },
+   "src": "tri_centres"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "A sum amounts to ₹31500 in 5 years at 8% per annum simple interest. Find the sum.",
+    "hi": "कोई धनराशि 8% वार्षिक साधारण ब्याज की दर से 5 वर्ष में ₹31500 हो जाती है। वह धनराशि ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "₹24300",
+     "₹20700",
+     "₹22500",
+     "₹27000"
+    ],
+    "en": [
+     "₹24300",
+     "₹20700",
+     "₹22500",
+     "₹27000"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) ₹22500। 5 वर्ष में ब्याज = P का 40%, अतः A = P × 140/100। P = 31500 × 100 / 140 = ₹22500।",
+    "en": "Correct answer: (C) ₹22500. In 5 years interest = 40% of P, so A = P × 140/100. P = 31500 × 100 / 140 = ₹22500."
+   },
+   "src": "simple_interest"
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "en": "Simplify: 260 ÷ 5 × 4 + 9² − 25 + 3 = ?",
+    "hi": "सरल कीजिए: 260 ÷ 5 × 4 + 9² − 25 + 3 = ?"
+   },
+   "o": {
+    "hi": [
+     "282",
+     "272",
+     "267",
+     "242"
+    ],
+    "en": [
+     "282",
+     "272",
+     "267",
+     "242"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) 267। भाग और गुणा बाएँ से दाएँ: 260 ÷ 5 = 52, × 4 = 208। 9² = 81। अतः 208 + 81 − 25 + 3 = 267।",
+    "en": "Correct answer: (C) 267. Division and multiplication from left to right: 260 ÷ 5 = 52, × 4 = 208. 9² = 81. So 208 + 81 − 25 + 3 = 267."
+   },
+   "src": "bodmas"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "Find the unit digit of 3^97.",
+    "hi": "3^97 का इकाई अंक ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "2",
+     "5",
+     "8",
+     "3"
+    ],
+    "en": [
+     "2",
+     "5",
+     "8",
+     "3"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) 3। 3 की घातों के इकाई अंक 4 के चक्र में दोहराते हैं: 3, 9, 7, 1। 97 ÷ 4 का शेष 1, अतः घात 1 लें: इकाई अंक 3।",
+    "en": "Correct answer: (D) 3. Unit digits of powers of 3 repeat in a cycle of 4: 3, 9, 7, 1. 97 ÷ 4 leaves 1, so take power 1: unit digit 3."
+   },
+   "src": "unit_digit"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "Find the value of (3/4 + 1/4) ÷ 3/5 = ?",
+    "hi": "(3/4 + 1/4) ÷ 3/5 का मान ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "5/3",
+     "3/5",
+     "13/6",
+     "7/6"
+    ],
+    "en": [
+     "5/3",
+     "3/5",
+     "13/6",
+     "7/6"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) 5/3। 3/4 + 1/4 = 1। 3/5 से भाग = 5/3 से गुणा: 1 × 5/3 = 5/3।",
+    "en": "Correct answer: (A) 5/3. 3/4 + 1/4 = 1. Dividing by 3/5 means multiplying by 5/3: 1 × 5/3 = 5/3."
+   },
+   "src": "fractions_q"
+  },
+  {
+   "s": "qa",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "en": "The table shows the number of students admitted to a college in five years.\n2020: 265  2021: 250  2022: 200  2023: 290  2024: 185\nWhat is the ratio of the value in 2023 to that in 2022?",
+    "hi": "तालिका में पाँच वर्षों में एक कॉलेज में प्रवेश लेने वाले विद्यार्थियों की संख्या दर्शाई गई है।\n2020: 265  2021: 250  2022: 200  2023: 290  2024: 185\n2023 और 2022 के मानों का अनुपात क्या है?"
+   },
+   "o": {
+    "hi": [
+     "30 : 20",
+     "29 : 20",
+     "29 : 21",
+     "20 : 29"
+    ],
+    "en": [
+     "30 : 20",
+     "29 : 20",
+     "29 : 21",
+     "20 : 29"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) 29 : 20",
+    "en": "Correct answer: (B) 29 : 20"
+   },
+   "src": "di_table"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "en": "The price of sugar increases by 20%. By what percentage must a family reduce its consumption so that its expenditure on sugar does not change?",
+    "hi": "चीनी के मूल्य में 20% की वृद्धि होती है। एक परिवार को अपनी खपत में कितने प्रतिशत कमी करनी चाहिए ताकि चीनी पर व्यय न बदले?"
+   },
+   "o": {
+    "hi": [
+     "18 2/3%",
+     "25%",
+     "20%",
+     "16 2/3%"
+    ],
+    "en": [
+     "18 2/3%",
+     "25%",
+     "20%",
+     "16 2/3%"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) 16 2/3%",
+    "en": "Correct answer: (D) 16 2/3%"
+   },
+   "src": "consumption"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "en": "A pole 21 m high casts a shadow such that the angle of elevation of the sun is 30°. Find the length of the shadow.",
+    "hi": "21 मीटर ऊँचे खंभे की छाया इस प्रकार बनती है कि सूर्य का उन्नयन कोण 30° है। छाया की लंबाई ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "21 मीटर",
+     "21√3 मीटर",
+     "21/√3 मीटर",
+     "42 मीटर"
+    ],
+    "en": [
+     "21 m",
+     "21√3 m",
+     "21/√3 m",
+     "42 m"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) 21√3 मीटर। tan 30° = 21/s = 1/√3, अतः छाया s = 21√3 मीटर।",
+    "en": "Correct answer: (B) 21√3 m. tan 30° = 21/s = 1/√3, so shadow s = 21√3 m."
+   },
+   "src": "heights"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "en": "If 11 September 1992 was a Friday, what day of the week was it 120 days later?",
+    "hi": "यदि 11 सितंबर 1992 को शुक्रवार था, तो उसके 120 दिन बाद सप्ताह का कौन सा दिन था?"
+   },
+   "o": {
+    "hi": [
+     "शनिवार",
+     "सोमवार",
+     "रविवार",
+     "शुक्रवार"
+    ],
+    "en": [
+     "Saturday",
+     "Monday",
+     "Sunday",
+     "Friday"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) शनिवार। 120 ÷ 7 का शेष 1 विषम दिन। शुक्रवार + 1 = शनिवार।",
+    "en": "Correct answer: (A) Saturday. 120 ÷ 7 leaves 1 odd days. Friday + 1 = Saturday."
+   },
+   "src": "calendar_q"
+  },
+  {
+   "s": "qa",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "en": "The sides of a triangle are 8 cm, 15 cm and 17 cm. Find its area.",
+    "hi": "एक त्रिभुज की भुजाएँ 8 सेमी, 15 सेमी और 17 सेमी हैं। उसका क्षेत्रफल ज्ञात कीजिए।"
+   },
+   "o": {
+    "hi": [
+     "68 सेमी²",
+     "120 सेमी²",
+     "60 सेमी²",
+     "127.5 सेमी²"
+    ],
+    "en": [
+     "68 cm²",
+     "120 cm²",
+     "60 cm²",
+     "127.5 cm²"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) 60 सेमी²। 8² + 15² = 17², अतः समकोण त्रिभुज। क्षेत्रफल = ½ × 8 × 15 = 60 सेमी²।",
+    "en": "Correct answer: (C) 60 cm². 8² + 15² = 17², so it is right-angled. Area = ½ × 8 × 15 = 60 cm²."
+   },
+   "src": "mens2d"
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "स्कंदगुप्त के जूनागढ़ अभिलेख के अनुसार सुदर्शन झील के बाँध की मरम्मत किसकी देखरेख में हुई?",
+    "en": "As recorded in Skandagupta's Junagadh inscription, who supervised the repair of the Sudarshana Lake embankment?"
+   },
+   "o": {
+    "hi": [
+     "पर्णदत्त",
+     "पुष्यगुप्त",
+     "चक्रपालित",
+     "रुद्रदामन"
+    ],
+    "en": [
+     "Parnadatta",
+     "Pushyagupta",
+     "Chakrapalita",
+     "Rudradaman"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) चक्रपालित। राज्यपाल पर्णदत्त के पुत्र चक्रपालित ने 456 ई. में बाँध की मरम्मत करवाई।",
+    "en": "Correct answer: (C) Chakrapalita. Chakrapalita, son of the governor Parnadatta, repaired the embankment in 456 CE."
+   }
+  },
+  {
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "अशोक के किस मुख्य शिलालेख में उत्सवों के अवसर पर पशु-वध और बलि पर निषेध का आदेश अंकित है?",
+    "en": "Which Major Rock Edict of Ashoka specifically prohibits animal slaughter during festive gatherings?"
+   },
+   "o": {
+    "hi": [
+     "चौथा मुख्य शिलालेख",
+     "ग्यारहवाँ मुख्य शिलालेख",
+     "नौवाँ मुख्य शिलालेख",
+     "प्रथम मुख्य शिलालेख"
+    ],
+    "en": [
+     "Fourth Major Rock Edict",
+     "Eleventh Major Rock Edict",
+     "Ninth Major Rock Edict",
+     "First Major Rock Edict"
+    ]
+   },
+   "sol": {
+    "hi": "प्रथम मुख्य शिलालेख में अशोक ने पशु बलि और उत्सवों (समाज) में हिंसा पर रोक लगाने का आदेश दिया था।",
+    "en": "Ashoka's First Major Rock Edict prohibits animal sacrifice and bans festive gatherings involving violence."
+   },
+   "s": "ga"
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "कावेरी नदी पर बने कल्लनई (ग्रैंड एनीकट) का निर्माण परंपरागत रूप से किस चोल शासक को दिया जाता है?",
+    "en": "The Kallanai (Grand Anicut) across the Kaveri is traditionally credited to which Chola ruler?"
+   },
+   "o": {
+    "hi": [
+     "राजराज प्रथम",
+     "राजेंद्र प्रथम",
+     "कुलोत्तुंग प्रथम",
+     "करिकाल"
+    ],
+    "en": [
+     "Rajaraja I",
+     "Rajendra I",
+     "Kulottunga I",
+     "Karikala"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (D) करिकाल। प्रारंभिक चोल राजा करिकाल को कावेरी पर कल्लनई बनाने का श्रेय दिया जाता है।",
+    "en": "Correct answer: (D) Karikala. The early Chola king Karikala is credited with building the Kallanai on the Kaveri."
+   }
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "तुंगभद्रा बाँध किस राज्य में स्थित है?",
+    "en": "The Tungabhadra Dam is located in which state?"
+   },
+   "o": {
+    "hi": [
+     "तेलंगाना",
+     "महाराष्ट्र",
+     "कर्नाटक",
+     "गोवा"
+    ],
+    "en": [
+     "Telangana",
+     "Maharashtra",
+     "Karnataka",
+     "Goa"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) कर्नाटक। यह बाँध कर्नाटक के विजयनगर ज़िले में होसपेटे में है।",
+    "en": "Correct answer: (C) Karnataka. The dam is at Hosapete in Vijayanagara district, Karnataka."
+   }
+  },
+  {
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "चोल काल में गाँव के सिंचाई तालाबों की देखरेख करने वाली समिति को क्या कहा जाता था?",
+    "en": "In the Chola village administration described in the Uttaramerur inscription, what was the committee managing irrigation tanks called?"
+   },
+   "o": {
+    "hi": [
+     "पोन-वरियम",
+     "तोट्ट-वरियम",
+     "एरी-वरियम",
+     "संवत्सर-वरियम"
+    ],
+    "en": [
+     "Pon-variyam",
+     "Totta-variyam",
+     "Eri-variyam",
+     "Samvatsara-variyam"
+    ]
+   },
+   "sol": {
+    "hi": "चोल ग्राम सभा में 'एरी-वरियम' तालाब व सिंचाई समिति थी, जबकि 'तोट्ट-वरियम' उद्यान समिति और 'पोन-वरियम' स्वर्ण समिति थी।",
+    "en": "Eri-variyam supervised village irrigation tanks, whereas Totta-variyam looked after gardens and Pon-variyam oversaw gold currency."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "निम्न में से कौन-सी नदी 'वृक्ष के समान' अपवाह प्रतिरूप के बजाय अरीय प्रतिरूप का उदाहरण बनाती है जहाँ से नर्मदा और सोन विपरीत दिशाओं में बहती हैं?",
+    "en": "Which highland plateau region forms a classic radial drainage pattern from which the Narmada and Son rivers flow outward?"
+   },
+   "o": {
+    "hi": [
+     "छोटा नागपुर पठार",
+     "मालवा पठार",
+     "अमरकंटक पठार",
+     "दक्कन लावा पठार"
+    ],
+    "en": [
+     "Chota Nagpur Plateau",
+     "Malwa Plateau",
+     "Amarkantak Plateau",
+     "Deccan Lava Plateau"
+    ]
+   },
+   "sol": {
+    "hi": "मध्य प्रदेश के अमरकंटक पठार से नर्मदा पश्चिम की ओर और सोन उत्तर-पूर्व की ओर निकलती हैं, जो अरीय अपवाह का उत्कृष्ट उदाहरण है।",
+    "en": "Rivers radiate outward from the Amarkantak Plateau, with the Narmada flowing west and the Son flowing northeast."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "भारत में किसी नदी द्वारा समुद्र में मिलने से पहले बनाई गई 'चापझील' (गोखुर झील) मुख्यतः नदी की किस अवस्था में बनती है?",
+    "en": "Ox-bow lakes along Indian plains rivers are primarily formed during which geomorphic stage of a river?"
+   },
+   "o": {
+    "hi": [
+     "तीव्र उद्गम अवस्था",
+     "युवा पर्वतीय अवस्था",
+     "हिमनद अपरदन अवस्था",
+     "परिपक्व व वृद्ध मैदानी अवस्था"
+    ],
+    "en": [
+     "Headwater cascade stage",
+     "Youthful mountain stage",
+     "Glacial scouring stage",
+     "Mature and old plain stage"
+    ]
+   },
+   "sol": {
+    "hi": "मैदानी भागों में जब नदी बड़े विसर्प बनाती है तो मुख्य धारा सीधा मार्ग अपनाकर अलग हो जाती है, जिससे गोखुर झील बनती है।",
+    "en": "In its mature/old stage across flat plains, meandering rivers cut across narrow necks of loops to leave behind crescent ox-bow lakes."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "प्रयागराज में यमुना और गंगा के अतिरिक्त निम्न में से कौन-सी नदी उत्तर में वाराणसी से पहले बलिया के निकट गंगा में मिलती है?",
+    "en": "Which left-bank Himalayan tributary joins the Ganga in Bihar near Chhapra after flowing through eastern Uttar Pradesh?"
+   },
+   "o": {
+    "hi": [
+     "केन",
+     "बेतवा",
+     "घाघरा",
+     "रिहंद"
+    ],
+    "en": [
+     "Ken",
+     "Betwa",
+     "Ghaghara",
+     "Rihand"
+    ]
+   },
+   "sol": {
+    "hi": "घाघरा (कर्नाली) बाएँ तट की प्रमुख हिमालयी सहायक नदी है जो बिहार के छपरा के निकट गंगा में मिलती है; केन व बेतवा यमुना की सहायक हैं।",
+    "en": "The Ghaghara (Karnali) is a major left-bank Himalayan tributary joining the Ganga near Chhapra; Ken and Betwa join the Yamuna."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "निम्न में से कौन-सी विशेषता भारत की हिमालयी नदियों को प्रायद्वीपीय नदियों से भिन्न बनाती है?",
+    "en": "Which characteristic primarily distinguishes India's Himalayan rivers from most peninsular rivers?"
+   },
+   "o": {
+    "hi": [
+     "ये हिमनद व वर्षा से वर्षभर बारहमासी रहती हैं",
+     "ये केवल ग्रीष्मकालीन लू से पोषित होती हैं",
+     "ये पश्चिम की ओर केवल भ्रंश घाटियों में बहती हैं",
+     "ये कभी भी मैदानों में विसर्प नहीं बनाती हैं"
+    ],
+    "en": [
+     "They remain perennial, fed by glaciers and rain",
+     "They are fed solely by dry summer winds",
+     "They flow strictly westward through rift valleys",
+     "They never form meanders across alluvial plains"
+    ]
+   },
+   "sol": {
+    "hi": "हिमालयी नदियाँ हिमनदों के पिघलने और मानसूनी वर्षा दोनों से जल पाती हैं, इसलिए वे बारहमासी होती हैं।",
+    "en": "Himalayan rivers receive water from both melting glaciers and monsoon rainfall, making them perennial throughout the year."
+   },
+   "s": "ga"
+  },
+  {
+   "s": "ga",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "जम्मू-कश्मीर की वुलर झील मुख्य रूप से किस नदी से पोषित होती है?",
+    "en": "Wular Lake in Jammu and Kashmir is fed mainly by which river?"
+   },
+   "o": {
+    "hi": [
+     "चिनाब",
+     "झेलम",
+     "रावी",
+     "ब्यास"
+    ],
+    "en": [
+     "Chenab",
+     "Jhelum",
+     "Ravi",
+     "Beas"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (B) झेलम। झेलम नदी वुलर झील में आती है और उससे निकलती है।",
+    "en": "Correct answer: (B) Jhelum. The Jhelum flows into and out of Wular Lake."
+   }
+  },
+  {
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "संविधान की सातवीं अनुसूची की राज्य सूची की प्रविष्टि 17 किस विषय से संबंधित है?",
+    "en": "Entry 17 of the State List in the Seventh Schedule of the Indian Constitution deals with which subject?"
+   },
+   "o": {
+    "hi": [
+     "विदेशी व्यापार",
+     "जल आपूर्ति, सिंचाई और नहरें",
+     "वायु परिवहन",
+     "अंतरिक्ष अनुसंधान"
+    ],
+    "en": [
+     "Foreign trade",
+     "Water supplies, irrigation and canals",
+     "Air navigation",
+     "Space research"
+    ]
+   },
+   "sol": {
+    "hi": "प्रविष्टि 17 राज्य सूची के अंतर्गत जल आपूर्ति, सिंचाई, नहरें, जल निकासी और तटबंधों को राज्य के विषय में रखती है।",
+    "en": "Entry 17 places water supplies, irrigation, canals, drainage, and embankments under the State List subject to Entry 56 of the Union List."
+   },
+   "s": "ga"
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "महादायी (मांडवी) नदी जल विवाद मुख्य रूप से गोवा और किस राज्य के बीच है?",
+    "en": "The Mahadayi (Mandovi) river water dispute is mainly between Goa and which state?"
+   },
+   "o": {
+    "hi": [
+     "केरल",
+     "तमिलनाडु",
+     "कर्नाटक",
+     "तेलंगाना"
+    ],
+    "en": [
+     "Kerala",
+     "Tamil Nadu",
+     "Karnataka",
+     "Telangana"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (C) कर्नाटक। महादायी अधिकरण ने गोवा, कर्नाटक और महाराष्ट्र के दावे सुने; मुख्य विवाद गोवा-कर्नाटक का है।",
+    "en": "Correct answer: (C) Karnataka. The Mahadayi tribunal heard claims of Goa, Karnataka and Maharashtra; the main dispute is Goa–Karnataka."
+   }
+  },
+  {
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "अर्थशास्त्र में 'लोक वस्तु' का सर्वोत्तम उदाहरण जल क्षेत्र में निम्न में से क्या माना जाता है?",
+    "en": "In public economics, which of the following best exemplifies a non-excludable water-related public good?"
+   },
+   "o": {
+    "hi": [
+     "बोतलबंद पेयजल",
+     "बाढ़ सुरक्षा तटबंध प्रणाली",
+     "निजी बोरवेल पंप",
+     "वाटर पार्क का प्रवेश टिकट"
+    ],
+    "en": [
+     "Bottled drinking water",
+     "Flood-control embankment system",
+     "Private borewell pump",
+     "Water-park entry ticket"
+    ]
+   },
+   "sol": {
+    "hi": "बाढ़ सुरक्षा तटबंध गैर-बहिष्करणीय और गैर-प्रतिद्वंद्वी होते हैं क्योंकि सभी स्थानीय निवासी बिना किसी को रोके सुरक्षा पाते हैं।",
+    "en": "A flood-control embankment is non-excludable and non-rivalrous, making it a classic public good."
+   },
+   "s": "ga"
+  },
+  {
+   "s": "ga",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "केरल-तमिलनाडु विवाद वाला मुल्लापेरियार बाँध किस नदी पर बना है?",
+    "en": "The Mullaperiyar Dam, at the centre of a Kerala–Tamil Nadu dispute, stands on which river?"
+   },
+   "o": {
+    "hi": [
+     "पेरियार",
+     "पंबा",
+     "वैगई",
+     "भारतपुझा"
+    ],
+    "en": [
+     "Periyar",
+     "Pamba",
+     "Vaigai",
+     "Bharathapuzha"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) पेरियार। यह बाँध केरल में पेरियार नदी पर है और इसका संचालन तमिलनाडु करता है।",
+    "en": "Correct answer: (A) Periyar. The dam is on the Periyar in Kerala and is operated by Tamil Nadu."
+   }
+  },
+  {
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "अमेरिका की टेनेसी घाटी परियोजना की तर्ज पर 1948 में भारत में किस नदी घाटी निगम की स्थापना हुई थी?",
+    "en": "Modeled on the Tennessee Valley Authority, which river valley corporation was established in 1948 in India?"
+   },
+   "o": {
+    "hi": [
+     "नर्मदा घाटी निगम",
+     "कृष्णा बेसिन बोर्ड",
+     "दामोदर घाटी निगम",
+     "कोसी तटबंध निगम"
+    ],
+    "en": [
+     "Narmada Valley Corporation",
+     "Krishna Basin Board",
+     "Damodar Valley Corporation",
+     "Kosi Embankment Corporation"
+    ]
+   },
+   "sol": {
+    "hi": "1948 में गठित दामोदर घाटी निगम अमेरिका की टेनेसी वैली अथॉरिटी की तर्ज पर बाढ़ नियंत्रण, सिंचाई और विद्युत उत्पादन हेतु बनाया गया।",
+    "en": "Set up in 1948 on the model of the Tennessee Valley Authority, the Damodar Valley Corporation combines flood control, irrigation, and power."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "शुद्ध जल में किस बल के कारण छोटी सूई या कीट जल की सतह पर तैर पाते हैं?",
+    "en": "Which physical property of water allows small insects like water striders to walk on its surface without sinking?"
+   },
+   "o": {
+    "hi": [
+     "गुरुत्वीय त्वरण",
+     "तापीय चालकता",
+     "पृष्ठ तनाव",
+     "परासरण दाब"
+    ],
+    "en": [
+     "Gravitational pull",
+     "Thermal conductivity",
+     "Surface tension",
+     "Osmotic pressure"
+    ]
+   },
+   "sol": {
+    "hi": "जल के अणुओं के बीच ससंजक बल के कारण ऊपरी सतह पर पृष्ठ तनाव उत्पन्न होता है जो हल्के कीटों को सहारा देता है।",
+    "en": "Cohesive forces between water molecules create surface tension, acting like a thin elastic film supporting light insects."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "अधिकतम घनत्व प्राप्त करने के कारण ठंडे देशों में झीलें ऊपर से नीचे जमती हैं; जल का घनत्व किस तापमान पर सर्वाधिक होता है?",
+    "en": "At approximately what temperature does pure liquid water reach its maximum density at standard atmospheric pressure?"
+   },
+   "o": {
+    "hi": [
+     "0°C",
+     "4°C",
+     "2°C",
+     "10°C"
+    ],
+    "en": [
+     "0°C",
+     "4°C",
+     "2°C",
+     "10°C"
+    ]
+   },
+   "sol": {
+    "hi": "जल के असामान्य प्रसार के कारण 4°C पर इसका घनत्व अधिकतम होता है, जिससे नीचे का जल तरल बना रहता है और जलीय जीवन सुरक्षित रहता है।",
+    "en": "Due to water's anomalous expansion, liquid water is densest at about 4°C, keeping lake bottoms unfrozen in winter."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "जल की स्थायी कठोरता मुख्यतः किन लवणों के घुलने से उत्पन्न होती है?",
+    "en": "Permanent hardness of water is mainly caused by the presence of dissolved:"
+   },
+   "o": {
+    "hi": [
+     "सोडियम के बाइकार्बोनेट",
+     "पोटैशियम के नाइट्रेट",
+     "कैल्शियम व मैग्नीशियम के सल्फेट व क्लोराइड",
+     "अमोनियम के कार्बोनेट"
+    ],
+    "en": [
+     "Bicarbonates of sodium",
+     "Nitrates of potassium",
+     "Chlorides and sulphates of calcium and magnesium",
+     "Carbonates of ammonium"
+    ]
+   },
+   "sol": {
+    "hi": "कैल्शियम और मैग्नीशियम के क्लोराइड व सल्फेट उबालने से नहीं हटते, इसलिए वे जल में स्थायी कठोरता उत्पन्न करते हैं।",
+    "en": "Dissolved chlorides and sulphates of calcium and magnesium cannot be removed by boiling, causing permanent hardness."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "जल प्रदूषण मापने में 'जैव रासायनिक ऑक्सीजन मांग' का उच्च मान क्या संकेत देता है?",
+    "en": "A high value of Biochemical Oxygen Demand in a river sample indicates:"
+   },
+   "o": {
+    "hi": [
+     "कार्बनिक अपशिष्ट द्वारा अधिक प्रदूषण है",
+     "ऑक्सीजन की सांद्रता अत्यधिक उच्च है",
+     "जल पूर्णतः खनिज-रहित है",
+     "जल में तापमान शून्य के निकट है"
+    ],
+    "en": [
+     "Heavy pollution by organic waste",
+     "Dissolved oxygen is abnormally high",
+     "The water is completely mineral-free",
+     "Water temperature is near freezing"
+    ]
+   },
+   "sol": {
+    "hi": "उच्च जैव रासायनिक ऑक्सीजन मांग का अर्थ है कि सूक्ष्मजीवों को कार्बनिक कचरे के अपघटन हेतु अधिक ऑक्सीजन चाहिए, अर्थात् नदी अधिक प्रदूषित है।",
+    "en": "High BOD means bacteria consume large amounts of oxygen breaking down organic matter, indicating severe organic pollution."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सा पौधा जल में परागण द्वारा प्रजनन करता है?",
+    "en": "Which aquatic plant is a classic NCERT example of pollination carried out by water currents?"
+   },
+   "o": {
+    "hi": [
+     "सरसों",
+     "वैलिसनेरिया",
+     "सूरजमुखी",
+     "मटर"
+    ],
+    "en": [
+     "Mustard",
+     "Vallisneria",
+     "Sunflower",
+     "Pea"
+    ]
+   },
+   "sol": {
+    "hi": "वैलिसनेरिया (फीता घास) में नर पुष्प जल की सतह पर तैरकर मादा पुष्प तक पहुँचते हैं, जो जल-परागण का प्रसिद्ध उदाहरण है।",
+    "en": "Vallisneria relies on water currents to carry released pollen grains across the surface to female flowers."
+   },
+   "s": "ga"
+  },
+  {
+   "s": "ga",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "गोवा-कर्नाटक सीमा पर स्थित दूधसागर जलप्रपात किस नदी पर है?",
+    "en": "Dudhsagar Falls on the Goa–Karnataka border lie on which river?"
+   },
+   "o": {
+    "hi": [
+     "मांडवी",
+     "जुआरी",
+     "शरावती",
+     "काली"
+    ],
+    "en": [
+     "Mandovi",
+     "Zuari",
+     "Sharavathi",
+     "Kali"
+    ]
+   },
+   "sol": {
+    "hi": "सही उत्तर: (A) मांडवी। दूधसागर मांडवी नदी पर स्थित चार स्तरों वाला जलप्रपात है।",
+    "en": "Correct answer: (A) Mandovi. Dudhsagar is a four-tiered waterfall on the Mandovi."
+   }
+  },
+  {
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "आर्द्रभूमि संरक्षण से संबंधित 'रामसर सम्मेलन' 1971 में किस देश में हस्ताक्षरित हुआ था?",
+    "en": "In which country was the Ramsar Convention on Wetlands of International Importance signed in 1971?"
+   },
+   "o": {
+    "hi": [
+     "ईरान",
+     "तुर्किए",
+     "इराक",
+     "मिस्र"
+    ],
+    "en": [
+     "Iran",
+     "Turkey",
+     "Iraq",
+     "Egypt"
+    ]
+   },
+   "sol": {
+    "hi": "आर्द्रभूमियों के संरक्षण के लिए यह अंतर्राष्ट्रीय संधि 2 फरवरी 1971 को ईरान के रामसर शहर में हस्ताक्षरित हुई थी।",
+    "en": "The Ramsar Convention was signed on 2 February 1971 in the Iranian city of Ramsar on the Caspian Sea."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "गुजरात और राजस्थान में बहुतायत से पाई जाने वाली वह बहुमंजिला भूमिगत सीढ़ीदार जल-संरचना क्या कहलाती है?",
+    "en": "Which traditional water-step architecture found extensively in Gujarat and Rajasthan consists of multi-storeyed subterranean wells?"
+   },
+   "o": {
+    "hi": [
+     "बावड़ी",
+     "विमान",
+     "गोपुरम",
+     "मंडप"
+    ],
+    "en": [
+     "Baoli",
+     "Vimana",
+     "Gopuram",
+     "Mandapa"
+    ]
+   },
+   "sol": {
+    "hi": "बावड़ी (वाव) सीढ़ीदार भूमिगत कुएँ हैं जो शुष्क पश्चिमी भारत में वर्षा जल संग्रहण और सामाजिक मिलन स्थलों के रूप में प्रसिद्ध हैं।",
+    "en": "Baolis (stepwells) are multi-storeyed subterranean structures built in arid western India to store seasonal rainwater."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "संयुक्त राष्ट्र का अंतर्राष्ट्रीय जल विज्ञान कार्यक्रम किस विशेष एजेंसी के अंतर्गत संचालित होता है?",
+    "en": "The Intergovernmental Hydrological Programme operates under which specialised agency of the United Nations?"
+   },
+   "o": {
+    "hi": [
+     "विश्व स्वास्थ्य संगठन",
+     "यूनेस्को",
+     "अंतर्राष्ट्रीय समुद्री संगठन",
+     "विश्व मौसम विज्ञान संघ"
+    ],
+    "en": [
+     "World Health Organization",
+     "UNESCO",
+     "International Maritime Organization",
+     "World Meteorological Organization"
+    ]
+   },
+   "sol": {
+    "hi": "यूनेस्को जल संसाधन प्रबंधन, शोध और शिक्षा को बढ़ावा देने के लिए अंतर्राष्ट्रीय जल विज्ञान कार्यक्रम का संचालन करता है।",
+    "en": "UNESCO runs the Intergovernmental Hydrological Programme to promote water research, education, and sustainable management."
+   },
+   "s": "ga"
+  },
+  {
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "नदी जल की गुणवत्ता सुधारने और स्वच्छ प्रवाह बनाए रखने हेतु भारत सरकार का एकीकृत संरक्षण मिशन कौन-सा है?",
+    "en": "Which integrated flagship mission of the Government of India focuses on conservation and rejuvenation of the Ganga river basin?"
+   },
+   "o": {
+    "hi": [
+     "पीएम कुसुम योजना",
+     "नमामि गंगे कार्यक्रम",
+     "उजाला योजना",
+     "फास्टर इंडिया योजना"
+    ],
+    "en": [
+     "PM-KUSUM Scheme",
+     "Namami Gange Programme",
+     "UJALA Scheme",
+     "FAME India Scheme"
+    ]
+   },
+   "sol": {
+    "hi": "नमामि गंगे कार्यक्रम सीवेज शोधन, नदी तट विकास और जैव विविधता संरक्षण के माध्यम से गंगा नदी के कायाकल्प हेतु शुरू किया गया था।",
+    "en": "The Namami Gange Programme integrates sewage treatment, riverfront improvement, and biodiversity protection to rejuvenate the Ganga."
+   },
+   "s": "ga"
+  }
+ ]
+}
