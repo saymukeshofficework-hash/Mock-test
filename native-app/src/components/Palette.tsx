@@ -48,17 +48,17 @@ export function Legend({ counts }: { counts: Record<QState, number> }) {
   );
 }
 
-type PaletteProps = { visible: boolean; onClose: () => void; test: NTest; states: QState[]; current: number; onJump: (i: number) => void; onSubmit: () => void; sectionName: (i: number) => string };
+type PaletteProps = { visible: boolean; onClose: () => void; test: NTest; states: QState[]; current: number; onJump: (i: number) => void; onSubmit: () => void; sectionName: (i: number) => string; /** section indexes to show; all when left out */ only?: number[]; submitLabel?: string };
 
 /** The 100-200 number buttons are built only while the palette is open, not on every answer. */
 export function PaletteModal(props: PaletteProps) {
   return props.visible ? <PaletteSheet {...props} /> : null;
 }
 
-function PaletteSheet({ visible, onClose, test, states, current, onJump, onSubmit, sectionName }: PaletteProps) {
+function PaletteSheet({ visible, onClose, test, states, current, onJump, onSubmit, sectionName, only, submitLabel }: PaletteProps) {
   const { t } = useT();
   const c = useColors();
-  const counts = states.reduce((m, s) => ({ ...m, [s]: m[s] + 1 }), { answered: 0, notAnswered: 0, notVisited: 0, marked: 0, markedAnswered: 0 } as Record<QState, number>);
+  const counts = states.filter((_, i) => !only || only.includes(test.questions[i]!.section)).reduce((m, s) => ({ ...m, [s]: m[s] + 1 }), { answered: 0, notAnswered: 0, notVisited: 0, marked: 0, markedAnswered: 0 } as Record<QState, number>);
   return (
     <Modal visible={visible} animationType="slide" transparent onRequestClose={onClose}>
       <View style={{ flex: 1, backgroundColor: "rgba(0,0,0,0.4)", justifyContent: "flex-end" }}>
@@ -69,7 +69,7 @@ function PaletteSheet({ visible, onClose, test, states, current, onJump, onSubmi
           </View>
           <Legend counts={counts} />
           <ScrollView style={{ marginTop: space.md }}>
-            {test.sections.map((_, si) => (
+            {test.sections.map((_, si) => (only && !only.includes(si) ? null : (
               <View key={si} style={{ marginBottom: space.md }}>
                 <Txt w="semibold" size={14} style={{ marginBottom: 4 }}>{sectionName(si)}</Txt>
                 <View style={{ flexDirection: "row", flexWrap: "wrap" }}>
@@ -78,9 +78,9 @@ function PaletteSheet({ visible, onClose, test, states, current, onJump, onSubmi
                   ) : null))}
                 </View>
               </View>
-            ))}
+            )))}
           </ScrollView>
-          <Button title={t("submit")} kind="danger" onPress={onSubmit} style={{ marginTop: space.sm }} />
+          <Button title={submitLabel ?? t("submit")} kind="danger" onPress={onSubmit} style={{ marginTop: space.sm }} />
         </View>
       </View>
     </Modal>

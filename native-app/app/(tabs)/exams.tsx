@@ -13,14 +13,14 @@ import { EXAMS } from "@/services/exams";
 // Same exam folders, order and colours as the website page "Test Series" (course-folders.html).
 type Folder = { key: string; emoji: string; name: string; color: string; ids: string[] };
 const FOLDERS: Folder[] = [
-  { key: "ssc", emoji: "🎯", name: "SSC", color: "#F97316", ids: ["hub-sscgd"] },
-  { key: "esb", emoji: "📋", name: "MP ESB / VYAPAM", color: "#8B5CF6", ids: ["hub-group4", "hub-nt"] },
+  { key: "ssc", emoji: "🎯", name: "SSC", color: "#F97316", ids: ["hub-sscgd", "hub-ssccgl", "hub-sscmts", "hub-sscchsl"] },
+  { key: "esb", emoji: "📋", name: "MP ESB / VYAPAM", color: "#8B5CF6", ids: ["hub-group4", "hub-nt", "hub-forest", "hub-abkari", "hub-pnst"] },
   { key: "hc", emoji: "⚖️", name: "MP High Court", color: "#14B8A6", ids: ["hub-ag3"] },
   { key: "police", emoji: "👮", name: "MP Police", color: "#EF4444", ids: ["hub-pcgd", "hub-pcdr", "hub-mpsi", "hub-asi"] },
-  { key: "rrb", emoji: "🚆", name: "RRB Railway", color: "#0EA5E9", ids: ["rrbntpc-g-full", "rrbntpc-g-ga", "rrbntpc-g-maths", "rrbntpc-g-reason", "rrbntpc-u-full", "rrbntpc-u-ga", "rrbntpc-u-maths", "rrbntpc-u-reason", "hub-rrbsm"] },
+  { key: "rrb", emoji: "🚆", name: "RRB Railway", color: "#0EA5E9", ids: ["rrbntpc-g-full", "rrbntpc-g-ga", "rrbntpc-g-maths", "rrbntpc-g-reason", "rrbntpc-u-full", "rrbntpc-u-ga", "rrbntpc-u-maths", "rrbntpc-u-reason", "hub-rrbsm", "hub-rrbalp", "hub-rrbgd", "hub-rrbrpf", "hub-rrbpara"] },
   { key: "mppsc", emoji: "🏛️", name: "MPPSC", color: "#6366F1", ids: ["hub-mppsc", "hub-mppsc2"] },
   { key: "net", emoji: "🎓", name: "UGC NET", color: "#EC4899", ids: ["hub-netp1", "hub-neteng"] },
-  { key: "tet", emoji: "📚", name: "Teacher Eligibility Test", color: "#84CC16", ids: ["tetp-hindi", "tetp-english", "tetp-sanskrit", "tets-hindi", "tets-english", "tets-maths", "tets-science", "tets-sst", "hub-uptet", "hub-ctet1", "hub-ctet2ms", "hub-ctet2sst", "ctet-p1-cdp"] },
+  { key: "tet", emoji: "📚", name: "Teacher Eligibility Test", color: "#84CC16", ids: ["tetp-hindi", "tetp-english", "tetp-sanskrit", "tets-hindi", "tets-english", "tets-maths", "tets-science", "tets-sst", "hub-tetv3-eng", "hub-tetv3-san", "hub-tetv2", "hub-uptet", "hub-ctet1", "hub-ctet2ms", "hub-ctet2sst", "ctet-p1-cdp"] },
 ];
 const inFolder = new Set(FOLDERS.flatMap((f) => f.ids));
 const OTHERS = SERIES.filter((s) => !inFolder.has(s.id)); // e.g. MP CPCT, Navodaya: "अन्य उपलब्ध मॉक टेस्ट" on the site

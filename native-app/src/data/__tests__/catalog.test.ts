@@ -19,6 +19,12 @@ describe("catalog", () => {
     const examIds = new Set((exams as { exams: { id: string }[] }).exams.map((e) => e.id));
     for (const s of SERIES) for (const e of s.examIds) expect(examIds.has(e)).toBe(true);
   });
+  it("marks and timed parts add up", () => {
+    for (const s of SERIES) {
+      if (s.scoring.kind === "marks") expect(s.scoring.w).toBeGreaterThanOrEqual(0);
+      if (s.parts) expect(s.minutes % s.parts.length).toBe(0);
+    }
+  });
   it("hub series have folder and product", () => {
     for (const s of SERIES.filter((x) => x.source === "hub")) { expect(s.folder).toBeTruthy(); expect(s.product).toBeTruthy(); }
   });

@@ -19,6 +19,7 @@ import { createAttempt, discardAttempt, inProgressFor, saveProgress, type Attemp
 import { bookmarkedIndexes, loadTest, removeBookmark, saveBookmark, saveTest } from "@/services/offline";
 import { resyncFor } from "@/services/notifications";
 import { submitAttempt } from "@/services/submit";
+import { partAt, wrongMarks } from "@/engine/scoring";
 import { markingText } from "@/lib/marking";
 import { LINKS } from "@/lib/config";
 import type { NTest } from "@/engine/types";
@@ -107,6 +108,7 @@ function Instructions({ test, offline, existing, onStart }: { test: NTest; offli
   const lines = [
     `${test.questions.length} ${t("questions")} · ${test.minutes} ${t("minutes")} · ${test.sections.length} ${t("sectionsLower")}`,
     markingText(test.scoring, lang, test.marks),
+    ...(test.parts ? [`${test.parts.length} ${t("parts")} × ${test.minutes / test.parts.length} ${t("minutes")}${lang === "hi" ? "।" : "."} ${t("partNoReturn")}`] : []),
     t("instr1"), t("instr2"), t("instr3"), t("instr4"),
   ];
   return (
@@ -144,19 +146,20 @@ function fmt(sec: number) {
 }
 
 /** Seconds left, updated each second. Used only by the small clock texts, so the question itself is not redrawn. */
-function useSecondsLeft(endAt: React.RefObject<number>) {
+function useSecondsLeft(endAt: React.RefObject<number>, later = 0) {
   const [left, setLeft] = useState(() => (endAt.current - Date.now()) / 1000);
   useEffect(() => {
     const id = setInterval(() => { if (AppState.currentState === "active") setLeft((endAt.current - Date.now()) / 1000); }, 1000);
     return () => clearInterval(id);
   }, [endAt]);
-  return left;
+  return Math.max(0, left - later);
 }
-function TimerPill({ endAt }: { endAt: React.RefObject<number> }) {
+/** later: seconds that belong to parts still to come, so the pill shows the running part's own time. */
+function TimerPill({ endAt, later = 0, warnAt = 300 }: { endAt: React.RefObject<number>; later?: number; warnAt?: number }) {
   const { t } = useT();
-  const remaining = useSecondsLeft(endAt);
+  const remaining = useSecondsLeft(endAt, later);
   return (
-    <View style={{ flexDirection: "row", alignItems: "center", gap: 4, backgroundColor: remaining < 300 ? brand.error : "rgba(255,255,255,0.15)", paddingHorizontal: 8, paddingVertical: 4, borderRadius: radius.sm }} accessibilityLabel={`${t("timeLeft")} ${fmt(remaining)}`}>
+    <View style={{ flexDirection: "row", alignItems: "center", gap: 4, backgroundColor: remaining < warnAt ? brand.error : "rgba(255,255,255,0.15)", paddingHorizontal: 8, paddingVertical: 4, borderRadius: radius.sm }} accessibilityLabel={`${t("timeLeft")} ${fmt(remaining)}`}>
       <Clock color="#fff" size={14} />
       <Txt w="bold" size={13} color="#fff">{fmt(remaining)}</Txt>
     </View>
@@ -193,10 +196,25 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   const langKey = `tth-tlang-${initial.id}`;
   useEffect(() => { void AsyncStorage.getItem(langKey).then((v) => { if (v === "hi" || v === "en") setLangState(v); }).catch(() => undefined); }, [langKey]);
   const setLang = (l: Lang) => { setLangState(l); void AsyncStorage.setItem(langKey, l).catch(() => undefined); };
-  const [cur, setCur] = useState(Math.min(initial.current, test.questions.length - 1));
+  // Timed parts (SSC): which one is running follows from the time left, so resume needs nothing extra saved.
+  const partCount = test.parts?.length ?? 1;
+  const partSec = initial.total_sec / partCount;
+  const [part, setPart] = useState(() => partAt(partCount, initial.total_sec, initial.remaining_sec));
+  const partRef = useRef(part);
+  const partSections = test.parts?.[part];
+  const rangeOf = useCallback((k: number): [number, number] => {
+    const secs = test.parts?.[k];
+    if (!secs) return [0, test.questions.length - 1];
+    const idx = test.questions.flatMap((x, i) => (secs.includes(x.section) ? [i] : []));
+    return [idx[0] ?? 0, idx[idx.length - 1] ?? test.questions.length - 1];
+  }, [test]);
+  const [first, last] = useMemo(() => rangeOf(part), [rangeOf, part]);
+  const lastPart = part === partCount - 1;
+  const [startCur] = useState(() => Math.max(first, Math.min(initial.current, last)));
+  const [cur, setCur] = useState(startCur);
   const [answers, setAnswers] = useState(initial.answers);
   const [marked, setMarked] = useState(initial.marked);
-  const [visited, setVisited] = useState(() => { const v = [...initial.visited]; v[initial.current] = true; return v; });
+  const [visited, setVisited] = useState(() => { const v = [...initial.visited]; v[startCur] = true; return v; });
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -250,6 +268,32 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
     }
   }, [initial, test, qc, t]);
 
+  /** Opens part k at its first question. */
+  const enterPart = useCallback((k: number) => {
+    partRef.current = k;
+    const n = rangeOf(k)[0];
+    const nv = latest.current.visited.map((x, i) => (i === n ? true : x));
+    latest.current = { ...latest.current, cur: n, visited: nv };
+    setPart(k);
+    setCur(n);
+    setVisited(nv);
+    setPaletteOpen(false);
+    persist();
+  }, [persist, rangeOf]);
+  /** Student ends a part early: its unused time is given up, as on the website. */
+  const finishPart = () => {
+    const from = partRef.current;
+    setPaletteOpen(false);
+    Alert.alert(t("partFinish"), t("partFinishMsg"), [
+      { text: t("cancel"), style: "cancel" },
+      { text: t("partFinish"), onPress: () => {
+        if (partRef.current !== from) return; // its time ran out while the question was open
+        endAt.current = Date.now() + (initial.total_sec - (from + 1) * partSec) * 1000;
+        enterPart(from + 1);
+      } },
+    ]);
+  };
+
   // Timer from an absolute end time, so it stays accurate when the JS thread is busy.
   useEffect(() => {
     const id = setInterval(() => {
@@ -257,10 +301,14 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
       if (AppState.currentState !== "active") return;
       const left = (endAt.current - Date.now()) / 1000;
       if (left <= 0 && !autoFailed.current) void submit(true);
+      else if (left > 0 && !done.current) {
+        const k = partAt(partCount, initial.total_sec, left);
+        if (k > partRef.current) enterPart(k);
+      }
     }, 1000);
     const save = setInterval(() => { if (AppState.currentState === "active") persist(); }, 5000);
     return () => { clearInterval(id); clearInterval(save); };
-  }, [persist, submit]);
+  }, [persist, submit, enterPart, partCount, initial.total_sec]);
 
   // The clock pauses while the app is in the background or closed, and resumes from the saved time.
   useEffect(() => {
@@ -303,7 +351,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   }), [answers, marked, visited]);
 
   const go = (i: number) => {
-    const n = Math.max(0, Math.min(test.questions.length - 1, i));
+    const n = Math.max(first, Math.min(last, i));
     const v = latest.current.visited;
     const nv = v[n] ? v : v.map((x, k) => (k === n ? true : x));
     latest.current = { ...latest.current, cur: n, visited: nv };
@@ -330,7 +378,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   const markAndNext = () => {
     setMark(true);
     // 57: on the last question there is no "next": open the palette so the student sees the mark
-    if (cur >= test.questions.length - 1) setPaletteOpen(true);
+    if (cur >= last) setPaletteOpen(true);
     else go(cur + 1);
   };
   const toggleBookmark = async () => {
@@ -358,6 +406,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
   const qText = pick(q.q, lang);
   const sectionName = (i: number) => pick(test.sections[i]?.name, lang) || `${t("section")} ${i + 1}`;
   const marks = test.marks ?? (test.scoring.kind === "rpcNeg3" ? { c: 1, w: 1 / 3 } : { c: 1, w: 0 });
+  const wrong = wrongMarks(marks, q.section);
 
   if (submitting) {
     return (
@@ -379,17 +428,18 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
             </Pressable>
           ))}
         </View>
-        <TimerPill endAt={endAt} />
+        <TimerPill key={part} endAt={endAt} later={(partCount - 1 - part) * partSec} warnAt={test.parts ? 120 : 300} />
         <Pressable onPress={() => setPaletteOpen(true)} accessibilityLabel={t("palette")} hitSlop={8}><Grid3x3 color="#fff" size={22} /></Pressable>
       </View>
 
       {test.sections.length > 1 ? (
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, borderBottomWidth: 1, borderBottomColor: c.border, backgroundColor: c.card }} contentContainerStyle={{ paddingHorizontal: space.sm }}>
           {test.sections.map((_, si) => {
-            const first = test.questions.findIndex((x) => x.section === si);
+            if (partSections && !partSections.includes(si)) return null;
+            const firstQ = test.questions.findIndex((x) => x.section === si);
             const active = q.section === si;
             return (
-              <Pressable key={si} onPress={() => first >= 0 && go(first)} style={{ paddingHorizontal: 12, paddingVertical: 10, borderBottomWidth: 3, borderBottomColor: active ? c.accent : "transparent" }}>
+              <Pressable key={si} onPress={() => firstQ >= 0 && go(firstQ)} style={{ paddingHorizontal: 12, paddingVertical: 10, borderBottomWidth: 3, borderBottomColor: active ? c.accent : "transparent" }}>
                 <Txt w={active ? "semibold" : "regular"} size={13} color={active ? c.accent : c.muted}>{sectionName(si)}</Txt>
               </Pressable>
             );
@@ -400,7 +450,7 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
       <ScrollView ref={scroller} contentContainerStyle={{ padding: space.lg, gap: space.md }}>
         <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
           <Txt w="semibold" size={14} color={c.accent}>{`${t("question")} ${cur + 1}/${test.questions.length}`}</Txt>
-          <Txt size={12} muted>{marks.w > 0 ? `+${marks.c} / −${marks.w === 1 / 3 ? "⅓" : marks.w}` : `+${marks.c}`}</Txt>
+          <Txt size={12} muted>{wrong > 0 ? `+${marks.c} / −${wrong === 1 / 3 ? "⅓" : wrong}` : `+${marks.c}`}</Txt>
         </View>
         {q.passage ? (
           <View style={{ backgroundColor: c.chip, borderRadius: radius.sm, padding: space.md }}>
@@ -421,16 +471,18 @@ function Engine({ test, initial }: { test: NTest; initial: Attempt }) {
       </ScrollView>
 
       <View style={{ flexDirection: "row", gap: space.sm, padding: space.md, borderTopWidth: 1, borderTopColor: c.border, backgroundColor: c.card }}>
-        <Button title={t("prev")} kind="secondary" small onPress={() => go(cur - 1)} disabled={cur === 0} style={{ flex: 1 }} />
+        <Button title={t("prev")} kind="secondary" small onPress={() => go(cur - 1)} disabled={cur === first} style={{ flex: 1 }} />
         <Button title={t("review")} kind="secondary" small onPress={markAndNext} style={{ flex: 1 }} />
-        {cur === test.questions.length - 1 ? (
+        {cur === last && !lastPart ? (
+          <Button title={t("partFinish")} kind="danger" small onPress={finishPart} style={{ flex: 1.3 }} />
+        ) : cur === last ? (
           <Button title={t("submitShort")} kind="danger" small onPress={() => setConfirmOpen(true)} style={{ flex: 1.3 }} />
         ) : (
           <Button title={t("saveNext")} small onPress={() => go(cur + 1)} style={{ flex: 1.3 }} />
         )}
       </View>
 
-      <PaletteModal visible={paletteOpen} onClose={() => setPaletteOpen(false)} test={test} states={states} current={cur} onJump={go} onSubmit={() => { setPaletteOpen(false); setConfirmOpen(true); }} sectionName={sectionName} />
+      <PaletteModal visible={paletteOpen} onClose={() => setPaletteOpen(false)} test={test} states={states} current={cur} onJump={go} onSubmit={lastPart ? () => { setPaletteOpen(false); setConfirmOpen(true); } : finishPart} sectionName={sectionName} only={partSections} submitLabel={lastPart ? undefined : t("partFinish")} />
 
       <Modal visible={confirmOpen} transparent animationType="fade" onRequestClose={() => setConfirmOpen(false)}>
         <View style={{ flex: 1, backgroundColor: "rgba(0,0,0,0.45)", justifyContent: "center", padding: space.xl }}>

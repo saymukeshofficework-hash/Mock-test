@@ -20,7 +20,9 @@ export type NTest = {
   minutes: number;
   scoring: Scoring;
   /** marks per correct/wrong after JSON overrides (client-scored tests only) */
-  marks?: { c: number; w: number };
+  marks?: { c: number; w: number; sectionW?: number[] };
+  /** equal timed parts, each a list of section indexes (see Series.parts) */
+  parts?: number[][];
   /** Hub series ship their key to authorised users, as the website engine does. Main tests never do. */
   key_?: { a: number[]; sol: (Bi | undefined)[] };
 };

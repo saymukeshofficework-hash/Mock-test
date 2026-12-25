@@ -1,6 +1,6 @@
 import { SERIES } from "@/data/catalog";
 import { normalizeHub, normalizeMain } from "../normalize";
-import { accuracy, fromRpc, mainPayload, scoreClient } from "../scoring";
+import { accuracy, fromRpc, mainPayload, partAt, scoreClient } from "../scoring";
 
 const sscgd = SERIES.find((s) => s.id === "hub-sscgd")!;
 const rrbsm = SERIES.find((s) => s.id === "hub-rrbsm")!;
@@ -48,6 +48,32 @@ describe("client scoring matches the website engines", () => {
   test("JSON minutes override the default duration", () => {
     expect(normalizeHub("k", mpsi, 2, { ...hubJson(), minutes: 45 }).minutes).toBe(45);
     expect(normalizeHub("k", mpsi, 2, hubJson()).minutes).toBe(120);
+  });
+});
+
+describe("series added in 2.0.9", () => {
+  const by = (id: string) => SERIES.find((s) => s.id === id)!;
+  test("negative marks written as −0.25 in the JSON still cut marks", () => {
+    const t = normalizeHub("k", mpsi, 2, hubJson({ c: 1, w: -0.25 }));
+    expect(scoreClient(t, [0, 0, 1, null]).score).toBe(1.75);
+  });
+  test("SSC MTS: no cut in session 1, −1 in session 2", () => {
+    const q = (s: string) => ({ s, a: 0, q: { hi: "प्र", en: "Q" }, o: { hi: ["a", "b"], en: ["a", "b"] } });
+    const t = normalizeHub("k", by("hub-sscmts"), 2, { sections: ["ma", "re", "gk", "en"].map((k) => ({ key: k, label: { hi: k, en: k } })), questions: ["ma", "re", "gk", "en"].map(q) });
+    const r = scoreClient(t, [0, 1, 0, 1]);
+    expect([r.score, r.max]).toEqual([5, 12]);
+  });
+  test("TET Varg-3 keeps only the chosen Language II", () => {
+    const q = (s: string, a: number) => ({ s, a, q: { hi: s, en: s }, o: { hi: ["a", "b"], en: ["a", "b"] } });
+    const j = { sections: ["cdp", "eng", "san"].map((k) => ({ key: k, label: { hi: k, en: k } })), questions: [q("cdp", 0), q("eng", 1), q("san", 0)] };
+    const t = normalizeHub("k", by("hub-tetv3-san"), 2, j);
+    expect(t.questions.map((x) => [x.q.en, x.section])).toEqual([["cdp", 0], ["san", 1]]);
+    expect(t.key_?.a).toEqual([0, 0]);
+    expect(normalizeHub("k", by("hub-tetv3-eng"), 2, j).questions[1]?.q.en).toBe("eng");
+  });
+  test("timed parts follow the time left", () => {
+    expect([3600, 2701, 2700, 1800, 1, 0].map((left) => partAt(4, 3600, left))).toEqual([0, 0, 1, 2, 3, 3]);
+    expect(partAt(1, 3600, 10)).toBe(0);
   });
 });
 

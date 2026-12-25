@@ -48,13 +48,14 @@ type HubJson = {
 
 /** exam-hub test JSON (public test 01 or a paid test served by notes-checkout). */
 export function normalizeHub(key: string, series: Series, n: number, d: HubJson): NTest {
-  const secs = d.sections ?? [];
+  const secs = (d.sections ?? []).filter((s) => s.key !== series.dropSection);
   const idx = new Map(secs.map((s, i) => [s.key, i]));
   const counters = secs.map(() => 0);
   const questions: NQuestion[] = [];
   const a: number[] = [];
   const sol: (Bi | undefined)[] = [];
   for (const q of d.questions ?? []) {
+    if (q.s === series.dropSection) continue;
     const si = idx.get(q.s) ?? 0;
     const inSection = counters[si] ?? 0;
     counters[si] = inSection + 1;
@@ -63,7 +64,7 @@ export function normalizeHub(key: string, series: Series, n: number, d: HubJson)
     sol.push(q.sol ? bi(q.sol) : undefined);
   }
   const sc = series.scoring;
-  const marks = sc.kind === "marks" ? (sc.useJson && d.marks ? d.marks : { c: sc.c, w: sc.w }) : undefined;
+  const marks = sc.kind === "marks" ? (sc.useJson && d.marks ? { c: d.marks.c, w: Math.abs(d.marks.w) } : { c: sc.c, w: sc.w, ...(sc.sectionW ? { sectionW: sc.sectionW } : {}) }) : undefined;
   return {
     key,
     title: d.title ? bi(d.title) : { hi: `${series.title.hi} — टेस्ट ${n}`, en: `${series.title.en} — Test ${n}` },
@@ -72,6 +73,7 @@ export function normalizeHub(key: string, series: Series, n: number, d: HubJson)
     minutes: typeof d.minutes === "number" && d.minutes > 0 ? d.minutes : series.minutes,
     scoring: series.scoring,
     marks,
+    parts: series.parts,
     key_: { a, sol },
   };
 }

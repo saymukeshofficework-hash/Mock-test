@@ -2,6 +2,9 @@ import type { NTest, ScoreResult } from "./types";
 
 export type Answers = (number | null)[];
 
+/** Marks cut for one wrong answer in this section. */
+export const wrongMarks = (m: { w: number; sectionW?: number[] }, section: number) => m.sectionW?.[section] ?? m.w;
+
 /**
  * Client scoring for exam-hub series, identical to the website engine
  * (examhelp/public/mock-tests/<id>/test.html): +c per correct, −w per wrong, 0 for skipped.
@@ -26,7 +29,7 @@ export function scoreClient(test: NTest, answers: Answers): ScoreResult {
       verdicts.push(true);
     } else {
       if (sec) sec.ic++;
-      score -= marks.w;
+      score -= wrongMarks(marks, q.section);
       verdicts.push(false);
     }
   });
@@ -41,6 +44,11 @@ export function scoreClient(test: NTest, answers: Answers): ScoreResult {
     verdicts,
     solutions: key,
   };
+}
+
+/** Which timed part is running with this many seconds left of the whole test (parts are equally long). */
+export function partAt(parts: number, totalSec: number, leftSec: number): number {
+  return Math.max(0, Math.min(parts - 1, Math.floor(((totalSec - leftSec) * parts) / totalSec)));
 }
 
 /** Payload for RPC score_test_attempt: one array per section of chosen index or null. */

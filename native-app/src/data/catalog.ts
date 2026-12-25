@@ -10,7 +10,8 @@ export type Category = "teaching" | "police" | "railway" | "ssc" | "mp" | "other
 export type Scoring =
   | { kind: "rpc" } // server score_test_attempt score as-is (TET, STET, CPCT, CTET CDP)
   | { kind: "rpcNeg3" } // server counts, score = correct − wrong/3 (RRB NTPC page)
-  | { kind: "marks"; c: number; w: number; useJson: boolean }; // client scoring, same as examhelp engine
+  // client scoring, same as examhelp engine. sectionW: wrong-answer marks per section, where they differ (SSC MTS)
+  | { kind: "marks"; c: number; w: number; useJson: boolean; sectionW?: number[] };
 
 export type Series = {
   id: string;
@@ -28,11 +29,16 @@ export type Series = {
   product?: string;
   seriesParam?: boolean;
   scoring: Scoring;
+  /** hub: section left out of the test (TET Varg-3 files hold both Language II papers) */
+  dropSection?: string;
+  /** Timed parts of equal length, each a list of section indexes: a finished part can't be reopened (SSC). */
+  parts?: number[][];
 };
 
 const pad = (n: number) => String(n).padStart(2, "0");
 const RPC: Scoring = { kind: "rpc" };
 const M1: Scoring = { kind: "marks", c: 1, w: 0, useJson: false };
+const neg = (c: number, w: number): Scoring => ({ kind: "marks", c, w, useJson: false });
 const MJ: Scoring = { kind: "marks", c: 1, w: 0, useJson: true };
 
 function main(id: string, prefix: string, title: Bi, category: Category, examIds: string[], count: number, questions: number, minutes: number, scoring: Scoring = RPC): Series {
@@ -80,6 +86,22 @@ export const SERIES: Series[] = [
   hub("ctet1", "ctet-tests", { hi: "CTET पेपर 1 (कक्षा 1–5)", en: "CTET Paper 1 (Classes 1–5)" }, "teaching", [], 150, MJ, 25, 150, true),
   hub("ctet2ms", "ctet-tests", { hi: "CTET पेपर 2 गणित-विज्ञान", en: "CTET Paper 2 Maths-Science" }, "teaching", [], 150, MJ, 25, 150, true),
   hub("ctet2sst", "ctet-tests", { hi: "CTET पेपर 2 सामाजिक अध्ययन", en: "CTET Paper 2 Social Studies" }, "teaching", [], 150, MJ, 25, 150, true),
+
+  // New on the website 25 Dec 2026. Marks, time and timed parts match each website test page.
+  hub("rrbalp", "rrbalp-tests", { hi: "RRB ALP (सहायक लोको पायलट) CBT-1", en: "RRB ALP (Assistant Loco Pilot) CBT-1" }, "railway", [], 60, neg(1, 1 / 3), 25, 75),
+  hub("rrbgd", "rrbgd-tests", { hi: "RRB ग्रुप D (लेवल-1)", en: "RRB Group D (Level 1)" }, "railway", [], 90, neg(1, 1 / 3)),
+  hub("rrbrpf", "rrbrpf-tests", { hi: "RPF कांस्टेबल", en: "RPF Constable" }, "railway", [], 90, neg(1, 1 / 3), 25, 120),
+  hub("rrbpara", "rrbpara-tests", { hi: "RRB पैरामेडिकल (नर्सिंग सुपरिंटेंडेंट)", en: "RRB Paramedical (Nursing Superintendent)" }, "railway", [], 90, neg(1, 1 / 3)),
+  { ...hub("ssccgl", "ssccgl-tests", { hi: "SSC CGL टियर-1", en: "SSC CGL Tier-I" }, "ssc", [], 60, neg(2, 0.5)), parts: [[0], [1], [2], [3]] },
+  { ...hub("sscmts", "sscmts-tests", { hi: "SSC MTS", en: "SSC MTS" }, "ssc", [], 90, { kind: "marks", c: 3, w: 1, useJson: false, sectionW: [0, 0, 1, 1] }, 25, 90), parts: [[0, 1], [2, 3]] },
+  { ...hub("sscchsl", "sscchsl-tests", { hi: "SSC CHSL टियर-1", en: "SSC CHSL Tier-I" }, "ssc", [], 60, neg(2, 0.5)), parts: [[0], [1], [2], [3]] },
+  hub("forest", "forest-tests", { hi: "MP वनरक्षक, क्षेत्ररक्षक एवं जेल प्रहरी", en: "MP Forest Guard, Field Guard & Jail Prahari" }, "mp", [], 120, neg(1, 0.25)),
+  hub("abkari", "abkari-tests", { hi: "MP आबकारी आरक्षक", en: "MP Abkari Arakshak (Excise Constable)" }, "mp", [], 120, M1),
+  hub("pnst", "pnst-tests", { hi: "MP PNST (प्री नर्सिंग सिलेक्शन टेस्ट)", en: "MP PNST (Pre-Nursing Selection Test)" }, "mp", [], 120, neg(1, 0.25)),
+  // Same 25 papers; the student picks Language II by picking the series, as with MP TET Primary above.
+  { ...hub("tetv3", "tetv3-tests", { hi: "MP TET वर्ग-3 (प्राथमिक शिक्षक) — भाषा-2 अंग्रेज़ी", en: "MP TET Varg-3 (Primary Teacher) — Language II English" }, "teaching", ["mp-teacher-eligibility-test-2026"], 150, M1, 25, 150), id: "hub-tetv3-eng", dropSection: "san" },
+  { ...hub("tetv3", "tetv3-tests", { hi: "MP TET वर्ग-3 (प्राथमिक शिक्षक) — भाषा-2 संस्कृत", en: "MP TET Varg-3 (Primary Teacher) — Language II Sanskrit" }, "teaching", ["mp-teacher-eligibility-test-2026"], 150, M1, 25, 150), id: "hub-tetv3-san", dropSection: "eng" },
+  hub("tetv2", "tetv2-tests", { hi: "MP TET वर्ग-2 (माध्यमिक शिक्षक)", en: "MP TET Varg-2 (Middle School Teacher)" }, "teaching", ["mp-teacher-eligibility-test-2026"], 150, M1, 25, 150),
 ];
 
 export const seriesById = (id: string) => SERIES.find((s) => s.id === id);
