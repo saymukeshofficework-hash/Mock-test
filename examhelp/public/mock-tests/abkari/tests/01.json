@@ -36,29 +36,29 @@
  "questions": [
   {
    "s": "gk",
-   "d": "e",
+   "d": "h",
    "a": 1,
    "q": {
-    "hi": "मध्य प्रदेश में 'भोपाल राज्य' का भारत संघ में विलय किस वर्ष हुआ था?",
-    "en": "In which year was the princely state of Bhopal merged into the Indian Union?"
+    "hi": "मध्य प्रदेश के निम्नलिखित ऐतिहासिक स्थलों पर विचार कीजिए:\n1. उदयगिरि की गुफाएँ — गुप्तकालीन वराह अवतार मूर्ति\n2. बाग की गुफाएँ — धार जिले में बाघिन नदी के तट पर\n3. भरहुत स्तूप — मौर्योत्तर कालीन शुंग शैली\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+    "en": "Consider the following historical sites of Madhya Pradesh:\n1. Udayagiri Caves — Gupta-period Varaha Avatar sculpture\n2. Bagh Caves — on the banks of the Baghin river in Dhar district\n3. Bharhut Stupa — post-Mauryan Shunga style\nWhich of the above pairs are correctly matched?"
    },
    "o": {
     "hi": [
-     "1948",
-     "1949",
-     "1950",
-     "1956"
+     "केवल 1 और 2",
+     "1, 2 और 3 तीनों",
+     "केवल 1 और 3",
+     "केवल 2 और 3"
     ],
     "en": [
-     "1948",
-     "1949",
-     "1950",
-     "1956"
+     "1 and 2 only",
+     "All three: 1, 2 and 3",
+     "1 and 3 only",
+     "2 and 3 only"
     ]
    },
    "sol": {
-    "hi": "भोपाल के अंतिम नवाब हमीदुल्ला खान ने 30 अप्रैल 1949 को विलय पत्र पर हस्ताक्षर किए और 1 जून 1949 को भोपाल राज्य भारत संघ में शामिल हुआ।",
-    "en": "The last Nawab of Bhopal, Hamidullah Khan, signed the Instrument of Accession on 30 April 1949, and Bhopal formally merged into the Indian Union on 1 June 1949."
+    "hi": "उदयगिरि की गुफाएँ (विदिशा) अपनी गुप्तकालीन वराह मूर्ति के लिए प्रसिद्ध हैं, बाग की गुफाएँ धार जिले में बाघिन नदी के किनारे बौद्ध भित्तिचित्रों के लिए जानी जाती हैं, और भरहुत स्तूप (सतना) शुंग काल के वास्तुशिल्प का प्रमुख उदाहरण है। इसलिए तीनों युग्म सही हैं।",
+    "en": "Udayagiri Caves (Vidisha) are renowned for the Gupta-era Varaha sculpture, Bagh Caves lie along the Baghin river in Dhar district with Buddhist murals, and the Bharhut Stupa (Satna) exemplifies Shunga-period architecture. Hence all three pairs are correct."
    }
   },
   {
@@ -66,161 +66,53 @@
    "d": "m",
    "a": 2,
    "q": {
-    "hi": "परमार वंश के किस शासक ने धार में प्रसिद्ध 'भोजशाला' की स्थापना करवाई थी?",
-    "en": "Which ruler of the Paramara dynasty established the famous 'Bhojshala' in Dhar?"
+    "hi": "मध्य प्रदेश में स्थित 'बांधवगढ़' राष्ट्रीय उद्यान के संदर्भ में कौन-सा कथन असत्य है?",
+    "en": "Which statement is INCORRECT regarding Bandhavgarh National Park in Madhya Pradesh?"
    },
    "o": {
     "hi": [
-     "वाक्पति मुंज",
-     "सिंधुराज",
-     "राजा भोज",
-     "उदयादित्य"
+     "यह उमरिया जिले में विंध्य पर्वत श्रृंखला पर स्थित है।",
+     "इसे 1968 में राष्ट्रीय उद्यान घोषित किया गया था।",
+     "यह नर्मदा नदी के दक्षिण में सतपुड़ा पर्वत श्रृंखला का हिस्सा है।",
+     "यहाँ 32 पहाड़ियों से घिरा ऐतिहासिक बांधवगढ़ किला स्थित है।"
     ],
     "en": [
-     "Vakpati Munja",
-     "Sindhuraja",
-     "Raja Bhoja",
-     "Udayaditya"
+     "It lies on the Vindhya hill range in Umaria district.",
+     "It was notified as a national park in 1968.",
+     "It is part of the Satpura range south of the Narmada river.",
+     "It houses the historic Bandhavgarh Fort ringed by 32 hills."
     ]
    },
    "sol": {
-    "hi": "परमार वंश के महान शासक राजा भोज (लगभग 1010–1055 ईस्वी) ने धार में संस्कृत अध्ययन के केंद्र के रूप में भोजशाला की स्थापना की थी।",
-    "en": "The renowned Paramara ruler Raja Bhoja (c. 1010–1055 CE) founded Bhojshala in Dhar as a center for Sanskrit scholarship."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ताप्ती नदी का उद्गम बैतूल जिले के मुलताई से होता है।\n2. ताप्ती नदी पूर्व की ओर बहते हुए बंगाल की खाड़ी में गिरती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
-    "en": "Consider the following statements:\n1. The Tapti River originates from Multai in Betul district.\n2. The Tapti River flows eastward and drains into the Bay of Bengal.\nWhich of the statements given above is/are correct?"
-   },
-   "o": {
-    "hi": [
-     "केवल 1",
-     "केवल 2",
-     "1 और 2 दोनों",
-     "न तो 1, न ही 2"
-    ],
-    "en": [
-     "1 only",
-     "2 only",
-     "Both 1 and 2",
-     "Neither 1 nor 2"
-    ]
-   },
-   "sol": {
-    "hi": "ताप्ती नदी का उद्गम बैतूल जिले के मुलताई से होता है, किंतु यह पश्चिम की ओर बहते हुए खंभात की खाड़ी (अरब सागर) में गिरती है।",
-    "en": "The Tapti River rises at Multai in Betul district, but it flows westward and empties into the Gulf of Khambhat (Arabian Sea)."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "hi": "मध्य प्रदेश का 'धुआंधार जलप्रपात' किस जिले में स्थित है?",
-    "en": "In which district of Madhya Pradesh is the 'Dhuandhar Waterfall' located?"
-   },
-   "o": {
-    "hi": [
-     "खरगोन",
-     "होशंगाबाद",
-     "सिवनी",
-     "जबलपुर"
-    ],
-    "en": [
-     "Khargone",
-     "Hoshangabad",
-     "Seoni",
-     "Jabalpur"
-    ]
-   },
-   "sol": {
-    "hi": "धुआंधार जलप्रपात जबलपुर जिले के भेड़ाघाट में नर्मदा नदी पर संगमरमर की चट्टानों के बीच स्थित है।",
-    "en": "Dhuandhar Waterfall is situated on the Narmada River at Bhedaghat in Jabalpur district amid marble rocks."
+    "hi": "बांधवगढ़ राष्ट्रीय उद्यान नर्मदा के उत्तर में विंध्य पर्वत श्रृंखला पर उमरिया जिले में स्थित है, न कि सतपुड़ा श्रृंखला में। 1968 में इसे राष्ट्रीय उद्यान बनाया गया और यहाँ 32 पहाड़ियों से घिरा किला है।",
+    "en": "Bandhavgarh National Park sits in Umaria district on the Vindhya range north of the Narmada, not in the Satpura range. It became a national park in 1968 and contains a fort surrounded by 32 hills."
    }
   },
   {
    "s": "gk",
    "d": "h",
-   "a": 1,
-   "q": {
-    "hi": "अभिकथन (A): मालवा के पठार में कपास की खेती बड़े पैमाने पर की जाती है।\nकारण (R): मालवा क्षेत्र की मिट्टी मुख्यतः बलुई दोमट है जिसमें जल धारण क्षमता बहुत कम होती है।",
-    "en": "Assertion (A): Cotton is cultivated on a large scale in the Malwa Plateau.\nReason (R): The soil of the Malwa region is predominantly sandy loam with very low water-retention capacity."
-   },
-   "o": {
-    "hi": [
-     "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
-     "A सत्य है, परंतु R असत्य है।",
-     "A असत्य है, परंतु R सत्य है।",
-     "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।"
-    ],
-    "en": [
-     "Both A and R are true, and R is the correct explanation of A.",
-     "A is true, but R is false.",
-     "A is false, but R is true.",
-     "Both A and R are true, but R is not the correct explanation of A."
-    ]
-   },
-   "sol": {
-    "hi": "मालवा का पठार दक्कन ट्रैप की बेसाल्ट चट्टानों से बनी काली मिट्टी से युक्त है, जिसकी जल धारण क्षमता बहुत अधिक होती है और यह कपास के लिए उपयुक्त है। इसलिए R असत्य है।",
-    "en": "The Malwa Plateau has black cotton soil formed from Deccan Trap basalt rocks, which has high water-retention capacity ideal for cotton. Hence R is false."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "मध्य प्रदेश का 'सिंगरौली' क्षेत्र मुख्य रूप से किस खनिज के उत्पादन के लिए प्रसिद्ध है?",
-    "en": "The 'Singrauli' region of Madhya Pradesh is primarily famous for the production of which mineral?"
-   },
-   "o": {
-    "hi": [
-     "हीरा",
-     "मैंगनीज",
-     "कोयला",
-     "तांबा"
-    ],
-    "en": [
-     "Diamond",
-     "Manganese",
-     "Coal",
-     "Copper"
-    ]
-   },
-   "sol": {
-    "hi": "सिंगरौली मध्य प्रदेश की ऊर्जा राजधानी के रूप में जाना जाता है और यहाँ देश की सबसे मोटी कोयला परतें पाई जाती हैं।",
-    "en": "Singrauli is known as the energy capital of Madhya Pradesh and possesses some of the thickest coal seams in India."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "e",
    "a": 0,
    "q": {
-    "hi": "मध्य प्रदेश की किस जनजाति का पारंपरिक नृत्य 'भगोरिया' से जुड़ा है?",
-    "en": "Which tribe of Madhya Pradesh is associated with the traditional 'Bhagoria' festival?"
+    "hi": "निम्नलिखित कथनों का विश्लेषण कीजिए:\nकथन I: मध्य प्रदेश के बालाघाट जिले में मलाजखंड तांबे के खनन के लिए जाना जाता है।\nकथन II: पन्ना जिले के हिनौता क्षेत्र में किंबरलाइट चट्टानों से हीरे प्राप्त किए जाते हैं।\nसही विकल्प चुनिए:",
+    "en": "Analyze the following statements:\nStatement I: Malanjkhand in Balaghat district of Madhya Pradesh is known for copper mining.\nStatement II: Diamonds are extracted from kimberlite rocks in the Hinota region of Panna district.\nChoose the correct option:"
    },
    "o": {
     "hi": [
-     "भील",
-     "सहरिया",
-     "बैगा",
-     "भारिया"
+     "कथन I और II दोनों सही हैं।",
+     "केवल कथन I सही है।",
+     "केवल कथन II सही है।",
+     "कथन I और II दोनों गलत हैं।"
     ],
     "en": [
-     "Bhil",
-     "Sahariya",
-     "Baiga",
-     "Bharia"
+     "Both Statement I and Statement II are correct.",
+     "Only Statement I is correct.",
+     "Only Statement II is correct.",
+     "Both Statement I and Statement II are incorrect."
     ]
    },
    "sol": {
-    "hi": "भगोरिया हाट एवं पर्व मुख्य रूप से झाबुआ, अलीराजपुर और धार क्षेत्र की भील और भिलाला जनजाति द्वारा होली से पहले मनाया जाता है।",
-    "en": "The Bhagoria festival and fair is celebrated mainly by the Bhil and Bhilala tribes in Jhabua, Alirajpur, and Dhar districts prior to Holi."
+    "hi": "मलाजखंड देश की सबसे बड़ी खुली तांबे की खदानों में से एक है, और पन्ना के मझगवाँ-हिनौता क्षेत्र में किंबरलाइट पाइप से हीरा निकाला जाता है। अतः दोनों कथन सत्य हैं।",
+    "en": "Malanjkhand is among India's largest open-cast copper deposits, and diamonds in Panna's Majhgawan–Hinota belt come from kimberlite pipes. Thus both statements are correct."
    }
   },
   {
@@ -228,26 +120,53 @@
    "d": "m",
    "a": 3,
    "q": {
-    "hi": "सूची-I (मध्य प्रदेश के किले) को सूची-II (जिला) से सुमेलित कीजिए:\nA. असीरगढ़ किला — 1. दतिया\nB. ग्वालियर किला — 2. बुरहानपुर\nC. ओरछा किला — 3. ग्वालियर\nD. वीर सिंह देव महल — 4. निवाड़ी",
-    "en": "Match List-I (Forts of Madhya Pradesh) with List-II (District):\nA. Asirgarh Fort — 1. Datia\nB. Gwalior Fort — 2. Burhanpur\nC. Orchha Fort — 3. Gwalior\nD. Veer Singh Dev Palace — 4. Niwari"
+    "hi": "मध्य प्रदेश की किस जनजाति में 'भगोरिया' उत्सव विवाह पूर्व परिचय और पारंपरिक हाट के रूप में मनाया जाता है?",
+    "en": "Among which tribe of Madhya Pradesh is the Bhagoria festival celebrated as a traditional fair and courtship gathering?"
    },
    "o": {
     "hi": [
-     "A-2, B-3, C-1, D-4",
-     "A-3, B-2, C-4, D-1",
-     "A-4, B-1, C-3, D-2",
-     "A-2, B-3, C-4, D-1"
+     "बैगा",
+     "सहरिया",
+     "भारिया",
+     "भील"
     ],
     "en": [
-     "A-2, B-3, C-1, D-4",
-     "A-3, B-2, C-4, D-1",
-     "A-4, B-1, C-3, D-2",
-     "A-2, B-3, C-4, D-1"
+     "Baiga",
+     "Sahariya",
+     "Bharia",
+     "Bhil"
     ]
    },
    "sol": {
-    "hi": "असीरगढ़ किला बुरहानपुर, ग्वालियर किला ग्वालियर, ओरछा किला निवाड़ी जिले में तथा वीर सिंह देव महल (सत्खंडा) दतिया में स्थित है।",
-    "en": "Asirgarh Fort is in Burhanpur, Gwalior Fort in Gwalior, Orchha Fort in Niwari district, and Veer Singh Dev Palace (Satkhanda) is in Datia."
+    "hi": "भगोरिया उत्सव मुख्य रूप से मध्य प्रदेश के झाबुआ, अलीराजपुर और पश्चिमी निमाड़ क्षेत्रों में भील तथा भिलाला जनजातियों द्वारा होली से ठीक पहले सात दिनों तक मनाया जाता है।",
+    "en": "Bhagoria is celebrated mainly by the Bhil and Bhilala tribes in Jhabua, Alirajpur and West Nimar of Madhya Pradesh during the seven days preceding Holi."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "नर्मदा नदी घाटी की निम्नलिखित सहायक नदियों को पूर्व से पश्चिम के क्रम में व्यवस्थित कीजिए:\n1. तवा\n2. शक्कर\n3. हिरन\n4. मान",
+    "en": "Arrange the following tributaries of the Narmada river from east to west:\n1. Tawa\n2. Shakkar\n3. Hiran\n4. Man"
+   },
+   "o": {
+    "hi": [
+     "3, 1, 2, 4",
+     "2, 3, 1, 4",
+     "3, 2, 1, 4",
+     "1, 2, 3, 4"
+    ],
+    "en": [
+     "3, 1, 2, 4",
+     "2, 3, 1, 4",
+     "3, 2, 1, 4",
+     "1, 2, 3, 4"
+    ]
+   },
+   "sol": {
+    "hi": "नर्मदा पूर्व से पश्चिम बहती है। जबलपुर के पास हिरन (सबसे पूर्व) मिलती है, फिर नरसिंहपुर के पास शक्कर, उसके बाद नर्मदापुरम जिले में तवा, और सबसे पश्चिम में धार जिले में मान नदी मिलती है।",
+    "en": "The Narmada flows east to west. Hiran joins near Jabalpur (easternmost), followed by Shakkar near Narsinghpur, Tawa in Narmadapuram, and Man in Dhar district (westernmost)."
    }
   },
   {
@@ -255,53 +174,80 @@
    "d": "e",
    "a": 1,
    "q": {
-    "hi": "मध्य प्रदेश की विधानसभा में अनुसूचित जनजाति के लिए कितनी सीटें आरक्षित हैं?",
+    "hi": "मध्य प्रदेश का एकमात्र हिल स्टेशन पचमढ़ी किस पर्वत श्रृंखला पर स्थित है?",
+    "en": "Pachmarhi, the only hill station of Madhya Pradesh, is situated on which mountain range?"
+   },
+   "o": {
+    "hi": [
+     "मैकाल",
+     "महादेव",
+     "विंध्याचल",
+     "अरावली"
+    ],
+    "en": [
+     "Maikal",
+     "Mahadeo",
+     "Vindhyachal",
+     "Aravalli"
+    ]
+   },
+   "sol": {
+    "hi": "पचमढ़ी नर्मदापुरम जिले में सतपुड़ा की महादेव पहाड़ियों पर स्थित है। मध्य प्रदेश की सबसे ऊँची चोटी धूपगढ़ भी यहीं है।",
+    "en": "Pachmarhi lies on the Mahadeo Hills of the Satpura range in Narmadapuram district. Dhupgarh, the highest peak in Madhya Pradesh, is also located there."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "अभिकथन (A): मालवा के पठार में कपास और सोयाबीन की खेती प्रमुखता से होती है।\nकारण (R): मालवा का पठार दक्कन के लावा से निर्मित गहरी काली मृदा से आच्छादित है, जिसमें जल धारण क्षमता अधिक होती है।\nसही कूट चुनिए:",
+    "en": "Assertion (A): Cotton and soybean are prominently cultivated on the Malwa plateau.\nReason (R): The Malwa plateau is covered with deep black soil formed from Deccan lava, which has high moisture-retention capacity.\nSelect the correct code:"
+   },
+   "o": {
+    "hi": [
+     "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+     "A और R दोनों सत्य हैं, पर R, A की सही व्याख्या नहीं है।",
+     "A सत्य है, परंतु R असत्य है।",
+     "A असत्य है, परंतु R सत्य है।"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ]
+   },
+   "sol": {
+    "hi": "कपास और सोयाबीन दोनों के लिए नमी संजोकर रखने वाली काली मृदा उपयुक्त मानी जाती है। मालवा का पठार बेसाल्टिक लावा के अपक्षय से बनी काली मिट्टी से युक्त है, अतः R, A की सही व्याख्या करता है।",
+    "en": "Both cotton and soybean thrive in moisture-retaining black soil. Because the Malwa plateau derives its black soil from weathered basaltic lava, R correctly explains A."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "मध्य प्रदेश विधानसभा में अनुसूचित जनजाति वर्ग के लिए आरक्षित सीटों की संख्या कितनी है?",
     "en": "How many seats are reserved for Scheduled Tribes in the Madhya Pradesh Legislative Assembly?"
    },
    "o": {
     "hi": [
      "35",
-     "47",
-     "52",
-     "41"
+     "38",
+     "42",
+     "47"
     ],
     "en": [
      "35",
-     "47",
-     "52",
-     "41"
+     "38",
+     "42",
+     "47"
     ]
    },
    "sol": {
-    "hi": "मध्य प्रदेश विधानसभा की कुल 230 निर्वाचित सीटों में से 47 सीटें अनुसूचित जनजाति और 35 सीटें अनुसूचित जाति के लिए आरक्षित हैं।",
-    "en": "Out of 230 elected seats in the Madhya Pradesh Legislative Assembly, 47 are reserved for Scheduled Tribes and 35 for Scheduled Castes."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "चंबल नदी पर निर्मित 'गांधी सागर बांध' मध्य प्रदेश के किस जिले में स्थित है?",
-    "en": "In which district of Madhya Pradesh is the 'Gandhi Sagar Dam' built on the Chambal River located?"
-   },
-   "o": {
-    "hi": [
-     "मंदसौर",
-     "नीमच",
-     "रतलाम",
-     "श्योपुर"
-    ],
-    "en": [
-     "Mandsaur",
-     "Neemuch",
-     "Ratlam",
-     "Sheopur"
-    ]
-   },
-   "sol": {
-    "hi": "गांधी सागर बांध चंबल नदी पर मंदसौर जिले में स्थित है और इसकी आधारशिला 1954 में रखी गई थी।",
-    "en": "Gandhi Sagar Dam is located on the Chambal River in Mandsaur district; its foundation stone was laid in 1954."
+    "hi": "मध्य प्रदेश विधानसभा की कुल 230 निर्वाचित सीटों में से 47 सीटें अनुसूचित जनजाति के लिए और 35 सीटें अनुसूचित जाति के लिए आरक्षित हैं।",
+    "en": "Out of the 230 elected seats in the Madhya Pradesh Legislative Assembly, 47 are reserved for Scheduled Tribes and 35 for Scheduled Castes."
    }
   },
   {
@@ -309,80 +255,26 @@
    "d": "h",
    "a": 2,
    "q": {
-    "hi": "1939 में हुए भारतीय राष्ट्रीय कांग्रेस के 'त्रिपुरी अधिवेशन' में अध्यक्ष पद हेतु सुभाष चंद्र बोस ने किसे पराजित किया था?",
-    "en": "Whom did Subhas Chandra Bose defeat in the election for President at the 1939 'Tripuri Session' of the Indian National Congress?"
+    "hi": "मध्य प्रदेश के निम्नलिखित मुख्यमंत्रियों को उनके प्रथम कार्यकाल के कालानुक्रम में व्यवस्थित कीजिए:\n1. प्रकाश चंद्र सेठी\n2. गोविंद नारायण सिंह\n3. कैलाश चंद्र जोशी\n4. भगवंतराव मंडलोई",
+    "en": "Arrange the following Chief Ministers of Madhya Pradesh in chronological order of their first term:\n1. Prakash Chandra Sethi\n2. Govind Narayan Singh\n3. Kailash Chandra Joshi\n4. Bhagwantrao Mandloi"
    },
    "o": {
     "hi": [
-     "मौलाना अबुल कलाम आज़ाद",
-     "जे. बी. कृपलानी",
-     "पट्टाभि सीतारमैया",
-     "राजेन्द्र प्रसाद"
+     "2, 4, 1, 3",
+     "4, 1, 2, 3",
+     "4, 2, 1, 3",
+     "1, 4, 2, 3"
     ],
     "en": [
-     "Maulana Abul Kalam Azad",
-     "J. B. Kripalani",
-     "Pattabhi Sitaramayya",
-     "Rajendra Prasad"
+     "2, 4, 1, 3",
+     "4, 1, 2, 3",
+     "4, 2, 1, 3",
+     "1, 4, 2, 3"
     ]
    },
    "sol": {
-    "hi": "जबलपुर के निकट त्रिपुरी में 1939 में हुए अधिवेशन में सुभाष चंद्र बोस ने महात्मा गांधी समर्थित उम्मीदवार पट्टाभि सीतारमैया को हराया था।",
-    "en": "At the 1939 Tripuri session near Jabalpur, Subhas Chandra Bose defeated Pattabhi Sitaramayya, who was backed by Mahatma Gandhi."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "मध्य प्रदेश का एकमात्र 'उद्यानिकी महाविद्यालय' मूल रूप से कहाँ स्थापित किया गया था?",
-    "en": "Where was Madhya Pradesh's first dedicated College of Horticulture originally established?"
-   },
-   "o": {
-    "hi": [
-     "सीहोर",
-     "जबलपुर",
-     "रीवा",
-     "मंदसौर"
-    ],
-    "en": [
-     "Sehore",
-     "Jabalpur",
-     "Rewa",
-     "Mandsaur"
-    ]
-   },
-   "sol": {
-    "hi": "मध्य प्रदेश का पहला उद्यानिकी महाविद्यालय कैलाशनाथ काटजू उद्यानिकी महाविद्यालय के नाम से मंदसौर में स्थापित किया गया था।",
-    "en": "The first dedicated College of Horticulture in Madhya Pradesh was established at Mandsaur as the Kailash Nath Katju College of Horticulture."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "hi": "मध्य प्रदेश के सबसे बड़े राष्ट्रीय उद्यान 'कान्हा' की स्थापना मुख्य रूप से किस जिले में हुई है?",
-    "en": "In which district is the largest national park of Madhya Pradesh, Kanha National Park, mainly situated?"
-   },
-   "o": {
-    "hi": [
-     "उमरिया",
-     "शहडोल",
-     "मंडला",
-     "पन्ना"
-    ],
-    "en": [
-     "Umaria",
-     "Shahdol",
-     "Mandla",
-     "Panna"
-    ]
-   },
-   "sol": {
-    "hi": "कान्हा राष्ट्रीय उद्यान मुख्यतः मंडला जिले में स्थित है तथा इसका विस्तार बालाघाट जिले तक भी है।",
-    "en": "Kanha National Park is located primarily in Mandla district, with a portion extending into Balaghat district."
+    "hi": "भगवंतराव मंडलोई पहली बार जनवरी 1957 में (रविशंकर शुक्ल के निधन के बाद) मुख्यमंत्री बने। गोविंद नारायण सिंह 1967 में, प्रकाश चंद्र सेठी 1972 में और कैलाश चंद्र जोशी 1977 में मुख्यमंत्री बने।",
+    "en": "Bhagwantrao Mandloi first became CM in January 1957, Govind Narayan Singh in 1967, Prakash Chandra Sethi in 1972, and Kailash Chandra Joshi in 1977."
    }
   },
   {
@@ -390,26 +282,26 @@
    "d": "m",
    "a": 1,
    "q": {
-    "hi": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत राज्य के 'महाधिवक्ता' की नियुक्ति का प्रावधान है?",
-    "en": "Under which Article of the Indian Constitution is the appointment of the Advocate General for a State provided?"
+    "hi": "भारत के संविधान के किस अनुच्छेद के तहत राज्य वित्त आयोग का गठन किया जाता है जो पंचायतों की वित्तीय स्थिति की समीक्षा करता है?",
+    "en": "Under which Article of the Constitution of India is the State Finance Commission constituted to review the financial position of Panchayats?"
    },
    "o": {
     "hi": [
-     "अनुच्छेद 155",
-     "अनुच्छेद 165",
-     "अनुच्छेद 148",
-     "अनुच्छेद 170"
+     "अनुच्छेद 243-G",
+     "अनुच्छेद 243-I",
+     "अनुच्छेद 243-K",
+     "अनुच्छेद 243-D"
     ],
     "en": [
-     "Article 155",
-     "Article 165",
-     "Article 148",
-     "Article 170"
+     "Article 243-G",
+     "Article 243-I",
+     "Article 243-K",
+     "Article 243-D"
     ]
    },
    "sol": {
-    "hi": "अनुच्छेद 165 के तहत प्रत्येक राज्य का राज्यपाल उच्च न्यायालय का न्यायाधीश बनने की योग्यता रखने वाले व्यक्ति को महाधिवक्ता नियुक्त करता है।",
-    "en": "Under Article 165, the Governor of each state appoints a person qualified to be a High Court judge as the Advocate General."
+    "hi": "अनुच्छेद 243-I के अंतर्गत राज्यपाल प्रत्येक पाँच वर्ष पर राज्य वित्त आयोग का गठन करता है। अनुच्छेद 243-K राज्य निर्वाचन आयोग से और 243-D आरक्षण से संबंधित है।",
+    "en": "Under Article 243-I, the Governor constitutes a State Finance Commission every five years. Article 243-K deals with the State Election Commission and 243-D with reservation."
    }
   },
   {
@@ -417,80 +309,323 @@
    "d": "h",
    "a": 0,
    "q": {
-    "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मौर्य सम्राट अशोक ने अपने जीवनकाल में उज्जैन के राज्यपाल के रूप में कार्य किया था।\n2. मध्य प्रदेश के दतिया जिले में स्थित 'गुर्जर्रा अभिलेख' में अशोक का व्यक्तिगत नाम मिलता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
-    "en": "Consider the following statements:\n1. Mauryan Emperor Ashoka served as the Governor of Ujjain during his youth.\n2. The 'Gujarra inscription' located in Datia district of Madhya Pradesh mentions Ashoka's personal name.\nWhich of the statements given above is/are correct?"
+    "hi": "भारत के संविधान की प्रस्तावना में 42वें संशोधन अधिनियम, 1976 द्वारा कौन-से शब्द जोड़े गए थे?\n1. समाजवादी\n2. पंथनिरपेक्ष\n3. अखंडता\n4. लोकतंत्रात्मक",
+    "en": "Which words were added to the Preamble of the Indian Constitution by the 42nd Amendment Act, 1976?\n1. Socialist\n2. Secular\n3. Integrity\n4. Democratic"
+   },
+   "o": {
+    "hi": [
+     "केवल 1, 2 और 3",
+     "केवल 1 और 2",
+     "केवल 2, 3 और 4",
+     "1, 2, 3 और 4"
+    ],
+    "en": [
+     "1, 2 and 3 only",
+     "1 and 2 only",
+     "2, 3 and 4 only",
+     "1, 2, 3 and 4"
+    ]
+   },
+   "sol": {
+    "hi": "42वें संविधान संशोधन, 1976 ने प्रस्तावना में केवल तीन शब्द जोड़े—समाजवादी, पंथनिरपेक्ष और अखंडता। 'लोकतंत्रात्मक' शब्द मूल प्रस्तावना में पहले से ही मौजूद था।",
+    "en": "The 42nd Amendment Act, 1976 added only three words—Socialist, Secular and Integrity. 'Democratic' was already part of the original Preamble."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "यदि संसद का कोई सदस्य बिना अनुमति के कितने दिनों तक सदन की बैठकों से अनुपस्थित रहता है, तो उसकी सदस्यता समाप्त की जा सकती है?",
+    "en": "For how many days of unauthorized absence from sittings of a House of Parliament can a member's seat be declared vacant?"
+   },
+   "o": {
+    "hi": [
+     "30 दिन",
+     "45 दिन",
+     "60 दिन",
+     "90 दिन"
+    ],
+    "en": [
+     "30 days",
+     "45 days",
+     "60 days",
+     "90 days"
+    ]
+   },
+   "sol": {
+    "hi": "अनुच्छेद 101(4) के अनुसार लगातार 60 दिनों तक बिना अनुमति के अनुपस्थित रहने पर सदन उस स्थान को रिक्त घोषित कर सकता है। इसमें चार या अधिक दिनों के स्थगन/सत्रावसान की अवधि शामिल नहीं की जाती।",
+    "en": "Under Article 101(4), a House may declare a seat vacant if a member is absent without permission for 60 consecutive days, excluding periods of prorogation or adjournment of more than four days."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "भारत के सर्वोच्च न्यायालय के प्रारंभिक क्षेत्राधिकार के अंतर्गत निम्नलिखित में से कौन-सा विवाद नहीं आता है?",
+    "en": "Which of the following disputes does NOT fall under the original jurisdiction of the Supreme Court of India?"
+   },
+   "o": {
+    "hi": [
+     "भारत सरकार और एक या अधिक राज्यों के बीच विवाद",
+     "दो या अधिक राज्यों के बीच विधिक अधिकार से संबंधित विवाद",
+     "एक ओर भारत सरकार व कुछ राज्य और दूसरी ओर अन्य राज्यों के बीच विवाद",
+     "अंतर-राज्यीय नदी जल बँटवारे से संबंधित विवाद"
+    ],
+    "en": [
+     "Dispute between the Government of India and one or more states",
+     "Dispute between two or more states involving a legal right",
+     "Dispute between the Centre plus some states and other states",
+     "Dispute relating to inter-state river water sharing"
+    ]
+   },
+   "sol": {
+    "hi": "अनुच्छेद 262 और अंतर-राज्यीय जल विवाद अधिनियम, 1956 के तहत संसद ने नदी जल विवादों को सर्वोच्च न्यायालय के प्रारंभिक क्षेत्राधिकार (अनुच्छेद 131) से बाहर रखा है; इनके लिए विशेष अधिकरण बनाए जाते हैं।",
+    "en": "Under Article 262 and the Inter-State River Water Disputes Act, 1956, Parliament excludes river water disputes from the Supreme Court's Article 131 original jurisdiction and assigns them to tribunals."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "संविधान की आठवीं अनुसूची में वर्तमान में कुल कितनी भाषाएँ शामिल हैं?",
+    "en": "How many languages are currently listed in the Eighth Schedule of the Constitution of India?"
+   },
+   "o": {
+    "hi": [
+     "18",
+     "22",
+     "24",
+     "14"
+    ],
+    "en": [
+     "18",
+     "22",
+     "24",
+     "14"
+    ]
+   },
+   "sol": {
+    "hi": "मूल संविधान में 14 भाषाएँ थीं। विभिन्न संशोधनों के बाद 92वें संशोधन (2003) में बोडो, डोगरी, मैथिली और संथाली के जुड़ने पर कुल संख्या 22 हो गई।",
+    "en": "The original Constitution had 14 languages. Following subsequent amendments—most recently the 92nd Amendment (2003) adding Bodo, Dogri, Maithili and Santhali—the count stands at 22."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "भारतीय रिज़र्व बैंक के मौद्रिक नीति उपकरणों के संदर्भ में कौन-सा कथन सही है?\n1. बैंक दर वह दीर्घकालिक दर है जिस पर केंद्रीय बैंक बिना जमानत के वाणिज्यिक बैंकों को ऋण देता है।\n2. रिवर्स रेपो दर में वृद्धि से बैंकिंग प्रणाली में तरलता कम होती है।\nसही विकल्प चुनिए:",
+    "en": "Which statement is correct regarding the monetary policy tools of the Reserve Bank of India?\n1. Bank Rate is the long-term rate at which the central bank lends to commercial banks without collateral.\n2. An increase in the Reverse Repo Rate reduces liquidity in the banking system.\nChoose the correct option:"
+   },
+   "o": {
+    "hi": [
+     "1 और 2 दोनों सही हैं।",
+     "केवल 1 सही है।",
+     "केवल 2 सही है।",
+     "न तो 1 और न ही 2 सही है।"
+    ],
+    "en": [
+     "Both 1 and 2 are correct.",
+     "Only 1 is correct.",
+     "Only 2 is correct.",
+     "Neither 1 nor 2 is correct."
+    ]
+   },
+   "sol": {
+    "hi": "बैंक दर पर दीर्घकालिक पुनर्भुनाई/ऋण बिना प्रतिभूति के दिया जाता है। जब रिवर्स रेपो दर बढ़ती है तो बैंक अतिरिक्त नकदी केंद्रीय बैंक के पास अधिक ब्याज पर रखने को प्रेरित होते हैं, जिससे बाजार में तरलता घटती है।",
+    "en": "Bank Rate applies to long-term rediscounting/lending without collateral. A higher Reverse Repo Rate incentivizes banks to park surplus funds with the RBI, shrinking system liquidity."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "राजकोषीय घाटे का सही सूत्र क्या है?",
+    "en": "What is the correct formula for Fiscal Deficit?"
+   },
+   "o": {
+    "hi": [
+     "कुल व्यय − कुल प्राप्तियाँ",
+     "राजस्व व्यय − राजस्व प्राप्तियाँ",
+     "राजकोषीय घाटा − ब्याज भुगतान",
+     "कुल व्यय − (राजस्व प्राप्तियाँ + गैर-ऋण पूँजीगत प्राप्तियाँ)"
+    ],
+    "en": [
+     "Total Expenditure − Total Receipts",
+     "Revenue Expenditure − Revenue Receipts",
+     "Fiscal Deficit − Interest Payments",
+     "Total Expenditure − (Revenue Receipts + Non-debt Capital Receipts)"
+    ]
+   },
+   "sol": {
+    "hi": "राजकोषीय घाटा सरकार की कुल उधारी आवश्यकताओं को दर्शाता है, इसलिए इसमें ऋण आधारित पूँजीगत प्राप्तियों को छोड़कर बाकी सभी प्राप्तियों को कुल व्यय से घटाया जाता है।",
+    "en": "Fiscal deficit measures total borrowing requirement, so it equals total expenditure minus revenue receipts and non-debt capital receipts (excluding borrowings)."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "भारत में वस्तु एवं सेवा कर परिषद की अध्यक्षता कौन करता है?",
+    "en": "Who chairs the Goods and Services Tax Council in India?"
+   },
+   "o": {
+    "hi": [
+     "भारत के प्रधानमंत्री",
+     "भारतीय रिज़र्व बैंक के गवर्नर",
+     "केंद्रीय वित्त मंत्री",
+     "केंद्रीय वित्त सचिव"
+    ],
+    "en": [
+     "Prime Minister of India",
+     "Governor of the Reserve Bank of India",
+     "Union Finance Minister",
+     "Union Finance Secretary"
+    ]
+   },
+   "sol": {
+    "hi": "संविधान के अनुच्छेद 279-A के अनुसार केंद्रीय वित्त मंत्री इस परिषद के अध्यक्ष होते हैं तथा सभी राज्यों व विधानमंडल वाले केंद्र शासित प्रदेशों के वित्त मंत्री सदस्य होते हैं।",
+    "en": "Under Article 279-A, the Union Finance Minister chairs the GST Council, with finance ministers of states and legislatures-equipped UTs as members."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "भारत में हरित क्रांति के पहले चरण (1960 के दशक के मध्य से 1970 के दशक के मध्य तक) के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका प्रभाव मुख्यतः पंजाब, हरियाणा और पश्चिमी उत्तर प्रदेश तक सीमित रहा।\n2. इससे गेहूँ की तुलना में दलहन और तिलहन के उत्पादन में अधिक वृद्धि हुई।\nकौन-सा कथन सही है?",
+    "en": "Consider the following statements about the first phase of the Green Revolution in India (mid-1960s to mid-1970s):\n1. Its impact was largely confined to Punjab, Haryana and western Uttar Pradesh.\n2. It boosted pulses and oilseeds output more than wheat.\nWhich statement is correct?"
    },
    "o": {
     "hi": [
      "1 और 2 दोनों",
      "केवल 1",
      "केवल 2",
-     "न तो 1, न ही 2"
+     "न तो 1 और न ही 2"
     ],
     "en": [
      "Both 1 and 2",
-     "1 only",
-     "2 only",
+     "Only 1",
+     "Only 2",
      "Neither 1 nor 2"
     ]
    },
    "sol": {
-    "hi": "अशोक शासक बनने से पहले अवंती (उज्जैन) के उपराजा थे और दतिया के गुर्जर्रा अभिलेख में उनका वास्तविक नाम 'अशोक' स्पष्ट रूप से उत्कीर्ण है।",
-    "en": "Before becoming emperor, Ashoka served as viceroy of Avanti (Ujjain), and the Gujarra minor rock edict in Datia explicitly uses his personal name 'Ashoka'."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "hi": "भारतीय रिज़र्व बैंक की स्थापना किस अधिनियम के प्रावधानों के तहत हुई थी?",
-    "en": "Under the provisions of which Act was the Reserve Bank of India established?"
-   },
-   "o": {
-    "hi": [
-     "बैंकिंग विनियमन अधिनियम, 1949",
-     "भारतीय कंपनी अधिनियम, 1913",
-     "भारत शासन अधिनियम, 1935",
-     "भारतीय रिज़र्व बैंक अधिनियम, 1934"
-    ],
-    "en": [
-     "Banking Regulation Act, 1949",
-     "Indian Companies Act, 1913",
-     "Government of India Act, 1935",
-     "Reserve Bank of India Act, 1934"
-    ]
-   },
-   "sol": {
-    "hi": "भारतीय रिज़र्व बैंक की स्थापना भारतीय रिज़र्व बैंक अधिनियम, 1934 के अंतर्गत 1 अप्रैल 1935 को हुई थी।",
-    "en": "The Reserve Bank of India was established on 1 April 1935 in accordance with the Reserve Bank of India Act, 1934."
+    "hi": "प्रथम चरण में सिंचाई सुविधा वाले पंजाब, हरियाणा व पश्चिमी उत्तर प्रदेश के किसानों ने गेहूँ के उच्च उपज वाले बीजों को अपनाया। दलहन और तिलहन पर इस चरण का प्रभाव बहुत कम रहा।",
+    "en": "The first phase concentrated on irrigated regions—Punjab, Haryana and western UP—and primarily benefited wheat via high-yielding varieties, while pulses and oilseeds lagged."
    }
   },
   {
    "s": "gk",
    "d": "m",
-   "a": 2,
+   "a": 0,
    "q": {
-    "hi": "दिल्ली सल्तनत के किस सुल्तान ने 'दीवान-ए-कोही' नामक कृषि विभाग की स्थापना की थी?",
-    "en": "Which Sultan of the Delhi Sultanate established the agriculture department called 'Diwan-i-Kohi'?"
+    "hi": "सिंधु घाटी सभ्यता के किस स्थल से जुते हुए खेत के साक्ष्य और अग्निवेदिकाएँ दोनों प्राप्त हुई हैं?",
+    "en": "From which Indus Valley Civilization site have both ploughed field evidence and fire altars been discovered?"
    },
    "o": {
     "hi": [
-     "अलाउद्दीन खिलजी",
-     "फिरोज़ शाह तुगलक",
-     "मुहम्मद बिन तुगलक",
-     "बलबन"
+     "कालीबंगा",
+     "लोथल",
+     "राखीगढ़ी",
+     "धोलावीरा"
     ],
     "en": [
-     "Alauddin Khalji",
-     "Firuz Shah Tughlaq",
-     "Muhammad bin Tughlaq",
-     "Balban"
+     "Kalibangan",
+     "Lothal",
+     "Rakhigarhi",
+     "Dholavira"
     ]
    },
    "sol": {
-    "hi": "मुहम्मद बिन तुगलक ने दोआब क्षेत्र में कृषि सुधार और विस्तार के लिए 'दीवान-ए-अमीर-ए-कोही' विभाग की स्थापना की थी।",
-    "en": "Muhammad bin Tughlaq created the 'Diwan-i-Amir-i-Kohi' department to expand and improve cultivation in the Doab region."
+    "hi": "राजस्थान के हनुमानगढ़ जिले में घग्गर नदी के किनारे स्थित कालीबंगा से जूते हुए खेत के निशान, कच्ची ईंटों के भवन और अग्निवेदिकाएँ मिली हैं।",
+    "en": "Kalibangan, along the Ghaggar river in Hanumangarh district of Rajasthan, yielded evidence of a ploughed field, mud-brick structures and fire altars."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "निम्नलिखित मुगलकालीन घटनाओं को कालानुक्रम में सजाइए:\n1. हल्दीघाटी का युद्ध\n2. जज़िया कर की समाप्ति (अकबर द्वारा)\n3. इबादतखाना की स्थापना\n4. दीन-ए-इलाही की घोषणा",
+    "en": "Arrange the following Mughal-era events in chronological order:\n1. Battle of Haldighati\n2. Abolition of Jizya by Akbar\n3. Establishment of Ibadat Khana\n4. Proclamation of Din-i-Ilahi"
+   },
+   "o": {
+    "hi": [
+     "1, 2, 3, 4",
+     "2, 1, 3, 4",
+     "3, 2, 1, 4",
+     "2, 3, 1, 4"
+    ],
+    "en": [
+     "1, 2, 3, 4",
+     "2, 1, 3, 4",
+     "3, 2, 1, 4",
+     "2, 3, 1, 4"
+    ]
+   },
+   "sol": {
+    "hi": "अकबर ने 1564 में जज़िया समाप्त किया, 1575 में फतेहपुर सीकरी में इबादतखाना बनवाया, 1576 में हल्दीघाटी का युद्ध हुआ और 1582 में दीन-ए-इलाही की घोषणा की।",
+    "en": "Akbar abolished Jizya in 1564, built the Ibadat Khana at Fatehpur Sikri in 1575, fought Haldighati in 1576, and proclaimed Din-i-Ilahi in 1582."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "1907 के सूरत अधिवेशन में भारतीय राष्ट्रीय कांग्रेस के विभाजन के समय अध्यक्ष कौन थे?",
+    "en": "Who was the President of the Indian National Congress during the Surat Split of 1907?"
+   },
+   "o": {
+    "hi": [
+     "दादाभाई नौरोजी",
+     "रास बिहारी घोष",
+     "गोपाल कृष्ण गोखले",
+     "फिरोजशाह मेहता"
+    ],
+    "en": [
+     "Dadabhai Naoroji",
+     "Rash Behari Ghosh",
+     "Gopal Krishna Gokhale",
+     "Pherozeshah Mehta"
+    ]
+   },
+   "sol": {
+    "hi": "1907 के सूरत अधिवेशन की अध्यक्षता उदारवादी नेता रास बिहारी घोष ने की थी, इसी अधिवेशन में गरम दल और नरम दल अलग हो गए थे।",
+    "en": "Moderate leader Rash Behari Ghosh presided over the 1907 Surat Session, where the Moderates and Extremists formally split."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित को सुमेलित कीजिए:\nसूची-I (आंदोलन/घटना) — सूची-II (वर्ष)\nA. चंपारण सत्याग्रह — 1. 1919\nB. बारदोली सत्याग्रह — 2. 1917\nC. रौलट सत्याग्रह — 3. 1928\nD. सविनय अवज्ञा आंदोलन — 4. 1930",
+    "en": "Match the following:\nList I (Movement/Event) — List II (Year)\nA. Champaran Satyagraha — 1. 1919\nB. Bardoli Satyagraha — 2. 1917\nC. Rowlatt Satyagraha — 3. 1928\nD. Civil Disobedience Movement — 4. 1930"
+   },
+   "o": {
+    "hi": [
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "en": [
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-1, D-4"
+    ]
+   },
+   "sol": {
+    "hi": "चंपारण सत्याग्रह 1917 में, रौलट सत्याग्रह 1919 में, सरदार पटेल के नेतृत्व में बारदोली सत्याग्रह 1928 में और सविनय अवज्ञा आंदोलन 1930 में प्रारंभ हुआ।",
+    "en": "Champaran Satyagraha took place in 1917, Rowlatt Satyagraha in 1919, Bardoli Satyagraha under Sardar Patel in 1928, and the Civil Disobedience Movement in 1930."
    }
   },
   {
@@ -498,53 +633,269 @@
    "d": "e",
    "a": 0,
    "q": {
-    "hi": "मध्य प्रदेश में 'कालिदास अकादमी' किस शहर में स्थित है?",
-    "en": "In which city of Madhya Pradesh is the 'Kalidas Academy' located?"
+    "hi": "कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?",
+    "en": "Through how many Indian states does the Tropic of Cancer pass?"
+   },
+   "o": {
+    "hi": [
+     "8",
+     "7",
+     "9",
+     "6"
+    ],
+    "en": [
+     "8",
+     "7",
+     "9",
+     "6"
+    ]
+   },
+   "sol": {
+    "hi": "कर्क रेखा (23.5° उत्तरी अक्षांश) भारत के 8 राज्यों—गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिजोरम—से होकर गुजरती है।",
+    "en": "The Tropic of Cancer (23.5° N) passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "हिमालयी नदियों और प्रायद्वीपीय नदियों की तुलना के संदर्भ में कौन-सा कथन गलत है?",
+    "en": "Which statement comparing Himalayan and Peninsular rivers is INCORRECT?"
+   },
+   "o": {
+    "hi": [
+     "हिमालयी नदियाँ बारहमासी होती हैं जबकि अधिकांश प्रायद्वीपीय नदियाँ मौसमी हैं।",
+     "हिमालयी नदियाँ वी-आकार की गहरी घाटियाँ बनाती हैं।",
+     "प्रायद्वीपीय नदियों की अपेक्षा हिमालयी नदियों में विसर्प अधिक मिलते हैं।",
+     "सभी प्रायद्वीपीय नदियाँ पश्चिम की ओर बहकर अरब सागर में गिरती हैं।"
+    ],
+    "en": [
+     "Himalayan rivers are perennial whereas most Peninsular rivers are seasonal.",
+     "Himalayan rivers carve deep V-shaped valleys.",
+     "Meanders are more common in Himalayan rivers than in Peninsular rivers.",
+     "All Peninsular rivers flow westward into the Arabian Sea."
+    ]
+   },
+   "sol": {
+    "hi": "गोदावरी, कृष्णा, कावेरी और महानदी जैसी अधिकांश प्रमुख प्रायद्वीपीय नदियाँ पूर्व की ओर बहकर बंगाल की खाड़ी में गिरती हैं। केवल नर्मदा, ताप्ती, माही आदि पश्चिम की ओर बहती हैं।",
+    "en": "Most major Peninsular rivers such as the Godavari, Krishna, Kaveri and Mahanadi flow east into the Bay of Bengal; only rivers like the Narmada, Tapi and Mahi flow west."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "भारतीय मानक समय निर्धारित करने वाली 82.5° पूर्वी देशांतर रेखा मध्य प्रदेश के किस जिले से होकर गुजरती है?",
+    "en": "The 82.5° E longitude defining Indian Standard Time passes through which district of Madhya Pradesh?"
+   },
+   "o": {
+    "hi": [
+     "रीवा",
+     "सिंगरौली",
+     "सीधी",
+     "शहडोल"
+    ],
+    "en": [
+     "Rewa",
+     "Singrauli",
+     "Sidhi",
+     "Shahdol"
+    ]
+   },
+   "sol": {
+    "hi": "82°30' पूर्वी देशांतर रेखा पाँच राज्यों (उत्तर प्रदेश, मध्य प्रदेश, छत्तीसगढ़, ओडिशा, आंध्र प्रदेश) से गुजरती है और मध्य प्रदेश में यह सिंगरौली जिले से होकर जाती है।",
+    "en": "The 82°30' E meridian passes through five states (UP, MP, Chhattisgarh, Odisha, Andhra Pradesh) and cuts through Singrauli district in Madhya Pradesh."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कोयला, कच्चा तेल, प्राकृतिक गैस, रिफाइनरी उत्पाद, उर्वरक, इस्पात, सीमेंट और विद्युत आठ प्रमुख उद्योगों में शामिल हैं।\n2. औद्योगिक उत्पादन सूचकांक में इन आठ प्रमुख उद्योगों का कुल भारांक लगभग 40.27 प्रतिशत है।\nकौन-सा कथन सही है?",
+    "en": "Consider the following statements:\n1. Coal, crude oil, natural gas, refinery products, fertilizers, steel, cement and electricity form the eight core industries.\n2. Together, these eight core industries carry a weight of about 40.27 percent in the Index of Industrial Production.\nWhich statement is correct?"
+   },
+   "o": {
+    "hi": [
+     "केवल 1",
+     "केवल 2",
+     "1 और 2 दोनों",
+     "न तो 1 और न ही 2"
+    ],
+    "en": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "sol": {
+    "hi": "दोनों कथन सही हैं। इन आठ प्रमुख उद्योगों में रिफाइनरी उत्पादों का भारांक सर्वाधिक और उर्वरक का सबसे कम होता है तथा इनका कुल योगदान औद्योगिक उत्पादन सूचकांक में लगभग 40.27 प्रतिशत है।",
+    "en": "Both statements are correct. Among the eight core industries, refinery products hold the highest weight and fertilizers the lowest, summing to roughly 40.27% of the IIP."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "मध्य प्रदेश की 'लाड़ली बहना योजना' के संबंध में निम्नलिखित में से कौन-सा बिंदु सही है?",
+    "en": "Which of the following points is correct regarding the Ladli Behna Yojana of Madhya Pradesh?"
+   },
+   "o": {
+    "hi": [
+     "इसमें पात्र विवाहित, विधवा, तलाकशुदा एवं परित्यक्ता महिलाओं को मासिक आर्थिक सहायता दी जाती है।",
+     "यह केवल अनुसूचित जनजाति की अविवाहित छात्राओं के लिए छात्रवृत्ति योजना है।",
+     "इस योजना का संचालन केंद्रीय महिला एवं बाल विकास मंत्रालय सीधे करता है।",
+     "इसमें लाभार्थी की अधिकतम आयु सीमा 45 वर्ष निर्धारित है।"
+    ],
+    "en": [
+     "It provides monthly financial assistance to eligible married, widowed, divorced and deserted women.",
+     "It is a scholarship scheme exclusively for unmarried Scheduled Tribe girl students.",
+     "The scheme is directly administered by the Union Ministry of Women and Child Development.",
+     "The maximum age limit for beneficiaries under this scheme is 45 years."
+    ]
+   },
+   "sol": {
+    "hi": "मध्य प्रदेश सरकार की इस योजना के अंतर्गत 21 से 60 वर्ष आयु वर्ग की पात्र महिलाओं को सीधे बैंक खाते में मासिक सहायता राशि हस्तांतरित की जाती है।",
+    "en": "Under this Madhya Pradesh state scheme, eligible women aged 21 to 60 receive monthly financial assistance via direct benefit transfer."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "विश्व पर्यावरण दिवस प्रतिवर्ष किस तिथि को मनाया जाता है?",
+    "en": "On which date is World Environment Day observed every year?"
+   },
+   "o": {
+    "hi": [
+     "22 अप्रैल",
+     "5 जून",
+     "16 सितंबर",
+     "2 फरवरी"
+    ],
+    "en": [
+     "22 April",
+     "5 June",
+     "16 September",
+     "2 February"
+    ]
+   },
+   "sol": {
+    "hi": "1972 के स्टॉकहोम सम्मेलन के बाद संयुक्त राष्ट्र द्वारा प्रतिवर्ष 5 जून को विश्व पर्यावरण दिवस मनाया जाता है। 22 अप्रैल को पृथ्वी दिवस और 16 सितंबर को ओजोन संरक्षण दिवस होता है।",
+    "en": "Following the 1972 Stockholm Conference, the UN marks 5 June as World Environment Day annually. 22 April is Earth Day and 16 September is Ozone Day."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "आईसीसी चैंपियंस ट्रॉफी 2025 के फाइनल के संदर्भ में सही कथन चुनिए:",
+    "en": "Choose the correct statement regarding the final of the ICC Champions Trophy 2025:"
+   },
+   "o": {
+    "hi": [
+     "ऑस्ट्रेलिया ने दुबई में भारत को हराकर खिताब जीता।",
+     "भारत ने लाहौर में पाकिस्तान को हराकर खिताब जीता।",
+     "न्यूज़ीलैंड ने दुबई में भारत को हराकर खिताब जीता।",
+     "भारत ने दुबई में न्यूज़ीलैंड को हराकर खिताब जीता।"
+    ],
+    "en": [
+     "Australia defeated India in Dubai to win the title.",
+     "India defeated Pakistan in Lahore to win the title.",
+     "New Zealand defeated India in Dubai to win the title.",
+     "India defeated New Zealand in Dubai to win the title."
+    ]
+   },
+   "sol": {
+    "hi": "मार्च 2025 में दुबई अंतरराष्ट्रीय क्रिकेट स्टेडियम में खेले गए फाइनल में भारत ने न्यूज़ीलैंड को 4 विकेट से हराकर अपनी तीसरी आईसीसी चैंपियंस ट्रॉफी जीती।",
+    "en": "In March 2025 at the Dubai International Cricket Stadium, India defeated New Zealand by 4 wickets in the final to clinch its third ICC Champions Trophy title."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "16वें वित्त आयोग का अध्यक्ष किसे नियुक्त किया गया है, जिसकी सिफारिशें अप्रैल 2026 से पाँच वर्ष की अवधि के लिए लागू होंगी?",
+    "en": "Who was appointed Chairman of the 16th Finance Commission, whose recommendations take effect for five years starting April 2026?"
+   },
+   "o": {
+    "hi": [
+     "एन. के. सिंह",
+     "वाई. वी. रेड्डी",
+     "अरविंद पनगढ़िया",
+     "रघुराम राजन"
+    ],
+    "en": [
+     "N. K. Singh",
+     "Y. V. Reddy",
+     "Arvind Panagariya",
+     "Raghuram Rajan"
+    ]
+   },
+   "sol": {
+    "hi": "केंद्र सरकार ने नीति आयोग के पूर्व उपाध्यक्ष डॉ. अरविंद पनगढ़िया को 16वें वित्त आयोग का अध्यक्ष नियुक्त किया; एन. के. सिंह 15वें वित्त आयोग के अध्यक्ष थे।",
+    "en": "Dr. Arvind Panagariya, former Vice Chairman of NITI Aayog, was appointed Chairman of the 16th Finance Commission; N. K. Singh chaired the 15th."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "भारतीय न्याय संहिता 2023 के संदर्भ में कौन-सा कथन सही है?\n1. यह 1 जुलाई 2024 से लागू हुई और इसने भारतीय दंड संहिता 1860 का स्थान लिया।\n2. इसमें संगठित अपराध और आतंकवादी कृत्यों के लिए अलग धाराएँ जोड़ी गई हैं।\nसही उत्तर चुनिए:",
+    "en": "Which statement is correct regarding the Bharatiya Nyaya Sanhita 2023?\n1. It came into force on 1 July 2024, replacing the Indian Penal Code 1860.\n2. It introduced separate provisions for organized crime and terrorist acts.\nChoose the correct answer:"
+   },
+   "o": {
+    "hi": [
+     "1 और 2 दोनों सही हैं।",
+     "केवल 1 सही है।",
+     "केवल 2 सही है।",
+     "न तो 1 और न ही 2 सही है।"
+    ],
+    "en": [
+     "Both 1 and 2 are correct.",
+     "Only 1 is correct.",
+     "Only 2 is correct.",
+     "Neither 1 nor 2 is correct."
+    ]
+   },
+   "sol": {
+    "hi": "तीनों नए आपराधिक कानून—भारतीय न्याय संहिता, भारतीय नागरिक सुरक्षा संहिता और भारतीय साक्ष्य अधिनियम—1 जुलाई 2024 से प्रभावी हुए। नए कानून में संगठित अपराध व आतंकवादी कृत्यों को स्पष्ट रूप से परिभाषित किया गया है।",
+    "en": "The three new criminal laws—BNS, BNSS and BSA—took effect on 1 July 2024. The BNS explicitly introduces dedicated sections for organized crime and terrorist acts."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "मध्य प्रदेश का वह शहर जिसे यूनेस्को के 'रचनात्मक शहरों के नेटवर्क' में संगीत के शहर के रूप में शामिल किया गया है, कौन-सा है?",
+    "en": "Which city of Madhya Pradesh was designated a 'City of Music' under the UNESCO Creative Cities Network?"
    },
    "o": {
     "hi": [
      "उज्जैन",
+     "ग्वालियर",
      "इंदौर",
-     "सतना",
-     "भोपाल"
+     "महेश्वर"
     ],
     "en": [
      "Ujjain",
+     "Gwalior",
      "Indore",
-     "Satna",
-     "Bhopal"
+     "Maheshwar"
     ]
    },
    "sol": {
-    "hi": "कालिदास अकादमी की स्थापना 1977 में महाकवि कालिदास की कर्मभूमि उज्जैन में संस्कृत साहित्य और शास्त्रीय कलाओं के संरक्षण हेतु की गई थी।",
-    "en": "Kalidas Academy was established in 1977 in Ujjain to promote Sanskrit literature and classical performing arts."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "hi": "मध्य प्रदेश में प्रवाहित होने वाली 'बेतवा' नदी अंततः किस प्रमुख नदी में जाकर मिलती है?",
-    "en": "The Betwa River flowing through Madhya Pradesh ultimately joins which major river?"
-   },
-   "o": {
-    "hi": [
-     "नर्मदा",
-     "यमुना",
-     "सोन",
-     "ताप्ती"
-    ],
-    "en": [
-     "Narmada",
-     "Yamuna",
-     "Son",
-     "Tapti"
-    ]
-   },
-   "sol": {
-    "hi": "बेतवा नदी रायसेन के कुमरा गाँव से निकलकर उत्तर-पूर्व दिशा में बहती हुई उत्तर प्रदेश के हमीरपुर में यमुना नदी में मिल जाती है।",
-    "en": "Originating near Kumra village in Raisen, the Betwa flows north-east and joins the Yamuna near Hamirpur in Uttar Pradesh."
+    "hi": "ग्वालियर घराने और तानसेन की संगीत परंपरा के कारण ग्वालियर को यूनेस्को ने 'संगीत के शहर' के रूप में मान्यता दी है।",
+    "en": "Recognized for the Gwalior Gharana and the musical legacy of Tansen, Gwalior was inducted by UNESCO as a City of Music."
    }
   },
   {
@@ -552,80 +903,26 @@
    "d": "h",
    "a": 3,
    "q": {
-    "hi": "किस संविधान संशोधन अधिनियम ने लोकसभा और राज्य विधानसभाओं में अनुसूचित जातियों एवं जनजातियों के आरक्षण को 2030 तक बढ़ा दिया था?",
-    "en": "Which Constitutional Amendment Act extended the reservation of seats for SCs and STs in the Lok Sabha and State Assemblies up to 2030?"
+    "hi": "संपूर्ण विश्व में जैव विविधता हॉटस्पॉट घोषित किए जाने के लिए किसी क्षेत्र को कौन-सी दो शर्तें पूरी करनी होती हैं?\n1. वहाँ कम से कम 1,500 स्थानिक संवहनी पादप प्रजातियाँ होनी चाहिए।\n2. उसका कम से कम 70 प्रतिशत मूल प्राकृतिक आवास नष्ट हो चुका होना चाहिए।\n3. वह केवल उष्णकटिबंधीय वर्षावन क्षेत्र में स्थित होना चाहिए।\nसही विकल्प चुनिए:",
+    "en": "Which two criteria must a region meet to qualify as a global biodiversity hotspot?\n1. It must contain at least 1,500 endemic species of vascular plants.\n2. It must have lost at least 70 percent of its original natural habitat.\n3. It must lie strictly within tropical rainforest zones.\nChoose the correct option:"
    },
    "o": {
     "hi": [
-     "101वाँ संशोधन",
-     "102वाँ संशोधन",
-     "103वाँ संशोधन",
-     "104वाँ संशोधन"
+     "केवल 1 और 3",
+     "केवल 2 और 3",
+     "1, 2 और 3",
+     "केवल 1 और 2"
     ],
     "en": [
-     "101st Amendment",
-     "102nd Amendment",
-     "103rd Amendment",
-     "104th Amendment"
+     "1 and 3 only",
+     "2 and 3 only",
+     "1, 2 and 3",
+     "1 and 2 only"
     ]
    },
    "sol": {
-    "hi": "104वें संविधान संशोधन अधिनियम (2019) ने अनुसूचित जातियों और जनजातियों के आरक्षण को दस वर्ष (2030 तक) के लिए बढ़ाया तथा आंग्ल-भारतीय समुदाय के मनोनयन को समाप्त किया।",
-    "en": "The 104th Constitutional Amendment Act (2019) extended SC/ST reservation in legislatures for ten years (until 2030) and ended Anglo-Indian nominations."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "मध्य प्रदेश का 'पचमढ़ी' हिल स्टेशन किस पर्वत श्रृंखला पर स्थित है?",
-    "en": "On which mountain range is the 'Pachmarhi' hill station of Madhya Pradesh situated?"
-   },
-   "o": {
-    "hi": [
-     "विंध्याचल",
-     "अरावली",
-     "सतपुड़ा",
-     "मैकाल"
-    ],
-    "en": [
-     "Vindhyachal",
-     "Aravalli",
-     "Satpura",
-     "Maikal"
-    ]
-   },
-   "sol": {
-    "hi": "पचमढ़ी नर्मदापुरम जिले में सतपुड़ा पर्वत श्रृंखला के महादेव पर्वत भाग पर स्थित है।",
-    "en": "Pachmarhi is located on the Mahadeo hills section of the Satpura Range in Narmadapuram district."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "hi": "निम्नलिखित में से किस शहर को 'भारत का मैनचेस्टर' कहा जाता है?",
-    "en": "Which of the following cities is popularly called the 'Manchester of India'?"
-   },
-   "o": {
-    "hi": [
-     "सूरत",
-     "अहमदाबाद",
-     "कानपुर",
-     "कोयंबटूर"
-    ],
-    "en": [
-     "Surat",
-     "Ahmedabad",
-     "Kanpur",
-     "Coimbatore"
-    ]
-   },
-   "sol": {
-    "hi": "सूती वस्त्र उद्योग के ऐतिहासिक विकास और व्यापक केंद्रीकरण के कारण गुजरात के अहमदाबाद शहर को भारत का मैनचेस्टर कहा जाता है।",
-    "en": "Ahmedabad in Gujarat is called the Manchester of India owing to its historic prominence and concentration of cotton textile mills."
+    "hi": "कंजर्वेशन इंटरनेशनल के मानदंडों के अनुसार किसी हॉटस्पॉट में कम से कम 1,500 स्थानिक संवहनी पौधे होने चाहिए और उसका 70% या अधिक प्राथमिक वनस्पति आवरण नष्ट हो चुका होना चाहिए। यह केवल उष्णकटिबंधीय क्षेत्र तक सीमित नहीं है।",
+    "en": "Under Conservation International's criteria, a hotspot must hold at least 1,500 endemic vascular plants and have lost 70% or more of its original primary vegetation; it need not be strictly tropical."
    }
   },
   {
@@ -633,134 +930,80 @@
    "d": "m",
    "a": 0,
    "q": {
-    "hi": "खजुराहो के विश्व प्रसिद्ध मंदिर मुख्यतः किस राजवंश के शासकों द्वारा बनवाए गए थे?",
-    "en": "The world-famous temples of Khajuraho were mainly built by rulers of which dynasty?"
+    "hi": "एक निश्चित तर्क के अनुसार:\n1. सभी तारे ग्रह हैं।\n2. कुछ ग्रह उपग्रह हैं।\nतार्किक रूप से कौन-सा निष्कर्ष निश्चित रूप से निकलता है?",
+    "en": "According to a given logic:\n1. All stars are planets.\n2. Some planets are satellites.\nWhich conclusion logically and definitely follows?"
    },
    "o": {
     "hi": [
-     "चंदेल",
-     "परमार",
-     "बुंदेला",
-     "कल्चुरी"
+     "कुछ उपग्रह ग्रह हैं।",
+     "सभी तारे उपग्रह हैं।",
+     "कोई तारा उपग्रह नहीं है।",
+     "सभी ग्रह तारे हैं।"
     ],
     "en": [
-     "Chandela",
-     "Paramara",
-     "Bundela",
-     "Kalachuri"
+     "Some satellites are planets.",
+     "All stars are satellites.",
+     "No star is a satellite.",
+     "All planets are stars."
     ]
    },
    "sol": {
-    "hi": "खजुराहो (छतरपुर जिला) के मंदिरों का निर्माण 950 से 1050 ईस्वी के मध्य चंदेल वंश के शासकों ने करवाया था।",
-    "en": "The Khajuraho group of monuments in Chhatarpur district was constructed between 950 and 1050 CE by the Chandela dynasty."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "मध्य प्रदेश के सबसे प्रतिष्ठित खेल पुरस्कार 'विक्रम पुरस्कार' की स्थापना किस वर्ष हुई थी?",
-    "en": "In which year was Madhya Pradesh's prestigious sports honour, the 'Vikram Award', instituted?"
-   },
-   "o": {
-    "hi": [
-     "1982",
-     "1985",
-     "1994",
-     "1990"
-    ],
-    "en": [
-     "1982",
-     "1985",
-     "1994",
-     "1990"
-    ]
-   },
-   "sol": {
-    "hi": "मध्य प्रदेश सरकार द्वारा वरिष्ठ खिलाड़ियों के उत्कृष्ट प्रदर्शन के लिए 1990 में विक्रम पुरस्कार की स्थापना की गई थी।",
-    "en": "The Vikram Award was instituted by the Government of Madhya Pradesh in 1990 to honour outstanding senior sportspersons."
+    "hi": "'कुछ ग्रह उपग्रह हैं' का सीधा व्युत्क्रम 'कुछ उपग्रह ग्रह हैं' निश्चित रूप से सत्य है। तारे और उपग्रह के बीच कोई निश्चित संबंध दिया नहीं गया है।",
+    "en": "The direct converse of 'Some planets are satellites' is 'Some satellites are planets', which definitely follows. No certain link is given between stars and satellites."
    }
   },
   {
    "s": "gk",
    "d": "h",
-   "a": 1,
+   "a": 2,
    "q": {
-    "hi": "केंद्र और राज्यों के बीच वित्तीय संसाधनों के वितरण की सिफारिश करने के लिए भारतीय संविधान के किस अनुच्छेद के तहत वित्त आयोग का गठन किया जाता है?",
-    "en": "Under which Article of the Indian Constitution is the Finance Commission constituted to recommend financial distribution between the Centre and the States?"
+    "hi": "कथन: राज्य सरकार ने शहरी क्षेत्रों में बढ़ते वायु प्रदूषण को कम करने के लिए 15 वर्ष से पुराने वाणिज्यिक डीजल वाहनों पर प्रतिबंध लगा दिया है।\nनिम्नलिखित में से कौन-सी धारणा इस कथन में निहित है?",
+    "en": "Statement: To curb rising air pollution in urban areas, the state government has banned commercial diesel vehicles older than 15 years.\nWhich assumption is implicit in this statement?"
    },
    "o": {
     "hi": [
-     "अनुच्छेद 265",
-     "अनुच्छेद 280",
-     "अनुच्छेद 312",
-     "अनुच्छेद 243"
+     "शहरों में निजी वाहन प्रदूषण का कोई योगदान नहीं देते।",
+     "सभी वाहन मालिक तुरंत इलेक्ट्रिक वाहन खरीद लेंगे।",
+     "पुराने वाणिज्यिक डीजल वाहन शहरी वायु प्रदूषण में उल्लेखनीय योगदान देते हैं।",
+     "सार्वजनिक परिवहन प्रणाली पूरी तरह बंद कर दी जाएगी।"
     ],
     "en": [
-     "Article 265",
-     "Article 280",
-     "Article 312",
-     "Article 243"
+     "Private vehicles contribute nothing to urban pollution.",
+     "All vehicle owners will immediately purchase electric vehicles.",
+     "Older commercial diesel vehicles contribute significantly to urban air pollution.",
+     "The public transport system will be completely shut down."
     ]
    },
    "sol": {
-    "hi": "अनुच्छेद 280 के अंतर्गत राष्ट्रपति प्रत्येक पाँच वर्ष में या आवश्यकता पड़ने पर पहले वित्त आयोग का गठन करते हैं।",
-    "en": "Under Article 280, the President constitutes the Finance Commission every five years or earlier as deemed necessary."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "मध्य प्रदेश का राज्य पक्षी 'दूधराज' (शाह बुलबुल) सामान्यतः किस नाम से भी जाना जाता है?",
-    "en": "The state bird of Madhya Pradesh, 'Doodhraj' (Shah Bulbul), is also commonly known by which English name?"
-   },
-   "o": {
-    "hi": [
-     "एशियन पैराडाइज़ फ्लाईकैचर",
-     "इंडियन रोलर",
-     "ग्रेट इंडियन बस्टर्ड",
-     "ब्लैक ड्रोंगो"
-    ],
-    "en": [
-     "Asian Paradise Flycatcher",
-     "Indian Roller",
-     "Great Indian Bustard",
-     "Black Drongo"
-    ]
-   },
-   "sol": {
-    "hi": "मध्य प्रदेश के राज्य पक्षी दूधराज को एशियन पैराडाइज़ फ्लाईकैचर कहा जाता है और इसे 1981 में राज्य पक्षी घोषित किया गया था।",
-    "en": "Doodhraj, the state bird of Madhya Pradesh, is the Asian Paradise Flycatcher and was declared the state bird in 1981."
+    "hi": "सरकार द्वारा 15 वर्ष से पुराने वाणिज्यिक डीजल वाहनों पर रोक लगाने के पीछे यही बुनियादी मान्यता निहित है कि वे प्रदूषण बढ़ाने में बड़ा योगदान देते हैं। बाकी विकल्प अतिरंजित हैं।",
+    "en": "Banning commercial diesel vehicles older than 15 years logically assumes they are a significant contributor to urban air pollution. The other options are extreme or unsupported."
    }
   },
   {
    "s": "gk",
    "d": "m",
-   "a": 2,
+   "a": 1,
    "q": {
-    "hi": "निम्नलिखित में से कौन-सा स्थल मध्य प्रदेश में तांबा उत्पादन के लिए देशभर में प्रसिद्ध है?",
-    "en": "Which of the following sites in Madhya Pradesh is nationally famous for copper production?"
+    "hi": "यदि किसी शहर की पुलिस यातायात नियमों का उल्लंघन करने वालों के विरुद्ध ई-चालान व्यवस्था को सख्ती से लागू करती है, तो सबसे संभावित तार्किक परिणाम क्या होगा?",
+    "en": "If a city's police strictly enforce an e-challan system against traffic rule violators, what is the most likely logical consequence?"
    },
    "o": {
     "hi": [
-     "पन्ना",
-     "भरवेली",
-     "मलाजखंड",
-     "मझगवाँ"
+     "शहर में सड़कों का निर्माण तुरंत रुक जाएगा।",
+     "नियमों के उल्लंघन में कमी आने और सड़क अनुशासन सुधरने की संभावना बढ़ेगी।",
+     "सभी नागरिकों को ड्राइविंग लाइसेंस रद्द करने का आदेश मिलेगा।",
+     "ईंधन की कीमतें आधी हो जाएँगी।"
     ],
     "en": [
-     "Panna",
-     "Bharveli",
-     "Malajkhand",
-     "Majhgawan"
+     "Road construction in the city will stop immediately.",
+     "Traffic rule violations are likely to decline and road discipline improve.",
+     "All citizens will be ordered to cancel their driving licences.",
+     "Fuel prices will drop by half."
     ]
    },
    "sol": {
-    "hi": "बालाघाट जिले में स्थित मलाजखंड देश की सबसे बड़ी ओपन-कास्ट तांबा खदानों में से एक है।",
-    "en": "Malajkhand in Balaghat district hosts one of the largest open-cast copper mines in India."
+    "hi": "सख्त इलेक्ट्रॉनिक निगरानी और जुर्माने का प्रत्यक्ष व तार्किक प्रभाव नियमों के अनुपालन में वृद्धि और सड़क सुरक्षा में सुधार होता है।",
+    "en": "The direct, logical effect of strict automated enforcement and penalties is higher compliance and improved road discipline."
    }
   },
   {
@@ -768,107 +1011,80 @@
    "d": "e",
    "a": 3,
    "q": {
-    "hi": "भारत में 'राष्ट्रीय उपभोक्ता अधिकार दिवस' प्रतिवर्ष किस तिथि को मनाया जाता है?",
-    "en": "On which date is 'National Consumer Rights Day' observed every year in India?"
+    "hi": "निम्नलिखित शब्दों को आकार के बढ़ते क्रम में व्यवस्थित कीजिए:\n1. जिला\n2. ग्राम\n3. राज्य\n4. तहसील",
+    "en": "Arrange the following administrative units in ascending order of size:\n1. District\n2. Village\n3. State\n4. Tehsil"
    },
    "o": {
     "hi": [
-     "15 मार्च",
-     "2 अक्टूबर",
-     "14 नवंबर",
-     "24 दिसंबर"
+     "2, 1, 4, 3",
+     "4, 2, 1, 3",
+     "2, 4, 3, 1",
+     "2, 4, 1, 3"
     ],
     "en": [
-     "15 March",
-     "2 October",
-     "14 November",
-     "24 December"
+     "2, 1, 4, 3",
+     "4, 2, 1, 3",
+     "2, 4, 3, 1",
+     "2, 4, 1, 3"
     ]
    },
    "sol": {
-    "hi": "उपभोक्ता संरक्षण अधिनियम, 1986 को 24 दिसंबर को राष्ट्रपति की सहमति मिली थी, इसलिए 24 दिसंबर को राष्ट्रीय उपभोक्ता अधिकार दिवस मनाया जाता है।",
-    "en": "The Consumer Protection Act, 1986 received presidential assent on 24 December, so National Consumer Rights Day is observed on that date."
+    "hi": "प्रशासनिक स्तर पर सबसे छोटी इकाई ग्राम है, उसके बाद तहसील, फिर जिला और सबसे बड़ी इकाई राज्य है। अतः क्रम 2, 4, 1, 3 है।",
+    "en": "Administratively, the ascending order from smallest to largest is Village (2), Tehsil (4), District (1), State (3)."
    }
   },
   {
    "s": "gk",
    "d": "m",
-   "a": 1,
+   "a": 0,
    "q": {
-    "hi": "प्रसिद्ध 'ओमकारेश्वर ज्योतिर्लिंग' किस नदी के तट पर एक द्वीप पर स्थित है?",
-    "en": "The famous 'Omkareshwar Jyotirlinga' is situated on an island in which river?"
+    "hi": "अधिकांश आबकारी शुल्क किस प्रकार के कर की श्रेणी में आता है?",
+    "en": "Excise duty falls under which category of taxation?"
    },
    "o": {
     "hi": [
-     "क्षिप्रा",
-     "नर्मदा",
-     "बेतवा",
-     "सोन"
+     "अप्रत्यक्ष कर",
+     "प्रत्यक्ष कर",
+     "संपत्ति कर",
+     "उपहार कर"
     ],
     "en": [
-     "Shipra",
-     "Narmada",
-     "Betwa",
-     "Son"
+     "Indirect tax",
+     "Direct tax",
+     "Property tax",
+     "Gift tax"
     ]
    },
    "sol": {
-    "hi": "ओमकारेश्वर खंडवा जिले में नर्मदा नदी के बीच स्थित मांधाता द्वीप पर बारह ज्योतिर्लिंगों में से एक है।",
-    "en": "Omkareshwar, one of the twelve Jyotirlingas, lies on Mandhata island in the Narmada River in Khandwa district."
+    "hi": "आबकारी शुल्क वस्तुओं के उत्पादन/निर्माण पर लगाया जाता है और इसका अंतिम भार उपभोक्ता पर स्थानांतरित हो जाता है, इसलिए यह अप्रत्यक्ष कर है।",
+    "en": "Excise duty is levied on the production or manufacture of goods and its burden is shifted to the final consumer, making it an indirect tax."
    }
   },
   {
    "s": "gk",
    "d": "h",
-   "a": 0,
-   "q": {
-    "hi": "1930 में मध्य प्रदेश के बैतूल जिले में हुए 'घोड़ाडोंगरी जंगल सत्याग्रह' का नेतृत्व किसने किया था?",
-    "en": "Who led the 1930 'Ghoradongri Jungle Satyagraha' in Betul district of Madhya Pradesh?"
-   },
-   "o": {
-    "hi": [
-     "गंजन सिंह कोरकू",
-     "तात्या भील",
-     "भीमा नायक",
-     "शंकर शाह"
-    ],
-    "en": [
-     "Ganjan Singh Korku",
-     "Tantya Bhil",
-     "Bhima Nayak",
-     "Shankar Shah"
-    ]
-   },
-   "sol": {
-    "hi": "1930 में सविनय अवज्ञा आंदोलन के दौरान बैतूल के घोड़ाडोंगरी क्षेत्र में आदिवासी नेता गंजन सिंह कोरकू ने जंगल सत्याग्रह का नेतृत्व किया था।",
-    "en": "During the 1930 Civil Disobedience Movement, tribal leader Ganjan Singh Korku led the Jungle Satyagraha at Ghoradongri in Betul."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "e",
    "a": 2,
    "q": {
-    "hi": "कथन: सभी बसें गाड़ियाँ हैं। कुछ गाड़ियाँ ट्रेनें हैं।\nनिष्कर्ष:\nI. कुछ बसें ट्रेनें हैं।\nII. कुछ गाड़ियाँ बसें हैं।\nसही उत्तर चुनिए।",
-    "en": "Statement: All buses are vehicles. Some vehicles are trains.\nConclusions:\nI. Some buses are trains.\nII. Some vehicles are buses.\nChoose the correct option."
+    "hi": "संविधान के अंतर्गत मादक पेयों एवं हानिकारक औषधियों के निषेध तथा जन-स्वास्थ्य के सुधार से संबंधित राज्य के नीति निर्देशक सिद्धांत का उल्लेख किस अनुच्छेद में है?",
+    "en": "Which Article of the Directive Principles of State Policy directs the State to improve public health and prohibit intoxicating drinks and harmful drugs?"
    },
    "o": {
     "hi": [
-     "केवल निष्कर्ष I अनुसरण करता है।",
-     "निष्कर्ष I और II दोनों अनुसरण करते हैं।",
-     "केवल निष्कर्ष II अनुसरण करता है।",
-     "न तो I और न ही II अनुसरण करता है।"
+     "अनुच्छेद 44",
+     "अनुच्छेद 45",
+     "अनुच्छेद 47",
+     "अनुच्छेद 48"
     ],
     "en": [
-     "Only conclusion I follows.",
-     "Both conclusions I and II follow.",
-     "Only conclusion II follows.",
-     "Neither conclusion I nor II follows."
+     "Article 44",
+     "Article 45",
+     "Article 47",
+     "Article 48"
     ]
    },
    "sol": {
-    "hi": "'सभी बसें गाड़ियाँ हैं' से स्पष्ट है कि 'कुछ गाड़ियाँ बसें हैं' (निष्कर्ष II सत्य है)। बस और ट्रेन के बीच सीधा संबंध निश्चित नहीं है, अतः निष्कर्ष I गलत है।",
-    "en": "From 'All buses are vehicles', it logically follows that 'Some vehicles are buses' (II is valid). No definite link exists between buses and trains, so I does not follow."
+    "hi": "अनुच्छेद 47 राज्य का कर्तव्य बताता है कि वह पोषाहार स्तर व जीवन स्तर ऊँचा करे, लोक स्वास्थ्य सुधारे तथा औषधीय प्रयोजनों को छोड़कर मादक पेयों और हानिकारक औषधियों के उपभोग का प्रतिषेध करे।",
+    "en": "Article 47 obligates the State to raise nutrition levels, improve public health, and endeavour to bring about prohibition of intoxicating drinks and drugs injurious to health except for medicinal purposes."
    }
   },
   {
@@ -876,269 +1092,242 @@
    "d": "m",
    "a": 1,
    "q": {
-    "hi": "एक पंक्ति में पांच मित्र P, Q, R, S, T उत्तर की ओर मुख करके बैठे हैं। P, Q के ठीक बाएँ है। R, T के ठीक दाएँ है। S पंक्ति के बीच में है और Q के दाएँ है। बाएँ सिरे पर कौन बैठा है?",
-    "en": "Five friends P, Q, R, S, and T are sitting in a row facing North. P is immediately to the left of Q. R is immediately to the right of T. S is in the middle of the row and to the right of Q. Who is sitting at the extreme left end?"
+    "hi": "भारतीय संविधान की सातवीं अनुसूची के अनुसार मादक शराब पर आबकारी शुल्क किस सूची का विषय है?",
+    "en": "According to the Seventh Schedule of the Indian Constitution, excise duty on alcoholic liquors for human consumption falls under which List?"
+   },
+   "o": {
+    "hi": [
+     "संघ सूची",
+     "राज्य सूची",
+     "समवर्ती सूची",
+     "अवशिष्ट विषय"
+    ],
+    "en": [
+     "Union List",
+     "State List",
+     "Concurrent List",
+     "Residuary subject"
+    ]
+   },
+   "sol": {
+    "hi": "सातवीं अनुसूची की राज्य सूची की प्रविष्टि 51 के अंतर्गत मानव उपभोग के लिए मादक शराब तथा अफीम व भांग जैसी औषधियों पर उत्पाद शुल्क राज्य सरकारें लगाती हैं।",
+    "en": "Under Entry 51 of the State List in the Seventh Schedule, states levy excise duties on alcoholic liquors for human consumption and medicinal/toilet preparations containing alcohol."
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "आठ मित्र A, B, C, D, E, F, G और H एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। A, E के दाएँ चौथा है। B, A के बाएँ दूसरा है। C, B के ठीक दाएँ बैठा है और D, C का पड़ोसी नहीं है। F, E के बाएँ तीसरा है। G, H के ठीक बाएँ है और E का पड़ोसी नहीं है।\nE और B के बीच ठीक मध्य में (छोटी दूरी से) कौन बैठा है?",
+    "en": "Eight friends A, B, C, D, E, F, G and H sit around a circular table facing the centre. A is fourth to the right of E. B is second to the left of A. C sits immediately to the right of B and D is not a neighbour of C. F is third to the left of E. G is immediately to the left of H and is not a neighbour of E.\nWho sits exactly between E and B (along the shorter arc)?"
+   },
+   "o": {
+    "hi": [
+     "D",
+     "F",
+     "C",
+     "H"
+    ],
+    "en": [
+     "D",
+     "F",
+     "C",
+     "H"
+    ]
+   },
+   "sol": {
+    "hi": "दाईं ओर (+1) क्रम मानकर: E=1, A=5 (E के दाएँ चौथा), B=3 (A के बाएँ दूसरा), C=4 (B के ठीक दाएँ), F=6 (E के बाएँ तीसरा: 1→8→7→6)। G, H के ठीक बाएँ है और E(1) का पड़ोसी नहीं, इसलिए G=7 व H=8। शेष स्थान 2 पर D आता है (C का पड़ोसी नहीं)। अतः E(1) और B(3) के ठीक बीच D(2) है।",
+    "en": "Taking right as +1 around the circle: E=1, A=5 (4th right of E), B=3 (2nd left of A), C=4 (immediate right of B), F=6 (3rd left of E). Since G is immediately left of H and not next to E, G=7 and H=8. The last seat 2 goes to D (not next to C). Hence D sits strictly between E and B."
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "छह बक्से P, Q, R, S, T और U एक के ऊपर एक रखे हैं (नीचे से 1 और ऊपर 6)। R के ऊपर ठीक दो बक्से हैं। R और T के बीच केवल एक बक्सा है तथा T, R के नीचे है। P, S के ठीक ऊपर है। Q सबसे नीचे नहीं है। U, P के ठीक ऊपर नहीं है।\nसबसे ऊपर (स्थिति 6) कौन-सा बक्सा रखा है?",
+    "en": "Six boxes P, Q, R, S, T and U are stacked one above another (1 at the bottom, 6 at the top). Exactly two boxes are above R. There is only one box between R and T, and T is below R. P is immediately above S. Q is not at the bottom. U is not immediately above P.\nWhich box is at the very top (position 6)?"
    },
    "o": {
     "hi": [
      "Q",
+     "U",
      "P",
-     "T",
      "S"
     ],
     "en": [
      "Q",
+     "U",
      "P",
-     "T",
      "S"
     ]
    },
    "sol": {
-    "hi": "S बीच (तीसरे स्थान) पर है और Q के दाएँ है, इसलिए क्रम होगा: P, Q, S, T, R। अतः बाएँ सिरे पर P बैठा है।",
-    "en": "S is in the middle (3rd position) to the right of Q, so the order from left to right is P, Q, S, T, R. Thus P is at the extreme left end."
+    "hi": "R के ऊपर ठीक दो बक्से हैं, अतः R=4। R और T के बीच 1 बक्सा है और T नीचे है, अतः T=2। शेष स्थान 1, 3, 5, 6। 'P, S के ठीक ऊपर' केवल P=6, S=5 में संभव है। Q सबसे नीचे (1) नहीं है, अतः Q=3 और U=1। सबसे ऊपर बक्सा P है।",
+    "en": "With exactly two boxes above R, R=4. With one box between R and T below R, T=2. Of the remaining slots (1, 3, 5, 6), 'P immediately above S' fits only P=6, S=5. Since Q is not at 1, Q=3 and U=1. So P is at the top."
    }
   },
   {
-   "s": "gk",
+   "s": "re",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "कथन:\nकेवल कुछ ही नदियाँ झीलें हैं।\nसभी झीलें सागर हैं।\nकोई सागर रेगिस्तान नहीं है।\nनिष्कर्ष:\nI. कुछ नदियाँ रेगिस्तान नहीं हैं।\nII. सभी नदियों के झील होने की संभावना है।\nIII. कुछ सागर नदियाँ हैं।\nकौन-से निष्कर्ष अनुसरण करते हैं?",
+    "en": "Statements:\nOnly a few rivers are lakes.\nAll lakes are oceans.\nNo ocean is a desert.\nConclusions:\nI. Some rivers are not deserts.\nII. All rivers being lakes is a possibility.\nIII. Some oceans are rivers.\nWhich conclusions follow?"
+   },
+   "o": {
+    "hi": [
+     "केवल I और II",
+     "केवल I और III",
+     "केवल II और III",
+     "I, II और III सभी"
+    ],
+    "en": [
+     "I and II only",
+     "I and III only",
+     "II and III only",
+     "All I, II and III"
+    ]
+   },
+   "sol": {
+    "hi": "'केवल कुछ ही नदियाँ झीलें हैं' का अर्थ है कुछ नदियाँ झीलें हैं और कुछ नदियाँ झीलें नहीं हैं। इसलिए II (सभी नदियों का झील होना) संभव नहीं है। जो नदियाँ झीलें हैं वे सागर हैं, अतः III (कुछ सागर नदियाँ हैं) सत्य है। कोई सागर रेगिस्तान नहीं है, इसलिए नदियों का जो हिस्सा सागर है वह रेगिस्तान नहीं है—अतः I भी सत्य है।",
+    "en": "'Only a few rivers are lakes' means some rivers are lakes and some are not; thus II (all rivers being lakes) is impossible. Since those rivers that are lakes are also oceans, III follows. No ocean is a desert, so the ocean-part of rivers cannot be desert, hence I follows."
+   }
+  },
+  {
+   "s": "re",
    "d": "m",
    "a": 3,
    "q": {
-    "hi": "कथन: यदि आप नियमित व्यायाम करेंगे, तो आपका स्वास्थ्य बेहतर रहेगा।\nधारणाएँ:\nI. लोग अपना स्वास्थ्य बेहतर रखना चाहते हैं।\nII. व्यायाम स्वास्थ्य पर सकारात्मक प्रभाव डालता है।",
-    "en": "Statement: If you exercise regularly, your health will improve.\nAssumptions:\nI. People want to improve their health.\nII. Exercise has a positive effect on health."
+    "hi": "निम्नलिखित संख्या श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा?\n7, 15, 32, 67, 138, ?",
+    "en": "What will come in place of the question mark (?) in the following number series?\n7, 15, 32, 67, 138, ?"
    },
    "o": {
     "hi": [
-     "केवल धारणा I अंतर्निहित है।",
-     "केवल धारणा II अंतर्निहित है।",
-     "न तो I और न ही II अंतर्निहित है।",
-     "I और II दोनों अंतर्निहित हैं।"
+     "276",
+     "279",
+     "283",
+     "281"
     ],
     "en": [
-     "Only assumption I is implicit.",
-     "Only assumption II is implicit.",
-     "Neither I nor II is implicit.",
-     "Both I and II are implicit."
+     "276",
+     "279",
+     "283",
+     "281"
     ]
    },
    "sol": {
-    "hi": "यह सलाह तभी सार्थक है जब लोग बेहतर स्वास्थ्य की इच्छा रखते हों और व्यायाम वास्तव में स्वास्थ्य को लाभ पहुँचाता हो। इसलिए दोनों धारणाएँ अंतर्निहित हैं।",
-    "en": "This advice assumes both that people desire better health and that regular exercise genuinely improves health. Hence both assumptions are implicit."
+    "hi": "नियम: ×2 + क्रमशः 1, 2, 3, 4, 5। 7×2+1=15; 15×2+2=32; 32×2+3=67; 67×2+4=138; 138×2+5=276+5=281।",
+    "en": "Rule: ×2 + consecutive numbers 1, 2, 3, 4, 5. 7×2+1=15; 15×2+2=32; 32×2+3=67; 67×2+4=138; 138×2+5=281."
    }
   },
   {
-   "s": "gk",
+   "s": "re",
    "d": "h",
    "a": 0,
    "q": {
-    "hi": "कथन: शहर के प्रमुख चौराहों पर यातायात जाम को कम करने के लिए नगर निगम ने स्मार्ट सिग्नल प्रणाली लागू करने का निर्णय लिया है।\nकार्यवाही:\nI. यातायात पुलिसकर्मियों को नई प्रणाली के संचालन का प्रशिक्षण दिया जाना चाहिए।\nII. चौराहों से सभी वाहनों का आवागमन स्थायी रूप से बंद कर देना चाहिए।",
-    "en": "Statement: The municipal corporation has decided to implement a smart signal system to reduce traffic jams at major city intersections.\nCourses of Action:\nI. Traffic police personnel should be trained to operate the new system.\nII. Movement of all vehicles through intersections should be permanently stopped."
+    "hi": "एक विशिष्ट कूट भाषा में 'TRAIN' को 'PKCTV' लिखा जाता है। उसी कूट भाषा में 'PLANE' को किस प्रकार लिखा जाएगा?",
+    "en": "In a certain code language, 'TRAIN' is written as 'PKCTV'. How will 'PLANE' be written in that code language?"
    },
    "o": {
     "hi": [
-     "केवल कार्यवाही I तर्कसंगत है।",
-     "केवल कार्यवाही II तर्कसंगत है।",
-     "I और II दोनों तर्कसंगत हैं।",
-     "न तो I और न ही II तर्कसंगत है।"
+     "GPCNR",
+     "GPBMR",
+     "HQCNR",
+     "GPCMS"
     ],
     "en": [
-     "Only course of action I is logical.",
-     "Only course of action II is logical.",
-     "Both I and II are logical.",
-     "Neither I nor II is logical."
+     "GPCNR",
+     "GPBMR",
+     "HQCNR",
+     "GPCMS"
     ]
    },
    "sol": {
-    "hi": "नई प्रणाली के सुचारु संचालन के लिए प्रशिक्षण देना व्यावहारिक कदम है (I सही)। सभी वाहनों को स्थायी रूप से रोकना अव्यावहारिक और समस्या का समाधान नहीं है (II गलत)।",
-    "en": "Training police staff ensures smooth operation of the smart system (I is practical). Permanently halting all vehicles is extreme and impractical (II is invalid)."
+    "hi": "नियम: पहले शब्द के अक्षरों को उलटे क्रम में लिखें और फिर प्रत्येक अक्षर को +2 आगे बढ़ाएँ। TRAIN → NIART → N+2=P, I+2=K, A+2=C, R+2=T, T+2=V, अर्थात PKCTV। उसी प्रकार PLANE → ENALP → E+2=G, N+2=P, A+2=C, L+2=N, P+2=R, अर्थात GPCNR।",
+    "en": "Rule: reverse the word, then shift each letter +2. TRAIN → NIART → PKCTV. Applying the same to PLANE → ENALP → E+2=G, N+2=P, A+2=C, L+2=N, P+2=R (GPCNR)."
    }
   },
   {
-   "s": "gk",
-   "d": "e",
+   "s": "re",
+   "d": "m",
    "a": 2,
    "q": {
-    "hi": "वेन आरेख में निम्नलिखित तीन वर्गों के बीच सबसे अच्छा संबंध कौन-सा विकल्प दर्शाता है: 'डॉक्टर', 'पुरुष', 'महिला'?",
-    "en": "Which option best describes the Venn diagram relationship among: 'Doctors', 'Men', 'Women'?"
+    "hi": "निम्नलिखित श्रृंखला में अगली संख्या क्या होगी?\n5, 11, 24, 46, 79, ?",
+    "en": "What will be the next number in the following series?\n5, 11, 24, 46, 79, ?"
    },
    "o": {
     "hi": [
-     "तीनों वृत्त पूर्णतः अलग-अलग",
-     "एक बड़े वृत्त के अंदर दो छोटे वृत्त",
-     "दो अलग वृत्तों को काटता हुआ एक मध्य वृत्त",
-     "एक के अंदर दूसरा और उसके अंदर तीसरा वृत्त"
-    ],
-    "en": [
-     "Three completely separate circles",
-     "Two small circles inside one large circle",
-     "One middle circle intersecting two separate circles",
-     "Three concentric circles inside one another"
-    ]
-   },
-   "sol": {
-    "hi": "पुरुष और महिला दोनों अलग-अलग वर्ग हैं, लेकिन डॉक्टर पुरुष भी हो सकते हैं और महिलाएँ भी। अतः डॉक्टर का वृत्त पुरुष और महिला दोनों वृत्तों को आंशिक रूप से काटता है।",
-    "en": "Men and women are mutually exclusive sets, while some doctors are men and some are women. Thus the Doctors circle overlaps both separately."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "hi": "दी गई श्रृंखला को पूर्ण कीजिए: 3, 7, 15, 31, 63, ?",
-    "en": "Complete the given number series: 3, 7, 15, 31, 63, ?"
-   },
-   "o": {
-    "hi": [
+     "121",
+     "123",
      "125",
-     "127",
-     "129",
-     "121"
+     "127"
     ],
     "en": [
+     "121",
+     "123",
      "125",
-     "127",
-     "129",
-     "121"
+     "127"
     ]
    },
    "sol": {
-    "hi": "प्रत्येक अगला पद पिछले पद को 2 से गुणा करके 1 जोड़ने से प्राप्त होता है: 63 × 2 + 1 = 127।",
-    "en": "Each term is obtained by multiplying the previous term by 2 and adding 1: 63 × 2 + 1 = 127."
+    "hi": "प्रथम स्तर के अंतर: 6, 13, 22, 33। द्वितीय स्तर के अंतर: 7, 9, 11। अगला द्वितीय अंतर = 13। अगला प्रथम अंतर = 33 + 13 = 46। अतः अगली संख्या = 79 + 46 = 125।",
+    "en": "First differences: 6, 13, 22, 33. Second differences: 7, 9, 11. Next second difference = 13, next first difference = 33 + 13 = 46. Next term = 79 + 46 = 125."
    }
   },
   {
-   "s": "gk",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "अक्षरों के क्रम में तर्क पहचानिए: AZ, BY, CX, DW, ?",
-    "en": "Identify the pattern and complete the letter series: AZ, BY, CX, DW, ?"
-   },
-   "o": {
-    "hi": [
-     "EU",
-     "FV",
-     "EW",
-     "EV"
-    ],
-    "en": [
-     "EU",
-     "FV",
-     "EW",
-     "EV"
-    ]
-   },
-   "sol": {
-    "hi": "पहला अक्षर A से आगे (+1) और दूसरा अक्षर Z से पीछे (-1) बढ़ रहा है। D के बाद E और W से पहले V आएगा, अतः उत्तर EV है।",
-    "en": "The first letter advances by +1 from A and the second moves back by -1 from Z. After D comes E and before W comes V, giving EV."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "निम्नलिखित में से विषम शब्द चुनिए: वर्ग, आयत, त्रिभुज, घन।",
-    "en": "Find the odd word out among the following: Square, Rectangle, Triangle, Cube."
-   },
-   "o": {
-    "hi": [
-     "घन",
-     "वर्ग",
-     "आयत",
-     "त्रिभुज"
-    ],
-    "en": [
-     "Cube",
-     "Square",
-     "Rectangle",
-     "Triangle"
-    ]
-   },
-   "sol": {
-    "hi": "वर्ग, आयत और त्रिभुज द्वि-आयामी (2D) आकृतियाँ हैं, जबकि घन एक त्रि-आयामी (3D) ठोस आकृति है।",
-    "en": "Square, rectangle, and triangle are two-dimensional figures, whereas a cube is a three-dimensional solid figure."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "कथन: कोई भी धातु लकड़ी नहीं है। कुछ लकड़ियाँ मेज़ हैं।\nनिष्कर्ष:\nI. कुछ मेज़ें लकड़ी हैं।\nII. कोई भी मेज़ धातु नहीं है।",
-    "en": "Statement: No metal is wood. Some woods are tables.\nConclusions:\nI. Some tables are wood.\nII. No table is metal."
-   },
-   "o": {
-    "hi": [
-     "केवल निष्कर्ष II सही है।",
-     "I और II दोनों सही हैं।",
-     "केवल निष्कर्ष I सही है।",
-     "न तो I और न ही II सही है।"
-    ],
-    "en": [
-     "Only conclusion II is valid.",
-     "Both I and II are valid.",
-     "Only conclusion I is valid.",
-     "Neither I nor II is valid."
-    ]
-   },
-   "sol": {
-    "hi": "'कुछ लकड़ियाँ मेज़ हैं' से 'कुछ मेज़ें लकड़ी हैं' सीधे निकलता है (I सत्य)। कुछ मेज़ें धातु हो सकती हैं जो लकड़ी न हों, अतः II निश्चित नहीं है।",
-    "en": "'Some woods are tables' directly yields 'Some tables are wood' (I valid). Tables that are not wood could be metal, so II is not definite."
-   }
-  },
-  {
-   "s": "gk",
+   "s": "re",
    "d": "h",
    "a": 1,
    "q": {
-    "hi": "यदि '+' का अर्थ '×', '−' का अर्थ '÷', '×' का अर्थ '−' और '÷' का अर्थ '+' हो, तो 16 ÷ 8 − 4 + 3 × 2 का मान क्या होगा?",
-    "en": "If '+' means '×', '−' means '÷', '×' means '−', and '÷' means '+', what is the value of 16 ÷ 8 − 4 + 3 × 2?"
+    "hi": "यदि '+' का अर्थ '÷', '−' का अर्थ '×', '×' का अर्थ '+' और '÷' का अर्थ '−' है, तो निम्नलिखित व्यंजक का मान क्या होगा?\n(48 − 3) + 9 × (18 ÷ 6) − 4",
+    "en": "If '+' means '÷', '−' means '×', '×' means '+' and '÷' means '−', what is the value of:\n(48 − 3) + 9 × (18 ÷ 6) − 4"
    },
    "o": {
     "hi": [
-     "18",
-     "20",
-     "22",
-     "16"
+     "56",
+     "64",
+     "60",
+     "72"
     ],
     "en": [
-     "18",
-     "20",
-     "22",
-     "16"
+     "56",
+     "64",
+     "60",
+     "72"
     ]
    },
    "sol": {
-    "hi": "चिह्न बदलने पर: 16 + 8 ÷ 4 × 3 − 2 = 16 + 2 × 3 − 2 = 16 + 6 − 2 = 20।",
-    "en": "Replacing symbols: 16 + 8 ÷ 4 × 3 − 2 = 16 + 2 × 3 − 2 = 16 + 6 − 2 = 20."
+    "hi": "चिह्न बदलने पर: (48 × 3) ÷ 9 + (18 − 6) × 4 = 144 ÷ 9 + 12 × 4 = 16 + 48 = 64।",
+    "en": "After replacing signs: (48 × 3) ÷ 9 + (18 − 6) × 4 = 144 ÷ 9 + 12 × 4 = 16 + 48 = 64."
    }
   },
   {
    "s": "re",
-   "d": "e",
+   "d": "h",
    "a": 3,
    "q": {
-    "hi": "जिस प्रकार 'पुस्तकालय' का संबंध 'पुस्तक' से है, उसी प्रकार 'संग्रहालय' का संबंध किससे है?",
-    "en": "As 'Library' is related to 'Book', in the same way 'Museum' is related to what?"
+    "hi": "दिए गए निर्देशों के आधार पर उत्तर दीजिए:\nA + B का अर्थ है A, B का पिता है।\nA − B का अर्थ है A, B की माता है।\nA × B का अर्थ है A, B का भाई है।\nA ÷ B का अर्थ है A, B की बहन है।\nव्यंजक 'P − Q × R ÷ S + T' में P का T से क्या संबंध है?",
+    "en": "Answer based on the given rules:\nA + B means A is the father of B.\nA − B means A is the mother of B.\nA × B means A is the brother of B.\nA ÷ B means A is the sister of B.\nIn the expression 'P − Q × R ÷ S + T', how is P related to T?"
    },
    "o": {
     "hi": [
-     "इमारत",
-     "दर्शक",
-     "अध्यापक",
-     "पुरावशेष"
+     "माता",
+     "नानी",
+     "चाची",
+     "दादी"
     ],
     "en": [
-     "Building",
-     "Visitor",
-     "Teacher",
-     "Artifacts"
+     "Mother",
+     "Maternal grandmother",
+     "Aunt",
+     "Paternal grandmother"
     ]
    },
    "sol": {
-    "hi": "पुस्तकालय में पुस्तकें संग्रहीत की जाती हैं; इसी प्रकार संग्रहालय में ऐतिहासिक पुरावशेष सुरक्षित रखे जाते हैं।",
-    "en": "Books are housed and preserved in a library; similarly, artifacts are preserved and displayed in a museum."
+    "hi": "P, Q की माता है। Q, R का भाई है। R, S की बहन है। S, T का पिता है। अर्थात Q, R और S भाई-बहन हैं और P उनकी माता है। चूँकि S, T का पिता है, इसलिए P, T की दादी है।",
+    "en": "P is the mother of Q; Q is brother of R; R is sister of S; S is father of T. Thus Q, R and S are siblings whose mother is P. Since S is T's father, P is T's paternal grandmother."
    }
   },
   {
@@ -1146,53 +1335,53 @@
    "d": "m",
    "a": 0,
    "q": {
-    "hi": "किसी कूट भाषा में 'WATER' को 'XBUFS' लिखा जाता है। उसी कूट भाषा में 'GLASS' को क्या लिखा जाएगा?",
-    "en": "In a certain code language, 'WATER' is written as 'XBUFS'. How will 'GLASS' be written in the same code?"
+    "hi": "एक व्यक्ति अपने घर से उत्तर की ओर 6 km चलता है, फिर दाएँ मुड़कर 8 km चलता है, फिर दाएँ मुड़कर 6 km चलता है, फिर बाएँ मुड़कर 5 km चलता है, फिर बाएँ मुड़कर 12 km चलता है और अंत में बाएँ मुड़कर 13 km चलता है। वह अपने घर से कितनी दूरी पर और किस दिशा में है?",
+    "en": "A person walks 6 km north from home, turns right and walks 8 km, turns right and walks 6 km, turns left and walks 5 km, turns left and walks 12 km, and finally turns left and walks 13 km. How far and in which direction is he from home?"
    },
    "o": {
     "hi": [
-     "HMBTT",
-     "HMATT",
-     "GMBTT",
-     "HLBTT"
+     "12 km उत्तर",
+     "12 km दक्षिण",
+     "13 km पूर्व",
+     "5 km उत्तर"
     ],
     "en": [
-     "HMBTT",
-     "HMATT",
-     "GMBTT",
-     "HLBTT"
+     "12 km north",
+     "12 km south",
+     "13 km east",
+     "5 km north"
     ]
    },
    "sol": {
-    "hi": "प्रत्येक अक्षर में +1 जोड़ा गया है: G→H, L→M, A→B, S→T, S→T। अतः उत्तर HMBTT होगा।",
-    "en": "Each letter is shifted forward by +1: G→H, L→M, A→B, S→T, S→T, giving HMBTT."
+    "hi": "प्रारंभिक बिंदु (0,0): उत्तर 6 → (0,6); दाएँ (पूर्व) 8 → (8,6); दाएँ (दक्षिण) 6 → (8,0); बाएँ (पूर्व) 5 → (13,0); बाएँ (उत्तर) 12 → (13,12); बाएँ (पश्चिम) 13 → (0,12)। अतः वह घर से ठीक 12 km उत्तर में है।",
+    "en": "From (0,0): N6 → (0,6); E8 → (8,6); S6 → (8,0); E5 → (13,0); N12 → (13,12); W13 → (0,12). He is exactly 12 km north of home."
    }
   },
   {
    "s": "re",
-   "d": "m",
+   "d": "h",
    "a": 2,
    "q": {
-    "hi": "एक पुरुष की तस्वीर की ओर इशारा करते हुए रीमा ने कहा, 'इसके पिता मेरे दादा के इकलौते पुत्र हैं।' उस पुरुष का रीमा से क्या संबंध है?",
-    "en": "Pointing to a photograph of a man, Reema said, 'His father is the only son of my grandfather.' How is that man related to Reema?"
+    "hi": "निम्नलिखित असमानता कथन को पढ़िए:\nM ≥ N > O = P ≤ Q < R\nनिष्कर्ष:\nI. M > P\nII. R > O\nकौन-सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "en": "Read the inequality statement:\nM ≥ N > O = P ≤ Q < R\nConclusions:\nI. M > P\nII. R > O\nWhich conclusion definitely follows?"
    },
    "o": {
     "hi": [
-     "चाचा",
-     "पिता",
-     "भाई",
-     "चचेरा भाई"
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I और न ही II"
     ],
     "en": [
-     "Uncle",
-     "Father",
-     "Brother",
-     "Cousin"
+     "Only I",
+     "Only II",
+     "Both I and II",
+     "Neither I nor II"
     ]
    },
    "sol": {
-    "hi": "रीमा के दादा के इकलौते पुत्र रीमा के पिता हैं। अतः तस्वीर वाले पुरुष के पिता रीमा के पिता हैं, जिसका अर्थ है कि वह पुरुष रीमा का भाई है।",
-    "en": "The only son of Reema's grandfather is Reema's father. Since that man's father is Reema's father, the man is Reema's brother."
+    "hi": "M ≥ N > O = P से स्पष्ट है कि M > P (I सत्य)। O = P ≤ Q < R से स्पष्ट है कि R > O (II सत्य)। अतः दोनों निष्कर्ष सही हैं।",
+    "en": "From M ≥ N > O = P, we definitely get M > P (I holds). From O = P ≤ Q < R, we definitely get R > O (II holds). Hence both follow."
    }
   },
   {
@@ -1200,458 +1389,134 @@
    "d": "m",
    "a": 1,
    "q": {
-    "hi": "रोहित अपने घर से उत्तर दिशा में 6 km चलता है, फिर दाएँ मुड़कर 8 km चलता है। वह अपने प्रारंभिक बिंदु से कितनी न्यूनतम दूरी पर है?",
-    "en": "Rohit walks 6 km North from his house, then turns right and walks 8 km. What is the shortest distance from his starting point?"
+    "hi": "एक पंक्ति में 45 छात्र उत्तर की ओर मुख करके खड़े हैं। राजेश बाएँ छोर से 18वें स्थान पर है और सुरेश दाएँ छोर से 14वें स्थान पर है। राजेश और सुरेश के बीच कितने छात्र हैं?",
+    "en": "In a row of 45 students facing north, Rajesh is 18th from the left end and Suresh is 14th from the right end. How many students sit between Rajesh and Suresh?"
    },
    "o": {
     "hi": [
-     "14 km",
-     "10 km",
-     "12 km",
-     "9 km"
+     "12",
+     "13",
+     "14",
+     "15"
     ],
     "en": [
-     "14 km",
-     "10 km",
-     "12 km",
-     "9 km"
+     "12",
+     "13",
+     "14",
+     "15"
     ]
    },
    "sol": {
-    "hi": "पाइथागोरस प्रमेय से: √(6² + 8²) = √(36 + 64) = √100 = 10 km।",
-    "en": "Using the Pythagoras theorem: √(6² + 8²) = √(36 + 64) = √100 = 10 km."
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "hi": "छात्रों की एक पंक्ति में मोहन बाएँ से 12वें स्थान पर और दाएँ से 15वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
-    "en": "In a row of students, Mohan is 12th from the left and 15th from the right. How many total students are there in the row?"
-   },
-   "o": {
-    "hi": [
-     "27",
-     "28",
-     "25",
-     "26"
-    ],
-    "en": [
-     "27",
-     "28",
-     "25",
-     "26"
-    ]
-   },
-   "sol": {
-    "hi": "कुल छात्र = (बाएँ से स्थान + दाएँ से स्थान) − 1 = (12 + 15) − 1 = 26।",
-    "en": "Total students = (Left rank + Right rank) − 1 = (12 + 15) − 1 = 26."
+    "hi": "कुल छात्र = 45। बाएँ से राजेश का स्थान = 18, दाएँ से सुरेश का स्थान = 14। 18 + 14 = 32 < 45। बीच में छात्रों की संख्या = 45 − 32 = 13।",
+    "en": "Total = 45. Rajesh from left = 18, Suresh from right = 14. Since 18 + 14 = 32 < 45, students between them = 45 − 32 = 13."
    }
   },
   {
    "s": "re",
    "d": "h",
-   "a": 0,
+   "a": 3,
    "q": {
-    "hi": "घड़ी में 3:30 बजे घंटे की सुई और मिनट की सुई के बीच का न्यूनतम कोण कितना होता है?",
-    "en": "What is the smaller angle between the hour hand and the minute hand of a clock at 3:30?"
+    "hi": "किसी कूट भाषा में यदि 'WATER' को '23-1-20-5-18' नहीं बल्कि उलटे वर्णमाला मान (Z=1, A=26) के जोड़ के रूप में लिखा जाए, तो 'FIRE' का कूट क्या होगा?",
+    "en": "In a code language, if each letter is replaced by its reverse alphabet position (Z=1, Y=2, ..., A=26) and all values are added together, what is the code for 'FIRE'?"
    },
    "o": {
     "hi": [
-     "75°",
-     "90°",
-     "60°",
-     "85°"
+     "68",
+     "69",
+     "71",
+     "70"
     ],
     "en": [
-     "75°",
-     "90°",
-     "60°",
-     "85°"
+     "68",
+     "69",
+     "71",
+     "70"
     ]
    },
    "sol": {
-    "hi": "कोण = |30H − (11/2)M| = |30×3 − (11/2)×30| = |90 − 165| = 75°।",
-    "en": "Angle = |30H − (11/2)M| = |30×3 − (11/2)×30| = |90 − 165| = 75°."
+    "hi": "उलटा मान = 27 − सामान्य मान। F(6)→21, I(9)→18, R(18)→9, E(5)→22। योग = 21 + 18 + 9 + 22 = 70।",
+    "en": "Reverse value = 27 − normal position. F(6)→21, I(9)→18, R(18)→9, E(5)→22. Sum = 21 + 18 + 9 + 22 = 70."
    }
   },
   {
    "s": "re",
    "d": "m",
-   "a": 2,
+   "a": 0,
    "q": {
-    "hi": "यदि 1 जनवरी 2025 को बुधवार था, तो 1 जनवरी 2026 को कौन-सा दिन था?",
-    "en": "If 1 January 2025 was a Wednesday, what day of the week was 1 January 2026?"
+    "hi": "यदि किसी महीने की 3 तारीख को बुधवार है, तो उसी महीने की 29 तारीख के दो दिन बाद कौन-सा वार होगा?",
+    "en": "If the 3rd of a month is a Wednesday, what day of the week will fall two days after the 29th of the same month?"
    },
    "o": {
     "hi": [
      "बुधवार",
-     "शुक्रवार",
-     "गुरुवार",
-     "मंगलवार"
-    ],
-    "en": [
-     "Wednesday",
-     "Friday",
-     "Thursday",
-     "Tuesday"
-    ]
-   },
-   "sol": {
-    "hi": "2025 एक सामान्य वर्ष है जिसमें 365 दिन (52 सप्ताह + 1 अतिरिक्त दिन) होते हैं। अतः 1 जनवरी 2026 को बुधवार + 1 = गुरुवार होगा।",
-    "en": "2025 is an ordinary year with 365 days (52 weeks + 1 odd day). Therefore, 1 January 2026 fell on Wednesday + 1 = Thursday."
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "hi": "संख्या युग्म में तर्क ज्ञात कीजिए: 7 : 49 :: 11 : ?",
-    "en": "Find the missing number in the analogy: 7 : 49 :: 11 : ?"
-   },
-   "o": {
-    "hi": [
-     "110",
-     "121",
-     "132",
-     "111"
-    ],
-    "en": [
-     "110",
-     "121",
-     "132",
-     "111"
-    ]
-   },
-   "sol": {
-    "hi": "यहाँ संबंध वर्ग का है: 7² = 49, इसी प्रकार 11² = 121।",
-    "en": "The relationship is squaring: 7² = 49, similarly 11² = 121."
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "एक आबकारी आरक्षक के रूप में, यदि आपको गश्त के दौरान अवैध शराब की बिक्री की सूचना मिलती है, तो आपका सबसे पहला उचित कदम क्या होगा?",
-    "en": "As an excise constable, if you receive information about illegal liquor sale during patrolling, what should be your first appropriate step?"
-   },
-   "o": {
-    "hi": [
-     "मामले को नजरअंदाज करके गश्त जारी रखना",
-     "बिना किसी जानकारी के अकेले हमला करना",
-     "आरोपी को व्यक्तिगत रूप से चेतावनी देकर छोड़ देना",
-     "वरिष्ठ अधिकारियों को सूचित कर निर्धारित प्रक्रिया के अनुसार जांच करना"
-    ],
-    "en": [
-     "Ignore the tip and continue patrolling",
-     "Raid alone without informing anyone",
-     "Personally warn the suspect and let them go",
-     "Inform senior officers and inspect following standard procedure"
-    ]
-   },
-   "sol": {
-    "hi": "सुरक्षा और कानूनी वैधता बनाए रखने के लिए वरिष्ठ अधिकारियों को सूचना देकर निर्धारित आधिकारिक प्रक्रिया के अनुसार कार्यवाही करना सबसे उपयुक्त कदम है।",
-    "en": "To ensure legal compliance and personal safety, informing seniors and proceeding according to official protocol is the correct action."
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "श्रृंखला को पूरा कीजिए: 2, 6, 12, 20, 30, ?",
-    "en": "Complete the series: 2, 6, 12, 20, 30, ?"
-   },
-   "o": {
-    "hi": [
-     "42",
-     "40",
-     "44",
-     "38"
-    ],
-    "en": [
-     "42",
-     "40",
-     "44",
-     "38"
-    ]
-   },
-   "sol": {
-    "hi": "पदों के बीच अंतर क्रमशः +4, +6, +8, +10 है। अगला अंतर +12 होगा: 30 + 12 = 42।",
-    "en": "The differences between consecutive terms are +4, +6, +8, +10. The next difference is +12: 30 + 12 = 42."
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "hi": "निम्नलिखित में से विषम संख्या चुनिए: 16, 25, 36, 48।",
-    "en": "Find the odd number out: 16, 25, 36, 48."
-   },
-   "o": {
-    "hi": [
-     "16",
-     "25",
-     "48",
-     "36"
-    ],
-    "en": [
-     "16",
-     "25",
-     "48",
-     "36"
-    ]
-   },
-   "sol": {
-    "hi": "16 (4²), 25 (5²) और 36 (6²) पूर्ण वर्ग संख्याएँ हैं, जबकि 48 एक पूर्ण वर्ग नहीं है।",
-    "en": "16 (4²), 25 (5²), and 36 (6²) are perfect squares, whereas 48 is not a perfect square."
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "hi": "यदि 'DOG' को 26 और 'CAT' को 24 लिखा जाता है, तो 'BAT' को उसी कूट में क्या लिखा जाएगा?",
-    "en": "If 'DOG' is coded as 26 and 'CAT' as 24, how will 'BAT' be coded?"
-   },
-   "o": {
-    "hi": [
-     "22",
-     "23",
-     "25",
-     "21"
-    ],
-    "en": [
-     "22",
-     "23",
-     "25",
-     "21"
-    ]
-   },
-   "sol": {
-    "hi": "अंग्रेजी वर्णमाला के स्थानीय मानों का योग किया गया है: D(4)+O(15)+G(7)=26, C(3)+A(1)+T(20)=24, अतः B(2)+A(1)+T(20)=23।",
-    "en": "The positional values of letters are summed: D(4)+O(15)+G(7)=26, C(3)+A(1)+T(20)=24, so B(2)+A(1)+T(20)=23."
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 3,
-   "q": {
-    "hi": "A, B की बहन है। C, B की माँ है। D, C का पिता है। E, D की माँ है। A का D से क्या संबंध है?",
-    "en": "A is the sister of B. C is the mother of B. D is the father of C. E is the mother of D. How is A related to D?"
-   },
-   "o": {
-    "hi": [
-     "पुत्री",
-     "बहन",
-     "दादी",
-     "नातिन"
-    ],
-    "en": [
-     "Daughter",
-     "Sister",
-     "Grandmother",
-     "Granddaughter"
-    ]
-   },
-   "sol": {
-    "hi": "A और B भाई-बहन हैं तथा उनकी माँ C है। D, C का पिता है अर्थात् A का नाना। इसलिए A, D की नातिन है।",
-    "en": "A and B are siblings with mother C. D is C's father, making D the maternal grandfather of A. Hence A is D's granddaughter."
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "सीमा पूर्व दिशा की ओर मुँह करके खड़ी है। वह पहले 90° दक्षिणावर्त घूमती है और फिर 180° वामावर्त घूमती है। अब उसका मुँह किस दिशा में है?",
-    "en": "Seema is standing facing East. First she turns 90° clockwise and then 180° anticlockwise. Which direction is she facing now?"
-   },
-   "o": {
-    "hi": [
-     "उत्तर",
-     "पश्चिम",
-     "दक्षिण",
-     "पूर्व"
-    ],
-    "en": [
-     "North",
-     "West",
-     "South",
-     "East"
-    ]
-   },
-   "sol": {
-    "hi": "पूर्व से 90° दक्षिणावर्त घूमने पर वह दक्षिण की ओर होती है। दक्षिण से 180° वामावर्त घूमने पर वह ठीक विपरीत अर्थात् उत्तर दिशा में मुँह करेगी।",
-    "en": "Turning 90° clockwise from East faces South. Turning 180° anticlockwise from South reverses direction to face North."
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "hi": "अंग्रेजी वर्णमाला में बाएँ से 10वें अक्षर के दाएँ 6ठा अक्षर कौन-सा होगा?",
-    "en": "Which letter is 6th to the right of the 10th letter from the left in the English alphabet?"
-   },
-   "o": {
-    "hi": [
-     "O",
-     "N",
-     "P",
-     "Q"
-    ],
-    "en": [
-     "O",
-     "N",
-     "P",
-     "Q"
-    ]
-   },
-   "sol": {
-    "hi": "बाएँ से 10वाँ + दाएँ 6ठा = बाएँ से 16वाँ अक्षर, जो कि P है।",
-    "en": "10th from left + 6th to right = 16th letter from the left, which is P."
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "hi": "पवन, कमल से लंबा है लेकिन अमन से छोटा है। सुमित, कमल से छोटा है। इनमें सबसे लंबा कौन है?",
-    "en": "Pawan is taller than Kamal but shorter than Aman. Sumit is shorter than Kamal. Who among them is the tallest?"
-   },
-   "o": {
-    "hi": [
-     "पवन",
-     "अमन",
-     "कमल",
-     "सुमित"
-    ],
-    "en": [
-     "Pawan",
-     "Aman",
-     "Kamal",
-     "Sumit"
-    ]
-   },
-   "sol": {
-    "hi": "ऊँचाई का घटता क्रम है: अमन > पवन > कमल > सुमित। अतः सबसे लंबा अमन है।",
-    "en": "The descending order of height is: Aman > Pawan > Kamal > Sumit. Therefore, Aman is the tallest."
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "दिए गए शब्दों को शब्दकोश के क्रम में व्यवस्थित करने पर कौन-सा शब्द सबसे अंत में आएगा: Apple, Apply, Appeal, April?",
-    "en": "If arranged in dictionary order, which word will come last among: Apple, Apply, Appeal, April?"
-   },
-   "o": {
-    "hi": [
-     "Appeal",
-     "Apple",
-     "Apply",
-     "April"
-    ],
-    "en": [
-     "Appeal",
-     "Apple",
-     "Apply",
-     "April"
-    ]
-   },
-   "sol": {
-    "hi": "शब्दकोश का सही क्रम है: Appeal, Apple, Apply, April। अतः 'April' सबसे अंत में आएगा।",
-    "en": "The alphabetical order is: Appeal, Apple, Apply, April. Hence 'April' comes last."
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "दर्पण को किसी शब्द के दाईं ओर रखने पर 'BOX' का दर्पण प्रतिबिंब कैसा दिखाई देगा?",
-    "en": "If a mirror is placed to the right of the word 'BOX', how will its mirror image appear?"
-   },
-   "o": {
-    "hi": [
-     "उल्टे क्रम में XOB जिसमें B पलटा हुआ होगा",
-     "बिल्कुल सीधा BOX",
-     "उल्टा नीचे की ओर BOX",
-     "केवल O और X बदलेंगे"
-    ],
-    "en": [
-     "Reversed order XOB with B laterally inverted",
-     "Upright identical BOX",
-     "Upside-down inverted BOX",
-     "Only O and X swapped"
-    ]
-   },
-   "sol": {
-    "hi": "ऊर्ध्वाधर दर्पण में पार्श्व व्युत्क्रमण होता है: X और O सममित रहते हैं जबकि B दाएँ से बाएँ पलट जाता है, और क्रम XOB हो जाता है।",
-    "en": "A vertical mirror produces lateral inversion: order reverses to XOB, X and O stay symmetrical, and B flips horizontally."
-   }
-  },
-  {
-   "s": "re",
-   "d": "h",
-   "a": 2,
-   "q": {
-    "hi": "यदि किसी माह की 5 तारीख को मंगलवार है, तो उसी माह की 27 तारीख को कौन-सा दिन होगा?",
-    "en": "If the 5th day of a month is Tuesday, what day of the week will the 27th day of the same month be?"
-   },
-   "o": {
-    "hi": [
-     "रविवार",
      "मंगलवार",
-     "बुधवार",
-     "गुरुवार"
+     "गुरुवार",
+     "शुक्रवार"
     ],
     "en": [
-     "Sunday",
-     "Tuesday",
      "Wednesday",
-     "Thursday"
+     "Tuesday",
+     "Thursday",
+     "Friday"
     ]
    },
    "sol": {
-    "hi": "27 − 5 = 22 दिन। 22 को 7 से विभाजित करने पर शेषफल 1 आता है। मंगलवार + 1 दिन = बुधवार।",
-    "en": "27 − 5 = 22 days. Dividing 22 by 7 leaves a remainder of 1. Tuesday + 1 day = Wednesday."
+    "hi": "29 तारीख के दो दिन बाद = 31 तारीख। 3 और 31 के बीच दिन = 31 − 3 = 28 दिन। 28 ÷ 7 = 4 पूरे सप्ताह (शेषफल 0)। अतः 31 तारीख को भी बुधवार ही होगा।",
+    "en": "Two days after the 29th is the 31st. Difference = 31 − 3 = 28 days = 4 exact weeks (remainder 0). Thus the 31st is also Wednesday."
    }
   },
   {
    "s": "re",
-   "d": "m",
-   "a": 1,
+   "d": "h",
+   "a": 2,
    "q": {
-    "hi": "एक निश्चित कूट में 'नीला' को 'हरा', 'हरा' को 'लाल' और 'लाल' को 'सफेद' कहा जाता है, तो मानव रक्त का रंग क्या होगा?",
-    "en": "In a certain code, 'Blue' is called 'Green', 'Green' is called 'Red', and 'Red' is called 'White'. What is the colour of human blood in that code?"
+    "hi": "घड़ी में 4:40 बजे दोनों सुइयों (घंटे और मिनट की सुई) के बीच का छोटा कोण कितना होगा?",
+    "en": "What is the smaller angle between the hour hand and the minute hand of a clock at 4:40?"
    },
    "o": {
     "hi": [
-     "लाल",
-     "सफेद",
-     "हरा",
-     "नीला"
+     "90°",
+     "95°",
+     "100°",
+     "110°"
     ],
     "en": [
-     "Red",
-     "White",
-     "Green",
-     "Blue"
+     "90°",
+     "95°",
+     "100°",
+     "110°"
     ]
    },
    "sol": {
-    "hi": "मानव रक्त का वास्तविक रंग लाल होता है, और कूट भाषा में लाल को सफेद कहा गया है।",
-    "en": "Human blood is actually red, and in the given code 'Red' is called 'White'."
+    "hi": "सूत्र: |30H − 5.5M| = |30×4 − 5.5×40| = |120 − 220| = 100°।",
+    "en": "Formula: |30H − 5.5M| = |30×4 − 5.5×40| = |120 − 220| = 100°."
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "नीचे दिए गए विकल्पों में से असंगत शब्द का चयन कीजिए:",
+    "en": "Select the odd word out from the given alternatives:"
+   },
+   "o": {
+    "hi": [
+     "पीतल",
+     "तांबा",
+     "कांसा",
+     "इस्पात"
+    ],
+    "en": [
+     "Brass",
+     "Copper",
+     "Bronze",
+     "Steel"
+    ]
+   },
+   "sol": {
+    "hi": "पीतल, कांसा और इस्पात मिश्रधातुएँ हैं, जबकि तांबा एक शुद्ध धातु (तत्व) है।",
+    "en": "Brass, bronze and steel are alloys, whereas copper is a pure metal (element)."
    }
   },
   {
@@ -1659,107 +1524,26 @@
    "d": "m",
    "a": 3,
    "q": {
-    "hi": "40 छात्रों की एक कक्षा में ऊपर से राजू का स्थान 13वाँ है। नीचे से उसका स्थान कौन-सा होगा?",
-    "en": "In a class of 40 students, Raju's rank from the top is 13th. What is his rank from the bottom?"
+    "hi": "निम्नलिखित अक्षर श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा?\nAZ, CX, FU, JQ, ?",
+    "en": "What will come in place of the question mark (?) in the following letter series?\nAZ, CX, FU, JQ, ?"
    },
    "o": {
     "hi": [
-     "27वाँ",
-     "26वाँ",
-     "29वाँ",
-     "28वाँ"
+     "NK",
+     "OM",
+     "PK",
+     "OL"
     ],
     "en": [
-     "27th",
-     "26th",
-     "29th",
-     "28th"
+     "NK",
+     "OM",
+     "PK",
+     "OL"
     ]
    },
    "sol": {
-    "hi": "नीचे से स्थान = कुल छात्र − ऊपर से स्थान + 1 = 40 − 13 + 1 = 28वाँ।",
-    "en": "Rank from bottom = Total − Rank from top + 1 = 40 − 13 + 1 = 28th."
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "असंगत जोड़ा पहचानिए:",
-    "en": "Identify the odd pair out:"
-   },
-   "o": {
-    "hi": [
-     "बढ़ई — जूते",
-     "दर्जी — कपड़े",
-     "लोहार — औज़ार",
-     "कुम्हार — मटका"
-    ],
-    "en": [
-     "Carpenter — Shoes",
-     "Tailor — Clothes",
-     "Blacksmith — Tools",
-     "Potter — Pot"
-    ]
-   },
-   "sol": {
-    "hi": "अन्य सभी जोड़ों में कारीगर द्वारा निर्मित सही वस्तु दी गई है, जबकि जूते मोची बनाता है, बढ़ई नहीं।",
-    "en": "In all other pairs the artisan matches the product made, whereas shoes are made by a cobbler, not a carpenter."
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "यदि 'SUN' = 54 हो, तो उसी नियम से 'MOON' का मान क्या होगा?",
-    "en": "If 'SUN' = 54, what will be the value of 'MOON' using the same rule?"
-   },
-   "o": {
-    "hi": [
-     "55",
-     "59",
-     "57",
-     "53"
-    ],
-    "en": [
-     "55",
-     "59",
-     "57",
-     "53"
-    ]
-   },
-   "sol": {
-    "hi": "अक्षरों के क्रम मान जोड़ने पर: S(19)+U(21)+N(14)=54। उसी प्रकार M(13)+O(15)+O(15)+N(14)=57।",
-    "en": "Adding alphabet positions: S(19)+U(21)+N(14)=54. Similarly, M(13)+O(15)+O(15)+N(14)=57."
-   }
-  },
-  {
-   "s": "re",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "hi": "श्रृंखला को पूर्ण कीजिए: 1, 4, 9, 16, 25, 36, ?",
-    "en": "Complete the series: 1, 4, 9, 16, 25, 36, ?"
-   },
-   "o": {
-    "hi": [
-     "45",
-     "49",
-     "56",
-     "64"
-    ],
-    "en": [
-     "45",
-     "49",
-     "56",
-     "64"
-    ]
-   },
-   "sol": {
-    "hi": "यह क्रमागत प्राकृत संख्याओं के वर्गों की श्रृंखला है (1², 2², 3², 4², 5², 6²)। अगला पद 7² = 49 है।",
-    "en": "This is the sequence of squares of consecutive natural numbers (1² to 6²). The next term is 7² = 49."
+    "hi": "पहला अक्षर: A(+2)→C(+3)→F(+4)→J(+5)→O। दूसरा अक्षर: Z(−2)→X(−3)→U(−4)→Q(−5)→L। अतः अगला युग्म OL है।",
+    "en": "First letter: A(+2)→C(+3)→F(+4)→J(+5)→O. Second letter: Z(−2)→X(−3)→U(−4)→Q(−5)→L. Hence OL."
    }
   },
   {
@@ -1767,53 +1551,26 @@
    "d": "h",
    "a": 0,
    "q": {
-    "hi": "एक कार्यालय में पांच फाइलें P, Q, R, S, T एक मेज़ पर रखी हैं। P, R के ऊपर है लेकिन S के नीचे है। T सबसे ऊपर नहीं है और Q, R के ठीक नीचे है। सबसे नीचे कौन-सी फाइल है?",
-    "en": "Five files P, Q, R, S, and T are stacked on a desk. P is above R but below S. T is not at the top and Q is immediately below R. Which file is at the very bottom?"
+    "hi": "एक सर्वेक्षण में 120 छात्रों में से 65 छात्र गणित पसंद करते हैं, 55 छात्र विज्ञान पसंद करते हैं और 20 छात्र दोनों विषयों में से कोई भी पसंद नहीं करते। केवल गणित पसंद करने वाले छात्रों की संख्या कितनी है?",
+    "en": "In a survey of 120 students, 65 like Mathematics, 55 like Science, and 20 like neither subject. How many students like ONLY Mathematics?"
    },
    "o": {
     "hi": [
-     "Q",
-     "R",
-     "T",
-     "P"
+     "45",
+     "40",
+     "50",
+     "35"
     ],
     "en": [
-     "Q",
-     "R",
-     "T",
-     "P"
+     "45",
+     "40",
+     "50",
+     "35"
     ]
    },
    "sol": {
-    "hi": "दिए गए क्रम से S > P > R > Q बनता है और T सबसे ऊपर नहीं है। यदि Q सबसे नीचे है तो क्रम S > T > P > R > Q या S > P > T > R > Q दोनों ही स्थितियों में सबसे नीचे Q आता है।",
-    "en": "The chain S > P > R > Q holds, and Q is immediately below R. Placing T anywhere below S and above Q leaves Q at the very bottom."
-   }
-  },
-  {
-   "s": "re",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "hi": "घड़ी में ठीक 6:00 बजे दोनों सुइयों के बीच कितने अंश का कोण बनता है?",
-    "en": "What is the angle between the two hands of a clock at exactly 6:00?"
-   },
-   "o": {
-    "hi": [
-     "90°",
-     "120°",
-     "150°",
-     "180°"
-    ],
-    "en": [
-     "90°",
-     "120°",
-     "150°",
-     "180°"
-    ]
-   },
-   "sol": {
-    "hi": "6:00 बजे घंटे की सुई 6 पर और मिनट की सुई 12 पर होती है, जो एक सीधी रेखा (180°) बनाती है।",
-    "en": "At 6:00, the hour hand is at 6 and the minute hand is at 12, forming a straight line of 180°."
+    "hi": "कम से कम एक विषय पसंद करने वाले छात्र = 120 − 20 = 100। दोनों पसंद करने वाले = 65 + 55 − 100 = 20। केवल गणित = 65 − 20 = 45।",
+    "en": "Students liking at least one = 120 − 20 = 100. Both = 65 + 55 − 100 = 20. Only Mathematics = 65 − 20 = 45."
    }
   },
   {
@@ -1821,53 +1578,188 @@
    "d": "m",
    "a": 2,
    "q": {
-    "hi": "एक बच्चा अपने घर से 5 km पश्चिम जाता है, फिर बाएँ मुड़कर 3 km चलता है, और पुनः बाएँ मुड़कर 5 km चलता है। वह अब प्रारंभिक बिंदु से किस दिशा में है?",
-    "en": "A child walks 5 km West from home, turns left and walks 3 km, then turns left again and walks 5 km. In which direction is he from his starting point?"
+    "hi": "दी गई संख्या-सादृश्यता के आधार पर सही विकल्प चुनिए:\n14 : 210 :: 17 : ?",
+    "en": "Choose the correct option based on the number analogy:\n14 : 210 :: 17 : ?"
    },
    "o": {
     "hi": [
-     "पूर्व",
-     "उत्तर",
-     "दक्षिण",
-     "पश्चिम"
+     "289",
+     "272",
+     "306",
+     "323"
     ],
     "en": [
-     "East",
-     "North",
-     "South",
-     "West"
+     "289",
+     "272",
+     "306",
+     "323"
     ]
    },
    "sol": {
-    "hi": "पश्चिम 5 km और फिर विपरीत पूर्व 5 km चलने से क्षैतिज दूरी शून्य हो गई। वह केवल 3 km दक्षिण में है।",
-    "en": "Walking 5 km West and later 5 km East cancels horizontal displacement. He ends up 3 km South of the starting point."
+    "hi": "नियम: n × (n + 1)। 14 × 15 = 210। उसी प्रकार 17 × 18 = 306।",
+    "en": "Rule: n × (n + 1). 14 × 15 = 210. Similarly, 17 × 18 = 306."
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "एक घन की सभी सतहों को लाल रंग से रंगा गया है। इसके बाद इसे 64 बराबर छोटे घनों में काटा जाता है। ऐसे कितने छोटे घन होंगे जिनकी ठीक दो सतहें रंगी हुई हैं?",
+    "en": "All faces of a cube are painted red. It is then cut into 64 identical smaller cubes. How many smaller cubes have exactly two faces painted?"
+   },
+   "o": {
+    "hi": [
+     "16",
+     "24",
+     "12",
+     "8"
+    ],
+    "en": [
+     "16",
+     "24",
+     "12",
+     "8"
+    ]
+   },
+   "sol": {
+    "hi": "n³ = 64 ⇒ n = 4। ठीक दो रंगी सतहों वाले घन किनारों पर होते हैं। सूत्र: 12(n − 2) = 12(4 − 2) = 24।",
+    "en": "n³ = 64 ⇒ n = 4. Cubes with exactly two painted faces lie on the edges: 12(n − 2) = 12(4 − 2) = 24."
    }
   },
   {
    "s": "re",
    "d": "m",
-   "a": 1,
+   "a": 0,
    "q": {
-    "hi": "न्यायिक निगमन: सभी फूल पत्तियाँ हैं। कोई पत्ती फल नहीं है।\nनिष्कर्ष:\nI. कोई फूल फल नहीं है।\nII. कुछ पत्तियाँ फूल हैं।",
-    "en": "Syllogism: All flowers are leaves. No leaf is a fruit.\nConclusions:\nI. No flower is a fruit.\nII. Some leaves are flowers."
+    "hi": "एक पासे की दो अलग-अलग स्थितियाँ शब्दों में इस प्रकार हैं:\nस्थिति 1: शीर्ष पर 2, सामने 4, दाएँ 6।\nस्थिति 2: शीर्ष पर 2, सामने 6, दाएँ 1।\nफलक 4 के विपरीत कौन-सी संख्या होगी?",
+    "en": "Two positions of a six-faced die are described as follows:\nPosition 1: 2 on top, 4 in front, 6 on the right.\nPosition 2: 2 on top, 6 in front, 1 on the right.\nWhich number is opposite face 4?"
    },
    "o": {
     "hi": [
-     "केवल निष्कर्ष I सही है।",
-     "I और II दोनों सही हैं।",
-     "केवल निष्कर्ष II सही है।",
-     "न तो I और न ही II सही है।"
+     "1",
+     "2",
+     "3",
+     "5"
     ],
     "en": [
-     "Only conclusion I follows.",
+     "1",
+     "2",
+     "3",
+     "5"
+    ]
+   },
+   "sol": {
+    "hi": "दोनों स्थितियों में 2 शीर्ष पर है। जब 6 दाएँ से सामने आता है (पासे को बाईं ओर 90° घुमाने पर), तो सामने वाला 4 बाएँ चला जाता है और पीछे वाला फलक दाएँ (स्थिति 2 में 1) आ जाता है। अतः 4 के ठीक पीछे (विपरीत) 1 है।",
+    "en": "With 2 fixed on top, moving 6 from right to front rotates the die 90° so that 4 (front) moves left and the face originally opposite 4 (back) moves to the right (now showing 1). Hence 1 is opposite 4."
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "कथन: एक जिले के आबकारी विभाग ने पाया कि कुछ ग्रामीण इलाकों में अवैध कच्ची शराब के सेवन से स्वास्थ्य घटनाएँ बढ़ रही हैं।\nकार्यवाही:\nI. विभाग को संवेदनशील क्षेत्रों में नियमित निरीक्षण और स्थानीय पुलिस के साथ संयुक्त छापेमारी बढ़ानी चाहिए।\nII. जिला प्रशासन को गाँवों में जन-जागरूकता अभियान और नशामुक्ति परामर्श शिविर आयोजित करने चाहिए।\nकौन-सी कार्यवाही उचित है?",
+    "en": "Statement: A district excise department found rising health incidents due to consumption of illicit country liquor in some rural areas.\nCourses of Action:\nI. The department should intensify regular inspections and joint raids with local police in vulnerable areas.\nII. The district administration should run public awareness drives and de-addiction counselling camps in the villages.\nWhich course of action is appropriate?"
+   },
+   "o": {
+    "hi": [
+     "I और II दोनों अनुसरण करती हैं।",
+     "केवल I अनुसरण करती है।",
+     "केवल II अनुसरण करती है।",
+     "न तो I और न ही II अनुसरण करती है।"
+    ],
+    "en": [
      "Both I and II follow.",
-     "Only conclusion II follows.",
+     "Only I follows.",
+     "Only II follows.",
      "Neither I nor II follows."
     ]
    },
    "sol": {
-    "hi": "चूँकि सभी फूल पत्तियों के भीतर हैं और कोई पत्ती फल नहीं है, अतः कोई फूल फल नहीं हो सकता (I सही) तथा कुछ पत्तियाँ फूल हैं (II सही)।",
-    "en": "Since all flowers lie inside leaves and no leaf is a fruit, no flower can be a fruit (I holds) and some leaves are flowers (II holds)."
+    "hi": "अवैध शराब पर रोक लगाने के लिए प्रवर्तन (I) और दीर्घकालिक बचाव के लिए जन-जागरूकता व परामर्श (II) दोनों व्यावहारिक एवं आवश्यक कदम हैं।",
+    "en": "Both enforcement through inspections/raids (I) and prevention through awareness and counselling (II) are practical, complementary measures."
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "दिए गए शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करने पर तीसरे स्थान पर कौन-सा शब्द आएगा?\n1. Marble\n2. Market\n3. Margin\n4. Marine",
+    "en": "If arranged in English alphabetical dictionary order, which word will come THIRD?\n1. Marble\n2. Market\n3. Margin\n4. Marine"
+   },
+   "o": {
+    "hi": [
+     "Marble",
+     "Margin",
+     "Marine",
+     "Market"
+    ],
+    "en": [
+     "Marble",
+     "Margin",
+     "Marine",
+     "Market"
+    ]
+   },
+   "sol": {
+    "hi": "शब्दकोश क्रम: Marble (1), Margin (2), Marine (3), Market (4)। अतः तीसरे स्थान पर 'Marine' आएगा।",
+    "en": "Dictionary order: Marble (1), Margin (2), Marine (3), Market (4). Thus 'Marine' is third."
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "पिता की वर्तमान आयु पुत्र की आयु से तीन गुनी है। पाँच वर्ष बाद, पिता की आयु पुत्र की आयु की 2.5 गुनी होगी। पिता की वर्तमान आयु कितनी है?",
+    "en": "A father's present age is three times his son's age. Five years hence, the father's age will be 2.5 times his son's age. What is the father's present age?"
+   },
+   "o": {
+    "hi": [
+     "40 वर्ष",
+     "45 वर्ष",
+     "50 वर्ष",
+     "36 वर्ष"
+    ],
+    "en": [
+     "40 years",
+     "45 years",
+     "50 years",
+     "36 years"
+    ]
+   },
+   "sol": {
+    "hi": "माना पुत्र = x, पिता = 3x। पाँच वर्ष बाद: 3x + 5 = 2.5(x + 5) ⇒ 3x + 5 = 2.5x + 12.5 ⇒ 0.5x = 7.5 ⇒ x = 15। पिता की वर्तमान आयु = 3×15 = 45 वर्ष।",
+    "en": "Let son = x, father = 3x. After 5 years: 3x + 5 = 2.5(x + 5) ⇒ 0.5x = 7.5 ⇒ x = 15. Father's present age = 45 years."
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "तीन पंक्तियों की संख्या तालिका में लुप्त संख्या (?) ज्ञात कीजिए:\nपंक्ति 1: 6, 4, 20\nपंक्ति 2: 9, 5, 56\nपंक्ति 3: 7, 3, ?",
+    "en": "Find the missing number (?) in the three-row grid:\nRow 1: 6, 4, 20\nRow 2: 9, 5, 56\nRow 3: 7, 3, ?"
+   },
+   "o": {
+    "hi": [
+     "38",
+     "42",
+     "49",
+     "40"
+    ],
+    "en": [
+     "38",
+     "42",
+     "49",
+     "40"
+    ]
+   },
+   "sol": {
+    "hi": "नियम: पहली संख्या² − दूसरी संख्या²। पंक्ति 1: 6² − 4² = 36 − 16 = 20। पंक्ति 2: 9² − 5² = 81 − 25 = 56। पंक्ति 3: 7² − 3² = 49 − 9 = 40।",
+    "en": "Rule: first² − second². Row 1: 36 − 16 = 20. Row 2: 81 − 25 = 56. Row 3: 49 − 9 = 40."
    }
   },
   {
@@ -1875,134 +1767,188 @@
    "d": "e",
    "a": 0,
    "q": {
-    "hi": "सार्वजनिक स्थान पर किसी वरिष्ठ नागरिक का सामान गिरकर बिखर जाने पर मानसिक अभिरुचि की दृष्टि से सबसे उचित व्यवहार क्या है?",
-    "en": "From the standpoint of mental aptitude, what is the most appropriate response if a senior citizen drops and scatters their belongings in a public place?"
+    "hi": "यदि किसी महिला की ओर इशारा करते हुए अमित ने कहा, \"वह मेरे पिता की इकलौती बहू की सास है\", तो वह महिला अमित की क्या लगती है?",
+    "en": "Pointing to a woman, Amit said, \"She is the mother-in-law of the only daughter-in-law of my father.\" How is the woman related to Amit?"
    },
    "o": {
     "hi": [
-     "उनका सामान समेटने में विनम्रता से मदद करना",
-     "दूसरों के देखने पर हँसना",
-     "वहाँ से चुपचाप आगे निकल जाना",
-     "उनसे सावधानी न रखने पर नाराज़ होना"
+     "माता",
+     "बहन",
+     "पत्नी",
+     "चाची"
     ],
     "en": [
-     "Politely help gather their scattered belongings",
-     "Laugh along with bystanders",
-     "Walk away quietly without noticing",
-     "Scold them for being careless"
+     "Mother",
+     "Sister",
+     "Wife",
+     "Aunt"
     ]
    },
    "sol": {
-    "hi": "सहानुभूति, सामाजिक जिम्मेदारी और सेवा भावना के अंतर्गत वरिष्ठ नागरिक की सहायता करना ही सर्वाधिक उचित आचरण है।",
-    "en": "Showing empathy, civic sense, and courtesy by helping the senior citizen collect their items is the right behavior."
+    "hi": "अमित के पिता की इकलौती बहू = अमित की पत्नी। अमित की पत्नी की सास = अमित की माता।",
+    "en": "The only daughter-in-law of Amit's father is Amit's wife. Her mother-in-law is Amit's mother."
    }
   },
   {
    "s": "re",
    "d": "m",
-   "a": 3,
+   "a": 2,
    "q": {
-    "hi": "निम्नलिखित संख्या अनुक्रम में गलत पद पहचानिए: 4, 9, 16, 25, 35, 49।",
-    "en": "Find the wrong number in the series: 4, 9, 16, 25, 35, 49."
+    "hi": "निम्नलिखित श्रृंखला में कौन-सी संख्या गलत है?\n12, 16, 25, 41, 67, 102",
+    "en": "Which number is WRONG in the following series?\n12, 16, 25, 41, 67, 102"
    },
    "o": {
     "hi": [
-     "16",
      "25",
-     "49",
-     "35"
+     "41",
+     "67",
+     "102"
     ],
     "en": [
-     "16",
      "25",
-     "49",
-     "35"
+     "41",
+     "67",
+     "102"
     ]
    },
    "sol": {
-    "hi": "श्रृंखला क्रमशः 2², 3², 4², 5², 6², 7² होनी चाहिए। अतः 35 के स्थान पर 36 होना चाहिए।",
-    "en": "The series consists of consecutive squares 2² to 7². Hence 35 is wrong and should be 36."
+    "hi": "अंतर क्रमशः वर्ग संख्याएँ हैं: +4 (2²), +9 (3²), +16 (4²), +25 (5²), +36 (6²)। 41 + 25 = 66 होना चाहिए, 67 नहीं। 66 + 36 = 102। अतः गलत संख्या 67 है।",
+    "en": "Differences are consecutive squares: +4, +9, +16, +25, +36. 41 + 25 = 66 (not 67), and 66 + 36 = 102. Hence 67 is wrong."
    }
   },
   {
-   "s": "ma",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "hi": "यदि किसी उत्तल लेंस की फोकस दूरी +0.5 m है, तो उस लेंस की क्षमता (पावर) कितनी होगी?",
-    "en": "If the focal length of a convex lens is +0.5 m, what is its optical power?"
-   },
-   "o": {
-    "hi": [
-     "+0.5 D",
-     "+1.0 D",
-     "+2.0 D",
-     "+4.0 D"
-    ],
-    "en": [
-     "+0.5 D",
-     "+1.0 D",
-     "+2.0 D",
-     "+4.0 D"
-    ]
-   },
-   "sol": {
-    "hi": "लेंस की क्षमता P = 1 / f (मीटर में) = 1 / 0.5 = +2.0 डायॉप्टर (D)।",
-    "en": "Power of a lens P = 1 / f (in metres) = 1 / 0.5 = +2.0 dioptre (D)."
-   }
-  },
-  {
-   "s": "ma",
+   "s": "re",
    "d": "m",
    "a": 1,
    "q": {
-    "hi": "किसी विद्युत परिपथ में 4 ओम और 6 ओम के दो प्रतिरोध श्रेणीक्रम में जुड़े हैं। परिपथ का कुल तुल्य प्रतिरोध कितना होगा?",
-    "en": "Two resistors of 4 ohm and 6 ohm are connected in series in a circuit. What is the total equivalent resistance?"
+    "hi": "शब्द 'REASONING' में अक्षरों के ऐसे कितने युग्म हैं जिनके बीच शब्द में उतने ही अक्षर हैं जितने अंग्रेजी वर्णमाला में (आगे और पीछे दोनों दिशाओं में)?",
+    "en": "How many pairs of letters are there in the word 'REASONING' which have as many letters between them in the word as in the English alphabet (forward and backward)?"
    },
    "o": {
     "hi": [
-     "2.4 ओम",
-     "10 ओम",
-     "2 ओम",
-     "24 ओम"
+     "2",
+     "3",
+     "4",
+     "1"
     ],
     "en": [
-     "2.4 ohm",
-     "10 ohm",
-     "2 ohm",
-     "24 ohm"
+     "2",
+     "3",
+     "4",
+     "1"
     ]
    },
    "sol": {
-    "hi": "श्रेणीक्रम संयोजन में तुल्य प्रतिरोध R = R1 + R2 = 4 + 6 = 10 ओम होता है।",
-    "en": "In series combination, equivalent resistance R = R1 + R2 = 4 + 6 = 10 ohm."
+    "hi": "अक्षर स्थिति मान से जाँचने पर ठीक 3 युग्म मिलते हैं: A से G आगे की ओर 5 अक्षर दूर, O से N उलटे क्रम में 0 अक्षर दूर, और I से G उलटे क्रम में 1 अक्षर दूर।",
+    "en": "Checking letter positions gives exactly 3 pairs: (A, G) forward, and (O, N) and (I, G) backward."
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "पाँच मित्र A, B, C, D और E की लंबाई अलग-अलग है। C केवल एक व्यक्ति से लंबा है। E, D से लंबा है लेकिन B से छोटा है। D, C से लंबा है। सबसे छोटा से सबसे लंबा क्रम में तीसरे स्थान (बीच में) पर कौन होगा?",
+    "en": "Five friends A, B, C, D and E have different heights. C is taller than only one person. E is taller than D but shorter than B. D is taller than C. Who stands in the middle (third position)?"
+   },
+   "o": {
+    "hi": [
+     "A",
+     "E",
+     "B",
+     "D"
+    ],
+    "en": [
+     "A",
+     "E",
+     "B",
+     "D"
+    ]
+   },
+   "sol": {
+    "hi": "C केवल एक व्यक्ति से लंबा है, अतः C चौथे स्थान पर है। शेष B > E > D > C और अंतिम 5वाँ स्थान A को मिलता है। पूरा क्रम: B > E > D > C > A। ठीक बीच (तीसरे स्थान) पर D है।",
+    "en": "Since C is taller than only one person, C is 4th. Combining B > E > D > C leaves A at 5th. Full order: B > E > D > C > A. So D is strictly in the middle (3rd)."
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित विकल्पों में से वह शब्द चुनिए जो 'ADMINISTRATION' के अक्षरों से नहीं बनाया जा सकता:",
+    "en": "Choose the word that CANNOT be formed using the letters of 'ADMINISTRATION':"
+   },
+   "o": {
+    "hi": [
+     "MINISTER",
+     "RATION",
+     "STRAIN",
+     "TRADITION"
+    ],
+    "en": [
+     "MINISTER",
+     "RATION",
+     "STRAIN",
+     "TRADITION"
+    ]
+   },
+   "sol": {
+    "hi": "'ADMINISTRATION' में 'E' अक्षर नहीं है, इसलिए 'MINISTER' नहीं बनाया जा सकता।",
+    "en": "The letter 'E' does not appear in 'ADMINISTRATION', so 'MINISTER' cannot be formed."
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "यदि किसी कोड में '+' का अर्थ 'घटाना', '−' का अर्थ 'जोड़ना' है, तो 35 − 12 + 19 का मान क्या होगा?",
+    "en": "If '+' means subtraction and '−' means addition, what is the value of 35 − 12 + 19?"
+   },
+   "o": {
+    "hi": [
+     "26",
+     "30",
+     "28",
+     "42"
+    ],
+    "en": [
+     "26",
+     "30",
+     "28",
+     "42"
+    ]
+   },
+   "sol": {
+    "hi": "चिह्न बदलने पर: 35 + 12 − 19 = 47 − 19 = 28।",
+    "en": "Replacing signs: 35 + 12 − 19 = 47 − 19 = 28."
    }
   },
   {
    "s": "ma",
-   "d": "e",
-   "a": 0,
+   "d": "h",
+   "a": 1,
    "q": {
-    "hi": "विद्युत आवेश (Q) की मात्रा ज्ञात करने के लिए समय (t) और विद्युत धारा (I) के बीच सही संबंध क्या है?",
-    "en": "Which formula correctly relates electric charge (Q), electric current (I), and time (t)?"
+    "hi": "10 Ω और 15 Ω के दो प्रतिरोधक समानांतर क्रम में जुड़े हैं और इस संयोजन को 12 V की बैटरी से जोड़ा गया है। परिपथ में प्रवाहित कुल विद्युत धारा कितनी होगी?",
+    "en": "Two resistors of 10 Ω and 15 Ω are connected in parallel across a 12 V battery. What is the total current flowing in the circuit?"
    },
    "o": {
     "hi": [
-     "Q = I × t",
-     "Q = I / t",
-     "Q = t / I",
-     "Q = I² × t"
+     "1.5 A",
+     "2.0 A",
+     "0.48 A",
+     "3.0 A"
     ],
     "en": [
-     "Q = I × t",
-     "Q = I / t",
-     "Q = t / I",
-     "Q = I² × t"
+     "1.5 A",
+     "2.0 A",
+     "0.48 A",
+     "3.0 A"
     ]
    },
    "sol": {
-    "hi": "विद्युत धारा आवेश प्रवाह की दर होती है (I = Q / t), इसलिए Q = I × t होता है।",
-    "en": "Electric current is the rate of flow of charge (I = Q / t), so Q = I × t."
+    "hi": "1/R = 1/10 + 1/15 = (3 + 2)/30 = 5/30 = 1/6 ⇒ R = 6 Ω। ओम के नियम से: I = V/R = 12/6 = 2.0 A।",
+    "en": "1/R = 1/10 + 1/15 = 5/30 = 1/6 ⇒ R = 6 Ω. By Ohm's law: I = V/R = 12/6 = 2.0 A."
    }
   },
   {
@@ -2010,80 +1956,80 @@
    "d": "m",
    "a": 3,
    "q": {
-    "hi": "निम्नलिखित में से किस प्रक्रिया में भोजन का अपचयन बिना ऑक्सीजन की उपस्थिति में होता है और खमीर में इथेनॉल बनता है?",
-    "en": "In which process does yeast break down glucose without oxygen to produce ethanol and carbon dioxide?"
+    "hi": "2 kg द्रव्यमान की एक वस्तु 72 km/h के वेग से गतिमान है। इसकी गतिज ऊर्जा कितनी होगी?",
+    "en": "A body of mass 2 kg moves with a velocity of 72 km/h. What is its kinetic energy?"
    },
    "o": {
     "hi": [
-     "वायवीय श्वसन",
-     "प्रकाश संश्लेषण",
-     "वाष्पोत्सर्जन",
-     "किण्वन"
+     "200 J",
+     "300 J",
+     "5184 J",
+     "400 J"
     ],
     "en": [
-     "Aerobic respiration",
-     "Photosynthesis",
-     "Transpiration",
-     "Fermentation"
+     "200 J",
+     "300 J",
+     "5184 J",
+     "400 J"
     ]
    },
    "sol": {
-    "hi": "खमीर में ऑक्सीजन के अभाव में होने वाला अवायवीय श्वसन किण्वन कहलाता है, जिससे इथेनॉल और कार्बन डाइऑक्साइड बनती है।",
-    "en": "Anaerobic breakdown of glucose in yeast in the absence of oxygen is called fermentation, producing ethanol and CO2."
+    "hi": "पहले वेग बदलें: v = 72 × (5/18) = 20 m/s। गतिज ऊर्जा KE = ½ mv² = ½ × 2 × 20² = 400 J।",
+    "en": "Convert speed first: v = 72 × (5/18) = 20 m/s. Kinetic energy KE = ½ mv² = ½ × 2 × 400 = 400 J."
    }
   },
   {
    "s": "ma",
    "d": "h",
-   "a": 2,
+   "a": 0,
    "q": {
-    "hi": "एक 60 W का विद्युत बल्ब प्रतिदिन 5 घंटे जलता है। 10 दिनों में बल्ब द्वारा कुल कितनी विद्युत ऊर्जा (kWh या यूनिट में) खर्च होगी?",
-    "en": "A 60 W electric bulb is used for 5 hours daily. How much electrical energy (in kWh) does it consume in 10 days?"
+    "hi": "किसी अवतल दर्पण की फोकस दूरी 15 cm है। एक वस्तु दर्पण से 30 cm की दूरी पर रखी जाती है। प्रतिबिंब की दूरी और प्रकृति क्या होगी?",
+    "en": "The focal length of a concave mirror is 15 cm. An object is placed 30 cm in front of the mirror. What are the image distance and nature?"
    },
    "o": {
     "hi": [
-     "1.5 kWh",
-     "2.0 kWh",
-     "3.0 kWh",
-     "6.0 kWh"
+     "30 cm, वास्तविक एवं उल्टा",
+     "30 cm, आभासी एवं सीधा",
+     "15 cm, वास्तविक एवं उल्टा",
+     "60 cm, आभासी एवं सीधा"
     ],
     "en": [
-     "1.5 kWh",
-     "2.0 kWh",
-     "3.0 kWh",
-     "6.0 kWh"
+     "30 cm, real and inverted",
+     "30 cm, virtual and erect",
+     "15 cm, real and inverted",
+     "60 cm, virtual and erect"
     ]
    },
    "sol": {
-    "hi": "कुल ऊर्जा = (60 W × 5 घंटे × 10 दिन) / 1000 = 3000 / 1000 = 3.0 kWh।",
-    "en": "Total energy = (60 W × 5 h × 10 days) / 1000 = 3000 / 1000 = 3.0 kWh."
+    "hi": "वक्रता त्रिज्या R = 2f = 30 cm। वस्तु वक्रता केंद्र (C) पर रखी है, अतः दर्पण सूत्र 1/v = 1/(−15) − 1/(−30) = −1/30 ⇒ v = −30 cm। प्रतिबिंब वास्तविक, उल्टा और समान आकार का बनेगा।",
+    "en": "Radius of curvature R = 2f = 30 cm. The object is placed at C, so 1/v = 1/(−15) − 1/(−30) = −1/30 ⇒ v = −30 cm, giving a real, inverted image of the same size."
    }
   },
   {
    "s": "ma",
    "d": "m",
-   "a": 0,
+   "a": 2,
    "q": {
-    "hi": "एक विद्युत हीटर 220 V स्रोत से 5 A की धारा लेता है। हीटर की विद्युत शक्ति कितनी होगी?",
-    "en": "An electric heater draws a current of 5 A from a 220 V supply. What is its electric power?"
+    "hi": "निम्नलिखित में से किस यौगिक का उपयोग जल की स्थायी कठोरता दूर करने और काँच व साबुन उद्योग में किया जाता है?",
+    "en": "Which compound is used to remove permanent hardness of water and in the glass and soap industries?"
    },
    "o": {
     "hi": [
-     "1100 W",
-     "44 W",
-     "225 W",
-     "1050 W"
+     "विरंजक चूर्ण",
+     "बेकिंग सोडा",
+     "धावन सोडा",
+     "प्लास्टर ऑफ पेरिस"
     ],
     "en": [
-     "1100 W",
-     "44 W",
-     "225 W",
-     "1050 W"
+     "Bleaching powder",
+     "Baking soda",
+     "Washing soda",
+     "Plaster of Paris"
     ]
    },
    "sol": {
-    "hi": "विद्युत शक्ति P = V × I = 220 × 5 = 1100 W होती है।",
-    "en": "Electric power P = V × I = 220 × 5 = 1100 W."
+    "hi": "धावन सोडा (सोडियम कार्बोनेट डेकाहाइड्रेट, Na₂CO₃·10H₂O) जल की स्थायी कठोरता दूर करने तथा काँच, कागज और साबुन उद्योग में प्रयुक्त होता है।",
+    "en": "Washing soda (sodium carbonate decahydrate, Na₂CO₃·10H₂O) removes permanent hardness of water and is used in manufacturing glass, paper and soap."
    }
   },
   {
@@ -2091,26 +2037,350 @@
    "d": "e",
    "a": 1,
    "q": {
-    "hi": "इंद्रधनुष बनने की प्राकृतिक घटना में सूर्य के प्रकाश की कौन-सी प्रक्रियाएँ मुख्य रूप से शामिल होती हैं?",
-    "en": "Which optical phenomena of sunlight are mainly responsible for the formation of a rainbow?"
+    "hi": "मानव हृदय का कौन-सा भाग शरीर के विभिन्न अंगों से ऑक्सीजन रहित रक्त प्राप्त करता है?",
+    "en": "Which chamber of the human heart receives deoxygenated blood from various parts of the body?"
    },
    "o": {
     "hi": [
-     "ध्रुवण और विवर्तन",
-     "विक्षेपण, अपवर्तन और आंतरिक परावर्तन",
-     "व्यतिकरण और प्रकीर्णन",
-     "केवल पूर्ण परावर्तन"
+     "बायाँ आलिंद",
+     "दायाँ आलिंद",
+     "बायाँ निलय",
+     "दायाँ निलय"
     ],
     "en": [
-     "Polarisation and diffraction",
-     "Dispersion, refraction, and internal reflection",
-     "Interference and scattering",
-     "Total reflection only"
+     "Left atrium",
+     "Right atrium",
+     "Left ventricle",
+     "Right ventricle"
     ]
    },
    "sol": {
-    "hi": "वर्षा की बूँदों में सूर्य के प्रकाश के अपवर्तन, वर्ण-विक्षेपण और आंतरिक परावर्तन के कारण इंद्रधनुष बनता है।",
-    "en": "A rainbow forms due to refraction, dispersion, and internal reflection of sunlight inside tiny water droplets."
+    "hi": "महाशिराओं के माध्यम से शरीर के ऊपरी और निचले हिस्सों का ऑक्सीजन रहित रक्त सबसे पहले दाएँ आलिंद में प्रवेश करता है।",
+    "en": "Deoxygenated blood from the body enters the right atrium first via the superior and inferior vena cava."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "निम्नलिखित में से किस अभिक्रिया में एकल अभिकारक ऊष्मा की उपस्थिति में टूटकर दो या अधिक उत्पाद बनाता है, जैसे कैल्सियम कार्बोनेट का गर्म करने पर विघटन?",
+    "en": "Which type of reaction involves a single reactant breaking down on heating into two or more products, such as heating calcium carbonate?"
+   },
+   "o": {
+    "hi": [
+     "संयोजन अभिक्रिया",
+     "विस्थापन अभिक्रिया",
+     "द्वि-विस्थापन अभिक्रिया",
+     "ऊष्मीय अपघटन अभिक्रिया"
+    ],
+    "en": [
+     "Combination reaction",
+     "Displacement reaction",
+     "Double displacement reaction",
+     "Thermal decomposition reaction"
+    ]
+   },
+   "sol": {
+    "hi": "ऊष्मा देने पर CaCO₃ → CaO + CO₂। चूँकि एकल अभिकारक ऊष्मा के कारण दो सरल पदार्थों में टूटता है, यह ऊष्मीय अपघटन अभिक्रिया है।",
+    "en": "Upon heating, CaCO₃ → CaO + CO₂. Because a single reactant breaks down into simpler substances due to heat, it is a thermal decomposition reaction."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "यदि किसी माध्यम में ध्वनि तरंग की आवृत्ति 680 Hz है और उसकी चाल 340 m/s है, तो उसकी तरंगदैर्ध्य कितनी होगी?",
+    "en": "If the frequency of a sound wave in a medium is 680 Hz and its speed is 340 m/s, what is its wavelength?"
+   },
+   "o": {
+    "hi": [
+     "0.5 m",
+     "2.0 m",
+     "1.0 m",
+     "0.25 m"
+    ],
+    "en": [
+     "0.5 m",
+     "2.0 m",
+     "1.0 m",
+     "0.25 m"
+    ]
+   },
+   "sol": {
+    "hi": "सूत्र: v = f × λ ⇒ λ = v / f = 340 / 680 = 0.5 m।",
+    "en": "Formula: v = f × λ ⇒ λ = v / f = 340 / 680 = 0.5 m."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "पौधों में प्रकाश संश्लेषण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. क्लोरोफिल प्रकाश ऊर्जा को अवशोषित करता है।\n2. जल के अणुओं का अपचयन होकर ऑक्सीजन मुक्त होती है।\n3. कार्बन डाइऑक्साइड का अपचयन कार्बोहाइड्रेट में होता है।\nकौन-से कथन सही हैं?",
+    "en": "Consider the following statements regarding photosynthesis in plants:\n1. Chlorophyll absorbs light energy.\n2. Water molecules undergo reduction to release oxygen.\n3. Carbon dioxide is reduced to carbohydrates.\nWhich statements are correct?"
+   },
+   "o": {
+    "hi": [
+     "1, 2 और 3",
+     "केवल 1 और 2",
+     "केवल 1 और 3",
+     "केवल 2 और 3"
+    ],
+    "en": [
+     "1, 2 and 3",
+     "1 and 2 only",
+     "1 and 3 only",
+     "2 and 3 only"
+    ]
+   },
+   "sol": {
+    "hi": "प्रकाश संश्लेषण में जल का प्रकाश-अपघटन (ऑक्सीकरण) होकर ऑक्सीजन निकलती है, न कि अपचयन। कथन 1 और 3 सही हैं।",
+    "en": "During photosynthesis, water undergoes photolysis (oxidation), not reduction, to release oxygen. Statements 1 and 3 are correct."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "निम्नलिखित में से किस कोशिकांग में अपना स्वयं का डीएनए और राइबोसोम पाया जाता है?",
+    "en": "Which of the following cell organelles possesses its own DNA and ribosomes?"
+   },
+   "o": {
+    "hi": [
+     "लाइसोसोम",
+     "माइटोकॉन्ड्रिया",
+     "गॉल्जी उपकरण",
+     "अंतर्द्रव्यी जालिका"
+    ],
+    "en": [
+     "Lysosome",
+     "Mitochondria",
+     "Golgi apparatus",
+     "Endoplasmic reticulum"
+    ]
+   },
+   "sol": {
+    "hi": "माइटोकॉन्ड्रिया (और पादप कोशिकाओं में क्लोरोप्लास्ट) अर्ध-स्वायत्त कोशिकांग हैं क्योंकि इनमें अपना वृत्ताकार डीएनए और राइबोसोम होते हैं।",
+    "en": "Mitochondria (and chloroplasts in plants) are semi-autonomous organelles containing their own circular DNA and ribosomes."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "मानव शरीर में रक्त का थक्का जमाने में कौन-सा विटामिन सहायक होता है?",
+    "en": "Which vitamin plays an essential role in blood clotting in the human body?"
+   },
+   "o": {
+    "hi": [
+     "विटामिन A",
+     "विटामिन B12",
+     "विटामिन C",
+     "विटामिन K"
+    ],
+    "en": [
+     "Vitamin A",
+     "Vitamin B12",
+     "Vitamin C",
+     "Vitamin K"
+    ]
+   },
+   "sol": {
+    "hi": "विटामिन K यकृत में प्रोथ्रॉम्बिन के संश्लेषण के लिए आवश्यक है, जो रक्त का थक्का जमाने में प्रमुख भूमिका निभाता है।",
+    "en": "Vitamin K is required for synthesizing prothrombin in the liver, which is essential for the blood clotting cascade."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित अम्लों के pH मान के संदर्भ में कौन-सा कथन सही है? यदि किसी विलयन की हाइड्रोजन आयन सांद्रता 10⁻⁴ mol/L से बढ़कर 10⁻² mol/L हो जाए, तो उसके pH में क्या परिवर्तन होगा?",
+    "en": "If the hydrogen ion concentration of an aqueous solution increases from 10⁻⁴ mol/L to 10⁻² mol/L, how does its pH change?"
+   },
+   "o": {
+    "hi": [
+     "pH मान 4 से घटकर 2 हो जाएगा।",
+     "pH मान 2 से बढ़कर 4 हो जाएगा।",
+     "pH मान 4 से बढ़कर 6 हो जाएगा।",
+     "pH मान अपरिवर्तित रहेगा।"
+    ],
+    "en": [
+     "The pH decreases from 4 to 2.",
+     "The pH increases from 2 to 4.",
+     "The pH increases from 4 to 6.",
+     "The pH remains unchanged."
+    ]
+   },
+   "sol": {
+    "hi": "pH = −log[H⁺]। प्रारंभ में pH = −log(10⁻⁴) = 4। बाद में pH = −log(10⁻²) = 2। अतः अम्लीयता बढ़ने पर pH 4 से घटकर 2 हो जाएगा।",
+    "en": "pH = −log[H⁺]. Initially pH = 4; later pH = 2. Higher H⁺ concentration lowers the pH from 4 to 2."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "आधुनिक आवर्त सारणी में किसी आवर्त में बाएँ से दाएँ जाने पर परमाणु त्रिज्या सामान्यतः क्या प्रवृत्ति दिखाती है?",
+    "en": "In the modern periodic table, what general trend does atomic radius show across a period from left to right?"
+   },
+   "o": {
+    "hi": [
+     "बढ़ती है क्योंकि नए कोश जुड़ते हैं।",
+     "स्थिर रहती है क्योंकि संयोजकता इलेक्ट्रॉन समान रहते हैं।",
+     "घटती है क्योंकि प्रभावी नाभिकीय आवेश बढ़ता है।",
+     "पहले घटती है फिर दोगुनी हो जाती है।"
+    ],
+    "en": [
+     "Increases because new shells are added.",
+     "Remains constant because valence electrons stay fixed.",
+     "Decreases because effective nuclear charge increases.",
+     "First decreases and then doubles."
+    ]
+   },
+   "sol": {
+    "hi": "एक ही आवर्त में बाएँ से दाएँ जाने पर कोशों की संख्या समान रहती है जबकि नाभिक में प्रोटॉनों की संख्या बढ़ती है, जिससे इलेक्ट्रॉन अधिक आकर्षण से खिंचते हैं और परमाणु त्रिज्या घटती है।",
+    "en": "Across a period, the number of shells stays the same while nuclear charge increases, pulling valence electrons closer and shrinking the atomic radius."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "एक 100 W का विद्युत बल्ब प्रतिदिन 6 घंटे चलता है। 30 दिनों के महीने में इसके द्वारा खर्च की गई विद्युत ऊर्जा कितनी यूनिट होगी?",
+    "en": "A 100 W electric bulb is used for 6 hours every day. How many units (kWh) of electrical energy does it consume in a 30-day month?"
+   },
+   "o": {
+    "hi": [
+     "15 यूनिट",
+     "18 यूनिट",
+     "24 यूनिट",
+     "30 यूनिट"
+    ],
+    "en": [
+     "15 units",
+     "18 units",
+     "24 units",
+     "30 units"
+    ]
+   },
+   "sol": {
+    "hi": "दैनिक ऊर्जा = 100 W × 6 h = 600 Wh = 0.6 kWh। 30 दिनों में = 0.6 × 30 = 18 kWh (18 यूनिट)।",
+    "en": "Daily energy = 100 W × 6 h = 0.6 kWh. Over 30 days: 0.6 × 30 = 18 kWh (18 units)."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "पौधों में जाइलम और फ्लोएम ऊतकों के कार्य के संदर्भ में कौन-सा कथन सही है?",
+    "en": "Which statement accurately describes the functions of xylem and phloem tissues in plants?"
+   },
+   "o": {
+    "hi": [
+     "जाइलम खाद्य पदार्थों को द्वि-दिशात्मक रूप से ले जाता है।",
+     "फ्लोएम केवल जड़ों से पत्तियों तक जल पहुँचाता है।",
+     "दोनों ऊतक केवल एक ही दिशा में जल का परिवहन करते हैं।",
+     "जाइलम जल और खनिज का एक-दिशात्मक परिवहन करता है जबकि फ्लोएम भोजन का द्वि-दिशात्मक परिवहन करता है।"
+    ],
+    "en": [
+     "Xylem transports food bidirectionally.",
+     "Phloem only carries water from roots to leaves.",
+     "Both tissues transport water strictly unidirectionally.",
+     "Xylem conducts water and minerals unidirectionally while phloem translocates food bidirectionally."
+    ]
+   },
+   "sol": {
+    "hi": "जाइलम जड़ों से पत्तियों तक जल व खनिज लवण (ऊपर की ओर) ले जाता है। फ्लोएम पत्तियों से बने भोजन को आवश्यकतानुसार ऊपर और नीचे दोनों दिशाओं में स्थानांतरित करता है।",
+    "en": "Xylem moves water and minerals upward from roots to shoots, whereas phloem translocates synthesized food in both upward and downward directions."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "गुरुत्वीय त्वरण (g) का मान पृथ्वी की सतह पर अधिकतम कहाँ होता है?",
+    "en": "Where on the Earth's surface is the acceleration due to gravity (g) maximum?"
+   },
+   "o": {
+    "hi": [
+     "ध्रुवों पर",
+     "भूमध्य रेखा पर",
+     "कर्क रेखा पर",
+     "मकर रेखा पर"
+    ],
+    "en": [
+     "At the poles",
+     "At the equator",
+     "On the Tropic of Cancer",
+     "On the Tropic of Capricorn"
+    ]
+   },
+   "sol": {
+    "hi": "पृथ्वी ध्रुवों पर थोड़ी चपटी है, इसलिए ध्रुवीय त्रिज्या विषुवतीय त्रिज्या से कम होती है। सूत्र g = GM/R² के अनुसार त्रिज्या कम होने पर ध्रुवों पर g का मान सर्वाधिक होता है।",
+    "en": "Because the Earth is flattened at the poles, the polar radius is smaller than the equatorial radius. Since g = GM/R², g is maximum at the poles."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "एक दुकानदार किसी वस्तु का अंकित मूल्य उसके क्रय मूल्य से 40% अधिक रखता है। वह ग्राहक को 15% की छूट देता है, फिर भी उसे ₹285 का लाभ होता है। वस्तु का क्रय मूल्य कितना है?",
+    "en": "A shopkeeper marks an article 40% above its cost price. He allows a 15% discount to the customer and still makes a profit of ₹285. What is the cost price of the article?"
+   },
+   "o": {
+    "hi": [
+     "₹1,400",
+     "₹1,450",
+     "₹1,500",
+     "₹1,600"
+    ],
+    "en": [
+     "₹1,400",
+     "₹1,450",
+     "₹1,500",
+     "₹1,600"
+    ]
+   },
+   "sol": {
+    "hi": "माना CP = 100। MP = 140। 15% छूट के बाद SP = 140 × 0.85 = 119। लाभ = 119 − 100 = 19%। 19% = 285 ⇒ 1% = 15 ⇒ CP (100%) = ₹1,500।",
+    "en": "Let CP = 100 ⇒ MP = 140. After 15% discount, SP = 140 × 0.85 = 119. Profit = 19% = ₹285 ⇒ 1% = 15 ⇒ CP = ₹1,500."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "₹12,000 की राशि पर 2 वर्ष के लिए चक्रवृद्धि ब्याज ज्ञात कीजिए यदि पहले वर्ष की ब्याज दर 10% वार्षिक और दूसरे वर्ष की ब्याज दर 15% वार्षिक हो।",
+    "en": "Find the compound interest on ₹12,000 for 2 years if the rate of interest is 10% p.a. for the first year and 15% p.a. for the second year."
+   },
+   "o": {
+    "hi": [
+     "₹3,000",
+     "₹3,180",
+     "₹3,120",
+     "₹3,240"
+    ],
+    "en": [
+     "₹3,000",
+     "₹3,180",
+     "₹3,120",
+     "₹3,240"
+    ]
+   },
+   "sol": {
+    "hi": "पहले वर्ष के बाद मिश्रधन = 12000 × 1.10 = ₹13,200। दूसरे वर्ष के बाद = 13200 × 1.15 = ₹15,180। चक्रवृद्धि ब्याज = 15180 − 12000 = ₹3,180।",
+    "en": "Amount after Year 1 = 12000 × 1.10 = ₹13,200. After Year 2 = 13200 × 1.15 = ₹15,180. CI = 15180 − 12000 = ₹3,180."
    }
   },
   {
@@ -2118,80 +2388,26 @@
    "d": "m",
    "a": 3,
    "q": {
-    "hi": "प्लास्टर ऑफ पेरिस का रासायनिक सूत्र क्या है?",
-    "en": "What is the chemical formula of Plaster of Paris?"
+    "hi": "A एक कार्य को 18 दिनों में और B उसे 24 दिनों में पूरा कर सकता है। दोनों ने मिलकर 4 दिन काम किया और फिर A कार्य छोड़कर चला गया। शेष कार्य को B अकेला कितने दिनों में पूरा करेगा?",
+    "en": "A can finish a piece of work in 18 days and B in 24 days. They work together for 4 days, after which A leaves. How many days will B take alone to complete the remaining work?"
    },
    "o": {
     "hi": [
-     "CaSO4·2H2O",
-     "CaCO3",
-     "Ca(OH)2",
-     "CaSO4·½H2O"
+     "12 दिन",
+     "13⅔ दिन",
+     "15 दिन",
+     "14⅔ दिन"
     ],
     "en": [
-     "CaSO4·2H2O",
-     "CaCO3",
-     "Ca(OH)2",
-     "CaSO4·½H2O"
+     "12 days",
+     "13⅔ days",
+     "15 days",
+     "14⅔ days"
     ]
    },
    "sol": {
-    "hi": "जिप्सम (CaSO4·2H2O) को 373 K पर गर्म करने पर यह जल के अणु खोकर प्लास्टर ऑफ पेरिस (कैल्शियम सल्फेट हेमीहाइड्रेट, CaSO4·½H2O) बनाता है।",
-    "en": "Heating gypsum (CaSO4·2H2O) at 373 K forms Plaster of Paris, which is calcium sulphate hemihydrate (CaSO4·½H2O)."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "एक खाद्य श्रृंखला में ऊर्जा का एक पोषी स्तर से अगले पोषी स्तर में स्थानांतरण लगभग कितने प्रतिशत होता है?",
-    "en": "Roughly what percentage of energy is transferred from one trophic level to the next in a food chain?"
-   },
-   "o": {
-    "hi": [
-     "50%",
-     "25%",
-     "10%",
-     "1%"
-    ],
-    "en": [
-     "50%",
-     "25%",
-     "10%",
-     "1%"
-    ]
-   },
-   "sol": {
-    "hi": "लिंडेमैन के दस प्रतिशत नियम के अनुसार एक पोषी स्तर से अगले स्तर में केवल लगभग 10% ऊर्जा ही आगे स्थानांतरित होती है।",
-    "en": "According to Lindeman's 10% law, only about 10% of the energy at one trophic level is passed on to the next level."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "hi": "सिरका (विनेगर) में मुख्य रूप से कौन-सा कार्बनिक अम्ल पाया जाता है?",
-    "en": "Which organic acid is present as a 5–8% aqueous solution in vinegar?"
-   },
-   "o": {
-    "hi": [
-     "सिट्रिक अम्ल",
-     "एथेनॉइक अम्ल",
-     "टार्टरिक अम्ल",
-     "लैक्टिक अम्ल"
-    ],
-    "en": [
-     "Citric acid",
-     "Ethanoic acid",
-     "Tartaric acid",
-     "Lactic acid"
-    ]
-   },
-   "sol": {
-    "hi": "सिरका जल में एथेनॉइक अम्ल (एसिटिक अम्ल) का लगभग 5 से 8% विलयन होता है।",
-    "en": "Vinegar is primarily a 5–8% solution of ethanoic acid (acetic acid) in water."
+    "hi": "कुल कार्य = LCM(18, 24) = 72 इकाई। A = 4 इकाई/दिन, B = 3 इकाई/दिन। 4 दिन में दोनों का कार्य = 4 × (4 + 3) = 28। शेष कार्य = 72 − 28 = 44 इकाई। B को लगा समय = 44 / 3 = 14⅔ दिन।",
+    "en": "Total work = LCM(18, 24) = 72 units. Rates: A = 4/day, B = 3/day. Work in 4 days = 4×7 = 28. Remaining = 44 units. Time for B = 44/3 = 14⅔ days."
    }
   },
   {
@@ -2199,53 +2415,26 @@
    "d": "h",
    "a": 0,
    "q": {
-    "hi": "ओम के नियम के अनुसार यदि किसी चालक का प्रतिरोध 10 ओम है और उसमें 2 एम्पियर की धारा प्रवाहित हो रही है, तो उसके सिरों के बीच विभवांतर कितना होगा?",
-    "en": "According to Ohm's law, if a conductor has a resistance of 10 ohm and carries a current of 2 ampere, what is the potential difference across its ends?"
+    "hi": "240 मीटर लंबी एक ट्रेन 72 km/h की चाल से चल रही है। वह 360 मीटर लंबे प्लेटफॉर्म को तथा विपरीत दिशा से 36 km/h की चाल से दौड़ रहे एक व्यक्ति को पार करने में क्रमशः कितना समय लेगी?",
+    "en": "A 240 m long train runs at 72 km/h. How much time will it take respectively to cross a 360 m long platform and a man running towards it at 36 km/h?"
    },
    "o": {
     "hi": [
-     "20 वोल्ट",
-     "5 वोल्ट",
-     "12 वोल्ट",
-     "8 वोल्ट"
+     "30 सेकंड और 8 सेकंड",
+     "25 सेकंड और 12 सेकंड",
+     "30 सेकंड और 12 सेकंड",
+     "18 सेकंड और 8 सेकंड"
     ],
     "en": [
-     "20 V",
-     "5 V",
-     "12 V",
-     "8 V"
+     "30 s and 8 s",
+     "25 s and 12 s",
+     "30 s and 12 s",
+     "18 s and 8 s"
     ]
    },
    "sol": {
-    "hi": "ओम के नियम से V = I × R = 2 × 10 = 20 वोल्ट।",
-    "en": "By Ohm's law, V = I × R = 2 × 10 = 20 V."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "दो तंत्रिका कोशिकाओं (न्यूरॉनों) के मध्य पाए जाने वाले सूक्ष्म रिक्त स्थान को क्या कहते हैं?",
-    "en": "What is the microscopic gap between two consecutive nerve cells (neurons) called?"
-   },
-   "o": {
-    "hi": [
-     "डेंड्राइट",
-     "एक्सॉन",
-     "माइलिन आवरण",
-     "सिनेप्स"
-    ],
-    "en": [
-     "Dendrite",
-     "Axon",
-     "Myelin sheath",
-     "Synapse"
-    ]
-   },
-   "sol": {
-    "hi": "दो न्यूरॉनों के बीच के संधि स्थल (रिक्त स्थान) को सिनेप्स (अंतर्ग्रथन) कहते हैं, जहाँ से तंत्रिका आवेग रासायनिक रूप में आगे बढ़ता है।",
-    "en": "The junctional gap between two neurons is called a synapse, across which nerve impulses pass via neurotransmitters."
+    "hi": "ट्रेन चाल = 72 × 5/18 = 20 m/s। प्लेटफॉर्म पार करने में समय = (240 + 360)/20 = 600/20 = 30 सेकंड। व्यक्ति से सापेक्ष चाल = (72 + 36) × 5/18 = 108 × 5/18 = 30 m/s। समय = 240/30 = 8 सेकंड।",
+    "en": "Train speed = 20 m/s. Platform time = (240+360)/20 = 30 s. Relative speed vs man = (72+36)×5/18 = 30 m/s. Time = 240/30 = 8 s."
    }
   },
   {
@@ -2253,269 +2442,26 @@
    "d": "m",
    "a": 2,
    "q": {
-    "hi": "एक समतल दर्पण से किसी वस्तु की दूरी 4 m है। वस्तु और उसके प्रतिबिंब के बीच की कुल दूरी कितनी होगी?",
-    "en": "An object is placed 4 m in front of a plane mirror. What is the total distance between the object and its image?"
+    "hi": "दो संख्याओं का अनुपात 5 : 7 है। यदि प्रत्येक संख्या में से 12 घटा दिया जाए, तो उनका नया अनुपात 3 : 5 हो जाता है। दोनों मूल संख्याओं का योग कितना है?",
+    "en": "Two numbers are in the ratio 5 : 7. If 12 is subtracted from each number, the new ratio becomes 3 : 5. What is the sum of the two original numbers?"
    },
    "o": {
     "hi": [
-     "4 m",
-     "6 m",
-     "8 m",
-     "2 m"
-    ],
-    "en": [
-     "4 m",
-     "6 m",
-     "8 m",
-     "2 m"
-    ]
-   },
-   "sol": {
-    "hi": "समतल दर्पण में प्रतिबिंब दर्पण के पीछे उतनी ही दूरी (4 m) पर बनता है। अतः वस्तु और प्रतिबिंब के बीच की दूरी = 4 + 4 = 8 m।",
-    "en": "In a plane mirror, the image forms as far behind the mirror as the object is in front (4 m). Total distance = 4 + 4 = 8 m."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "hi": "रासायनिक अभिक्रिया 2Mg + O2 → 2MgO में मैग्नीशियम के साथ ऑक्सीजन के संयोग को क्या कहते हैं?",
-    "en": "In the reaction 2Mg + O2 → 2MgO, magnesium undergoes which chemical change?"
-   },
-   "o": {
-    "hi": [
-     "अपचयन",
-     "ऑक्सीकरण",
-     "विस्थापन",
-     "अवक्षेपण"
-    ],
-    "en": [
-     "Reduction",
-     "Oxidation",
-     "Displacement",
-     "Precipitation"
-    ]
-   },
-   "sol": {
-    "hi": "जब किसी पदार्थ में अभिक्रिया के दौरान ऑक्सीजन जुड़ती है, तो उसे ऑक्सीकरण (उपचयन) अभिक्रिया कहते हैं।",
-    "en": "A substance gaining oxygen during a chemical reaction is said to undergo oxidation."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "h",
-   "a": 0,
-   "q": {
-    "hi": "4 किलोग्राम द्रव्यमान की एक वस्तु 6 m/s के एकसमान वेग से गतिमान है। वस्तु की गतिज ऊर्जा कितनी होगी?",
-    "en": "A body of mass 4 kg is moving with a uniform velocity of 6 m/s. What is its kinetic energy?"
-   },
-   "o": {
-    "hi": [
-     "72 J",
-     "48 J",
-     "24 J",
-     "36 J"
-    ],
-    "en": [
-     "72 J",
-     "48 J",
-     "24 J",
-     "36 J"
-    ]
-   },
-   "sol": {
-    "hi": "गतिज ऊर्जा KE = (1/2) × m × v² = (1/2) × 4 × 6² = 2 × 36 = 72 J।",
-    "en": "Kinetic energy KE = (1/2) × m × v² = (1/2) × 4 × 36 = 72 J."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "hi": "240 का 15% + 180 का 20% का मान ज्ञात कीजिए।",
-    "en": "Find the value of 15% of 240 + 20% of 180."
-   },
-   "o": {
-    "hi": [
-     "68",
-     "70",
+     "60",
+     "66",
      "72",
-     "76"
+     "84"
     ],
     "en": [
-     "68",
-     "70",
+     "60",
+     "66",
      "72",
-     "76"
+     "84"
     ]
    },
    "sol": {
-    "hi": "240 का 15% = 36 तथा 180 का 20% = 36। दोनों का योग = 36 + 36 = 72।",
-    "en": "15% of 240 = 36 and 20% of 180 = 36. Total = 36 + 36 = 72."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "यदि किसी वस्तु को ₹600 में बेचने पर 20% का लाभ होता है, तो उस वस्तु का क्रय मूल्य क्या था?",
-    "en": "If selling an article for ₹600 yields a profit of 20%, what was its cost price?"
-   },
-   "o": {
-    "hi": [
-     "₹480",
-     "₹520",
-     "₹450",
-     "₹500"
-    ],
-    "en": [
-     "₹480",
-     "₹520",
-     "₹450",
-     "₹500"
-    ]
-   },
-   "sol": {
-    "hi": "क्रय मूल्य = विक्रय मूल्य × 100 / (100 + लाभ%) = 600 × 100 / 120 = ₹500।",
-    "en": "Cost Price = Selling Price × 100 / (100 + Profit%) = 600 × 100 / 120 = ₹500."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "5, 8, 12, 15 और 20 का औसत क्या होगा?",
-    "en": "What is the average of 5, 8, 12, 15, and 20?"
-   },
-   "o": {
-    "hi": [
-     "12",
-     "11",
-     "13",
-     "14"
-    ],
-    "en": [
-     "12",
-     "11",
-     "13",
-     "14"
-    ]
-   },
-   "sol": {
-    "hi": "सभी संख्याओं का योग = 5 + 8 + 12 + 15 + 20 = 60। औसत = 60 / 5 = 12।",
-    "en": "Sum = 5 + 8 + 12 + 15 + 20 = 60. Average = 60 / 5 = 12."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "hi": "A किसी कार्य को 12 दिनों में और B उसी कार्य को 15 दिनों में पूरा कर सकता है। यदि दोनों मिलकर कार्य करें, तो वे उस कार्य को कितने दिनों में पूरा करेंगे?",
-    "en": "A can complete a piece of work in 12 days and B can complete it in 15 days. In how many days can they complete it working together?"
-   },
-   "o": {
-    "hi": [
-     "6 दिन",
-     "20/3 दिन",
-     "7 दिन",
-     "15/2 दिन"
-    ],
-    "en": [
-     "6 days",
-     "20/3 days",
-     "7 days",
-     "15/2 days"
-    ]
-   },
-   "sol": {
-    "hi": "दोनों का 1 दिन का कार्य = 1/12 + 1/15 = (5 + 4)/60 = 9/60 = 3/20। अतः कुल समय = 20/3 दिन।",
-    "en": "Combined 1-day work = 1/12 + 1/15 = (5 + 4)/60 = 9/60 = 3/20. Total time = 20/3 days."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "₹2,000 की राशि पर 8% वार्षिक साधारण ब्याज की दर से 3 वर्षों का ब्याज कितना होगा?",
-    "en": "What is the simple interest on ₹2,000 at 8% per annum for 3 years?"
-   },
-   "o": {
-    "hi": [
-     "₹420",
-     "₹460",
-     "₹480",
-     "₹500"
-    ],
-    "en": [
-     "₹420",
-     "₹460",
-     "₹480",
-     "₹500"
-    ]
-   },
-   "sol": {
-    "hi": "साधारण ब्याज = (P × R × T) / 100 = (2000 × 8 × 3) / 100 = ₹480।",
-    "en": "Simple Interest = (P × R × T) / 100 = (2000 × 8 × 3) / 100 = ₹480."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "hi": "दो संख्याओं का अनुपात 3 : 5 है और उनका योग 64 है। छोटी संख्या ज्ञात कीजिए।",
-    "en": "Two numbers are in the ratio 3 : 5 and their sum is 64. Find the smaller number."
-   },
-   "o": {
-    "hi": [
-     "20",
-     "28",
-     "40",
-     "24"
-    ],
-    "en": [
-     "20",
-     "28",
-     "40",
-     "24"
-    ]
-   },
-   "sol": {
-    "hi": "कुल भाग = 3 + 5 = 8। एक भाग = 64 / 8 = 8। अतः छोटी संख्या = 3 × 8 = 24।",
-    "en": "Total parts = 3 + 5 = 8. One part = 64 / 8 = 8. Smaller number = 3 × 8 = 24."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "एक कार 72 km/h की चाल से चलती है। मीटर प्रति सेकंड (m/s) में उसकी चाल क्या होगी?",
-    "en": "A car moves at a speed of 72 km/h. What is its speed in metres per second (m/s)?"
-   },
-   "o": {
-    "hi": [
-     "20 m/s",
-     "18 m/s",
-     "22 m/s",
-     "25 m/s"
-    ],
-    "en": [
-     "20 m/s",
-     "18 m/s",
-     "22 m/s",
-     "25 m/s"
-    ]
-   },
-   "sol": {
-    "hi": "km/h को m/s में बदलने के लिए 5/18 से गुणा करते हैं: 72 × (5/18) = 20 m/s।",
-    "en": "Multiply by 5/18 to convert km/h to m/s: 72 × (5/18) = 20 m/s."
+    "hi": "दोनों पदों में समान कमी हुई है: 5 − 3 = 2 भाग और 7 − 5 = 2 भाग। 2 भाग = 12 ⇒ 1 भाग = 6। मूल योग = (5 + 7) × 6 = 12 × 6 = 72।",
+    "en": "Both terms drop by 2 parts (5→3 and 7→5). 2 parts = 12 ⇒ 1 part = 6. Original sum = (5+7)×6 = 72."
    }
   },
   {
@@ -2523,26 +2469,80 @@
    "d": "h",
    "a": 1,
    "q": {
-    "hi": "₹10,000 की राशि पर 10% वार्षिक दर से 2 वर्षों का चक्रवृद्धि ब्याज (वार्षिक संयोजित) कितना होगा?",
-    "en": "What is the compound interest on ₹10,000 at 10% per annum for 2 years compounded annually?"
+    "hi": "एक बर्तन में 60 लीटर दूध है। इसमें से 12 लीटर दूध निकालकर उतना ही पानी मिला दिया जाता है। यह प्रक्रिया एक बार और दोहराई जाती है। अंत में बर्तन में कितना शुद्ध दूध शेष बचेगा?",
+    "en": "A vessel holds 60 litres of pure milk. 12 litres are drawn out and replaced with water. This operation is repeated once more. How much pure milk remains in the vessel?"
    },
    "o": {
     "hi": [
-     "₹2,000",
-     "₹2,100",
-     "₹2,200",
-     "₹1,900"
+     "36.0 लीटर",
+     "38.4 लीटर",
+     "40.2 लीटर",
+     "42.0 लीटर"
     ],
     "en": [
-     "₹2,000",
-     "₹2,100",
-     "₹2,200",
-     "₹1,900"
+     "36.0 litres",
+     "38.4 litres",
+     "40.2 litres",
+     "42.0 litres"
     ]
    },
    "sol": {
-    "hi": "मिश्रधन = 10000 × (1 + 10/100)² = 10000 × 1.21 = ₹12,100। चक्रवृद्धि ब्याज = 12100 − 10000 = ₹2,100।",
-    "en": "Amount = 10000 × (1.10)² = ₹12,100. Compound Interest = 12100 − 10000 = ₹2,100."
+    "hi": "सूत्र: अंतिम दूध = प्रारंभिक × (1 − x/V)² = 60 × (1 − 12/60)² = 60 × (4/5)² = 60 × 16/25 = 38.4 लीटर।",
+    "en": "Formula: final milk = 60 × (1 − 12/60)² = 60 × (4/5)² = 60 × 16/25 = 38.4 litres."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "एक कक्षा में 24 छात्रों का औसत भार 42 kg है। जब शिक्षक का भार भी शामिल किया जाता है, तो औसत भार 1.5 kg बढ़ जाता है। शिक्षक का भार कितना है?",
+    "en": "The average weight of 24 students in a class is 42 kg. When the teacher's weight is included, the average increases by 1.5 kg. What is the teacher's weight?"
+   },
+   "o": {
+    "hi": [
+     "75.5 kg",
+     "78.0 kg",
+     "76.5 kg",
+     "79.5 kg"
+    ],
+    "en": [
+     "75.5 kg",
+     "78.0 kg",
+     "76.5 kg",
+     "79.5 kg"
+    ]
+   },
+   "sol": {
+    "hi": "शिक्षक सहित कुल व्यक्ति = 25। नया औसत = 42 + 1.5 = 43.5 kg। शिक्षक का भार = 42 + (25 × 1.5) = 42 + 37.5 = 79.5 kg।",
+    "en": "Total persons = 25. Teacher's weight = old average + 25 × 1.5 = 42 + 37.5 = 79.5 kg."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "यदि x + 1/x = 5 हो, तो x³ + 1/x³ का मान ज्ञात कीजिए।",
+    "en": "If x + 1/x = 5, find the value of x³ + 1/x³."
+   },
+   "o": {
+    "hi": [
+     "110",
+     "115",
+     "125",
+     "140"
+    ],
+    "en": [
+     "110",
+     "115",
+     "125",
+     "140"
+    ]
+   },
+   "sol": {
+    "hi": "सूत्र: x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 5³ − 3(5) = 125 − 15 = 110।",
+    "en": "Identity: x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 125 − 15 = 110."
    }
   },
   {
@@ -2550,80 +2550,134 @@
    "d": "m",
    "a": 2,
    "q": {
-    "hi": "एक आयत की लंबाई 16 cm और चौड़ाई 9 cm है। इस आयत का परिमाप कितना होगा?",
-    "en": "The length of a rectangle is 16 cm and its breadth is 9 cm. What is its perimeter?"
+    "hi": "दो संख्याओं का म.स. (HCF) 14 और ल.स. (LCM) 252 है। यदि पहली संख्या 56 है, तो दूसरी संख्या और पहली संख्या का अनुपात क्या होगा?",
+    "en": "The HCF and LCM of two numbers are 14 and 252 respectively. If the first number is 56, what is the ratio of the second number to the first number?"
    },
    "o": {
     "hi": [
-     "40 cm",
-     "45 cm",
-     "50 cm",
-     "54 cm"
+     "7 : 8",
+     "5 : 4",
+     "9 : 8",
+     "9 : 7"
     ],
     "en": [
-     "40 cm",
-     "45 cm",
-     "50 cm",
-     "54 cm"
+     "7 : 8",
+     "5 : 4",
+     "9 : 8",
+     "9 : 7"
     ]
    },
    "sol": {
-    "hi": "आयत का परिमाप = 2 × (लंबाई + चौड़ाई) = 2 × (16 + 9) = 2 × 25 = 50 cm।",
-    "en": "Perimeter = 2 × (length + breadth) = 2 × (16 + 9) = 50 cm."
+    "hi": "दूसरी संख्या = (14 × 252) / 56 = 252 / 4 = 63। अभीष्ट अनुपात = 63 : 56 = 9 : 8।",
+    "en": "Second number = (14 × 252) / 56 = 63. Ratio = 63 : 56 = 9 : 8."
    }
   },
   {
    "s": "ma",
-   "d": "e",
-   "a": 3,
+   "d": "h",
+   "a": 1,
    "q": {
-    "hi": "12 और 18 का लघुत्तम समापवर्त्य (LCM) क्या होगा?",
-    "en": "What is the Least Common Multiple (LCM) of 12 and 18?"
+    "hi": "एक शंकु के आधार की त्रिज्या 7 cm और ऊँचाई 24 cm है। इसका वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (π = 22/7)",
+    "en": "A cone has a base radius of 7 cm and a height of 24 cm. Find its curved surface area. (Take π = 22/7)"
    },
    "o": {
     "hi": [
-     "24",
-     "30",
-     "48",
-     "36"
+     "528 cm²",
+     "550 cm²",
+     "616 cm²",
+     "704 cm²"
     ],
     "en": [
-     "24",
-     "30",
-     "48",
-     "36"
+     "528 cm²",
+     "550 cm²",
+     "616 cm²",
+     "704 cm²"
     ]
    },
    "sol": {
-    "hi": "12 = 2² × 3 और 18 = 2 × 3²। अतः LCM = 2² × 3² = 4 × 9 = 36।",
-    "en": "12 = 2² × 3 and 18 = 2 × 3². Therefore LCM = 2² × 3² = 36."
+    "hi": "तिर्यक ऊँचाई l = √(r² + h²) = √(7² + 24²) = √(49 + 576) = √625 = 25 cm। वक्र पृष्ठीय क्षेत्रफल = πrl = (22/7) × 7 × 25 = 550 cm²।",
+    "en": "Slant height l = √(7² + 24²) = √625 = 25 cm. Curved surface area = πrl = (22/7) × 7 × 25 = 550 cm²."
    }
   },
   {
    "s": "ma",
    "d": "m",
-   "a": 0,
+   "a": 3,
    "q": {
-    "hi": "राम और श्याम की वर्तमान आयु का अनुपात 4 : 5 है। 5 वर्ष बाद उनकी आयु का योग 55 वर्ष होगा। राम की वर्तमान आयु कितनी है?",
-    "en": "The present ages of Ram and Shyam are in the ratio 4 : 5. After 5 years, the sum of their ages will be 55 years. What is Ram's present age?"
+    "hi": "एक व्यक्ति ने अपनी आय का 20% किराए पर और शेष का 25% भोजन पर खर्च किया। यदि उसके पास ₹1,800 शेष बचे हैं, तो उसकी कुल मासिक आय कितनी है?",
+    "en": "A man spends 20% of his income on rent and 25% of the remaining amount on food. If he is left with ₹1,800, what is his total monthly income?"
    },
    "o": {
     "hi": [
-     "20 वर्ष",
-     "25 वर्ष",
-     "16 वर्ष",
-     "24 वर्ष"
+     "₹2,800",
+     "₹3,200",
+     "₹3,600",
+     "₹3,000"
     ],
     "en": [
-     "20 years",
-     "25 years",
-     "16 years",
-     "24 years"
+     "₹2,800",
+     "₹3,200",
+     "₹3,600",
+     "₹3,000"
     ]
    },
    "sol": {
-    "hi": "वर्तमान आयु का योग = 55 − 10 = 45 वर्ष। कुल अनुपात भाग = 4 + 5 = 9। अतः राम की वर्तमान आयु = (4/9) × 45 = 20 वर्ष।",
-    "en": "Sum of present ages = 55 − 10 = 45 years. Ram's age = (4 / 9) × 45 = 20 years."
+    "hi": "माना आय = x। किराए के बाद शेष = 0.8x। भोजन के बाद शेष = 0.8x × 0.75 = 0.6x। 0.6x = 1800 ⇒ x = ₹3,000।",
+    "en": "Remaining fraction = 0.8 × 0.75 = 0.6. 0.6x = 1800 ⇒ x = ₹3,000."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक नाव धारा के अनुकूल 36 km की दूरी 3 घंटे में और धारा के प्रतिकूल वही दूरी 6 घंटे में तय करती है। शांत जल में नाव की चाल और धारा की चाल का अंतर क्या है?",
+    "en": "A boat covers 36 km downstream in 3 hours and the same distance upstream in 6 hours. What is the difference between the speed of the boat in still water and the speed of the stream?"
+   },
+   "o": {
+    "hi": [
+     "6 km/h",
+     "9 km/h",
+     "3 km/h",
+     "12 km/h"
+    ],
+    "en": [
+     "6 km/h",
+     "9 km/h",
+     "3 km/h",
+     "12 km/h"
+    ]
+   },
+   "sol": {
+    "hi": "धारा के अनुकूल चाल (B + S) = 36/3 = 12 km/h। धारा के प्रतिकूल चाल (B − S) = 36/6 = 6 km/h। प्रश्न ने सीधे B − S (शांत जल में नाव की चाल − धारा की चाल) पूछा है, जो 6 km/h है।",
+    "en": "Downstream speed (B + S) = 36/3 = 12 km/h. Upstream speed (B − S) = 36/6 = 6 km/h. The required difference B − S is directly 6 km/h."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "₹2,500 की राशि पर 8% वार्षिक साधारण ब्याज की दर से 3 वर्षों में कुल कितना ब्याज प्राप्त होगा?",
+    "en": "What is the simple interest earned on ₹2,500 at 8% per annum for 3 years?"
+   },
+   "o": {
+    "hi": [
+     "₹500",
+     "₹550",
+     "₹600",
+     "₹750"
+    ],
+    "en": [
+     "₹500",
+     "₹550",
+     "₹600",
+     "₹750"
+    ]
+   },
+   "sol": {
+    "hi": "SI = (P × R × T) / 100 = (2500 × 8 × 3) / 100 = ₹600।",
+    "en": "SI = (2500 × 8 × 3) / 100 = ₹600."
    }
   },
   {
@@ -2631,107 +2685,53 @@
    "d": "m",
    "a": 1,
    "q": {
-    "hi": "यदि किसी संख्या का 40% मान 120 है, तो उस संख्या का 75% कितना होगा?",
-    "en": "If 40% of a number is 120, what is 75% of that number?"
+    "hi": "A और B क्रमशः ₹45,000 और ₹60,000 लगाकर एक व्यवसाय शुरू करते हैं। वर्ष के अंत में कुल ₹21,000 का लाभ हुआ। B का हिस्सा A के हिस्से से कितना अधिक है?",
+    "en": "A and B start a business with investments of ₹45,000 and ₹60,000 respectively. At the end of the year, the total profit is ₹21,000. By how much does B's share exceed A's share?"
    },
    "o": {
     "hi": [
-     "200",
-     "225",
-     "240",
-     "250"
+     "₹2,500",
+     "₹3,000",
+     "₹3,500",
+     "₹4,000"
     ],
     "en": [
-     "200",
-     "225",
-     "240",
-     "250"
+     "₹2,500",
+     "₹3,000",
+     "₹3,500",
+     "₹4,000"
     ]
    },
    "sol": {
-    "hi": "संख्या = (120 × 100) / 40 = 300। अब 300 का 75% = 225।",
-    "en": "Number = (120 × 100) / 40 = 300. Then 75% of 300 = 225."
+    "hi": "निवेश अनुपात = 45000 : 60000 = 3 : 4। कुल भाग = 7। अंतर = (4 − 3)/7 × 21000 = 1/7 × 21000 = ₹3,000।",
+    "en": "Investment ratio = 3 : 4 (total 7 parts). Difference = (4 − 3)/7 × 21000 = ₹3,000."
    }
   },
   {
    "s": "ma",
    "d": "h",
-   "a": 2,
-   "q": {
-    "hi": "150 m लंबी एक रेलगाड़ी एक बिजली के खंभे को 10 सेकंड में पार करती है। रेलगाड़ी की चाल km/h में कितनी है?",
-    "en": "A train 150 m long crosses an electric pole in 10 seconds. What is its speed in km/h?"
-   },
-   "o": {
-    "hi": [
-     "45 km/h",
-     "50 km/h",
-     "54 km/h",
-     "60 km/h"
-    ],
-    "en": [
-     "45 km/h",
-     "50 km/h",
-     "54 km/h",
-     "60 km/h"
-    ]
-   },
-   "sol": {
-    "hi": "चाल = 150 / 10 = 15 m/s। km/h में बदलने पर = 15 × (18/5) = 54 km/h।",
-    "en": "Speed = 150 / 10 = 15 m/s. Converting to km/h: 15 × (18/5) = 54 km/h."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "e",
    "a": 3,
    "q": {
-    "hi": "सरल कीजिए: (25 × 4) ÷ 5 + 12।",
-    "en": "Simplify: (25 × 4) ÷ 5 + 12."
+    "hi": "नीचे दिए गए आँकड़ों के आधार पर उत्पादन में 2024 से 2025 तक प्रतिशत वृद्धि ज्ञात कीजिए:\n2023: 420 टन | 2024: 480 टन | 2025: 600 टन",
+    "en": "Based on the data below, find the percentage increase in production from 2024 to 2025:\n2023: 420 tonnes | 2024: 480 tonnes | 2025: 600 tonnes"
    },
    "o": {
     "hi": [
-     "28",
-     "30",
-     "34",
-     "32"
+     "20%",
+     "22.5%",
+     "30%",
+     "25%"
     ],
     "en": [
-     "28",
-     "30",
-     "34",
-     "32"
+     "20%",
+     "22.5%",
+     "30%",
+     "25%"
     ]
    },
    "sol": {
-    "hi": "BODMAS के नियम से: 100 ÷ 5 + 12 = 20 + 12 = 32।",
-    "en": "Using BODMAS: 100 ÷ 5 + 12 = 20 + 12 = 32."
-   }
-  },
-  {
-   "s": "ma",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "एक वर्ग का क्षेत्रफल 144 cm² है। उसकी एक भुजा की लंबाई क्या होगी?",
-    "en": "The area of a square is 144 cm². What is the length of one of its sides?"
-   },
-   "o": {
-    "hi": [
-     "12 cm",
-     "14 cm",
-     "16 cm",
-     "11 cm"
-    ],
-    "en": [
-     "12 cm",
-     "14 cm",
-     "16 cm",
-     "11 cm"
-    ]
-   },
-   "sol": {
-    "hi": "वर्ग की भुजा = √क्षेत्रफल = √144 = 12 cm।",
-    "en": "Side of square = √Area = √144 = 12 cm."
+    "hi": "वृद्धि = 600 − 480 = 120 टन। प्रतिशत वृद्धि = (120 / 480) × 100 = 25%।",
+    "en": "Increase = 600 − 480 = 120 tonnes. Percentage increase = (120 / 480) × 100 = 25%."
    }
   }
  ]

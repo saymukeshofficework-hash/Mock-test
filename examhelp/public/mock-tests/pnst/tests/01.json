@@ -50,218 +50,29 @@
  "questions": [
   {
    "s": "phy",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "निर्वात में स्थित दो बिंदु आवेशों q1 और q2 के बीच विद्युत बल की प्रकृति और परिमाण कूलॉम के नियम से निर्धारित होता है। यदि उनके बीच की दूरी दोगुनी कर दी जाए और प्रत्येक आवेश का मान आधा कर दिया जाए, तो नया बल प्रारंभिक बल F का कितना गुना होगा?",
-    "en": "The magnitude of electrostatic force between two point charges q1 and q2 in vacuum is given by Coulomb's law. If the distance between them is doubled and each charge is halved, what will be the new force in terms of the initial force F?"
-   },
-   "o": {
-    "hi": [
-     "F/16",
-     "F/8",
-     "F/4",
-     "F/2"
-    ],
-    "en": [
-     "F/16",
-     "F/8",
-     "F/4",
-     "F/2"
-    ]
-   },
-   "sol": {
-    "hi": "कूलॉम के नियम से F = k·q1·q2 / r²। नया बल F' = k·(q1/2)(q2/2) / (2r)² = (1/4 ÷ 4) F = F/16 होगा।",
-    "en": "By Coulomb's law, F = k·q1·q2 / r². The new force is F' = k·(q1/2)(q2/2) / (2r)² = (1/4 ÷ 4) F = F/16."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "hi": "विद्युत द्विध्रुव आघूर्ण p का SI मात्रक क्या होता है?",
-    "en": "What is the SI unit of electric dipole moment p?"
-   },
-   "o": {
-    "hi": [
-     "C/m",
-     "C/m²",
-     "C·m",
-     "N·m/C"
-    ],
-    "en": [
-     "C/m",
-     "C/m²",
-     "C·m",
-     "N·m/C"
-    ]
-   },
-   "sol": {
-    "hi": "विद्युत द्विध्रुव आघूर्ण p = q × 2a होता है, जहाँ q आवेश (C) और 2a दूरी (m) है। अतः इसका SI मात्रक C·m है।",
-    "en": "Electric dipole moment is defined as p = q × 2a, where q is charge in coulombs (C) and 2a is separation in metres (m). Hence its SI unit is C·m."
-   }
-  },
-  {
-   "s": "phy",
    "d": "m",
    "a": 1,
    "q": {
-    "hi": "एक विद्युत द्विध्रुव को एकसमान विद्युत क्षेत्र E में रखा गया है। द्विध्रुव की अक्ष क्षेत्र की दिशा के साथ 30° का कोण बनाती है। यदि द्विध्रुव पर लगने वाला बल आघूर्ण अधिकतम बल आघूर्ण का कितना प्रतिशत होगा?",
-    "en": "An electric dipole is placed in a uniform electric field E such that its axis makes an angle of 30° with the direction of the field. The torque acting on the dipole is what percentage of the maximum torque?"
+    "hi": "यदि बल F, वेग v और समय T को मूलभूत राशियाँ मान लिया जाए, तो द्रव्यमान का विमीय सूत्र क्या होगा?",
+    "en": "If force F, velocity v, and time T are chosen as fundamental quantities, what is the dimensional formula of mass?"
    },
    "o": {
     "hi": [
-     "25%",
-     "50%",
-     "70.7%",
-     "86.6%"
+     "[F v T⁻¹]",
+     "[F v⁻¹ T]",
+     "[F v⁻¹ T⁻¹]",
+     "[F⁻¹ v T]"
     ],
     "en": [
-     "25%",
-     "50%",
-     "70.7%",
-     "86.6%"
+     "[F v T⁻¹]",
+     "[F v⁻¹ T]",
+     "[F v⁻¹ T⁻¹]",
+     "[F⁻¹ v T]"
     ]
    },
    "sol": {
-    "hi": "बल आघूर्ण τ = pE sinθ तथा अधिकतम बल आघूर्ण τ_max = pE होता है। θ = 30° पर sin30° = 0.5, इसलिए τ = 0.5 τ_max अर्थात 50% होगा।",
-    "en": "Torque is τ = pE sinθ and maximum torque is τ_max = pE. At θ = 30°, sin30° = 0.5, so τ is 50% of τ_max."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "किसी बंद पृष्ठ के भीतर स्थित एक विद्युत द्विध्रुव से निकलने वाला कुल विद्युत फ्लक्स कितना होगा, यदि द्विध्रुव के प्रत्येक आवेश का परिमाण q तथा बीच की दूरी 2a है?",
-    "en": "What is the total electric flux emerging from a closed surface enclosing an electric dipole consisting of charges +q and −q separated by a distance 2a?"
-   },
-   "o": {
-    "hi": [
-     "2q/ε₀",
-     "q/ε₀",
-     "q/(2ε₀)",
-     "शून्य"
-    ],
-    "en": [
-     "2q/ε₀",
-     "q/ε₀",
-     "q/(2ε₀)",
-     "Zero"
-    ]
-   },
-   "sol": {
-    "hi": "गॉस के नियम से कुल फ्लक्स Φ = Q_in / ε₀ होता है। एक विद्युत द्विध्रुव का कुल नेट आवेश (+q − q) = 0 होता है, इसलिए कुल फ्लक्स शून्य होगा।",
-    "en": "By Gauss's law, net flux Φ = Q_in / ε₀. Since the net charge enclosed by the surface due to a dipole is (+q − q) = 0, the total flux is zero."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "h",
-   "a": 1,
-   "q": {
-    "hi": "एक छोटे विद्युत द्विध्रुव से r दूरी पर अक्षीय स्थिति में विद्युत क्षेत्र E₁ तथा उतनी ही दूरी r पर निरक्षीय स्थिति में विद्युत क्षेत्र E₂ है। इनके परिमाण का अनुपात E₁ : E₂ क्या होगा?",
-    "en": "At a distance r from a short electric dipole, the magnitude of the electric field on the axial line is E₁ and on the equatorial line is E₂. What is the ratio E₁ : E₂?"
-   },
-   "o": {
-    "hi": [
-     "1 : 2",
-     "2 : 1",
-     "4 : 1",
-     "1 : 4"
-    ],
-    "en": [
-     "1 : 2",
-     "2 : 1",
-     "4 : 1",
-     "1 : 4"
-    ]
-   },
-   "sol": {
-    "hi": "अक्षीय रेखा पर E₁ = (1/4πε₀)(2p/r³) तथा निरक्षीय रेखा पर E₂ = (1/4πε₀)(p/r³) होता है। अतः अनुपात E₁ : E₂ = 2 : 1 है।",
-    "en": "On the axial line, E₁ = (1/4πε₀)(2p/r³), and on the equatorial line, E₂ = (1/4πε₀)(p/r³). Therefore, the ratio E₁ : E₂ is 2 : 1."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "hi": "किसी वस्तु को −1.6 C का ऋण आवेश देने के लिए उसमें कितने इलेक्ट्रॉन जोड़ने होंगे?",
-    "en": "How many electrons must be added to a neutral body to give it a negative charge of −1.6 C?"
-   },
-   "o": {
-    "hi": [
-     "10¹⁷ इलेक्ट्रॉन",
-     "10¹⁸ इलेक्ट्रॉन",
-     "10¹⁹ इलेक्ट्रॉन",
-     "10²⁰ इलेक्ट्रॉन"
-    ],
-    "en": [
-     "10¹⁷ electrons",
-     "10¹⁸ electrons",
-     "10¹⁹ electrons",
-     "10²⁰ electrons"
-    ]
-   },
-   "sol": {
-    "hi": "आवेश के क्वांटीकरण से q = ne। यहाँ |q| = 1.6 C और e = 1.6 × 10⁻¹⁹ C, इसलिए n = 1.6 / (1.6 × 10⁻¹⁹) = 10¹⁹ इलेक्ट्रॉन।",
-    "en": "By quantisation of charge, q = ne. Using |q| = 1.6 C and e = 1.6 × 10⁻¹⁹ C gives n = 1.6 / (1.6 × 10⁻¹⁹) = 10¹⁹ electrons."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "निम्नलिखित कथनों पर विचार करें:\nकथन I: विद्युत क्षेत्र रेखाएँ कभी एक-दूसरे को नहीं काटतीं।\nकथन II: विद्युत क्षेत्र रेखाएँ बंद लूप बनाती हैं।\nइनमें से सही विकल्प चुनें:",
-    "en": "Consider the following statements:\nStatement I: Electric field lines never intersect each other.\nStatement II: Electric field lines form closed loops.\nChoose the correct option:"
-   },
-   "o": {
-    "hi": [
-     "केवल कथन I सही है",
-     "केवल कथन II सही है",
-     "दोनों कथन सही हैं",
-     "दोनों कथन गलत हैं"
-    ],
-    "en": [
-     "Only Statement I is correct",
-     "Only Statement II is correct",
-     "Both statements are correct",
-     "Both statements are incorrect"
-    ]
-   },
-   "sol": {
-    "hi": "यदि क्षेत्र रेखाएँ काटेंगी तो कटान बिंदु पर विद्युत क्षेत्र की दो दिशाएँ होंगी जो असंभव है, अतः कथन I सही है। स्थिर विद्युत क्षेत्र रेखाएँ धनावेश से प्रारंभ होकर ऋणावेश पर समाप्त होती हैं और बंद लूप नहीं बनातीं, अतः कथन II गलत है।",
-    "en": "If field lines intersected, there would be two directions of electric field at the point of intersection, which is impossible, so Statement I is correct. Electrostatic field lines start at positive charges and end at negative charges without forming closed loops, so Statement II is incorrect."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "अनंत विस्तार की एकसमान आवेशित समतल चादर के कारण किसी बिंदु पर विद्युत क्षेत्र की तीव्रता (पृष्ठ आवेश घनत्व σ) कितनी होती है?",
-    "en": "What is the magnitude of the electric field near a uniformly charged infinite plane sheet having surface charge density σ?"
-   },
-   "o": {
-    "hi": [
-     "σ/ε₀",
-     "2σ/ε₀",
-     "σ/(4ε₀)",
-     "σ/(2ε₀)"
-    ],
-    "en": [
-     "σ/ε₀",
-     "2σ/ε₀",
-     "σ/(4ε₀)",
-     "σ/(2ε₀)"
-    ]
-   },
-   "sol": {
-    "hi": "गॉस के नियम को एक बेलनाकार गॉसीय पृष्ठ पर लागू करने से 2EA = σA/ε₀ प्राप्त होता है, जिससे E = σ/(2ε₀) मिलता है।",
-    "en": "Applying Gauss's law to a pillbox (cylindrical Gaussian surface) crossing the sheet yields 2EA = σA/ε₀, giving E = σ/(2ε₀)."
+    "hi": "बल F = द्रव्यमान × त्वरण = m × (v / T)। इसलिए m = F T / v = [F v⁻¹ T]।",
+    "en": "Force F = mass × acceleration = m × (v / T). Rearranging gives m = F T / v = [F v⁻¹ T]."
    }
   },
   {
@@ -269,26 +80,242 @@
    "d": "h",
    "a": 2,
    "q": {
-    "hi": "एक घन के केंद्र पर q आवेश रखा है। घन के किसी एक फलक से गुजरने वाला विद्युत फ्लक्स कितना होगा?",
-    "en": "A point charge q is placed at the centre of a cube. What is the electric flux passing through any single face of the cube?"
+    "hi": "एक भौतिक राशि P सूत्र P = (a³ b²) / (√c d) से दी जाती है। यदि a, b, c और d के मापन में प्रतिशत त्रुटियाँ क्रमशः 1%, 3%, 4% और 2% हैं, तो P के मापन में अधिकतम प्रतिशत त्रुटि क्या होगी?",
+    "en": "A physical quantity P is given by P = (a³ b²) / (√c d). If the percentage errors in measuring a, b, c, and d are 1%, 3%, 4%, and 2% respectively, what is the maximum percentage error in P?"
    },
    "o": {
     "hi": [
-     "q/ε₀",
-     "q/(4ε₀)",
-     "q/(6ε₀)",
-     "q/(8ε₀)"
+     "9%",
+     "11%",
+     "13%",
+     "15%"
     ],
     "en": [
-     "q/ε₀",
-     "q/(4ε₀)",
-     "q/(6ε₀)",
-     "q/(8ε₀)"
+     "9%",
+     "11%",
+     "13%",
+     "15%"
     ]
    },
    "sol": {
-    "hi": "गॉस के नियम से संपूर्ण घन से गुजरने वाला कुल फ्लक्स q/ε₀ होता है। सममिति के कारण 6 समान फलकों में से प्रत्येक से q/(6ε₀) फ्लक्स गुजरता है।",
-    "en": "By Gauss's law, total flux through the closed cube is q/ε₀. By symmetry across its 6 identical faces, the flux through one face is q/(6ε₀)."
+    "hi": "ΔP/P × 100 = 3(Δa/a) + 2(Δb/b) + (1/2)(Δc/c) + (Δd/d) = 3(1%) + 2(3%) + 0.5(4%) + 2% = 3% + 6% + 2% + 2% = 13%।",
+    "en": "ΔP/P × 100 = 3(Δa/a) + 2(Δb/b) + (1/2)(Δc/c) + (Δd/d) = 3(1%) + 2(3%) + 0.5(4%) + 2% = 3% + 6% + 2% + 2% = 13%."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "प्लांक नियतांक h की विमाएँ निम्नलिखित में से किस भौतिक राशि के समान होती हैं?",
+    "en": "The dimensions of Planck's constant h are identical to those of which physical quantity?"
+   },
+   "o": {
+    "hi": [
+     "कोणीय संवेग",
+     "रेखीय संवेग",
+     "शक्ति",
+     "जड़त्व आघूर्ण"
+    ],
+    "en": [
+     "Angular momentum",
+     "Linear momentum",
+     "Power",
+     "Moment of inertia"
+    ]
+   },
+   "sol": {
+    "hi": "E = hν से h = E/ν, अतः [h] = [ML²T⁻²] / [T⁻¹] = [ML²T⁻¹], जो कोणीय संवेग L = mvr की विमा के समान है।",
+    "en": "From E = hν, h = E/ν, so [h] = [ML²T⁻²] / [T⁻¹] = [ML²T⁻¹], which matches the dimensions of angular momentum L = mvr."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "एक कण x-अक्ष के अनुदिश गतिमान है और समय t पर उसकी स्थिति x = 2t³ − 9t² + 12t + 5 मीटर है। उस क्षण पर कण का वेग क्या होगा जब उसका त्वरण शून्य हो जाता है?",
+    "en": "A particle moves along the x-axis with position x = 2t³ − 9t² + 12t + 5 m at time t. What is its velocity at the instant when its acceleration becomes zero?"
+   },
+   "o": {
+    "hi": [
+     "+3 m/s",
+     "+1.5 m/s",
+     "−3 m/s",
+     "−1.5 m/s"
+    ],
+    "en": [
+     "+3 m/s",
+     "+1.5 m/s",
+     "−3 m/s",
+     "−1.5 m/s"
+    ]
+   },
+   "sol": {
+    "hi": "v = dx/dt = 6t² − 18t + 12 और a = dv/dt = 12t − 18। a = 0 रखने पर t = 1.5 s। अब v(1.5) = 6(2.25) − 18(1.5) + 12 = 13.5 − 27 + 12 = −1.5 m/s।",
+    "en": "v = dx/dt = 6t² − 18t + 12 and a = dv/dt = 12t − 18. Setting a = 0 gives t = 1.5 s. Substituting into v: v(1.5) = 6(2.25) − 18(1.5) + 12 = 13.5 − 27 + 12 = −1.5 m/s."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "एक प्रक्षेप्य को क्षैतिज से θ कोण पर प्रारंभिक वेग u से प्रक्षेपित किया जाता है। यदि इसकी अधिकतम ऊँचाई क्षैतिज परास की ठीक आधी हो, तो tan θ का मान कितना होगा?",
+    "en": "A projectile is launched with initial speed u at an angle θ to the horizontal. If its maximum height is equal to half its horizontal range, what is the value of tan θ?"
+   },
+   "o": {
+    "hi": [
+     "1",
+     "√2",
+     "2",
+     "4"
+    ],
+    "en": [
+     "1",
+     "√2",
+     "2",
+     "4"
+    ]
+   },
+   "sol": {
+    "hi": "H = u²sin²θ/(2g) और R = u²sin2θ/g = 2u²sinθcosθ/g। प्रश्न से H = R/2, अतः sin²θ/(2g) = sinθcosθ/g ⇒ tan θ = 2।",
+    "en": "H = u²sin²θ/(2g) and R = 2u²sinθcosθ/g. Given H = R/2, sin²θ/(2g) = sinθcosθ/g, which simplifies to tan θ = 2."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "एक गेंद को मीनार के शीर्ष से ऊर्ध्वाधर ऊपर की ओर 20 m/s के वेग से फेंका जाता है और वह 6 s बाद जमीन से टकराती है। मीनार की ऊँचाई कितनी है? (g = 10 m/s²)",
+    "en": "A ball is thrown vertically upward from the top of a tower at 20 m/s and hits the ground after 6 s. What is the height of the tower? (g = 10 m/s²)"
+   },
+   "o": {
+    "hi": [
+     "60 m",
+     "80 m",
+     "100 m",
+     "120 m"
+    ],
+    "en": [
+     "60 m",
+     "80 m",
+     "100 m",
+     "120 m"
+    ]
+   },
+   "sol": {
+    "hi": "ऊपर की दिशा को धनात्मक लेने पर s = ut + ½at² ⇒ −h = 20(6) − ½(10)(6)² = 120 − 180 = −60 m, अतः h = 60 m।",
+    "en": "Taking upward as positive, s = ut + ½at² gives −h = 20(6) − ½(10)(36) = 120 − 180 = −60 m, so tower height h = 60 m."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "दो ट्रेनें क्रमशः 120 m और 180 m लंबी हैं और समानांतर पटरियों पर विपरीत दिशाओं में 54 km/h और 36 km/h की चाल से चल रही हैं। उन्हें एक-दूसरे को पूरी तरह पार करने में कितना समय लगेगा?",
+    "en": "Two trains of lengths 120 m and 180 m move on parallel tracks in opposite directions at 54 km/h and 36 km/h respectively. How long do they take to completely cross each other?"
+   },
+   "o": {
+    "hi": [
+     "10 s",
+     "12 s",
+     "15 s",
+     "20 s"
+    ],
+    "en": [
+     "10 s",
+     "12 s",
+     "15 s",
+     "20 s"
+    ]
+   },
+   "sol": {
+    "hi": "कुल दूरी = 120 + 180 = 300 m। सापेक्ष चाल = 54 + 36 = 90 km/h = 90 × (5/18) = 25 m/s। समय = 300 / 25 = 12 s।",
+    "en": "Total distance = 120 + 180 = 300 m. Relative speed = 54 + 36 = 90 km/h = 90 × 5/18 = 25 m/s. Crossing time = 300 / 25 = 12 s."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "यदि किसी स्क्रू गेज के वृत्ताकार पैमाने पर 50 भाग हों और 2 पूर्ण चक्करों में यह 1 mm आगे बढ़ता हो, तो इस स्क्रू गेज का अल्पतमांक कितना होगा?",
+    "en": "If the circular scale of a screw gauge has 50 divisions and advances by 1 mm in 2 complete rotations, what is its least count?"
+   },
+   "o": {
+    "hi": [
+     "0.001 mm",
+     "0.002 mm",
+     "0.02 mm",
+     "0.01 mm"
+    ],
+    "en": [
+     "0.001 mm",
+     "0.002 mm",
+     "0.02 mm",
+     "0.01 mm"
+    ]
+   },
+   "sol": {
+    "hi": "पिच = 1 mm / 2 = 0.5 mm। अल्पतमांक = पिच / वृत्ताकार पैमाने पर भागों की संख्या = 0.5 / 50 = 0.01 mm।",
+    "en": "Pitch = 1 mm / 2 = 0.5 mm. Least count = pitch / number of circular scale divisions = 0.5 / 50 = 0.01 mm."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "एक 4 kg और एक 6 kg के दो गुटके एक हल्की घर्षणरहित घिरनी से गुजरती अविस्तार्य डोरी द्वारा जुड़े हैं। निकाय का त्वरण और डोरी में तनाव क्या होगा? (g = 10 m/s²)",
+    "en": "Two blocks of masses 4 kg and 6 kg are connected by a light inextensible string passing over a smooth massless pulley. What are the acceleration of the system and the tension in the string? (g = 10 m/s²)"
+   },
+   "o": {
+    "hi": [
+     "2 m/s², 40 N",
+     "2.5 m/s², 48 N",
+     "2 m/s², 48 N",
+     "4 m/s², 42 N"
+    ],
+    "en": [
+     "2 m/s², 40 N",
+     "2.5 m/s², 48 N",
+     "2 m/s², 48 N",
+     "4 m/s², 42 N"
+    ]
+   },
+   "sol": {
+    "hi": "a = (m₂ − m₁)g / (m₁ + m₂) = (6 − 4)(10) / 10 = 2 m/s²। तनाव T = 2m₁m₂g / (m₁ + m₂) = 2(4)(6)(10) / 10 = 48 N।",
+    "en": "Acceleration a = (m₂ − m₁)g / (m₁ + m₂) = (6 − 4)(10) / 10 = 2 m/s². Tension T = 2m₁m₂g / (m₁ + m₂) = 480 / 10 = 48 N."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "30° झुकाव वाले एक खुरदरे नत तल पर 5 kg का एक गुटका रखा है। यदि स्थैतिक घर्षण गुणांक 0.7 और गतिज घर्षण गुणांक 0.5 हो, तो गुटके पर कार्यरत वास्तविक घर्षण बल कितना होगा? (g = 10 m/s²)",
+    "en": "A 5 kg block rests on a rough inclined plane inclined at 30° to the horizontal. If the coefficient of static friction is 0.7 and kinetic friction is 0.5, what is the actual frictional force acting on the block? (g = 10 m/s²)"
+   },
+   "o": {
+    "hi": [
+     "25 N",
+     "30.3 N",
+     "21.65 N",
+     "35 N"
+    ],
+    "en": [
+     "25 N",
+     "30.3 N",
+     "21.65 N",
+     "35 N"
+    ]
+   },
+   "sol": {
+    "hi": "नीचे की ओर घटक = mg sin30° = 5×10×0.5 = 25 N। अधिकतम स्थैतिक घर्षण = μs mg cos30° = 0.7×50×0.866 ≈ 30.3 N। चूँकि 25 N < 30.3 N, गुटका विरामावस्था में रहेगा और वास्तविक घर्षण = 25 N होगा।",
+    "en": "Down-slope component = mg sin30° = 25 N. Limiting static friction = μs mg cos30° = 0.7×50×0.866 ≈ 30.3 N. Since 25 N < 30.3 N, the block stays at rest and actual friction equals 25 N."
    }
   },
   {
@@ -296,161 +323,161 @@
    "d": "m",
    "a": 1,
    "q": {
-    "hi": "परावैद्युतांक (आपेक्षिक विद्युतशीलता) εᵣ का मान धातुओं के लिए क्या होता है?",
-    "en": "What is the value of dielectric constant (relative permittivity) εᵣ for conductors/metals in electrostatics?"
+    "hi": "एक 20 g की गोली 400 m/s के वेग से चलती हुई 1.98 kg के विरामावस्था वाले लकड़ी के गुटके में धँस जाती है। संयुक्त निकाय का अंतिम वेग क्या होगा?",
+    "en": "A 20 g bullet moving at 400 m/s embeds itself into a 1.98 kg wooden block initially at rest. What is the final velocity of the combined system?"
    },
    "o": {
     "hi": [
-     "शून्य",
+     "2 m/s",
+     "4 m/s",
+     "6 m/s",
+     "8 m/s"
+    ],
+    "en": [
+     "2 m/s",
+     "4 m/s",
+     "6 m/s",
+     "8 m/s"
+    ]
+   },
+   "sol": {
+    "hi": "संवेग संरक्षण से m₁u₁ = (m₁ + m₂)v ⇒ 0.02 × 400 = (0.02 + 1.98)v ⇒ 8 = 2v ⇒ v = 4 m/s।",
+    "en": "By conservation of momentum, m₁u₁ = (m₁ + m₂)v ⇒ 0.02 × 400 = (0.02 + 1.98)v ⇒ 8 = 2v ⇒ v = 4 m/s."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "निम्नलिखित में से किस भौतिक सिद्धांत के आधार पर रॉकेट प्रणोदन कार्य करता है?",
+    "en": "On which of the following physical principles does rocket propulsion work?"
+   },
+   "o": {
+    "hi": [
+     "ऊर्जा संरक्षण",
+     "कोणीय संवेग संरक्षण",
+     "द्रव्यमान संरक्षण",
+     "रेखीय संवेग संरक्षण"
+    ],
+    "en": [
+     "Conservation of energy",
+     "Conservation of angular momentum",
+     "Conservation of mass",
+     "Conservation of linear momentum"
+    ]
+   },
+   "sol": {
+    "hi": "रॉकेट से गर्म गैसें तीव्र गति से पीछे निकलती हैं, और कुल बाह्य बल शून्य होने पर रेखीय संवेग संरक्षण के कारण रॉकेट आगे की ओर गति करता है।",
+    "en": "Hot gases are expelled backward at high speed from the rocket, propelling the rocket forward by conservation of linear momentum."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "एक बल F = (3i + 4j) N किसी कण को बिंदु (1, 2) m से बिंदु (5, −1) m तक विस्थापित करता है। इस बल द्वारा किया गया कार्य कितना होगा?",
+    "en": "A force F = (3i + 4j) N displaces a particle from (1, 2) m to (5, −1) m. What is the work done by this force?"
+   },
+   "o": {
+    "hi": [
+     "24 J",
+     "12 J",
+     "0 J",
+     "−12 J"
+    ],
+    "en": [
+     "24 J",
+     "12 J",
+     "0 J",
+     "−12 J"
+    ]
+   },
+   "sol": {
+    "hi": "विस्थापन सदिश s = (5−1)i + (−1−2)j = 4i − 3j m। कार्य W = F·s = (3)(4) + (4)(−3) = 12 − 12 = 0 J।",
+    "en": "Displacement s = (5−1)i + (−1−2)j = 4i − 3j m. Work W = F·s = (3)(4) + (4)(−3) = 12 − 12 = 0 J."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "दो संधारित्रों की धारिताएँ 3 μF और 6 μF हैं। उन्हें श्रेणीक्रम में जोड़कर 180 V की बैटरी से जोड़ा गया है। 3 μF संधारित्र के सिरों के बीच विभवांतर कितना होगा?",
+    "en": "Two capacitors of 3 μF and 6 μF are connected in series across a 180 V battery. What is the potential difference across the 3 μF capacitor?"
+   },
+   "o": {
+    "hi": [
+     "120 V",
+     "60 V",
+     "90 V",
+     "150 V"
+    ],
+    "en": [
+     "120 V",
+     "60 V",
+     "90 V",
+     "150 V"
+    ]
+   },
+   "sol": {
+    "hi": "श्रेणीक्रम में तुल्य धारिता Ceq = (3×6)/(3+6) = 2 μF। आवेश Q = Ceq V = 2 × 180 = 360 μC। 3 μF पर विभव V₁ = Q/C₁ = 360/3 = 120 V।",
+    "en": "Series equivalent capacitance Ceq = (3×6)/(3+6) = 2 μF. Charge Q = Ceq V = 360 μC. Voltage across 3 μF is V₁ = Q/C₁ = 360/3 = 120 V."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "एक विद्युत बल्ब पर 220 V, 100 W अंकित है। यदि इसे 110 V की विद्युत आपूर्ति से जोड़ दिया जाए, तो इसके द्वारा व्यय होने वाली शक्ति कितनी होगी?",
+    "en": "An electric bulb is rated 220 V, 100 W. If it is operated on a 110 V supply, what power will it consume?"
+   },
+   "o": {
+    "hi": [
+     "50 W",
+     "25 W",
+     "75 W",
+     "12.5 W"
+    ],
+    "en": [
+     "50 W",
+     "25 W",
+     "75 W",
+     "12.5 W"
+    ]
+   },
+   "sol": {
+    "hi": "प्रतिरोध R = V²/P = 220²/100 = 484 Ω। 110 V पर व्यय शक्ति P' = 110²/484 = (1/4) × 100 = 25 W।",
+    "en": "Resistance R = V²/P = 220²/100 = 484 Ω. At 110 V, power P' = 110²/484 = 100/4 = 25 W."
+   }
+  },
+  {
+   "s": "phy",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "एक उत्तल लेंस की वायु में फोकस दूरी 20 cm है। लेंस के काँच का अपवर्तनांक 1.5 है। यदि इसे अपवर्तनांक 1.5 वाले द्रव में डुबोया जाए, तो लेंस की नई फोकस दूरी क्या होगी?",
+    "en": "A convex lens of glass (refractive index 1.5) has a focal length of 20 cm in air. If it is immersed in a liquid of refractive index 1.5, what is its new focal length?"
+   },
+   "o": {
+    "hi": [
+     "20 cm",
+     "40 cm",
      "अनंत",
-     "एक",
-     "आठ"
+     "शून्य"
     ],
     "en": [
-     "Zero",
+     "20 cm",
+     "40 cm",
      "Infinity",
-     "Unity",
-     "Eight"
-    ]
-   },
-   "sol": {
-    "hi": "स्थिर वैद्युत स्थिति में चालक के भीतर नेट विद्युत क्षेत्र शून्य होता है। चूँकि εᵣ = E₀ / E_inside, इसलिए E_inside = 0 होने पर εᵣ का मान अनंत होता है।",
-    "en": "Inside a conductor in electrostatic equilibrium, the net electric field is zero. Since εᵣ = E₀ / E_inside, εᵣ approaches infinity for metals."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "निर्वात की विद्युतशीलता ε₀ का विमीय सूत्र क्या है?",
-    "en": "What is the dimensional formula of permittivity of free space ε₀?"
-   },
-   "o": {
-    "hi": [
-     "[M⁻¹L⁻³T⁴A²]",
-     "[ML³T⁻⁴A⁻²]",
-     "[M⁻¹L⁻²T³A²]",
-     "[ML²T⁻³A⁻¹]"
-    ],
-    "en": [
-     "[M⁻¹L⁻³T⁴A²]",
-     "[ML³T⁻⁴A⁻²]",
-     "[M⁻¹L⁻²T³A²]",
-     "[ML²T⁻³A⁻¹]"
-    ]
-   },
-   "sol": {
-    "hi": "कूलॉम के नियम से ε₀ = q₁q₂ / (4πFr²) होता है। विमाएँ रखने पर [A²T²] / ([MLT⁻²][L²]) = [M⁻¹L⁻³T⁴A²] प्राप्त होता है।",
-    "en": "From Coulomb's law, ε₀ = q₁q₂ / (4πFr²). Substituting dimensions gives [A²T²] / ([MLT⁻²][L²]) = [M⁻¹L⁻³T⁴A²]."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "एक पतले एकसमान आवेशित गोलीय खोल की त्रिज्या R और कुल आवेश q है। खोल के केंद्र से r (जहाँ r < R) दूरी पर विद्युत क्षेत्र की तीव्रता कितनी होगी?",
-    "en": "A thin uniformly charged spherical shell has radius R and total charge q. What is the electric field intensity at a point at distance r from the centre where r < R?"
-   },
-   "o": {
-    "hi": [
-     "q/(4πε₀R²)",
-     "q/(4πε₀r²)",
-     "qr/(4πε₀R³)",
-     "शून्य"
-    ],
-    "en": [
-     "q/(4πε₀R²)",
-     "q/(4πε₀r²)",
-     "qr/(4πε₀R³)",
      "Zero"
     ]
    },
    "sol": {
-    "hi": "आवेशित खोल के भीतर कोई आवेश संलग्न नहीं होता (Q_in = 0)। अतः गॉस के नियम के अनुसार खोल के अंदर हर बिंदु पर विद्युत क्षेत्र शून्य होता है।",
-    "en": "A Gaussian sphere of radius r < R inside the shell encloses zero charge. By Gauss's law, the electric field everywhere inside the shell is zero."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "h",
-   "a": 0,
-   "q": {
-    "hi": "एक प्रोटॉन और एक इलेक्ट्रॉन को समान एकसमान विद्युत क्षेत्र में मुक्त छोड़ा जाता है। उनके त्वरणों के परिमाण का अनुपात a_p / a_e क्या होगा?",
-    "en": "A proton and an electron are released from rest in the same uniform electric field. What is the ratio of the magnitudes of their accelerations a_p / a_e?"
-   },
-   "o": {
-    "hi": [
-     "m_e / m_p",
-     "m_p / m_e",
-     "1",
-     "√(m_e / m_p)"
-    ],
-    "en": [
-     "m_e / m_p",
-     "m_p / m_e",
-     "1",
-     "√(m_e / m_p)"
-    ]
-   },
-   "sol": {
-    "hi": "दोनों पर आवेश का परिमाण समान (e) है, इसलिए दोनों पर समान बल F = eE लगेगा। चूँकि a = F/m, अतः a_p / a_e = m_e / m_p होगा।",
-    "en": "Both particles have the same magnitude of charge e, so they experience the same force F = eE. Since a = F/m, the ratio a_p / a_e equals m_e / m_p."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "अभिकथन (A): एकसमान विद्युत क्षेत्र में रखे विद्युत द्विध्रुव पर नेट रेखीय बल शून्य होता है।\nकारण (R): द्विध्रुव के दोनों आवेश बराबर परिमाण तथा विपरीत प्रकृति के होते हैं।\nसही विकल्प चुनें:",
-    "en": "Assertion (A): The net translational force on an electric dipole placed in a uniform electric field is zero.\nReason (R): The two charges of the dipole are equal in magnitude and opposite in sign.\nChoose the correct option:"
-   },
-   "o": {
-    "hi": [
-     "A और R दोनों सत्य हैं, पर R, A की सही व्याख्या नहीं है",
-     "A सत्य है, पर R असत्य है",
-     "A और R दोनों सत्य हैं और R, A की सही व्याख्या है",
-     "A असत्य है, पर R सत्य है"
-    ],
-    "en": [
-     "Both A and R are true, but R is not the correct explanation of A",
-     "A is true, but R is false",
-     "Both A and R are true, and R is the correct explanation of A",
-     "A is false, but R is true"
-    ]
-   },
-   "sol": {
-    "hi": "एकसमान क्षेत्र में +q पर +qE तथा −q पर −qE बल लगता है जो एक-दूसरे को निरस्त कर देते हैं, इसलिए नेट बल शून्य होता है। अतः A और R दोनों सही हैं और R सही व्याख्या है।",
-    "en": "In a uniform field, forces +qE and −qE act on the two charges and cancel each other out. Thus both A and R are true, and R correctly explains A."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "hi": "विद्युत फ्लक्स का SI मात्रक कौन-सा है?",
-    "en": "Which of the following is the SI unit of electric flux?"
-   },
-   "o": {
-    "hi": [
-     "N·m²/C²",
-     "N·m²/C",
-     "N/C",
-     "J/C"
-    ],
-    "en": [
-     "N·m²/C²",
-     "N·m²/C",
-     "N/C",
-     "J/C"
-    ]
-   },
-   "sol": {
-    "hi": "विद्युत फ्लक्स Φ = E·A होता है। E का मात्रक N/C और क्षेत्रफल A का मात्रक m² होने से फ्लक्स का मात्रक N·m²/C (या V·m) होता है।",
-    "en": "Electric flux is Φ = E·A. Multiplying the unit of electric field (N/C) by area (m²) gives N·m²/C (also equal to V·m)."
+    "hi": "लेंस निर्माता सूत्र से 1/f = (n_g/n_m − 1)(1/R₁ − 1/R₂)। जब n_g = n_m = 1.5, तो 1/f = 0, इसलिए f = ∞ (अनंत)।",
+    "en": "By the lens maker's formula, 1/f = (n_g/n_m − 1)(1/R₁ − 1/R₂). When n_g = n_m = 1.5, 1/f = 0, so f becomes infinity."
    }
   },
   {
@@ -458,80 +485,26 @@
    "d": "h",
    "a": 3,
    "q": {
-    "hi": "एक वर्ग के चारों कोनों पर +q आवेश रखे गए हैं, जिसकी भुजा a है। इसके केंद्र पर −Q आवेश रखा जाता है। यदि निकाय संतुलन में नहीं हो तो भी −Q पर लगने वाला नेट बल क्या होगा?",
-    "en": "Four identical charges +q are placed at the four corners of a square of side a. What is the net electrostatic force on a charge −Q placed at the exact centre of the square?"
+    "hi": "एक प्रकाश विद्युत प्रयोग में किसी धातु का कार्यफलन 2.5 eV है। यदि 4.1 eV ऊर्जा के फोटॉन उस पर आपतित हों, तो उत्सर्जित प्रकाश इलेक्ट्रॉनों की अधिकतम गतिज ऊर्जा रोकने के लिए आवश्यक निरोधी विभव कितना होगा?",
+    "en": "In a photoelectric experiment, the work function of a metal is 2.5 eV. If photons of energy 4.1 eV are incident on it, what is the stopping potential required to halt the most energetic photoelectrons?"
    },
    "o": {
     "hi": [
-     "4kqQ/a²",
-     "2kqQ/a²",
-     "√2·kqQ/a²",
-     "शून्य"
+     "6.6 V",
+     "2.5 V",
+     "4.1 V",
+     "1.6 V"
     ],
     "en": [
-     "4kqQ/a²",
-     "2kqQ/a²",
-     "√2·kqQ/a²",
-     "Zero"
+     "6.6 V",
+     "2.5 V",
+     "4.1 V",
+     "1.6 V"
     ]
    },
    "sol": {
-    "hi": "सममिति के कारण विकर्णतः विपरीत कोनों पर रखे आवेशों के कारण केंद्र पर लगे आकर्षण बल परिमाण में समान और दिशा में विपरीत होते हैं। अतः कुल नेट बल शून्य होगा।",
-    "en": "By symmetry, the forces exerted on −Q by each pair of diagonally opposite +q charges are equal in magnitude and opposite in direction, cancelling to give zero net force."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "अनंत लंबाई के एकसमान रैखिक आवेशित तार (रैखिक आवेश घनत्व λ) से r लंबवत दूरी पर विद्युत क्षेत्र की तीव्रता किसके समानुपाती होती है?",
-    "en": "The electric field intensity at a perpendicular distance r from an infinitely long uniformly charged straight wire (linear charge density λ) is proportional to:"
-   },
-   "o": {
-    "hi": [
-     "1/r",
-     "1/r²",
-     "1/r³",
-     "r"
-    ],
-    "en": [
-     "1/r",
-     "1/r²",
-     "1/r³",
-     "r"
-    ]
-   },
-   "sol": {
-    "hi": "गॉस के नियम से अनंत लंबाई के आवेशित तार का विद्युत क्षेत्र E = λ / (2πε₀r) होता है। अतः E, दूरी r के व्युत्क्रमानुपाती (1/r) होता है।",
-    "en": "By Gauss's law, the field due to an infinite line charge is E = λ / (2πε₀r). Hence it varies inversely with r (proportional to 1/r)."
-   }
-  },
-  {
-   "s": "phy",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "एक काँच की छड़ को रेशम के कपड़े से रगड़ा जाता है। इस प्रक्रिया में क्या होता है?",
-    "en": "When a glass rod is rubbed with a silk cloth, what happens during the charging process?"
-   },
-   "o": {
-    "hi": [
-     "प्रोटॉन रेशम से काँच में जाते हैं",
-     "इलेक्ट्रॉन रेशम से काँच में जाते हैं",
-     "इलेक्ट्रॉन काँच से रेशम में जाते हैं",
-     "प्रोटॉन काँच से रेशम में जाते हैं"
-    ],
-    "en": [
-     "Protons move from silk to glass",
-     "Electrons move from silk to glass",
-     "Electrons move from glass to silk",
-     "Protons move from glass to silk"
-    ]
-   },
-   "sol": {
-    "hi": "काँच की छड़ से कुछ मुक्त इलेक्ट्रॉन रेशम के कपड़े पर स्थानांतरित हो जाते हैं। इससे काँच धनावेशित और रेशम ऋणावेशित हो जाता है।",
-    "en": "Electrons are transferred from the glass rod to the silk cloth, leaving the glass rod positively charged and the silk negatively charged."
+    "hi": "आइंस्टीन के प्रकाश विद्युत समीकरण से eV₀ = hν − φ₀ = 4.1 eV − 2.5 eV = 1.6 eV। इसलिए निरोधी विभव V₀ = 1.6 V।",
+    "en": "From Einstein's photoelectric equation, eV₀ = hν − φ₀ = 4.1 eV − 2.5 eV = 1.6 eV, so the stopping potential V₀ = 1.6 V."
    }
   },
   {
@@ -539,26 +512,26 @@
    "d": "e",
    "a": 1,
    "q": {
-    "hi": "दो विपरीत प्रकृति के बिंदु आवेशों (+2 μC और −2 μC) के बीच निर्वात में आकर्षण बल 0.4 N है। यदि उनके स्थान पर +4 μC और −4 μC के आवेश उतनी ही दूरी पर रखे जाएँ, तो नया बल कितना होगा?",
-    "en": "Two point charges of +2 μC and −2 μC attract each other with a force of 0.4 N in vacuum. If they are replaced by +4 μC and −4 μC at the same separation, what is the new force?"
+    "hi": "किसी अर्धचालक को p-प्रकार का अर्धचालक बनाने के लिए उसमें किस प्रकार की अशुद्धि मिलाई जाती है?",
+    "en": "Which type of impurity is added to an intrinsic semiconductor to make it a p-type semiconductor?"
    },
    "o": {
     "hi": [
-     "0.8 N",
-     "1.6 N",
-     "3.2 N",
-     "0.2 N"
+     "पंचसंयोजी अशुद्धि",
+     "त्रिसंयोजी अशुद्धि",
+     "द्विसंयोजी अशुद्धि",
+     "अक्रिय गैस अशुद्धि"
     ],
     "en": [
-     "0.8 N",
-     "1.6 N",
-     "3.2 N",
-     "0.2 N"
+     "Pentavalent impurity",
+     "Trivalent impurity",
+     "Divalent impurity",
+     "Inert gas impurity"
     ]
    },
    "sol": {
-    "hi": "प्रत्येक आवेश का परिमाण दोगुना करने से गुणनफल q₁q₂ चार गुना हो जाता है। अतः नया बल = 4 × 0.4 N = 1.6 N होगा।",
-    "en": "Doubling the magnitude of each charge quadruples the product q₁q₂. Thus the new force is 4 × 0.4 N = 1.6 N."
+    "hi": "बोरॉन, एल्युमिनियम या इंडियम जैसी त्रिसंयोजी अशुद्धियाँ मिलाने पर कोटर (होल) की अधिकता हो जाती है, जिससे p-प्रकार का अर्धचालक बनता है।",
+    "en": "Doping with trivalent impurities such as boron, aluminium, or indium creates excess holes, forming a p-type semiconductor."
    }
   },
   {
@@ -566,242 +539,53 @@
    "d": "m",
    "a": 3,
    "q": {
-    "hi": "गॉस के नियम के अनुसार विद्युत क्षेत्र और आवेश वितरण के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
-    "en": "Which of the following statements is correct regarding Gauss's law in electrostatics?"
+    "hi": "निम्नलिखित में से किस कथन के अनुसार एक आदर्श गैस की आंतरिक ऊर्जा केवल उसके परम तापमान पर निर्भर करती है?",
+    "en": "Which statement correctly describes the internal energy of an ideal gas?"
    },
    "o": {
     "hi": [
-     "यह केवल गोलाकार पृष्ठों पर लागू होता है",
-     "फ्लक्स बंद पृष्ठ के आकार पर निर्भर करता है",
-     "यह केवल सममित आवेशों पर ही सत्य है",
-     "फ्लक्स केवल भीतर स्थित कुल आवेश पर निर्भर करता है"
+     "यह दाब और आयतन दोनों के व्युत्क्रमानुपाती होती है",
+     "यह समतापी प्रक्रम में तेजी से बदलती है",
+     "यह अणुओं के बीच स्थितिज ऊर्जा पर निर्भर करती है",
+     "यह केवल परम ताप पर निर्भर करती है"
     ],
     "en": [
-     "It applies only to spherical surfaces",
-     "Flux depends on the shape of the closed surface",
-     "It is true only for symmetric charge distributions",
-     "Flux depends only on the net enclosed charge"
+     "It is inversely proportional to pressure and volume",
+     "It changes rapidly in an isothermal process",
+     "It depends on intermolecular potential energy",
+     "It depends only on absolute temperature"
     ]
    },
    "sol": {
-    "hi": "गॉस का नियम हर बंद पृष्ठ के लिए सत्य है, चाहे उसका आकार कुछ भी हो। बंद पृष्ठ से गुजरने वाला कुल फ्लक्स Φ = Q_in/ε₀ केवल भीतर स्थित नेट आवेश पर निर्भर करता है।",
-    "en": "Gauss's law holds for any closed surface of arbitrary shape. The net electric flux depends solely on the net charge enclosed within the surface."
+    "hi": "आदर्श गैस के अणुओं के बीच कोई अंतरा-आणविक बल नहीं होता, इसलिए उसकी आंतरिक ऊर्जा पूर्णतः गतिज होती है और केवल परम ताप T पर निर्भर करती है।",
+    "en": "Because an ideal gas has no intermolecular forces, its internal energy is purely kinetic and depends solely on absolute temperature T."
    }
   },
   {
-   "s": "che",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "hi": "निम्नलिखित में से कौन-सा सांद्रता पद ताप पर निर्भर नहीं करता है?",
-    "en": "Which of the following concentration terms is independent of temperature?"
-   },
-   "o": {
-    "hi": [
-     "मोलरता",
-     "नॉर्मलता",
-     "मोललता",
-     "आयतन प्रतिशत"
-    ],
-    "en": [
-     "Molarity",
-     "Normality",
-     "Molality",
-     "Volume percentage"
-    ]
-   },
-   "sol": {
-    "hi": "मोललता (m = विलेय के मोल / विलायक का द्रव्यमान kg में) केवल द्रव्यमान पर निर्भर करती है और ताप बदलने से नहीं बदलती। अन्य तीनों में आयतन शामिल होता है जो ताप के साथ परिवर्तित होता है।",
-    "en": "Molality is defined as moles of solute per kilogram of solvent, so it involves only mass and does not vary with temperature. The other three involve volume, which changes with temperature."
-   }
-  },
-  {
-   "s": "che",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "40 g सोडियम हाइड्रॉक्साइड (NaOH, मोलर द्रव्यमान 40 g/mol) को जल में घोलकर 500 mL विलयन बनाया गया। इस विलयन की मोलरता क्या होगी?",
-    "en": "40 g of sodium hydroxide (NaOH, molar mass 40 g/mol) is dissolved in water to make 500 mL of solution. What is the molarity of this solution?"
-   },
-   "o": {
-    "hi": [
-     "2.0 M",
-     "1.0 M",
-     "0.5 M",
-     "4.0 M"
-    ],
-    "en": [
-     "2.0 M",
-     "1.0 M",
-     "0.5 M",
-     "4.0 M"
-    ]
-   },
-   "sol": {
-    "hi": "NaOH के मोल = 40 / 40 = 1 mol। आयतन = 500 mL = 0.5 L। अतः मोलरता M = 1 / 0.5 = 2.0 M होगी।",
-    "en": "Moles of NaOH = 40 / 40 = 1 mol. Volume = 500 mL = 0.5 L. Therefore, molarity M = 1 / 0.5 = 2.0 M."
-   }
-  },
-  {
-   "s": "che",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "हेनरी के नियम (p = K_H · x) के अनुसार किसी गैस का हेनरी स्थिरांक K_H अधिक होने का क्या अर्थ है?",
-    "en": "According to Henry's law (p = K_H · x), what does a higher value of Henry's law constant K_H at a given temperature indicate?"
-   },
-   "o": {
-    "hi": [
-     "गैस की विलेयता अधिक होती है",
-     "गैस का दाब शून्य होता है",
-     "गैस द्रव में रासायनिक अभिक्रिया करती है",
-     "गैस की विलेयता कम होती है"
-    ],
-    "en": [
-     "Higher solubility of the gas",
-     "Zero partial pressure of the gas",
-     "Chemical reaction of the gas",
-     "Lower solubility of the gas"
-    ]
-   },
-   "sol": {
-    "hi": "समान दाब पर x = p / K_H होता है। इसलिए K_H का मान जितना अधिक होगा, द्रव में गैस की मोल भिन्न (विलेयता) उतनी ही कम होगी।",
-    "en": "At a given pressure, mole fraction x = p / K_H. Hence, a larger K_H value corresponds to a lower solubility of the gas in the liquid."
-   }
-  },
-  {
-   "s": "che",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "hi": "स्कूबा गोताखोरों द्वारा उपयोग किए जाने वाले श्वसन सिलेंडरों में बेंड्स (डीकम्प्रेशन बीमारी) से बचने के लिए हवा को किस गैस से तनु किया जाता है?",
-    "en": "To prevent 'bends' (decompression sickness), scuba divers' breathing tanks are filled with air diluted with which gas?"
-   },
-   "o": {
-    "hi": [
-     "आर्गन",
-     "हीलियम",
-     "कार्बन डाइऑक्साइड",
-     "निऑन"
-    ],
-    "en": [
-     "Argon",
-     "Helium",
-     "Carbon dioxide",
-     "Neon"
-    ]
-   },
-   "sol": {
-    "hi": "उच्च दाब पर रक्त में नाइट्रोजन की अधिक विलेयता को कम करने के लिए गोताखोरों के टैंकों में हीलियम (लगभग 11.7%) मिलाकर हवा को तनु किया जाता है।",
-    "en": "Helium (about 11.7%) has very low solubility in blood at high pressure, so it is used to dilute air in scuba tanks to avoid painful bends caused by dissolved nitrogen."
-   }
-  },
-  {
-   "s": "che",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "निम्नलिखित में से कौन-सा युग्म राउल्ट के नियम से आदर्श विलयन बनाता है?",
-    "en": "Which of the following liquid pairs forms a nearly ideal solution obeying Raoult's law?"
-   },
-   "o": {
-    "hi": [
-     "एथेनॉल और जल",
-     "एसीटोन और क्लोरोफॉर्म",
-     "बेंजीन और टॉलूईन",
-     "नाइट्रिक अम्ल और जल"
-    ],
-    "en": [
-     "Ethanol and water",
-     "Acetone and chloroform",
-     "Benzene and toluene",
-     "Nitric acid and water"
-    ]
-   },
-   "sol": {
-    "hi": "बेंजीन और टॉलूईन की संरचना और अंतर-आणविक बल लगभग समान हैं, इसलिए ΔH_mix = 0 और ΔV_mix = 0 होता है तथा ये आदर्श विलयन बनाते हैं।",
-    "en": "Benzene and toluene have similar molecular structures and intermolecular forces, resulting in ΔH_mix ≈ 0 and ΔV_mix ≈ 0, forming an ideal solution."
-   }
-  },
-  {
-   "s": "che",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "राउल्ट के नियम से ऋणात्मक विचलन प्रदर्शित करने वाले विलयन के लिए कौन-सा संबंध सही है?",
-    "en": "Which set of thermodynamic conditions holds true for a non-ideal solution showing negative deviation from Raoult's law?"
-   },
-   "o": {
-    "hi": [
-     "ΔH_mix < 0 तथा ΔV_mix < 0",
-     "ΔH_mix > 0 तथा ΔV_mix > 0",
-     "ΔH_mix = 0 तथा ΔV_mix = 0",
-     "ΔH_mix > 0 तथा ΔV_mix < 0"
-    ],
-    "en": [
-     "ΔH_mix < 0 and ΔV_mix < 0",
-     "ΔH_mix > 0 and ΔV_mix > 0",
-     "ΔH_mix = 0 and ΔV_mix = 0",
-     "ΔH_mix > 0 and ΔV_mix < 0"
-    ]
-   },
-   "sol": {
-    "hi": "ऋणात्मक विचलन में A–B अंतर-आणविक आकर्षण A–A और B–B से प्रबल होता है। इससे ऊष्मा उत्सर्जित होती है (ΔH_mix < 0) और आयतन में कमी आती है (ΔV_mix < 0)।",
-    "en": "In negative deviation, A–B interactions are stronger than A–A and B–B interactions, releasing heat (ΔH_mix < 0) and causing volume contraction (ΔV_mix < 0)."
-   }
-  },
-  {
-   "s": "che",
+   "s": "phy",
    "d": "h",
-   "a": 3,
+   "a": 0,
    "q": {
-    "hi": "एसीटोन और क्लोरोफॉर्म का मिश्रण राउल्ट के नियम से ऋणात्मक विचलन क्यों दर्शाता है?",
-    "en": "Why does a mixture of acetone and chloroform exhibit negative deviation from Raoult's law?"
+    "hi": "एक आदर्श गैस को 27°C पर एक कार्नो इंजन में ऊष्मा स्रोत और सिंक के रूप में 327°C के बीच चलाया जाता है। यदि यह स्रोत से 1200 J ऊष्मा अवशोषित करता है, तो इंजन द्वारा किया गया कार्य कितना होगा?",
+    "en": "A Carnot engine operates between a source at 327°C and a sink at 27°C. If it absorbs 1200 J of heat from the source, how much work does it perform?"
    },
    "o": {
     "hi": [
-     "दोनों में समान द्विध्रुव आघूर्ण होता है",
-     "क्लोरोफॉर्म का क्वथनांक अधिक होता है",
-     "मिश्रण में आयनिक बंध टूटते हैं",
-     "उनके बीच हाइड्रोजन बंध बनता है"
+     "600 J",
+     "400 J",
+     "800 J",
+     "900 J"
     ],
     "en": [
-     "Both have equal dipole moments",
-     "Chloroform has a higher boiling point",
-     "Ionic bonds dissociate in solution",
-     "Hydrogen bonds form between them"
+     "600 J",
+     "400 J",
+     "800 J",
+     "900 J"
     ]
    },
    "sol": {
-    "hi": "क्लोरोफॉर्म का अम्लीय हाइड्रोजन परमाणु एसीटोन के कार्बोनिल ऑक्सीजन परमाणु के साथ हाइड्रोजन बंध बनाता है, जिससे वाष्प दाब कम हो जाता है।",
-    "en": "The chloroform molecule forms a hydrogen bond with the carbonyl oxygen of acetone, strengthening intermolecular attraction and lowering vapour pressure."
-   }
-  },
-  {
-   "s": "che",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "hi": "विलयन में सभी घटकों के मोल भिन्नों का योग सदैव कितना होता है?",
-    "en": "What is the sum of the mole fractions of all components present in a solution?"
-   },
-   "o": {
-    "hi": [
-     "शून्य",
-     "एक",
-     "दस",
-     "सौ"
-    ],
-    "en": [
-     "Zero",
-     "One",
-     "Ten",
-     "Hundred"
-    ]
-   },
-   "sol": {
-    "hi": "प्रत्येक घटक का मोल भिन्न उसके मोल और कुल मोल का अनुपात होता है। इसलिए सभी घटकों के मोल भिन्नों का योग (x₁ + x₂ + ...) सदैव 1 होता है।",
-    "en": "Each component's mole fraction is the ratio of its moles to total moles in the solution, so the sum of all mole fractions is always equal to 1."
+    "hi": "T₁ = 327 + 273 = 600 K, T₂ = 27 + 273 = 300 K। दक्षता η = 1 − T₂/T₁ = 1 − 300/600 = 0.5। अतः कार्य W = η Q₁ = 0.5 × 1200 = 600 J।",
+    "en": "T₁ = 327 + 273 = 600 K and T₂ = 27 + 273 = 300 K. Efficiency η = 1 − T₂/T₁ = 1 − 300/600 = 0.5. Work done W = η Q₁ = 0.5 × 1200 = 600 J."
    }
   },
   {
@@ -809,26 +593,26 @@
    "d": "m",
    "a": 2,
    "q": {
-    "hi": "एथेनॉल (95% आयतन) और जल का स्थिरक्वाथी (एजियोट्रोपिक) मिश्रण किस प्रकार का एजियोट्रोप बनाता है?",
-    "en": "A mixture of approximately 95% ethanol and 5% water by volume forms which type of azeotrope?"
+    "hi": "एक कार्बनिक यौगिक में भार के अनुसार 40% कार्बन, 6.67% हाइड्रोजन और शेष ऑक्सीजन है। यदि इसका वाष्प घनत्व 90 हो, तो इसका अणुसूत्र क्या होगा?",
+    "en": "An organic compound contains 40% carbon, 6.67% hydrogen, and the rest oxygen by mass. If its vapour density is 90, what is its molecular formula?"
    },
    "o": {
     "hi": [
-     "अधिकतम क्वथनांकी एजियोट्रोप",
-     "आदर्श एजियोट्रोप",
-     "न्यूनतम क्वथनांकी एजियोट्रोप",
-     "असमिश्रणीय एजियोट्रोप"
+     "C₂H₄O₂",
+     "C₃H₆O₃",
+     "C₆H₁₂O₆",
+     "C₄H₈O₄"
     ],
     "en": [
-     "Maximum boiling azeotrope",
-     "Ideal azeotrope",
-     "Minimum boiling azeotrope",
-     "Immiscible azeotrope"
+     "C₂H₄O₂",
+     "C₃H₆O₃",
+     "C₆H₁₂O₆",
+     "C₄H₈O₄"
     ]
    },
    "sol": {
-    "hi": "एथेनॉल और जल राउल्ट के नियम से बड़ा धनात्मक विचलन दर्शाते हैं, इसलिए वे एक विशिष्ट संघटन पर न्यूनतम क्वथनांकी एजियोट्रोप बनाते हैं।",
-    "en": "Ethanol and water show a large positive deviation from Raoult's law, so at ~95% ethanol by volume they form a minimum boiling azeotrope."
+    "hi": "मोल अनुपात C : H : O = 40/12 : 6.67/1 : 53.33/16 = 3.33 : 6.67 : 3.33 = 1 : 2 : 1। मूलानुपाती सूत्र CH₂O (द्रव्यमान 30)। अणुभार = 2 × 90 = 180। n = 180/30 = 6, अतः अणुसूत्र C₆H₁₂O₆।",
+    "en": "Mole ratio C : H : O = 40/12 : 6.67/1 : 53.33/16 = 1 : 2 : 1, giving empirical formula CH₂O (mass 30). Molar mass = 2 × 90 = 180. Thus n = 180/30 = 6, so the molecular formula is C₆H₁₂O₆."
    }
   },
   {
@@ -836,107 +620,26 @@
    "d": "h",
    "a": 0,
    "q": {
-    "hi": "100 g जल में 18 g ग्लूकोज (मोलर द्रव्यमान 180 g/mol) घोला गया है। विलयन में ग्लूकोज का मोल भिन्न लगभग कितना होगा?",
-    "en": "18 g of glucose (molar mass 180 g/mol) is dissolved in 100 g of water (molar mass 18 g/mol). What is the approximate mole fraction of glucose in the solution?"
+    "hi": "0.5 M H₂SO₄ के 200 mL विलयन को पूर्णतः उदासीन करने के लिए 0.25 M NaOH विलयन के कितने आयतन की आवश्यकता होगी?",
+    "en": "What volume of 0.25 M NaOH solution is required to completely neutralise 200 mL of 0.5 M H₂SO₄ solution?"
    },
    "o": {
     "hi": [
-     "0.0177",
-     "0.1000",
-     "0.0825",
-     "0.0550"
+     "800 mL",
+     "400 mL",
+     "200 mL",
+     "1000 mL"
     ],
     "en": [
-     "0.0177",
-     "0.1000",
-     "0.0825",
-     "0.0550"
+     "800 mL",
+     "400 mL",
+     "200 mL",
+     "1000 mL"
     ]
    },
    "sol": {
-    "hi": "ग्लूकोज के मोल = 18/180 = 0.1 mol; जल के मोल = 100/18 ≈ 5.556 mol। मोल भिन्न = 0.1 / (0.1 + 5.556) ≈ 0.0177।",
-    "en": "Moles of glucose = 18/180 = 0.1 mol; moles of water = 100/18 ≈ 5.556 mol. Mole fraction of glucose = 0.1 / 5.656 ≈ 0.0177."
-   }
-  },
-  {
-   "s": "che",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "hi": "जलीय जीव ठंडे पानी में गर्म पानी की तुलना में अधिक आराम से क्यों रहते हैं?",
-    "en": "Why are aquatic species more comfortable in cold water than in warm water?"
-   },
-   "o": {
-    "hi": [
-     "ठंडे पानी का घनत्व कम होता है",
-     "गर्म पानी में लवण की मात्रा अधिक होती है",
-     "ठंडे पानी में प्रकाश अधिक पहुँचता है",
-     "ठंडे पानी में घुली ऑक्सीजन अधिक होती है"
-    ],
-    "en": [
-     "Cold water has lower density",
-     "Warm water contains more dissolved salt",
-     "Cold water transmits more light",
-     "Oxygen solubility is higher in cold water"
-    ]
-   },
-   "sol": {
-    "hi": "ताप बढ़ने पर द्रव में गैसों का हेनरी स्थिरांक K_H बढ़ता है और विलेयता घटती है। इसलिए ठंडे पानी में घुलित ऑक्सीजन की मात्रा अधिक रहती है।",
-    "en": "With increasing temperature, K_H for gases increases, decreasing gas solubility. Thus cold water holds more dissolved oxygen for aquatic life."
-   }
-  },
-  {
-   "s": "che",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "hi": "निम्नलिखित कथनों का मिलान करें:\n1. पीतल — (i) गैस में गैस का विलयन\n2. वायु — (ii) ठोस में ठोस का विलयन\n3. कपूर का नाइट्रोजन में — (iii) गैस में ठोस का विलयन\nसही मिलान विकल्प चुनें:",
-    "en": "Match the following types of solutions:\n1. Brass — (i) Gas in gas\n2. Air — (ii) Solid in solid\n3. Camphor in nitrogen — (iii) Solid in gas\nChoose the correct option:"
-   },
-   "o": {
-    "hi": [
-     "1-i, 2-ii, 3-iii",
-     "1-ii, 2-i, 3-iii",
-     "1-iii, 2-i, 3-ii",
-     "1-ii, 2-iii, 3-i"
-    ],
-    "en": [
-     "1-i, 2-ii, 3-iii",
-     "1-ii, 2-i, 3-iii",
-     "1-iii, 2-i, 3-ii",
-     "1-ii, 2-iii, 3-i"
-    ]
-   },
-   "sol": {
-    "hi": "पीतल तांबे और जस्ते की मिश्रधातु (ठोस में ठोस) है, वायु गैसों का मिश्रण (गैस में गैस) है, तथा नाइट्रोजन में कपूर गैस में ठोस का उदाहरण है।",
-    "en": "Brass is an alloy of copper and zinc (solid in solid), air is a mixture of gases (gas in gas), and camphor in nitrogen is a solid-in-gas solution."
-   }
-  },
-  {
-   "s": "che",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "68% नाइट्रिक अम्ल और 32% जल का मिश्रण (द्रव्यमान से) किस प्रकार का एजियोट्रोप है?",
-    "en": "A mixture of 68% nitric acid and 32% water by mass forms which type of azeotrope?"
-   },
-   "o": {
-    "hi": [
-     "न्यूनतम क्वथनांकी",
-     "आदर्श मिश्रण",
-     "अधिकतम क्वथनांकी",
-     "शून्य क्वथनांकी"
-    ],
-    "en": [
-     "Minimum boiling",
-     "Ideal mixture",
-     "Maximum boiling",
-     "Zero boiling"
-    ]
-   },
-   "sol": {
-    "hi": "नाइट्रिक अम्ल और जल के बीच प्रबल आकर्षण होने के कारण यह राउल्ट के नियम से ऋणात्मक विचलन दिखाता है और अधिकतम क्वथनांकी (393.5 K) एजियोट्रोप बनाता है।",
-    "en": "Nitric acid and water show large negative deviation from Raoult's law, forming a maximum boiling azeotrope boiling at 393.5 K."
+    "hi": "अभिक्रिया H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O में H₂SO₄ की क्षारकता 2 है। N₁V₁ = N₂V₂ ⇒ (2 × 0.5) × 200 = (1 × 0.25) × V₂ ⇒ V₂ = 200 / 0.25 = 800 mL।",
+    "en": "For H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, basicity of H₂SO₄ is 2. Using N₁V₁ = N₂V₂: (2 × 0.5) × 200 = (1 × 0.25) × V₂, so V₂ = 800 mL."
    }
   },
   {
@@ -944,80 +647,107 @@
    "d": "h",
    "a": 1,
    "q": {
-    "hi": "किसी तापमान पर दो वाष्पशील द्रवों A और B के शुद्ध वाष्प दाब क्रमशः 400 mm Hg और 600 mm Hg हैं। यदि एक आदर्श विलयन में A का मोल भिन्न 0.4 हो, तो विलयन का कुल वाष्प दाब कितना होगा?",
-    "en": "At a certain temperature, the vapour pressures of pure volatile liquids A and B are 400 mm Hg and 600 mm Hg, respectively. If the mole fraction of A in an ideal solution is 0.4, what is the total vapour pressure of the solution?"
+    "hi": "यदि 4 g H₂ की अभिक्रिया 16 g O₂ से कराई जाए, तो जल की अधिकतम कितनी मात्रा बनेगी और कौन-सा सीमांत अभिकर्मक होगा?",
+    "en": "If 4 g of H₂ reacts with 16 g of O₂, what is the maximum mass of water formed and which reactant is the limiting reagent?"
    },
    "o": {
     "hi": [
-     "480 mm Hg",
-     "520 mm Hg",
-     "500 mm Hg",
-     "560 mm Hg"
+     "36 g जल, H₂ सीमांत",
+     "18 g जल, O₂ सीमांत",
+     "18 g जल, H₂ सीमांत",
+     "20 g जल, O₂ सीमांत"
     ],
     "en": [
-     "480 mm Hg",
-     "520 mm Hg",
-     "500 mm Hg",
-     "560 mm Hg"
+     "36 g water, H₂ limiting",
+     "18 g water, O₂ limiting",
+     "18 g water, H₂ limiting",
+     "20 g water, O₂ limiting"
     ]
    },
    "sol": {
-    "hi": "x_B = 1 − 0.4 = 0.6। राउल्ट के नियम से P_total = x_A·P°_A + x_B·P°_B = (0.4 × 400) + (0.6 × 600) = 160 + 360 = 520 mm Hg।",
-    "en": "x_B = 1 − 0.4 = 0.6. By Raoult's law, P_total = (0.4 × 400) + (0.6 × 600) = 160 + 360 = 520 mm Hg."
+    "hi": "H₂ के मोल = 4/2 = 2 मोल; O₂ के मोल = 16/32 = 0.5 मोल। 2H₂ + O₂ → 2H₂O के अनुसार 0.5 मोल O₂ केवल 1 मोल H₂ से अभिक्रिया करेगा। अतः O₂ सीमांत अभिकर्मक है और 1 मोल जल = 18 g बनेगा।",
+    "en": "Moles of H₂ = 4/2 = 2; moles of O₂ = 16/32 = 0.5. By 2H₂ + O₂ → 2H₂O, 0.5 mol O₂ reacts with 1 mol H₂ to form 1 mol H₂O (18 g). Thus O₂ is the limiting reagent."
    }
   },
   {
    "s": "che",
    "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "प्रति मिलियन भाग (ppm) सांद्रता इकाई का उपयोग प्रायः किस स्थिति में किया जाता है?",
-    "en": "The concentration unit parts per million (ppm) is most commonly used when:"
-   },
-   "o": {
-    "hi": [
-     "विलेय अत्यल्प मात्रा में हो",
-     "विलेय बहुत अधिक मात्रा में हो",
-     "विलयन केवल ठोस अवस्था में हो",
-     "दोनों द्रव अमिश्रणीय हों"
-    ],
-    "en": [
-     "Solute is present in trace amounts",
-     "Solute is present in large excess",
-     "Solution is strictly in solid state",
-     "Both liquids are completely immiscible"
-    ]
-   },
-   "sol": {
-    "hi": "जब विलयन में विलेय की मात्रा अत्यंत सूक्ष्म (जैसे पीने के पानी में प्रदूषक या समुद्री जल में घुली ऑक्सीजन) हो, तो सांद्रता ppm में व्यक्त की जाती है।",
-    "en": "When a solute is present in trace quantities—such as pollutants in drinking water or dissolved oxygen in seawater—concentration is conveniently expressed in ppm."
-   }
-  },
-  {
-   "s": "che",
-   "d": "m",
    "a": 3,
    "q": {
-    "hi": "किसी ऊष्माशोषी विलेयन प्रक्रिया (Δ_sol H > 0) के लिए ताप बढ़ाने पर ठोस विलेय की द्रव में विलेयता पर क्या प्रभाव पड़ेगा?",
-    "en": "For a dissolution process that is endothermic (Δ_sol H > 0), what happens to the solubility of a solid in a liquid when temperature increases?"
+    "hi": "22.4 L CO₂ गैस में मानक ताप एवं दाब पर अणुओं की कुल संख्या कितनी होती है?",
+    "en": "What is the total number of molecules present in 22.4 L of CO₂ gas at STP?"
    },
    "o": {
     "hi": [
-     "विलेयता घट जाती है",
-     "विलेयता शून्य हो जाती है",
-     "विलेयता अपरिवर्तित रहती है",
-     "विलेयता बढ़ जाती है"
+     "3.011 × 10²³",
+     "1.204 × 10²⁴",
+     "6.022 × 10²²",
+     "6.022 × 10²³"
     ],
     "en": [
-     "Solubility decreases",
-     "Solubility becomes zero",
-     "Solubility remains unchanged",
-     "Solubility increases"
+     "3.011 × 10²³",
+     "1.204 × 10²⁴",
+     "6.022 × 10²²",
+     "6.022 × 10²³"
     ]
    },
    "sol": {
-    "hi": "ला-शातेलिए सिद्धांत के अनुसार ऊष्माशोषी प्रक्रिया में ताप बढ़ाने पर साम्य आगे की दिशा (विलेयन की ओर) में विस्थापित होता है, जिससे विलेयता बढ़ती है।",
-    "en": "By Le Chatelier's principle, increasing temperature shifts an endothermic dissolution equilibrium forward, thereby increasing solubility."
+    "hi": "मानक ताप एवं दाब पर 22.4 L किसी भी आदर्श गैस में 1 मोल होता है, जिसमें आवोगाद्रो संख्या 6.022 × 10²³ अणु होते हैं।",
+    "en": "At STP, 22.4 L of any ideal gas equals 1 mole, which contains Avogadro's number of molecules: 6.022 × 10²³."
+   }
+  },
+  {
+   "s": "che",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "3 M NaCl विलयन का घनत्व 1.25 g/mL है। इस विलयन की मोललता कितनी होगी? (NaCl का मोलर द्रव्यमान = 58.5 g/mol)",
+    "en": "The density of a 3 M NaCl solution is 1.25 g/mL. What is its molality? (Molar mass of NaCl = 58.5 g/mol)"
+   },
+   "o": {
+    "hi": [
+     "2.40 m",
+     "2.79 m",
+     "3.15 m",
+     "3.42 m"
+    ],
+    "en": [
+     "2.40 m",
+     "2.79 m",
+     "3.15 m",
+     "3.42 m"
+    ]
+   },
+   "sol": {
+    "hi": "1 L विलयन का द्रव्यमान = 1000 × 1.25 = 1250 g। NaCl का द्रव्यमान = 3 × 58.5 = 175.5 g। विलायक का द्रव्यमान = 1250 − 175.5 = 1074.5 g = 1.0745 kg। मोललता = 3 / 1.0745 ≈ 2.79 m।",
+    "en": "Mass of 1 L solution = 1000 × 1.25 = 1250 g. Mass of NaCl = 3 × 58.5 = 175.5 g. Mass of solvent = 1250 − 175.5 = 1074.5 g = 1.0745 kg. Molality = 3 / 1.0745 ≈ 2.79 m."
+   }
+  },
+  {
+   "s": "che",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "बोर मॉडल के अनुसार हाइड्रोजन परमाणु की दूसरी उत्तेजित अवस्था में इलेक्ट्रॉन की ऊर्जा कितनी होती है?",
+    "en": "According to the Bohr model, what is the energy of an electron in the second excited state of a hydrogen atom?"
+   },
+   "o": {
+    "hi": [
+     "−3.4 eV",
+     "−13.6 eV",
+     "−1.51 eV",
+     "−0.85 eV"
+    ],
+    "en": [
+     "−3.4 eV",
+     "−13.6 eV",
+     "−1.51 eV",
+     "−0.85 eV"
+    ]
+   },
+   "sol": {
+    "hi": "दूसरी उत्तेजित अवस्था का अर्थ n = 3 है। Eₙ = −13.6 / n² eV = −13.6 / 9 = −1.51 eV।",
+    "en": "The second excited state corresponds to n = 3. E₃ = −13.6 / 3² = −13.6 / 9 = −1.51 eV."
    }
   },
   {
@@ -1025,80 +755,26 @@
    "d": "m",
    "a": 0,
    "q": {
-    "hi": "क्या किसी द्विअंगी एजियोट्रोपिक मिश्रण के घटकों को प्रभाजी आसवन द्वारा अलग किया जा सकता है?",
-    "en": "Can the components of a binary azeotropic mixture be separated by fractional distillation?"
+    "hi": "4d कक्षक के लिए रेडियल नोड और कोणीय नोड की संख्या क्रमशः कितनी होती है?",
+    "en": "What are the numbers of radial nodes and angular nodes respectively for a 4d orbital?"
    },
    "o": {
     "hi": [
-     "नहीं, द्रव और वाष्प का संघटन समान होता है",
-     "हाँ, क्योंकि उनके क्वथनांक बहुत भिन्न होते हैं",
-     "हाँ, केवल उच्च दाब पर संभव है",
-     "नहीं, क्योंकि वे रासायनिक यौगिक बना लेते हैं"
+     "1 और 2",
+     "2 और 1",
+     "2 और 2",
+     "1 और 1"
     ],
     "en": [
-     "No, liquid and vapour have the same composition",
-     "Yes, because their boiling points differ widely",
-     "Yes, it works only at elevated pressure",
-     "No, because they form a chemical compound"
+     "1 and 2",
+     "2 and 1",
+     "2 and 2",
+     "1 and 1"
     ]
    },
    "sol": {
-    "hi": "स्थिरक्वाथी (एजियोट्रोप) मिश्रण एक नियत ताप पर उबलता है और उसकी द्रव व वाष्प अवस्था का संघटन समान रहता है। इसलिए इसे प्रभाजी आसवन से अलग नहीं किया जा सकता।",
-    "en": "An azeotrope boils at a constant temperature and has identical composition in both liquid and vapour phases, making separation by fractional distillation impossible."
-   }
-  },
-  {
-   "s": "che",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "hi": "मोलरता का SI/प्रचलित मात्रक क्या है?",
-    "en": "What is the commonly used unit of molarity?"
-   },
-   "o": {
-    "hi": [
-     "mol/kg",
-     "mol/L",
-     "g/L",
-     "eq/L"
-    ],
-    "en": [
-     "mol/kg",
-     "mol/L",
-     "g/L",
-     "eq/L"
-    ]
-   },
-   "sol": {
-    "hi": "मोलरता प्रति लीटर विलयन में घुले विलेय के मोलों की संख्या होती है, इसलिए इसका मात्रक mol/L (या M) होता है।",
-    "en": "Molarity is defined as the number of moles of solute per litre of solution, so its unit is mol/L (M)."
-   }
-  },
-  {
-   "s": "che",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "20% (w/w) जलीय KI विलयन में 100 g विलयन में विलायक जल का द्रव्यमान कितना है?",
-    "en": "In a 20% (w/w) aqueous solution of KI, what is the mass of solvent (water) present in 100 g of the solution?"
-   },
-   "o": {
-    "hi": [
-     "20 g",
-     "60 g",
-     "80 g",
-     "120 g"
-    ],
-    "en": [
-     "20 g",
-     "60 g",
-     "80 g",
-     "120 g"
-    ]
-   },
-   "sol": {
-    "hi": "20% (w/w) का अर्थ है 100 g विलयन में 20 g KI विलेय है। अतः जल का द्रव्यमान = 100 − 20 = 80 g होगा।",
-    "en": "A 20% (w/w) solution contains 20 g of solute KI in 100 g of solution, so the mass of water is 100 − 20 = 80 g."
+    "hi": "4d कक्षक के लिए n = 4, l = 2। रेडियल नोड = n − l − 1 = 4 − 2 − 1 = 1। कोणीय नोड = l = 2।",
+    "en": "For a 4d orbital, n = 4 and l = 2. Radial nodes = n − l − 1 = 4 − 2 − 1 = 1; angular nodes = l = 2."
    }
   },
   {
@@ -1106,53 +782,350 @@
    "d": "h",
    "a": 3,
    "q": {
-    "hi": "एथेनॉल में n-हेक्सेन जैसा अध्रुवीय द्रव मिलाने पर एथेनॉल अणुओं के बीच कुछ हाइड्रोजन बंध टूट जाते हैं। इसके कारण मिश्रण राउल्ट के नियम से किस प्रकार का विचलन प्रदर्शित करेगा?",
-    "en": "When a non-polar liquid like n-hexane is added to ethanol, it breaks some hydrogen bonds between ethanol molecules. What deviation from Raoult's law will this show?"
+    "hi": "निम्नलिखित क्वांटम संख्या समुच्चयों में से कौन-सा किसी परमाणु में इलेक्ट्रॉन के लिए संभव नहीं है?",
+    "en": "Which of the following sets of quantum numbers is NOT possible for an electron in an atom?"
    },
    "o": {
     "hi": [
-     "शून्य विचलन",
-     "ऋणात्मक विचलन",
-     "स्थिर विचलन",
-     "धनात्मक विचलन"
+     "n = 3, l = 2, m = −2, s = +1/2",
+     "n = 4, l = 0, m = 0, s = −1/2",
+     "n = 2, l = 1, m = +1, s = +1/2",
+     "n = 3, l = 2, m = −3, s = +1/2"
     ],
     "en": [
-     "Zero deviation",
-     "Negative deviation",
-     "Constant deviation",
-     "Positive deviation"
+     "n = 3, l = 2, m = −2, s = +1/2",
+     "n = 4, l = 0, m = 0, s = −1/2",
+     "n = 2, l = 1, m = +1, s = +1/2",
+     "n = 3, l = 2, m = −3, s = +1/2"
     ]
    },
    "sol": {
-    "hi": "हाइड्रोजन बंध टूटने से A–B आकर्षण, A–A और B–B की तुलना में कमजोर पड़ जाता है। इससे वाष्प दाब अपेक्षित मान से बढ़ जाता है और धनात्मक विचलन मिलता है।",
-    "en": "Disrupting hydrogen bonds makes A–B interactions weaker than A–A and B–B interactions, raising vapour pressure above Raoult's law predictions (positive deviation)."
+    "hi": "चुंबकीय क्वांटम संख्या m का मान −l से +l तक होता है। जब l = 2, तब m का मान −3 संभव नहीं है।",
+    "en": "The magnetic quantum number m can only range from −l to +l. For l = 2, m = −3 is impossible."
    }
   },
   {
-   "s": "bio",
-   "d": "e",
-   "a": 1,
+   "s": "che",
+   "d": "m",
+   "a": 2,
    "q": {
-    "hi": "एक प्रारूपिक आवृतबीजी परागकोश में कितनी पालियाँ और कितने लघुबीजाणुधानियाँ होती हैं?",
-    "en": "How many lobes and microsporangia are typically present in a dithecous angiosperm anther?"
+    "hi": "He⁺ आयन की प्रथम बोर कक्षा की त्रिज्या हाइड्रोजन की प्रथम बोर कक्षा की त्रिज्या 0.529 Å की तुलना में कितनी होगी?",
+    "en": "Compared to the first Bohr radius of hydrogen (0.529 Å), what is the radius of the first Bohr orbit of He⁺ ion?"
    },
    "o": {
     "hi": [
-     "एक पाली, दो लघुबीजाणुधानियाँ",
-     "दो पालियाँ, चार लघुबीजाणुधानियाँ",
-     "चार पालियाँ, चार लघुबीजाणुधानियाँ",
-     "दो पालियाँ, दो लघुबीजाणुधानियाँ"
+     "1.058 Å",
+     "0.529 Å",
+     "0.2645 Å",
+     "0.132 Å"
     ],
     "en": [
-     "One lobe, two microsporangia",
-     "Two lobes, four microsporangia",
-     "Four lobes, four microsporangia",
-     "Two lobes, two microsporangia"
+     "1.058 Å",
+     "0.529 Å",
+     "0.2645 Å",
+     "0.132 Å"
     ]
    },
    "sol": {
-    "hi": "एक द्विकोष्ठी आवृतबीजी परागकोश द्विपालित होता है और प्रत्येक पाली में दो कोष्ठ (थेका) होते हैं। अतः इसमें कुल चार लघुबीजाणुधानियाँ होती हैं।",
-    "en": "A typical dithecous angiosperm anther is bilobed, with two thecae (and two microsporangia) in each lobe, making four microsporangia in total."
+    "hi": "rₙ = 0.529 × (n² / Z) Å। He⁺ के लिए n = 1, Z = 2, अतः r₁ = 0.529 / 2 = 0.2645 Å।",
+    "en": "rₙ = 0.529 × (n² / Z) Å. For He⁺, n = 1 and Z = 2, so r₁ = 0.529 / 2 = 0.2645 Å."
+   }
+  },
+  {
+   "s": "che",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "हाइड्रोजन स्पेक्ट्रम की कौन-सी श्रेणी दृश्य क्षेत्र में दिखाई देती है?",
+    "en": "Which spectral series of the hydrogen atom lies in the visible region?"
+   },
+   "o": {
+    "hi": [
+     "लाइमन श्रेणी",
+     "बामर श्रेणी",
+     "पाश्चन श्रेणी",
+     "ब्रैकेट श्रेणी"
+    ],
+    "en": [
+     "Lyman series",
+     "Balmer series",
+     "Paschen series",
+     "Brackett series"
+    ]
+   },
+   "sol": {
+    "hi": "जब इलेक्ट्रॉन उच्च ऊर्जा स्तरों से n = 2 स्तर में लौटता है, तो बामर श्रेणी उत्पन्न होती है जो दृश्य प्रकाश क्षेत्र में पड़ती है।",
+    "en": "Transitions ending at n = 2 produce the Balmer series, whose wavelengths lie in the visible region of the electromagnetic spectrum."
+   }
+  },
+  {
+   "s": "che",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक 66 g द्रव्यमान की गेंद 10 m/s की चाल से गतिमान है। इसकी डी-ब्रोग्ली तरंगदैर्घ्य कितनी होगी? (h = 6.6 × 10⁻³⁴ J·s)",
+    "en": "A ball of mass 66 g moves with a speed of 10 m/s. What is its de Broglie wavelength? (h = 6.6 × 10⁻³⁴ J·s)"
+   },
+   "o": {
+    "hi": [
+     "1 × 10⁻³³ m",
+     "1 × 10⁻³⁴ m",
+     "1 × 10⁻³⁶ m",
+     "1 × 10⁻³² m"
+    ],
+    "en": [
+     "1 × 10⁻³³ m",
+     "1 × 10⁻³⁴ m",
+     "1 × 10⁻³⁶ m",
+     "1 × 10⁻³² m"
+    ]
+   },
+   "sol": {
+    "hi": "m = 66 g = 0.066 kg। λ = h / (mv) = (6.6 × 10⁻³⁴) / (0.066 × 10) = (6.6 × 10⁻³⁴) / 0.66 = 1 × 10⁻³³ m।",
+    "en": "Mass m = 66 g = 0.066 kg. λ = h / (mv) = (6.6 × 10⁻³⁴) / (0.066 × 10) = (6.6 × 10⁻³⁴) / 0.66 = 1 × 10⁻³³ m."
+   }
+  },
+  {
+   "s": "che",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "आर्सेनिक के साथ आवर्त सारणी के एक ही आवर्त में स्थित निम्नलिखित तत्वों की प्रथम आयनन एन्थैल्पी का सही बढ़ता क्रम क्या है?",
+    "en": "Which is the correct increasing order of first ionisation enthalpy for the following second-period elements?"
+   },
+   "o": {
+    "hi": [
+     "B < C < N < O",
+     "B < Be < O < N",
+     "Be < B < C < O",
+     "B < Be < C < O < N"
+    ],
+    "en": [
+     "B < C < N < O",
+     "B < Be < O < N",
+     "Be < B < C < O",
+     "B < Be < C < O < N"
+    ]
+   },
+   "sol": {
+    "hi": "पूर्णतः भरी हुई 2s² उपकोश के कारण Be की आयनन एन्थैल्पी B से अधिक होती है, तथा अर्ध-भरी 2p³ उपकोश के कारण N की आयनन एन्थैल्पी O से अधिक होती है।",
+    "en": "Due to the stable filled 2s² subshell, Be has higher IE₁ than B; due to the half-filled 2p³ subshell, N has higher IE₁ than O."
+   }
+  },
+  {
+   "s": "che",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "VSEPR सिद्धांत के अनुसार SF₄ अणु की आकृति और केंद्रीय सल्फर परमाणु का संकरण क्रमशः क्या है?",
+    "en": "According to VSEPR theory, what are the shape and central sulphur hybridisation of the SF₄ molecule respectively?"
+   },
+   "o": {
+    "hi": [
+     "चतुष्फलकीय, sp³",
+     "सी-सॉ, sp³d",
+     "वर्ग समतलीय, sp³d²",
+     "त्रिकोणीय पिरामिडी, sp³"
+    ],
+    "en": [
+     "Tetrahedral, sp³",
+     "See-saw, sp³d",
+     "Square planar, sp³d²",
+     "Trigonal pyramidal, sp³"
+    ]
+   },
+   "sol": {
+    "hi": "SF₄ में 4 बंध युग्म और 1 एकाकी युग्म होते हैं, जिससे कुल 5 इलेक्ट्रॉन युग्म (sp³d संकरण) बनते हैं और आकृति सी-सॉ होती है।",
+    "en": "SF₄ has 4 bond pairs and 1 lone pair (5 electron domains), giving sp³d hybridisation and a see-saw molecular geometry."
+   }
+  },
+  {
+   "s": "che",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "25°C पर 0.001 M Ba(OH)₂ विलयन का pH मान कितना होगा? (मान लें पूर्ण आयनन होता है; log 2 = 0.301)",
+    "en": "What is the pH of a 0.001 M Ba(OH)₂ solution at 25°C assuming complete dissociation? (log 2 = 0.301)"
+   },
+   "o": {
+    "hi": [
+     "11.30",
+     "11.00",
+     "10.70",
+     "2.70"
+    ],
+    "en": [
+     "11.30",
+     "11.00",
+     "10.70",
+     "2.70"
+    ]
+   },
+   "sol": {
+    "hi": "[OH⁻] = 2 × 0.001 = 2 × 10⁻³ M। pOH = −log(2 × 10⁻³) = 3 − 0.301 = 2.699। अतः pH = 14 − 2.699 ≈ 11.30।",
+    "en": "[OH⁻] = 2 × 0.001 = 2 × 10⁻³ M. pOH = 3 − log 2 = 3 − 0.301 = 2.699. Therefore, pH = 14 − 2.699 ≈ 11.30."
+   }
+  },
+  {
+   "s": "che",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "एक अभिक्रिया के लिए ΔH = −50 kJ/mol और ΔS = −100 J/(mol·K) है। किस ताप से ऊपर यह अभिक्रिया अस्वतः हो जाएगी?",
+    "en": "For a reaction, ΔH = −50 kJ/mol and ΔS = −100 J/(mol·K). Above what temperature does the reaction become non-spontaneous?"
+   },
+   "o": {
+    "hi": [
+     "250 K",
+     "400 K",
+     "500 K",
+     "600 K"
+    ],
+    "en": [
+     "250 K",
+     "400 K",
+     "500 K",
+     "600 K"
+    ]
+   },
+   "sol": {
+    "hi": "साम्य पर ΔG = ΔH − TΔS = 0 ⇒ T = ΔH / ΔS = (−50000 J/mol) / (−100 J/(mol·K)) = 500 K। इससे ऊपर ΔG > 0 होगा।",
+    "en": "At equilibrium, ΔG = ΔH − TΔS = 0, so T = ΔH / ΔS = (−50,000) / (−100) = 500 K. Above 500 K, ΔG becomes positive (non-spontaneous)."
+   }
+  },
+  {
+   "s": "che",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "प्रथम कोटि की अभिक्रिया के लिए 75% अभिक्रिया पूर्ण होने में लगने वाला समय अर्ध-आयु काल का कितना गुना होता है?",
+    "en": "For a first-order reaction, how many times the half-life is the time required for 75% completion?"
+   },
+   "o": {
+    "hi": [
+     "1.5 गुना",
+     "3 गुना",
+     "4 गुना",
+     "2 गुना"
+    ],
+    "en": [
+     "1.5 times",
+     "3 times",
+     "4 times",
+     "2 times"
+    ]
+   },
+   "sol": {
+    "hi": "प्रथम अर्ध-आयु में 50% और अगली अर्ध-आयु में शेष 50% का आधा (25%) पूर्ण होता है। कुल 50% + 25% = 75% में 2t₁/₂ समय लगता है।",
+    "en": "After 1 half-life 50% remains; after a 2nd half-life 25% remains (75% complete). Thus t₇₅% = 2t₁/₂."
+   }
+  },
+  {
+   "s": "che",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "10% Ca(NO₃)₂ के जलीय विलयन के लिए आदर्श व्यवहार मानने पर वाण्ट हॉफ गुणांक i का मान कितना होगा?",
+    "en": "Assuming complete dissociation in an ideal aqueous solution, what is the van 't Hoff factor i for Ca(NO₃)₂?"
+   },
+   "o": {
+    "hi": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "en": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ]
+   },
+   "sol": {
+    "hi": "Ca(NO₃)₂ जलीय विलयन में वियोजित होकर 1 Ca²⁺ आयन और 2 NO₃⁻ आयन देता है। कुल कण = 1 + 2 = 3, अतः i = 3।",
+    "en": "Ca(NO₃)₂ dissociates into one Ca²⁺ and two NO₃⁻ ions in water, producing 3 ions per formula unit (i = 3)."
+   }
+  },
+  {
+   "s": "che",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "क्लोरोफॉर्म को सिल्वर चूर्ण के साथ गर्म करने पर कौन-सा मुख्य उत्पाद प्राप्त होता है?",
+    "en": "Which major product is formed when chloroform is heated with silver powder?"
+   },
+   "o": {
+    "hi": [
+     "एसिटिलीन",
+     "मेथेन",
+     "एथिलीन",
+     "फॉस्जीन"
+    ],
+    "en": [
+     "Acetylene",
+     "Methane",
+     "Ethylene",
+     "Phosgene"
+    ]
+   },
+   "sol": {
+    "hi": "2CHCl₃ + 6Ag → HC≡CH + 6AgCl। क्लोरोफॉर्म सिल्वर चूर्ण के साथ गर्म होकर एथाइन या एसिटिलीन देता है।",
+    "en": "Heating chloroform with silver powder yields ethyne (acetylene): 2CHCl₃ + 6Ag → HC≡CH + 6AgCl."
+   }
+  },
+  {
+   "s": "che",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सी शर्करा एक अनअपचायक डाइसैकेराइड है?",
+    "en": "Which of the following sugars is a non-reducing disaccharide?"
+   },
+   "o": {
+    "hi": [
+     "माल्टोज",
+     "लैक्टोज",
+     "सुक्रोज",
+     "सेलोबायोज"
+    ],
+    "en": [
+     "Maltose",
+     "Lactose",
+     "Sucrose",
+     "Cellobiose"
+    ]
+   },
+   "sol": {
+    "hi": "सुक्रोज में ग्लूकोज का C1 और फ्रुक्टोज का C2 ग्लाइकोसाइडिक बंध में जुड़े होते हैं, जिससे कोई मुक्त एल्डिहाइड या कीटोन समूह शेष नहीं रहता।",
+    "en": "In sucrose, the reducing groups of both glucose (C1) and fructose (C2) are tied up in the glycosidic bond, making it non-reducing."
+   }
+  },
+  {
+   "s": "che",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "जब MnO₄⁻ आयन अम्लीय माध्यम में Mn²⁺ आयन में अपचयित होता है, तो 1 मोल MnO₄⁻ के पूर्ण अपचयन के लिए कितने फैराडे आवेश की आवश्यकता होती है?",
+    "en": "When MnO₄⁻ is reduced to Mn²⁺ in acidic medium, how many Faradays of charge are required for the complete reduction of 1 mole of MnO₄⁻?"
+   },
+   "o": {
+    "hi": [
+     "1 F",
+     "3 F",
+     "4 F",
+     "5 F"
+    ],
+    "en": [
+     "1 F",
+     "3 F",
+     "4 F",
+     "5 F"
+    ]
+   },
+   "sol": {
+    "hi": "Mn की ऑक्सीकरण संख्या +7 से घटकर +2 हो जाती है (परिवर्तन = 5)। अतः MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O के अनुसार 5 F आवेश आवश्यक है।",
+    "en": "The oxidation state of Mn changes from +7 to +2, a gain of 5 electrons per mole of MnO₄⁻, requiring 5 Faradays of charge."
    }
   },
   {
@@ -1160,53 +1133,26 @@
    "d": "e",
    "a": 0,
    "q": {
-    "hi": "परागकोश की सबसे भीतरी भित्ति परत कौन-सी है जो विकासशील परागकणों को पोषण प्रदान करती है?",
-    "en": "Which is the innermost wall layer of a microsporangium that nourishes developing pollen grains?"
+    "hi": "रॉबर्ट व्हिटेकर द्वारा प्रस्तावित पाँच जगत वर्गीकरण प्रणाली में निम्नलिखित में से कौन-सा लक्षण आधार के रूप में शामिल नहीं था?",
+    "en": "Which of the following criteria was NOT used by R. H. Whittaker in his five-kingdom classification?"
    },
    "o": {
     "hi": [
-     "टेपीटम",
-     "अंतस्थीसियम",
-     "मध्य परत",
-     "बाह्यत्वचा"
+     "गुणसूत्रों की संख्या",
+     "कोशिका संरचना",
+     "पोषण की विधि",
+     "प्रजनन प्रणाली"
     ],
     "en": [
-     "Tapetum",
-     "Endothecium",
-     "Middle layer",
-     "Epidermis"
+     "Chromosome number",
+     "Cell structure",
+     "Mode of nutrition",
+     "Mode of reproduction"
     ]
    },
    "sol": {
-    "hi": "टेपीटम परागकोश की सबसे भीतरी परत है जिसकी कोशिकाओं में सघन जीवद्रव्य और प्रायः एक से अधिक केंद्रक होते हैं। यह विकासशील परागकणों को पोषण देती है।",
-    "en": "The tapetum is the innermost wall layer whose dense, often multinucleated cells supply nourishment to developing pollen grains."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "परागकण का बाह्यचोल (एक्साइन) किस सर्वाधिक प्रतिरोधी कार्बनिक पदार्थ का बना होता है?",
-    "en": "The hard outer layer (exine) of a pollen grain is composed of which highly resistant organic material?"
-   },
-   "o": {
-    "hi": [
-     "सेल्यूलोज",
-     "पेक्टिन",
-     "काइटिन",
-     "स्पोरोपोलेनिन"
-    ],
-    "en": [
-     "Cellulose",
-     "Pectin",
-     "Chitin",
-     "Sporopollenin"
-    ]
-   },
-   "sol": {
-    "hi": "स्पोरोपोलेनिन अत्यंत प्रतिरोधी कार्बनिक पदार्थ है जो उच्च ताप, प्रबल अम्लों और क्षारों को सहन कर सकता है। कोई भी ज्ञात एंजाइम इसे विघटित नहीं कर पाता।",
-    "en": "Sporopollenin is one of the most resistant organic substances known; it withstands high temperatures, strong acids and alkalis, and no enzyme is known to degrade it."
+    "hi": "व्हिटेकर ने कोशिका संरचना, शरीर संगठन, पोषण की विधि, प्रजनन और जातिवृत्तीय संबंधों को आधार बनाया था, न कि गुणसूत्रों की संख्या को।",
+    "en": "Whittaker based his classification on cell structure, body organisation, mode of nutrition, reproduction, and phylogenetic relationships, not chromosome number."
    }
   },
   {
@@ -1214,431 +1160,53 @@
    "d": "m",
    "a": 2,
    "q": {
-    "hi": "लगभग 60% आवृतबीजी पादपों में परागकण किस कोशिकीय अवस्था में झड़ते हैं?",
-    "en": "In over 60% of angiosperms, pollen grains are shed at which cellular stage?"
+    "hi": "निम्नलिखित में से किस समूह के पादपों को 'पादप जगत का उभयचर' कहा जाता है क्योंकि वे लैंगिक जनन के लिए जल पर निर्भर रहते हैं?",
+    "en": "Which plant group is commonly called the 'amphibians of the plant kingdom' because they depend on water for sexual reproduction?"
    },
    "o": {
     "hi": [
-     "1-कोशिकीय अवस्था",
-     "4-कोशिकीय अवस्था",
-     "2-कोशिकीय अवस्था",
-     "3-कोशिकीय अवस्था"
+     "टेरिडोफाइटा",
+     "अनावृतबीजी",
+     "ब्रायोफाइटा",
+     "शैवाल"
     ],
     "en": [
-     "1-celled stage",
-     "4-celled stage",
-     "2-celled stage",
-     "3-celled stage"
+     "Pteridophyta",
+     "Gymnosperms",
+     "Bryophyta",
+     "Algae"
     ]
    },
    "sol": {
-    "hi": "लगभग 60% से अधिक आवृतबीजियों में परागकण 2-कोशिकीय अवस्था (एक कायिक कोशिका और एक जनन कोशिका) में मुक्त होते हैं।",
-    "en": "In over 60% of angiosperms, pollen grains are shed at the 2-celled stage consisting of one vegetative cell and one generative cell."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "hi": "परागकण का वह स्थान जहाँ स्पोरोपोलेनिन अनुपस्थित होता है और परागनलिका निकलती है, क्या कहलाता है?",
-    "en": "The prominent aperture on the exine of a pollen grain where sporopollenin is absent is called:"
-   },
-   "o": {
-    "hi": [
-     "हाइलम",
-     "जनन छिद्र",
-     "बीजांडद्वार",
-     "नाभिका"
-    ],
-    "en": [
-     "Hilum",
-     "Germ pore",
-     "Micropyle",
-     "Chalaza"
-    ]
-   },
-   "sol": {
-    "hi": "जनन छिद्र (जर्म पोर) वे स्थान हैं जहाँ बाह्यचोल में स्पोरोपोलेनिन नहीं होता। अंकुरण के समय परागनलिका इसी से बाहर निकलती है।",
-    "en": "Germ pores are apertures in the exine lacking sporopollenin, through which the pollen tube emerges during germination."
+    "hi": "ब्रायोफाइटा मिट्टी में जीवित रहते हैं, लेकिन उनके नर युग्मक (पुमणु) को निषेचन हेतु अंडे तक पहुँचने के लिए जल की आवश्यकता होती है।",
+    "en": "Bryophytes live on soil but require water for the movement of flagellated male gametes to reach the egg during fertilisation."
    }
   },
   {
    "s": "bio",
    "d": "h",
-   "a": 0,
-   "q": {
-    "hi": "एक आवृतबीजी पादप में 200 परागकण बनाने के लिए लघुबीजाणु मातृ कोशिकाओं में कितने अर्धसूत्री विभाजनों की आवश्यकता होगी?",
-    "en": "How many meiotic divisions of microspore mother cells are required to produce 200 pollen grains in an angiosperm?"
-   },
-   "o": {
-    "hi": [
-     "50",
-     "100",
-     "200",
-     "400"
-    ],
-    "en": [
-     "50",
-     "100",
-     "200",
-     "400"
-    ]
-   },
-   "sol": {
-    "hi": "प्रत्येक लघुबीजाणु मातृ कोशिका (2n) एक अर्धसूत्री विभाजन से 4 अगुणित परागकण बनाती है। अतः 200 परागकण बनाने के लिए 200 ÷ 4 = 50 अर्धसूत्री विभाजन चाहिए।",
-    "en": "Each microspore mother cell undergoes one meiotic division to yield 4 microspores (pollen grains). Thus 200 / 4 = 50 meiotic divisions are required."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "आवृतबीजियों का सामान्य 7-कोशिकीय और 8-केंद्रकीय भ्रूणकोश (मोनोस्पोरिक) किस प्रकार का होता है?",
-    "en": "What is the cellular and nuclear composition of a typical mature angiosperm embryo sac?"
-   },
-   "o": {
-    "hi": [
-     "8-कोशिकीय, 7-केंद्रकीय",
-     "8-कोशिकीय, 8-केंद्रकीय",
-     "7-कोशिकीय, 7-केंद्रकीय",
-     "7-कोशिकीय, 8-केंद्रकीय"
-    ],
-    "en": [
-     "8-celled, 7-nucleate",
-     "8-celled, 8-nucleate",
-     "7-celled, 7-nucleate",
-     "7-celled, 8-nucleate"
-    ]
-   },
-   "sol": {
-    "hi": "परिपक्व भ्रूणकोश में 3 प्रतिव्यासांत कोशिकाएँ, 1 अंड कोशिका, 2 सहायक कोशिकाएँ और 1 केंद्रीय कोशिका (2 ध्रुवीय केंद्रक सहित) होती हैं। इस प्रकार यह 7-कोशिकीय और 8-केंद्रकीय होता है।",
-    "en": "A mature embryo sac has 3 antipodals, 1 egg cell, 2 synergids, and 1 central cell containing 2 polar nuclei—making it 7-celled and 8-nucleate."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "पार्थेनियम (गाजर घास) किस कारण से मानव स्वास्थ्य के लिए गंभीर समस्या बन गया है?",
-    "en": "Parthenium (carrot grass), which entered India as a contaminant with imported wheat, is well known for causing:"
-   },
-   "o": {
-    "hi": [
-     "जल का यूट्रोफिकेशन",
-     "मृदा का लवणीकरण",
-     "पराग एलर्जी एवं दमा",
-     "कीटों की अतिवृद्धि"
-    ],
-    "en": [
-     "Eutrophication of water",
-     "Salinisation of soil",
-     "Pollen allergy and asthma",
-     "Rapid insect outbreaks"
-    ]
-   },
-   "sol": {
-    "hi": "गाजर घास (पार्थेनियम) भारत में आयातित गेहूँ के साथ आई और इसके परागकण अनेक लोगों में गंभीर एलर्जी, दमा तथा श्वसन विकार उत्पन्न करते हैं।",
-    "en": "Parthenium (carrot grass) is ubiquitous in India and its pollen causes chronic pollen allergies and respiratory disorders such as asthma."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "m",
    "a": 1,
    "q": {
-    "hi": "बीजांड के अंदर वह स्थान जहाँ बीजांडवृंत (फ्यूनिकल) बीजांडकाय से जुड़ता है, क्या कहलाता है?",
-    "en": "The region on an ovule where the body of the ovule fuses with the funicle is called:"
+    "hi": "फ्यूनेरिया और स्फैगनम के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इनमें प्रमुख अवस्था युग्मकोद्भिद होती है।\n2. बीजाणुद्भिद स्वतंत्र रूप से जीवित रहता है और युग्मकोद्भिद पर निर्भर नहीं होता।\n3. स्फैगनम से प्राप्त पीट का उपयोग ईंधन और पैकिंग सामग्री के रूप में होता है।\nउपरोक्त में से कौन-से कथन सही हैं?",
+    "en": "Consider the following statements regarding Funaria and Sphagnum:\n1. The dominant phase in their life cycle is the gametophyte.\n2. The sporophyte is completely free-living and independent of the gametophyte.\n3. Peat obtained from Sphagnum is used as fuel and packing material.\nWhich of the statements given above are correct?"
    },
    "o": {
     "hi": [
-     "बीजांडद्वार",
-     "नाभिका",
-     "निभाग",
-     "अध्यावरण"
+     "केवल 1 और 2",
+     "केवल 1 और 3",
+     "केवल 2 और 3",
+     "1, 2 और 3"
     ],
     "en": [
-     "Micropyle",
-     "Hilum",
-     "Chalaza",
-     "Integument"
+     "1 and 2 only",
+     "1 and 3 only",
+     "2 and 3 only",
+     "1, 2 and 3"
     ]
    },
    "sol": {
-    "hi": "नाभिका (हाइलम) बीजांड और बीजांडवृंत के बीच का संधि बिंदु होता है। निभाग इसका आधारीय भाग है।",
-    "en": "The hilum represents the junction between the ovule and the funicle, whereas the chalaza is the basal part of the ovule."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "चावल और गेहूँ जैसे अनाजों के परागकण झड़ने के बाद कितने समय तक जीवनक्षम (वायेबल) रहते हैं?",
-    "en": "Approximately how long do pollen grains of cereals like rice and wheat remain viable after being shed?"
-   },
-   "o": {
-    "hi": [
-     "लगभग 30 मिनट",
-     "लगभग 1 सप्ताह",
-     "लगभग 1 महीना",
-     "लगभग 6 महीने"
-    ],
-    "en": [
-     "About 30 minutes",
-     "About 1 week",
-     "About 1 month",
-     "About 6 months"
-    ]
-   },
-   "sol": {
-    "hi": "अनाजों (जैसे चावल और गेहूँ) के परागकण मुक्त होने के लगभग 30 मिनट के भीतर अपनी जीवनक्षमता खो देते हैं।",
-    "en": "In cereals such as rice and wheat, pollen grains lose their viability within about 30 minutes of their release."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "h",
-   "a": 3,
-   "q": {
-    "hi": "अधिकांश आवृतबीजियों में चार गुरुबीजाणुओं में से कितने गुरुबीजाणु क्रियाशील रहते हैं और भ्रूणकोश बनाते हैं?",
-    "en": "In most flowering plants, out of the four megaspores formed by meiosis, how many remain functional to form the embryo sac?"
-   },
-   "o": {
-    "hi": [
-     "सभी चार",
-     "तीन",
-     "दो",
-     "केवल एक"
-    ],
-    "en": [
-     "All four",
-     "Three",
-     "Two",
-     "Only one"
-    ]
-   },
-   "sol": {
-    "hi": "अधिकांश आवृतबीजियों में गुरुबीजाणुजनन के बाद 3 गुरुबीजाणु नष्ट हो जाते हैं और केवल एक (प्रायः निभागी छोर वाला) क्रियाशील होकर भ्रूणकोश बनाता है।",
-    "en": "In the majority of angiosperms, three of the four megaspores degenerate and only one (usually chalazal) develops into the female gametophyte (embryo sac)."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "परागकोश की भित्ति की कौन-सी परत परागकोश के स्फुटन (फटने) में मुख्य भूमिका निभाती है?",
-    "en": "Which wall layer of the anther plays the primary role in dehiscence (splitting open) to release pollen grains?"
-   },
-   "o": {
-    "hi": [
-     "टेपीटम",
-     "बीजांडकाय",
-     "अंतस्थीसियम",
-     "भ्रूणकोश"
-    ],
-    "en": [
-     "Tapetum",
-     "Nucellus",
-     "Endothecium",
-     "Embryo sac"
-    ]
-   },
-   "sol": {
-    "hi": "अंतस्थीसियम (एंडोथीसियम) की कोशिकाओं में रेशेदार मोटाई होती है, जो आर्द्रताग्राही स्वभाव के कारण परागकोश के स्फुटन में मदद करती है।",
-    "en": "The endothecium has fibrous thickenings that help in the dehiscence of the anther to release pollen grains."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "hi": "सहायक कोशिकाओं (सिनर्जिड) में स्थित तंतुरूप समुच्चय (फिलीफॉर्म उपकरण) का मुख्य कार्य क्या है?",
-    "en": "What is the main function of the filiform apparatus present at the micropylar tip of synergids?"
-   },
-   "o": {
-    "hi": [
-     "भ्रूणकोश की रक्षा करना",
-     "परागनलिका को मार्ग दिखाना",
-     "परागकण का निर्माण करना",
-     "बीज का आवरण बनाना"
-    ],
-    "en": [
-     "Protect the embryo sac",
-     "Guide the pollen tube",
-     "Produce pollen grains",
-     "Form the seed coat"
-    ]
-   },
-   "sol": {
-    "hi": "तंतुरूप समुच्चय बीजांडद्वारी छोर पर स्थित विशेष कोशिका भित्ति स्थूलन है जो परागनलिका को सहायक कोशिका में प्रवेश करने का मार्गदर्शन करता है।",
-    "en": "The filiform apparatus consists of cellular thickenings at the micropylar tip that guide pollen tubes into the synergids."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "परागकणों का लंबे समय तक भंडारण द्रव नाइट्रोजन में किस तापमान पर किया जाता है?",
-    "en": "Pollen banks store pollen grains for years in liquid nitrogen at what temperature?"
-   },
-   "o": {
-    "hi": [
-     "−196 °C",
-     "−40 °C",
-     "0 °C",
-     "−10 °C"
-    ],
-    "en": [
-     "−196 °C",
-     "−40 °C",
-     "0 °C",
-     "−10 °C"
-    ]
-   },
-   "sol": {
-    "hi": "द्रव नाइट्रोजन का तापमान −196 °C होता है। इस तापमान पर परागकणों को वर्षों तक सुरक्षित रखकर फसल प्रजनन में उपयोग किया जाता है।",
-    "en": "Liquid nitrogen maintains a temperature of −196 °C, allowing pollen grains to be cryopreserved for years in pollen banks."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "कथन I: परागकण की जनन कोशिका छोटी और तर्कुरूपी होती है।\nकथन II: कायिक कोशिका में अनियमित आकार का बड़ा केंद्रक और प्रचुर खाद्य भंडार होता है।\nसही विकल्प चुनें:",
-    "en": "Statement I: The generative cell of a pollen grain is small and spindle-shaped.\nStatement II: The vegetative cell has abundant food reserve and a large irregularly shaped nucleus.\nChoose the correct option:"
-   },
-   "o": {
-    "hi": [
-     "केवल कथन I सही है",
-     "केवल कथन II सही है",
-     "दोनों कथन गलत हैं",
-     "दोनों कथन सही हैं"
-    ],
-    "en": [
-     "Only Statement I is correct",
-     "Only Statement II is correct",
-     "Both statements are incorrect",
-     "Both statements are correct"
-    ]
-   },
-   "sol": {
-    "hi": "कायिक कोशिका बड़ी होती है और खाद्य संचित रखती है। जनन कोशिका छोटी, तर्कुरूपी होती है तथा कायिक कोशिका के जीवद्रव्य में तैरती है। अतः दोनों कथन सत्य हैं।",
-    "en": "The vegetative cell is larger with abundant food reserve and an irregular nucleus, while the generative cell is small and spindle-shaped floating in its cytoplasm. Both statements are correct."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "h",
-   "a": 2,
-   "q": {
-    "hi": "अंडप के संदर्भ में 'बहुअंडपी, युक्तांडपी' (मल्टीकार्पेलरी, सिनकार्पस) जायांग का सही उदाहरण कौन-सा है?",
-    "en": "Which plant is the classic NCERT example of a multicarpellary, syncarpous pistil?"
-   },
-   "o": {
-    "hi": [
-     "माइकेलिया",
-     "कमल",
-     "पैपावर",
-     "मटर"
-    ],
-    "en": [
-     "Michelia",
-     "Lotus",
-     "Papaver",
-     "Pea"
-    ]
-   },
-   "sol": {
-    "hi": "पैपावर (पोस्ता) में अनेक अंडप आपस में जुड़े (युक्तांडपी) होते हैं, जबकि माइकेलिया में बहुअंडपी, वियुक्तांडपी जायांग पाया जाता है।",
-    "en": "Papaver (poppy) has a multicarpellary, syncarpous (fused carpels) pistil, whereas Michelia has an apocarpous (free carpels) pistil."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "hi": "परागकण का अंतःचोल (इंटाइन) मुख्य रूप से किन पदार्थों का बना होता है?",
-    "en": "The thin and continuous inner wall layer (intine) of a pollen grain is primarily made of:"
-   },
-   "o": {
-    "hi": [
-     "स्पोरोपोलेनिन और लिग्निन",
-     "सेल्यूलोज और पेक्टिन",
-     "काइटिन और प्रोटीन",
-     "सुबेरिन और वसा"
-    ],
-    "en": [
-     "Sporopollenin and lignin",
-     "Cellulose and pectin",
-     "Chitin and protein",
-     "Suberin and lipids"
-    ]
-   },
-   "sol": {
-    "hi": "परागकण की भीतरी सतत व पतली परत अंतःचोल (इंटाइन) कहलाती है और यह सेल्यूलोज तथा पेक्टिन से बनी होती है।",
-    "en": "The intine is a thin, continuous inner wall of the pollen grain composed of cellulose and pectin."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "परागकोश से परागकणों के झड़ने के बाद वर्तिकाग्र तक पहुँचने से पहले बीजांड के भीतर किस कोशिका में प्रचुर संचित भोजन पाया जाता है?",
-    "en": "Inside an ovule, the mass of cells enclosed within the integuments that contains abundant reserve food materials is called:"
-   },
-   "o": {
-    "hi": [
-     "बीजांडकाय",
-     "बीजांडवृंत",
-     "बाह्यचोल",
-     "परागण नलिका"
-    ],
-    "en": [
-     "Nucellus",
-     "Funicle",
-     "Exine",
-     "Pollen tube"
-    ]
-   },
-   "sol": {
-    "hi": "अध्यावरणों के भीतर स्थित कोशिकाओं का समूह बीजांडकाय (न्यूसेलस) कहलाता है। इसकी कोशिकाओं में प्रचुर आरक्षित खाद्य पदार्थ होते हैं।",
-    "en": "Enclosed within the integuments is a mass of cells called the nucellus, whose cells are rich in reserve food materials."
-   }
-  },
-  {
-   "s": "bio",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "पुंकेसर का समीपस्थ (प्रॉक्सिमल) सिरा पुष्प के किस भाग से जुड़ा होता है?",
-    "en": "The proximal end of the filament of a stamen is attached to which part of the flower?"
-   },
-   "o": {
-    "hi": [
-     "वर्तिकाग्र या अंडाशय",
-     "परागकोश या दलपुंज",
-     "पुष्पासन या दलपुंज",
-     "बाह्यदल या बीजांड"
-    ],
-    "en": [
-     "Stigma or ovary",
-     "Anther or petal",
-     "Thalamus or petal",
-     "Sepal or ovule"
-    ]
-   },
-   "sol": {
-    "hi": "तंतु (फिलामेंट) का समीपस्थ सिरा पुष्पासन (थैलेमस) या पुष्प की पंखुड़ी (दलपुंज) से जुड़ा होता है।",
-    "en": "The proximal end of the stamen's filament is attached to the thalamus or the petal of the flower."
+    "hi": "मॉस (ब्रायोफाइटा) में बीजाणुद्भिद पोषण के लिए युग्मकोद्भिद पर आश्रित होता है, स्वतंत्र नहीं। अतः कथन 1 और 3 ही सही हैं।",
+    "en": "In bryophytes (mosses), the sporophyte is attached to and dependent on the photosynthetic gametophyte for nourishment. Thus only statements 1 and 3 are correct."
    }
   },
   {
@@ -1646,53 +1214,620 @@
    "d": "h",
    "a": 3,
    "q": {
-    "hi": "एक बीजांड में ध्रुवीय केंद्रक किस कोशिका में स्थित होते हैं?",
-    "en": "Where are the two polar nuclei located in a mature angiosperm embryo sac?"
+    "hi": "जंतु जगत के संघों और उनकी विशिष्ट संरचनाओं का सही मिलान कीजिए:\n1. टीनोफोरा — (P) दंशकोरक\n2. नाइडेरिया — (Q) कंघी पट्टिकाएँ\n3. प्लेटीहेल्मिन्थीज़ — (R) ज्वाला कोशिकाएँ\n4. एनेलिडा — (S) वृक्कक",
+    "en": "Match the animal phyla with their characteristic structures:\n1. Ctenophora — (P) Cnidoblasts\n2. Cnidaria — (Q) Comb plates\n3. Platyhelminthes — (R) Flame cells\n4. Annelida — (S) Nephridia"
    },
    "o": {
     "hi": [
-     "अंड उपकरण में",
-     "प्रतिव्यासांत कोशिकाओं में",
-     "सहायक कोशिकाओं में",
-     "केंद्रीय कोशिका में"
+     "1-P, 2-Q, 3-R, 4-S",
+     "1-Q, 2-P, 3-S, 4-R",
+     "1-R, 2-P, 3-Q, 4-S",
+     "1-Q, 2-P, 3-R, 4-S"
     ],
     "en": [
-     "In the egg apparatus",
-     "In the antipodal cells",
-     "In the synergids",
-     "In the central cell"
+     "1-P, 2-Q, 3-R, 4-S",
+     "1-Q, 2-P, 3-S, 4-R",
+     "1-R, 2-P, 3-Q, 4-S",
+     "1-Q, 2-P, 3-R, 4-S"
     ]
    },
    "sol": {
-    "hi": "भ्रूणकोश की बड़ी केंद्रीय कोशिका के मध्य में अंड उपकरण के ठीक नीचे दो ध्रुवीय केंद्रक स्थित होते हैं।",
-    "en": "The two polar nuclei are located below the egg apparatus inside the large central cell of the embryo sac."
+    "hi": "टीनोफोरा में चलन हेतु 8 कंघी पट्टिकाएँ, नाइडेरिया में दंशकोरक, प्लेटीहेल्मिन्थीज़ में उत्सर्जन हेतु ज्वाला कोशिकाएँ और एनेलिडा में वृक्कक होते हैं।",
+    "en": "Ctenophora bears comb plates, Cnidaria has cnidoblasts, Platyhelminthes uses flame cells for osmoregulation/excretion, and Annelida uses nephridia."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "कवक की कौन-सी श्रेणी में लैंगिक बीजाणुओं को बहिर्जात रूप से बैसीडियम पर उत्पन्न किया जाता है?",
+    "en": "In which class of fungi are sexual spores produced exogenously on the basidium?"
+   },
+   "o": {
+    "hi": [
+     "बैसीडियोमाइसिटीज",
+     "एस्कोमाइसिटीज",
+     "फाइकोमाइसिटीज",
+     "ड्यूटेरोमाइसिटीज"
+    ],
+    "en": [
+     "Basidiomycetes",
+     "Ascomycetes",
+     "Phycomycetes",
+     "Deuteromycetes"
+    ]
+   },
+   "sol": {
+    "hi": "बैसीडियोमाइसिटीज (जैसे मशरूम, पक्सीनिया) में बैसीडियोस्पोर्स बैसीडियम के ऊपर बाहर की ओर बनते हैं, जबकि एस्कोस्पोर्स अंदर बनते हैं।",
+    "en": "In Basidiomycetes (e.g. Agaricus, Puccinia), basidiospores are produced exogenously on the basidium, unlike endogenous ascospores in Ascomycetes."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-से जीव में 'खुला परिसंचरण तंत्र' और 'अपूर्ण/वास्तविक देहगुहा हीमोसील' पाया जाता है?",
+    "en": "Which group of animals characteristically possesses an open circulatory system with a haemocoel?"
+   },
+   "o": {
+    "hi": [
+     "एनेलिडा",
+     "आर्थ्रोपोडा",
+     "सिफैलोपोडा",
+     "कशेरुकी"
+    ],
+    "en": [
+     "Annelida",
+     "Arthropoda",
+     "Cephalopoda",
+     "Vertebrata"
+    ]
+   },
+   "sol": {
+    "hi": "आर्थ्रोपोडा (जैसे कॉकरोच) में रक्त खुले स्थान (हीमोसील) में बहता है और अंग सीधे रक्त में डूबे रहते हैं।",
+    "en": "Arthropods possess an open circulatory system where blood (haemolymph) flows freely through body cavities called the haemocoel."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "पुष्प सूत्र ⊕ ⚥ K(5) C(5) A5 G(2) (अधोवर्ती नहीं, ऊर्ध्ववर्ती अंडाशय) निम्नलिखित में से किस कुल की विशेषता है?",
+    "en": "The floral formula ⊕ ⚥ K(5) C(5) A5 G(2) (with superior ovary and epipetalous stamens) is characteristic of which family?"
+   },
+   "o": {
+    "hi": [
+     "फैबेसी",
+     "लिलिएसी",
+     "सोलेनेसी",
+     "ब्रैसिकेसी"
+    ],
+    "en": [
+     "Fabaceae",
+     "Liliaceae",
+     "Solanaceae",
+     "Brassicaceae"
+    ]
+   },
+   "sol": {
+    "hi": "सोलेनेसी (आलू कुल) में त्रिज्यासममित द्विलिंगी पुष्प, संयुक्त 5 बाह्यदल व 5 दल, 5 दललग्न पुंकेसर तथा द्विवर्तिनी ऊर्ध्ववर्ती अंडाशय पाया जाता है।",
+    "en": "Solanaceae features actinomorphic bisexual flowers, 5 fused sepals, 5 fused petals, 5 epipetalous stamens, and a bicarpellary syncarpous superior ovary."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "जब किसी द्विबीजपत्री तने में द्वितीयक वृद्धि होती है, तो निम्नलिखित में से कौन-सा ऊतक सक्रिय रूप से बाहर की ओर काग (कॉर्क) और अंदर की ओर द्वितीयक वल्कुट बनाता है?",
+    "en": "During secondary growth in a dicot stem, which tissue actively cuts off cork externally and secondary cortex internally?"
+   },
+   "o": {
+    "hi": [
+     "संवहन कैंबियम",
+     "परिरंभ",
+     "अंतस्त्वचा",
+     "कागजने (कॉर्क कैंबियम)"
+    ],
+    "en": [
+     "Vascular cambium",
+     "Pericycle",
+     "Endodermis",
+     "Phellogen (cork cambium)"
+    ]
+   },
+   "sol": {
+    "hi": "कॉर्क कैंबियम (फेलोजेन) बाहर की ओर फेलम (कॉर्क) और भीतर की ओर फेलोडर्म (द्वितीयक वल्कुट) का निर्माण करता है।",
+    "en": "Phellogen (cork cambium) differentiates to form phellem (cork) on the outer side and phelloderm (secondary cortex) on the inner side."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एकबीजपत्री जड़ों की शारीरिक रचना में द्विबीजपत्री जड़ों की तुलना में निम्नलिखित में से कौन-सा अंतर सही है?",
+    "en": "Which anatomical difference correctly distinguishes a monocot root from a dicot root?"
+   },
+   "o": {
+    "hi": [
+     "एकबीजपत्री जड़ में बहुजाइलम (6 से अधिक) बंडल और बड़ा सुविकसित मज्जा होता है",
+     "एकबीजपत्री जड़ में कैस्पेरियन पट्टियाँ अनुपस्थित होती हैं",
+     "द्विबीजपत्री जड़ में द्वितीयक वृद्धि नहीं होती",
+     "एकबीजपत्री जड़ में संवहन बंडल संयुक्त और संपार्श्विक होते हैं"
+    ],
+    "en": [
+     "Monocot root has polyarch xylem (more than 6 bundles) and a large well-developed pith",
+     "Casparian strips are absent in monocot roots",
+     "Secondary growth does not occur in dicot roots",
+     "Vascular bundles are conjoint and collateral in monocot roots"
+    ]
+   },
+   "sol": {
+    "hi": "एकबीजपत्री जड़ में सामान्यतः छह से अधिक जाइलम बंडल (बहुआदिदारुक) होते हैं और मज्जा बड़ा तथा सुविकसित होता है, जबकि द्विबीजपत्री जड़ में 2-4 बंडल व छोटा मज्जा होता है।",
+    "en": "Monocot roots typically show polyarch xylem (usually more than six bundles) and a large pith, whereas dicot roots have 2–4 xylem bundles and a small pith."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "मनुष्य के शरीर में श्वासनली और अंडवाहिनी की आंतरिक सतह किस प्रकार के उपकला ऊतक से आस्तरित होती है?",
+    "en": "The inner lining of the bronchioles and fallopian tubes in humans is lined by which type of epithelial tissue?"
+   },
+   "o": {
+    "hi": [
+     "शल्की उपकला",
+     "पक्ष्माभी उपकला",
+     "ग्रंथिल उपकला",
+     "संक्रमणी उपकला"
+    ],
+    "en": [
+     "Squamous epithelium",
+     "Ciliated epithelium",
+     "Glandular epithelium",
+     "Transitional epithelium"
+    ]
+   },
+   "sol": {
+    "hi": "पक्ष्माभी उपकला में मौजूद पक्ष्माभ (सीलिया) श्लेष्म या अंडाणु को एक निश्चित दिशा में आगे बढ़ाने में सहायता करते हैं।",
+    "en": "Ciliated epithelium bears cilia that beat rhythmically to propel particles or mucus in a specific direction along bronchioles and fallopian tubes."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "अदरक और हल्दी जैसे पौधों में भोजन संग्रहण हेतु पाया जाने वाला भूमिगत तना क्या कहलाता है?",
+    "en": "What is the underground modified stem storing food in ginger and turmeric called?"
+   },
+   "o": {
+    "hi": [
+     "कंद",
+     "शल्ककंद",
+     "प्रकंद",
+     "घनकंद"
+    ],
+    "en": [
+     "Tuber",
+     "Bulb",
+     "Rhizome",
+     "Corm"
+    ]
+   },
+   "sol": {
+    "hi": "अदरक और हल्दी में क्षैतिज रूप से भूमिगत बढ़ने वाला मोटा तना प्रकंद कहलाता है।",
+    "en": "Ginger and turmeric possess horizontally growing, fleshy underground stems known as rhizomes."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "मक्का के दाने में स्थित ढाल के आकार का एकमात्र बीजपत्र क्या कहलाता है?",
+    "en": "What is the single, large, shield-shaped cotyledon present in a maize grain called?"
+   },
+   "o": {
+    "hi": [
+     "प्रांकुरचोल",
+     "मूलांकुरचोल",
+     "एलेरोन परत",
+     "स्कूटेलम"
+    ],
+    "en": [
+     "Coleoptile",
+     "Coleorhiza",
+     "Aleurone layer",
+     "Scutellum"
+    ]
+   },
+   "sol": {
+    "hi": "एकबीजपत्री भ्रूण (जैसे मक्का, गेहूँ) में स्थित एकमात्र ढालनुमा बीजपत्र को स्कूटेलम कहा जाता है।",
+    "en": "In monocot embryos such as maize, the single large, shield-shaped cotyledon is termed the scutellum."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित में से किस कोशिकांग में अपना स्वयं का वृत्ताकार DNA और 70S राइबोसोम दोनों उपस्थित होते हैं?",
+    "en": "Which pair of eukaryotic cell organelles both contain their own circular DNA and 70S ribosomes?"
+   },
+   "o": {
+    "hi": [
+     "माइटोकॉन्ड्रिया और हरितलवक",
+     "गॉल्जीकाय और लाइसोसोम",
+     "एंडोप्लाज्मिक रेटिकुलम और परऑक्सीसोम",
+     "केंद्रक और राइबोसोम"
+    ],
+    "en": [
+     "Mitochondria and chloroplasts",
+     "Golgi apparatus and lysosomes",
+     "Endoplasmic reticulum and peroxisomes",
+     "Nucleus and ribosomes"
+    ]
+   },
+   "sol": {
+    "hi": "माइटोकॉन्ड्रिया और हरितलवक अर्ध-स्वायत्त कोशिकांग हैं क्योंकि दोनों में वृत्ताकार DNA और 70S राइबोसोम होते हैं।",
+    "en": "Mitochondria and chloroplasts are semi-autonomous organelles because both possess circular DNA and 70S ribosomes."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "प्रकाश संश्लेषण के दौरान C₄ पादपों (जैसे गन्ना और मक्का) में CO₂ का प्रथम स्थायी उत्पाद कौन-सा होता है?",
+    "en": "In C₄ plants such as sugarcane and maize, what is the first stable product of CO₂ fixation?"
+   },
+   "o": {
+    "hi": [
+     "3-फॉस्फोग्लिसरिक अम्ल",
+     "ऑक्जेलोएसिटिक अम्ल",
+     "मैलिक अम्ल",
+     "पाइरुविक अम्ल"
+    ],
+    "en": [
+     "3-Phosphoglyceric acid",
+     "Oxaloacetic acid",
+     "Malic acid",
+     "Pyruvic acid"
+    ]
+   },
+   "sol": {
+    "hi": "C₄ मार्ग में पर्णमध्योतक कोशिकाओं में PEP कार्बोक्सिलेज द्वारा CO₂ का स्थिरीकरण होकर चार-कार्बन वाला ऑक्जेलोएसिटिक अम्ल बनता है।",
+    "en": "In C₄ plants, PEP carboxylase fixes CO₂ in mesophyll cells to yield the 4-carbon compound oxaloacetic acid (OAA)."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "मानव हृदय में 'पेसमेकर' के रूप में कार्य करने वाली संरचना कहाँ स्थित होती है?",
+    "en": "Where is the sinoatrial (SA) node, which acts as the natural pacemaker of the human heart, located?"
+   },
+   "o": {
+    "hi": [
+     "बाएँ अलिंद के निचले-बाएँ कोने में",
+     "बाएँ निलय की दीवार में",
+     "दाएँ अलिंद के ऊपरी-दाएँ कोने में",
+     "अंतर-निलय पट में"
+    ],
+    "en": [
+     "Lower-left corner of left atrium",
+     "Wall of the left ventricle",
+     "Upper-right corner of right atrium",
+     "Interventricular septum"
+    ]
+   },
+   "sol": {
+    "hi": "शिरा-अलिंद पर्व (SA नोड) दाएँ अलिंद के ऊपरी-दाएँ कोने में स्थित होता है और 70-75 बार प्रति मिनट क्रिया विभव उत्पन्न करता है।",
+    "en": "The SA node is situated in the right upper corner of the right atrium and initiates 70–75 action potentials per minute."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक स्त्री जिसका रक्त समूह 'A' (विषमयुग्मजी) है, का विवाह रक्त समूह 'B' (विषमयुग्मजी) वाले पुरुष से होता है। उनकी संतानों में कितने प्रकार के रक्त समूह संभव हैं?",
+    "en": "A woman with heterozygous blood group A marries a man with heterozygous blood group B. How many different blood group phenotypes are possible among their children?"
+   },
+   "o": {
+    "hi": [
+     "4 प्रकार (A, B, AB, O)",
+     "3 प्रकार (A, B, AB)",
+     "2 प्रकार (A, B)",
+     "केवल 1 प्रकार (AB)"
+    ],
+    "en": [
+     "4 types (A, B, AB, O)",
+     "3 types (A, B, AB)",
+     "2 types (A, B)",
+     "Only 1 type (AB)"
+    ]
+   },
+   "sol": {
+    "hi": "Iᴬi × Iᴮi के संकरण से IᴬIᴮ (AB), Iᴬi (A), Iᴮi (B) और ii (O) चारो जीनोटाइप व चारो रक्त समूह समान अनुपात में संभव हैं।",
+    "en": "Crossing Iᴬi × Iᴮi yields four possible genotypes: IᴬIᴮ (AB), Iᴬi (A), Iᴮi (B), and ii (O)—all four blood groups."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "मलेरिया रोग उत्पन्न करने वाला प्रोटोजोआ परजीवी मानव शरीर में यकृत के पश्चात किस कोशिका को संक्रमित करता है?",
+    "en": "After multiplying initially in the liver, which cells does the malarial parasite Plasmodium infect in the human body?"
+   },
+   "o": {
+    "hi": [
+     "श्वेत रक्त कोशिकाएँ",
+     "बिम्बाणु",
+     "तंत्रिका कोशिकाएँ",
+     "लाल रक्त कोशिकाएँ"
+    ],
+    "en": [
+     "White blood cells",
+     "Platelets",
+     "Neurons",
+     "Red blood cells"
+    ]
+   },
+   "sol": {
+    "hi": "प्लाज्मोडियम पहले यकृत कोशिकाओं में अलैंगिक रूप से गुणन करता है और फिर लाल रक्त कोशिकाओं पर आक्रमण कर उन्हें नष्ट करता है।",
+    "en": "Plasmodium reproduces asexually in liver cells first and then bursts out to invade and rupture red blood cells (RBCs)."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "पॉलीमरेज श्रृंखला अभिक्रिया (PCR) में उपयोग किए जाने वाले तापस्थायी एंजाइम 'टैक पॉलीमरेज' को किस जीवाणु से प्राप्त किया जाता है?",
+    "en": "From which bacterium is the thermostable enzyme Taq polymerase, widely used in PCR, isolated?"
+   },
+   "o": {
+    "hi": [
+     "ई. कोलाई",
+     "थर्मस एक्वेटिकस",
+     "बैसिलस थुरिनजिएंसिस",
+     "एग्रोबैक्टेरियम ट्यूमेफेशियंस"
+    ],
+    "en": [
+     "Escherichia coli",
+     "Thermus aquaticus",
+     "Bacillus thuringiensis",
+     "Agrobacterium tumefaciens"
+    ]
+   },
+   "sol": {
+    "hi": "टैक पॉलीमरेज उच्च तापमान (लगभग 94°C) पर भी निष्क्रिय नहीं होता और इसे गर्म झरनों में पाए जाने वाले थर्मस एक्वेटिकस जीवाणु से निकाला जाता है।",
+    "en": "Taq polymerase remains active at high denaturation temperatures (~94°C) and is isolated from the thermophilic bacterium Thermus aquaticus."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "लिंडेमान के 10% नियम के अनुसार यदि किसी पारिस्थितिकी तंत्र में उत्पादकों द्वारा 20,000 J सौर ऊर्जा को रासायनिक ऊर्जा में संचित किया गया है, तो तृतीयक उपभोक्ता को कितनी ऊर्जा उपलब्ध होगी?",
+    "en": "According to Lindeman's 10% law, if producers store 20,000 J of energy, how much energy will be available to the tertiary consumer?"
+   },
+   "o": {
+    "hi": [
+     "2,000 J",
+     "200 J",
+     "20 J",
+     "2 J"
+    ],
+    "en": [
+     "2,000 J",
+     "200 J",
+     "20 J",
+     "2 J"
+    ]
+   },
+   "sol": {
+    "hi": "उत्पादक: 20,000 J → प्राथमिक उपभोक्ता: 2,000 J → द्वितीयक उपभोक्ता: 200 J → तृतीयक उपभोक्ता: 20 J।",
+    "en": "Producers: 20,000 J → Primary consumers: 2,000 J → Secondary consumers: 200 J → Tertiary consumers: 20 J."
+   }
+  },
+  {
+   "s": "bio",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "मानव शरीर में निम्नलिखित में से कौन-सा हार्मोन गर्भावस्था के दौरान पीत पिंड (कॉर्पस ल्यूटियम) को बनाए रखने और प्रोजेस्टेरोन स्राव को प्रेरित करने के लिए उत्तरदायी होता है?",
+    "en": "Which hormone produced by the placenta maintains the corpus luteum and stimulates progesterone secretion during early human pregnancy?"
+   },
+   "o": {
+    "hi": [
+     "रिलैक्सिन",
+     "ऑक्सीटोसिन",
+     "ल्यूटिनाइजिंग हार्मोन",
+     "ह्यूमन कोरियोनिक गोनाडोट्रोपिन"
+    ],
+    "en": [
+     "Relaxin",
+     "Oxytocin",
+     "Luteinising hormone",
+     "Human chorionic gonadotropin"
+    ]
+   },
+   "sol": {
+    "hi": "रोपण के पश्चात अपरा द्वारा स्रावित ह्यूमन कोरियोनिक गोनाडोट्रोपिन (hCG) पीत पिंड को सक्रिय रखता है ताकि प्रोजेस्टेरोन बनता रहे।",
+    "en": "Secreted by the trophoblast/placenta after implantation, hCG preserves the corpus luteum so that progesterone levels remain high."
    }
   },
   {
    "s": "gk",
    "d": "m",
-   "a": 2,
+   "a": 1,
    "q": {
-    "hi": "भौतिकी का 2025 का नोबेल पुरस्कार जॉन क्लार्क, मिशेल एच. डेवोरेट और जॉन एम. मार्टिनिस को किस खोज के लिए दिया गया?",
-    "en": "The 2025 Nobel Prize in Physics was awarded to John Clarke, Michel H. Devoret, and John M. Martinis for discovering:"
+    "hi": "मध्य प्रदेश की निम्नलिखित नदियों और उनके उद्गम स्थलों का सही मिलान कीजिए:\n1. ताप्ती — (P) जानापाव पहाड़ी\n2. चंबल — (Q) मुलताई\n3. सोन — (R) अमरकंटक\n4. माही — (S) सरदारपुर (मिंडा गाँव)",
+    "en": "Match the following rivers of Madhya Pradesh with their origins:\n1. Tapti — (P) Janapav hills\n2. Chambal — (Q) Multai\n3. Son — (R) Amarkantak\n4. Mahi — (S) Sardarpur (Minda village)"
    },
    "o": {
     "hi": [
-     "एक्टोसेकंड प्रकाश स्पंद",
-     "क्वांटम उलझाव में फोटॉन",
-     "विद्युत परिपथ में स्थूल क्वांटम टनलिंग",
-     "ब्लैक होल का गुरुत्वाकर्षण"
+     "1-P, 2-Q, 3-R, 4-S",
+     "1-Q, 2-P, 3-R, 4-S",
+     "1-Q, 2-R, 3-P, 4-S",
+     "1-R, 2-P, 3-Q, 4-S"
     ],
     "en": [
-     "Attosecond light pulses",
-     "Entangled photon experiments",
-     "Macroscopic quantum tunnelling in circuits",
-     "Gravitational waves from black holes"
+     "1-P, 2-Q, 3-R, 4-S",
+     "1-Q, 2-P, 3-R, 4-S",
+     "1-Q, 2-R, 3-P, 4-S",
+     "1-R, 2-P, 3-Q, 4-S"
     ]
    },
    "sol": {
-    "hi": "2025 का भौतिकी नोबेल पुरस्कार विद्युत परिपथ में स्थूल क्वांटम यांत्रिक टनलिंग और ऊर्जा क्वांटीकरण की खोज के लिए दिया गया।",
-    "en": "They received the 2025 Nobel Prize in Physics for discovering macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit."
+    "hi": "ताप्ती बैतूल के मुलताई से, चंबल इंदौर के जानापाव से, सोन अमरकंटक से और माही धार के सरदारपुर के समीप से निकलती है।",
+    "en": "Tapti rises at Multai (Betul), Chambal at Janapav hills (Indore), Son at Amarkantak, and Mahi near Sardarpur in Dhar district."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "मध्य प्रदेश के संदर्भ में 'माताटीला बांध' किस नदी पर स्थित है और इसे किस अन्य नाम से भी जाना जाता है?",
+    "en": "On which river is the Matatila Dam located, and by what other name is it also known?"
+   },
+   "o": {
+    "hi": [
+     "चंबल नदी — गांधी सागर बांध",
+     "नर्मदा नदी — इंदिरा सागर बांध",
+     "बेतवा नदी — रानी लक्ष्मीबाई परियोजना",
+     "केन नदी — गंगऊ बांध"
+    ],
+    "en": [
+     "Chambal River — Gandhi Sagar Dam",
+     "Narmada River — Indira Sagar Dam",
+     "Betwa River — Rani Laxmibai Project",
+     "Ken River — Gangau Dam"
+    ]
+   },
+   "sol": {
+    "hi": "माताटीला बांध मध्य प्रदेश और उत्तर प्रदेश की संयुक्त परियोजना है जो बेतवा नदी पर निर्मित है और इसे रानी लक्ष्मीबाई परियोजना कहा जाता है।",
+    "en": "Matatila Dam is a joint Madhya Pradesh–Uttar Pradesh project built across the Betwa River, also called the Rani Laxmibai Project."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "भारत सरकार द्वारा शुरू की गई 'जननी सुरक्षा योजना' का प्रमुख उद्देश्य क्या है?",
+    "en": "What is the primary objective of the Janani Suraksha Yojana launched by the Government of India?"
+   },
+   "o": {
+    "hi": [
+     "संस्थागत प्रसव को बढ़ावा देकर मातृ एवं शिशु मृत्यु दर घटाना",
+     "किशोरियों में मुफ्त कंप्यूटर शिक्षा उपलब्ध कराना",
+     "ग्रामीण परिवारों को सौर ऊर्जा कनेक्शन देना",
+     "वरिष्ठ नागरिकों को निःशुल्क तीर्थ यात्रा कराना"
+    ],
+    "en": [
+     "Reduce maternal and neonatal mortality by promoting institutional delivery",
+     "Provide free computer education to adolescent girls",
+     "Supply solar electricity connections to rural households",
+     "Provide free pilgrimage travel to senior citizens"
+    ]
+   },
+   "sol": {
+    "hi": "जननी सुरक्षा योजना राष्ट्रीय स्वास्थ्य मिशन के अंतर्गत नकद सहायता देकर गरीब गर्भवती महिलाओं में संस्थागत प्रसव को प्रोत्साहित करती है।",
+    "en": "Under the National Health Mission, Janani Suraksha Yojana offers conditional cash incentives to encourage institutional deliveries among poor pregnant women."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "मध्य प्रदेश की निम्नलिखित जनजातियों और उनके पारंपरिक नृत्यों के युग्मों में से कौन-सा सही सुमेलित नहीं है?",
+    "en": "Which of the following pairs of Madhya Pradesh tribes and their traditional folk dances is NOT correctly matched?"
+   },
+   "o": {
+    "hi": [
+     "भील — भगोरिया",
+     "बैगा — परधौनी",
+     "कोरकू — चटकोरा",
+     "गोंड — काठी"
+    ],
+    "en": [
+     "Bhil — Bhagoria",
+     "Baiga — Pardhauni",
+     "Korku — Chatkora",
+     "Gond — Kathi"
+    ]
+   },
+   "sol": {
+    "hi": "काठी नृत्य मुख्य रूप से निमाड़ क्षेत्र का लोकनृत्य है, न कि गोंड जनजाति का। गोंड जनजाति के प्रमुख नृत्य शैला, रीना और कर्मा हैं।",
+    "en": "Kathi is a traditional folk dance of the Nimar region, not specifically of the Gond tribe (whose dances include Saila, Rina, and Karma)."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "राष्ट्रीय स्वास्थ्य मिशन के तहत 'मिशन इंद्रधनुष' का संबंध निम्नलिखित में से किस स्वास्थ्य पहल से है?",
+    "en": "Under India's public health programmes, Mission Indradhanush is primarily associated with which initiative?"
+   },
+   "o": {
+    "hi": [
+     "कुपोषण मुक्त विद्यालय भोजन",
+     "पूर्ण टीकाकरण कवरेज का विस्तार",
+     "मानसिक स्वास्थ्य टेली-परामर्श",
+     "ग्रामीण स्वच्छ पेयजल परीक्षण"
+    ],
+    "en": [
+     "Malnutrition-free school meals",
+     "Expanding full immunisation coverage",
+     "Mental health tele-counselling",
+     "Rural safe drinking water testing"
+    ]
+   },
+   "sol": {
+    "hi": "मिशन इंद्रधनुष का लक्ष्य उन बच्चों और गर्भवती महिलाओं का पूर्ण टीकाकरण करना है जो नियमित टीकाकरण से वंचित रह गए हैं।",
+    "en": "Mission Indradhanush aims to ensure full immunisation against vaccine-preventable diseases for children and pregnant women who missed routine doses."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "आयुष्मान भारत — प्रधानमंत्री जन आरोग्य योजना के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह योजना पात्र परिवारों को प्रति वर्ष ₹5 लाख तक का द्वितीयक एवं तृतीयक उपचार कवर प्रदान करती है।\n2. 70 वर्ष और उससे अधिक आयु के सभी वरिष्ठ नागरिकों को आय सीमा के बिना इसका विस्तार किया गया है।\n3. इसका लाभ केवल सरकारी अस्पतालों में ही प्राप्त किया जा सकता है।\nकौन-से कथन सही हैं?",
+    "en": "Consider the following statements about Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (AB-PMJAY):\n1. It provides health cover of up to ₹5 lakh per family per year for secondary and tertiary care.\n2. It has been extended to all senior citizens aged 70 and above irrespective of income.\n3. Benefits can be availed only in government hospitals.\nWhich statements are correct?"
+   },
+   "o": {
+    "hi": [
+     "केवल 1",
+     "केवल 1 और 3",
+     "केवल 1 और 2",
+     "1, 2 और 3"
+    ],
+    "en": [
+     "1 only",
+     "1 and 3 only",
+     "1 and 2 only",
+     "1, 2 and 3"
+    ]
+   },
+   "sol": {
+    "hi": "कथन 1 और 2 सही हैं। लाभ सूचीबद्ध सरकारी और निजी दोनों अस्पतालों में कैशलेस लिया जा सकता है, इसलिए कथन 3 गलत है।",
+    "en": "Statements 1 and 2 are correct. Statement 3 is incorrect because cashless care is available at both empanelled public and private hospitals."
    }
   },
   {
@@ -1700,26 +1835,26 @@
    "d": "m",
    "a": 0,
    "q": {
-    "hi": "चिकित्सा (फिजियोलॉजी) का 2025 का नोबेल पुरस्कार मैरी ई. ब्रुंको, फ्रेड रैम्सडेल और शिमोन साकागुची को किस क्षेत्र में योगदान के लिए मिला?",
-    "en": "The 2025 Nobel Prize in Physiology or Medicine was awarded to Mary E. Brunkow, Fred Ramsdell, and Shimon Sakaguchi for discoveries concerning:"
+    "hi": "मध्य प्रदेश का 'पचमढ़ी' बायोस्फीयर रिजर्व किस पर्वत श्रेणी में स्थित है और इसकी सर्वोच्च चोटी कौन-सी है?",
+    "en": "In which mountain range is the Pachmarhi Biosphere Reserve of Madhya Pradesh located, and what is its highest peak?"
    },
    "o": {
     "hi": [
-     "परिधीय प्रतिरक्षा सहिष्णुता",
-     "एमआरएनए टीके का विकास",
-     "तापमान व स्पर्श ग्राही",
-     "प्रोटीन की कम्प्यूटेशनल डिजाइन"
+     "सतपुड़ा श्रेणी — धूपगढ़",
+     "विंध्याचल श्रेणी — सिद्धबाबा",
+     "मैकाल श्रेणी — अमरकंटक",
+     "अरावली श्रेणी — गुरुशिखर"
     ],
     "en": [
-     "Peripheral immune tolerance",
-     "mRNA vaccine modification",
-     "Temperature and touch receptors",
-     "Computational protein design"
+     "Satpura Range — Dhupgarh",
+     "Vindhya Range — Siddhbaba",
+     "Maikal Range — Amarkantak",
+     "Aravalli Range — Guru Shikhar"
     ]
    },
    "sol": {
-    "hi": "इन्हें परिधीय प्रतिरक्षा सहिष्णुता (नियामक टी-कोशिकाओं और FOXP3 जीन की पहचान) से जुड़ी खोजों के लिए 2025 का चिकित्सा नोबेल पुरस्कार मिला।",
-    "en": "They won the 2025 Nobel Prize in Physiology or Medicine for discoveries concerning peripheral immune tolerance involving regulatory T cells and FOXP3."
+    "hi": "पचमढ़ी सतपुड़ा पर्वत श्रेणी में महादेव पहाड़ियों पर स्थित है और धूपगढ़ (1350 m) मध्य प्रदेश की सबसे ऊँची चोटी है।",
+    "en": "Pachmarhi lies in the Mahadeo hills of the Satpura Range, and Dhupgarh (1,350 m) is the highest peak in Madhya Pradesh."
    }
   },
   {
@@ -1727,53 +1862,53 @@
    "d": "e",
    "a": 3,
    "q": {
-    "hi": "4 सितंबर 2026 को इसरो ने GSLV-F17 रॉकेट से किस उपग्रह का सफल प्रक्षेपण किया?",
-    "en": "On 4 September 2026, which satellite did ISRO successfully launch aboard the GSLV-F17 rocket?"
+    "hi": "मध्य प्रदेश का कौन-सा राष्ट्रीय उद्यान 'बारहसिंगा' की हार्ड ग्राउंड प्रजाति के संरक्षण के लिए विशेष रूप से प्रसिद्ध है?",
+    "en": "Which national park in Madhya Pradesh is specifically renowned for conserving the hard-ground barasingha (swamp deer)?"
    },
    "o": {
     "hi": [
-     "EOS-06",
-     "CMS-03",
-     "NVS-02",
-     "EOS-05"
+     "बांधवगढ़ राष्ट्रीय उद्यान",
+     "पेंच राष्ट्रीय उद्यान",
+     "माधव राष्ट्रीय उद्यान",
+     "कान्हा राष्ट्रीय उद्यान"
     ],
     "en": [
-     "EOS-06",
-     "CMS-03",
-     "NVS-02",
-     "EOS-05"
+     "Bandhavgarh National Park",
+     "Pench National Park",
+     "Madhav National Park",
+     "Kanha National Park"
     ]
    },
    "sol": {
-    "hi": "EOS-05 भारत का पहला इमेजिंग उपग्रह है जिसे भू-तुल्यकालिक कक्षा में कार्य करने के लिए बनाया गया है। इसे 4 सितंबर 2026 को GSLV-F17 से छोड़ा गया।",
-    "en": "EOS-05 is India's first imaging satellite designed to operate from a geosynchronous orbit, launched by GSLV-F17 on 4 September 2026."
+    "hi": "कान्हा किसली राष्ट्रीय उद्यान ने ब्रेडरी बारहसिंगा (हार्ड ग्राउंड बारहसिंगा) को विलुप्ति से बचाया और यह इसका आधिकारिक शुभंकर भी है।",
+    "en": "Kanha Tiger Reserve famously rescued the hard-ground barasingha from near extinction and adopted it as its official mascot, Bhoorsingh."
    }
   },
   {
    "s": "gk",
-   "d": "e",
+   "d": "h",
    "a": 1,
    "q": {
-    "hi": "भारत में प्रतिवर्ष 'राष्ट्रीय अंतरिक्ष दिवस' किस तिथि को मनाया जाता है?",
-    "en": "On which date is National Space Day observed annually in India?"
+    "hi": "भारतीय संविधान की किस अनुसूची के अंतर्गत 'जन स्वास्थ्य एवं स्वच्छता' तथा 'अस्पताल व औषधालय' विषय सूचीबद्ध हैं?",
+    "en": "Under which list of the Seventh Schedule of the Indian Constitution are 'public health and sanitation' and 'hospitals and dispensaries' placed?"
    },
    "o": {
     "hi": [
-     "15 अगस्त",
-     "23 अगस्त",
-     "14 जुलाई",
-     "28 फरवरी"
+     "संघ सूची",
+     "राज्य सूची",
+     "समवर्ती सूची",
+     "अवशिष्ट विषय"
     ],
     "en": [
-     "15 August",
-     "23 August",
-     "14 July",
-     "28 February"
+     "Union List",
+     "State List",
+     "Concurrent List",
+     "Residuary Powers"
     ]
    },
    "sol": {
-    "hi": "चंद्रयान-3 के चंद्रमा के दक्षिणी ध्रुव के पास सफल अवतरण की स्मृति में 23 अगस्त को राष्ट्रीय अंतरिक्ष दिवस मनाया जाता है। तीसरा राष्ट्रीय अंतरिक्ष दिवस 2026 में अहमदाबाद में मनाया गया।",
-    "en": "National Space Day is celebrated every year on 23 August to commemorate Chandrayaan-3's lunar landing. Its third edition in 2026 was held in Ahmedabad."
+    "hi": "सातवीं अनुसूची की राज्य सूची की प्रविष्टि 6 में जन स्वास्थ्य, स्वच्छता, अस्पताल और औषधालय राज्य सरकारों के अधिकार क्षेत्र में रखे गए हैं।",
+    "en": "Entry 6 of the State List in the Seventh Schedule assigns public health, sanitation, hospitals, and dispensaries to the State governments."
    }
   },
   {
@@ -1781,26 +1916,26 @@
    "d": "m",
    "a": 2,
    "q": {
-    "hi": "2026 के पद्म विभूषण पुरस्कार से मरणोपरांत सम्मानित किस प्रसिद्ध हिंदी फिल्म अभिनेता को 'ही-मैन' के नाम से जाना जाता था?",
-    "en": "Which veteran Hindi film actor, popularly known as the 'He-Man' of Bollywood, was posthumously conferred the Padma Vibhushan in 2026?"
+    "hi": "विश्व स्वास्थ्य दिवस प्रतिवर्ष 7 अप्रैल को किस घटना की स्मृति में मनाया जाता है?",
+    "en": "World Health Day is observed annually on 7 April to commemorate which event?"
    },
    "o": {
     "hi": [
-     "राजेश खन्ना",
-     "दिलीप कुमार",
-     "धर्मेंद्र सिंह देओल",
-     "शशि कपूर"
+     "चेचक के वैश्विक उन्मूलन की घोषणा",
+     "पोलियो टीकाकरण की शुरुआत",
+     "विश्व स्वास्थ्य संगठन की स्थापना",
+     "प्रथम मानव हृदय प्रत्यारोपण"
     ],
     "en": [
-     "Rajesh Khanna",
-     "Dilip Kumar",
-     "Dharmendra Singh Deol",
-     "Shashi Kapoor"
+     "Declaration of smallpox eradication",
+     "Launch of polio immunisation",
+     "Founding of the World Health Organization",
+     "First human heart transplant"
     ]
    },
    "sol": {
-    "hi": "2026 में पद्म विभूषण के पाँच प्राप्तकर्ताओं में दिग्गज अभिनेता धर्मेंद्र सिंह देओल (मरणोपरांत) शामिल थे।",
-    "en": "Among the five recipients of the Padma Vibhushan in 2026 was veteran actor Dharmendra Singh Deol (posthumous)."
+    "hi": "7 अप्रैल 1948 को विश्व स्वास्थ्य संगठन का संविधान प्रभावी हुआ था, इसी उपलक्ष्य में प्रतिवर्ष 7 अप्रैल को विश्व स्वास्थ्य दिवस मनाया जाता है।",
+    "en": "The Constitution of the World Health Organization (WHO) entered into force on 7 April 1948, which is marked each year as World Health Day."
    }
   },
   {
@@ -1808,26 +1943,26 @@
    "d": "h",
    "a": 0,
    "q": {
-    "hi": "निम्नलिखित में से किन्हें 2026 का पद्म विभूषण सम्मान शास्त्रीय वायलिन वादन ('गायकी अंग') में योगदान के लिए प्रदान किया गया?",
-    "en": "Who received the Padma Vibhushan in 2026 for globalising Hindustani classical violin music through the 'Gayaki Ang' style?"
+    "hi": "निम्नलिखित ऐतिहासिक घटनाओं को उनके सही कालानुक्रम में व्यवस्थित कीजिए:\n1. पूना पैक्ट\n2. गांधी-इरविन समझौता\n3. क्रिप्स मिशन\n4. भारत छोड़ो आंदोलन",
+    "en": "Arrange the following historical events in correct chronological order:\n1. Poona Pact\n2. Gandhi-Irwin Pact\n3. Cripps Mission\n4. Quit India Movement"
    },
    "o": {
     "hi": [
-     "एन. राजम",
-     "पंडित रविशंकर",
-     "अमजद अली खान",
-     "हरिप्रसाद चौरसिया"
+     "2, 1, 3, 4",
+     "1, 2, 3, 4",
+     "2, 3, 1, 4",
+     "1, 3, 2, 4"
     ],
     "en": [
-     "N. Rajam",
-     "Pandit Ravi Shankar",
-     "Amjad Ali Khan",
-     "Hariprasad Chaurasia"
+     "2, 1, 3, 4",
+     "1, 2, 3, 4",
+     "2, 3, 1, 4",
+     "1, 3, 2, 4"
     ]
    },
    "sol": {
-    "hi": "प्रसिद्ध वायलिन वादिका एन. राजम को 2026 में पद्म विभूषण से सम्मानित किया गया। उन्होंने अपने 75 वर्षों के करियर में 'गायकी अंग' शैली को लोकप्रिय बनाया।",
-    "en": "Violin maestro N. Rajam was honoured with the Padma Vibhushan in 2026 for pioneering the Gayaki Ang style on the violin."
+    "hi": "गांधी-इरविन समझौता (मार्च 1931), पूना पैक्ट (सितंबर 1932), क्रिप्स मिशन (मार्च 1942), और भारत छोड़ो आंदोलन (अगस्त 1942)।",
+    "en": "Gandhi-Irwin Pact (March 1931), Poona Pact (September 1932), Cripps Mission (March 1942), and Quit India Movement (August 1942)."
    }
   },
   {
@@ -1835,80 +1970,80 @@
    "d": "m",
    "a": 3,
    "q": {
-    "hi": "वर्ष 2026 का नोबेल शांति पुरस्कार किस व्यक्तित्व को शांति और अंतर्राष्ट्रीय कानून को बढ़ावा देने के लिए दिया गया?",
-    "en": "Who was awarded the 2026 Nobel Peace Prize for efforts to promote peace and international law?"
+    "hi": "मध्य प्रदेश की 'लाड़ली लक्ष्मी योजना' मूल रूप से किस सामाजिक लक्ष्य से जुड़ी है?",
+    "en": "Madhya Pradesh's Ladli Laxmi Yojana is primarily aimed at achieving which social outcome?"
    },
    "o": {
     "hi": [
-     "मारिया कोरिना मचाडो",
-     "नर्गिस मोहम्मदी",
-     "एलेस बियालियात्स्की",
-     "नवी पिल्ले"
+     "महिलाओं को कृषि ऋण पर सब्सिडी",
+     "ग्रामीण उद्यमियों को कर छूट",
+     "कामकाजी महिलाओं को मुफ्त आवास",
+     "बालिका लिंगानुपात, शिक्षा और स्वास्थ्य में सुधार"
     ],
     "en": [
-     "Maria Corina Machado",
-     "Narges Mohammadi",
-     "Ales Bialiatski",
-     "Navi Pillay"
+     "Subsidy on farm loans for women",
+     "Tax exemptions for rural entrepreneurs",
+     "Free housing for working women",
+     "Improving girl-child sex ratio, education, and health"
     ]
    },
    "sol": {
-    "hi": "2026 का नोबेल शांति पुरस्कार नवी पिल्ले को शांति और अंतर्राष्ट्रीय कानून को बढ़ावा देने के उनके प्रयासों के लिए दिया गया।",
-    "en": "The 2026 Nobel Peace Prize was awarded to Navi Pillay for her efforts to promote peace and international law."
+    "hi": "2007 में शुरू की गई लाड़ली लक्ष्मी योजना बालिकाओं की शिक्षा, स्वास्थ्य, लिंगानुपात सुधार और बाल विवाह रोकने के लिए चरणबद्ध वित्तीय सहायता देती है।",
+    "en": "Launched in 2007, Ladli Laxmi Yojana provides staged financial assurances to improve the sex ratio, encourage girls' education, and prevent child marriage."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "भारत में 'निक्षय पोषण योजना' किस रोग से पीड़ित रोगियों को पोषण हेतु मासिक प्रत्यक्ष लाभ अंतरण प्रदान करती है?",
+    "en": "India's Ni-kshay Poshan Yojana provides monthly direct benefit transfers for nutritional support to patients affected by which disease?"
+   },
+   "o": {
+    "hi": [
+     "कुष्ठ रोग",
+     "क्षय रोग",
+     "फाइलेरिया",
+     "काला-अजार"
+    ],
+    "en": [
+     "Leprosy",
+     "Tuberculosis",
+     "Filariasis",
+     "Kala-azar"
+    ]
+   },
+   "sol": {
+    "hi": "निक्षय पोषण योजना राष्ट्रीय क्षय रोग उन्मूलन कार्यक्रम के अंतर्गत टीबी रोगियों को उपचार अवधि के दौरान पोषण सहायता हेतु आर्थिक मदद देती है।",
+    "en": "Under the National TB Elimination Programme, Ni-kshay Poshan Yojana provides monthly financial support to tuberculosis patients for nutritional care."
    }
   },
   {
    "s": "gk",
    "d": "h",
-   "a": 1,
-   "q": {
-    "hi": "चिकित्सा का 2026 का नोबेल पुरस्कार कार्ल डीसेरोथ, पीटर हेगमैन और जॉर्ज नागेल को किस खोज के लिए प्रदान किया गया?",
-    "en": "Karl Deisseroth, Peter Hegemann, and Georg Nagel won the 2026 Nobel Prize in Physiology or Medicine for discoveries in:"
-   },
-   "o": {
-    "hi": [
-     "जीन संपादन उपकरण",
-     "ऑप्टोजेनेटिक्स और प्रकाश-नियंत्रित आयन चैनल",
-     "कैंसर प्रतिरक्षा चिकित्सा",
-     "मलेरिया का टीका विकास"
-    ],
-    "en": [
-     "Gene-editing tools",
-     "Optogenetics and light-gated ion channels",
-     "Cancer immunotherapy",
-     "Malaria vaccine development"
-    ]
-   },
-   "sol": {
-    "hi": "इन्हें प्रकाश-नियंत्रित आयन चैनलों और ऑप्टोजेनेटिक्स संबंधी खोजों के लिए 2026 का चिकित्सा नोबेल पुरस्कार मिला।",
-    "en": "They were awarded the 2026 Nobel Prize in Physiology or Medicine for discoveries concerning light-gated ion channels and optogenetics."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "e",
    "a": 2,
    "q": {
-    "hi": "12 जनवरी 2026 को PSLV-C62 मिशन में कौन-सा मुख्य उपग्रह भेजा गया था?",
-    "en": "Which primary satellite was carried aboard ISRO's PSLV-C62 mission on 12 January 2026?"
+    "hi": "अक्टूबर 2024 के बाद भारत सरकार ने निक्षय पोषण योजना के अंतर्गत टीबी रोगियों को दी जाने वाली मासिक पोषण सहायता ₹500 से बढ़ाकर कितनी कर दी है?",
+    "en": "Following the Government of India's enhancement implemented from late 2024 into 2025–26, what is the revised monthly nutritional support per TB patient under Ni-kshay Poshan Yojana?"
    },
    "o": {
     "hi": [
-     "EOS-09",
-     "EOS-04",
-     "EOS-N1",
-     "NVS-01"
+     "₹750",
+     "₹800",
+     "₹1,000",
+     "₹1,500"
     ],
     "en": [
-     "EOS-09",
-     "EOS-04",
-     "EOS-N1",
-     "NVS-01"
+     "₹750",
+     "₹800",
+     "₹1,000",
+     "₹1,500"
     ]
    },
    "sol": {
-    "hi": "इसरो के प्रक्षेपण मिशन रिकॉर्ड के अनुसार PSLV-C62 द्वारा 12 जनवरी 2026 को EOS-N1 उपग्रह लॉन्च किया गया।",
-    "en": "According to ISRO's launch mission record, PSLV-C62 carried the EOS-N1 mission on 12 January 2026."
+    "hi": "टीबी रोगियों के बेहतर पोषण और उपचार परिणामों के लिए सरकार ने सहायता राशि को ₹500 से दोगुना करके ₹1,000 प्रति माह कर दिया है।",
+    "en": "The Government of India doubled the monthly nutritional assistance under Ni-kshay Poshan Yojana from ₹500 to ₹1,000 per TB patient."
    }
   },
   {
@@ -1916,53 +2051,53 @@
    "d": "m",
    "a": 0,
    "q": {
-    "hi": "स्काईरूट एयरोस्पेस द्वारा विकसित वह भारतीय निजी रॉकेट कौन-सा है जिसने भारतीय धरती से अपने पहले प्रयास में सफल कक्षीय प्रक्षेपण किया?",
-    "en": "Which rocket developed by Skyroot Aerospace achieved the first successful orbital launch by an Indian private company from Indian soil on its debut attempt?"
+    "hi": "मध्य प्रदेश का 'ओमकारेश्वर' ज्योतिर्लिंग किस नदी के तट पर स्थित एक द्वीप पर अवस्थित है?",
+    "en": "The Omkareshwar Jyotirlinga in Madhya Pradesh is situated on an island in which river?"
    },
    "o": {
     "hi": [
-     "विक्रम-I",
-     "अग्निबाण-II",
-     "प्रारंभ-III",
-     "ध्रुव-I"
+     "नर्मदा",
+     "क्षिप्रा",
+     "ताप्ती",
+     "वेनगंगा"
     ],
     "en": [
-     "Vikram-I",
-     "Agnibaan-II",
-     "Prarambh-III",
-     "Dhruv-I"
+     "Narmada",
+     "Kshipra",
+     "Tapti",
+     "Wainganga"
     ]
    },
    "sol": {
-    "hi": "स्काईरूट एयरोस्पेस के विक्रम-I रॉकेट ने इसरो और IN-SPACe के सहयोग से पृथ्वी की निचली कक्षा में SCOPE और Grahaa पेलोड स्थापित किए।",
-    "en": "Developed by Skyroot Aerospace with support from ISRO and IN-SPACe, Vikram-I deployed the SCOPE and Grahaa payloads into Low Earth Orbit."
+    "hi": "ओमकारेश्वर खंडवा जिले में नर्मदा नदी में स्थित मंधाता द्वीप पर है, जबकि महाकालेश्वर उज्जैन में क्षिप्रा नदी के तट पर है।",
+    "en": "Omkareshwar lies on Mandhata island in the Narmada River in Khandwa district, unlike Mahakaleshwar which is beside the Kshipra in Ujjain."
    }
   },
   {
    "s": "gk",
-   "d": "m",
+   "d": "h",
    "a": 3,
    "q": {
-    "hi": "भारत के किस चंद्र मिशन को 2026 में अमेरिकन इंस्टीट्यूट ऑफ एयरोनॉटिक्स एंड एस्ट्रोनॉटिक्स (AIAA) द्वारा 'गॉडार्ड एस्ट्रोनॉटिक्स अवॉर्ड' दिया गया?",
-    "en": "Which Indian lunar mission received the 2026 Goddard Astronautics Award from the American Institute of Aeronautics and Astronautics (AIAA)?"
+    "hi": "निम्नलिखित में से किस संवैधानिक संशोधन अधिनियम ने भारत में पंचायती राज संस्थाओं को संवैधानिक दर्जा प्रदान किया?",
+    "en": "Which Constitutional Amendment Act granted constitutional status to Panchayati Raj Institutions in India?"
    },
    "o": {
     "hi": [
-     "चंद्रयान-1",
-     "चंद्रयान-2",
-     "मंगलयान",
-     "चंद्रयान-3"
+     "44वाँ संशोधन अधिनियम",
+     "61वाँ संशोधन अधिनियम",
+     "74वाँ संशोधन अधिनियम",
+     "73वाँ संशोधन अधिनियम"
     ],
     "en": [
-     "Chandrayaan-1",
-     "Chandrayaan-2",
-     "Mangalyaan",
-     "Chandrayaan-3"
+     "44th Amendment Act",
+     "61st Amendment Act",
+     "74th Amendment Act",
+     "73rd Amendment Act"
     ]
    },
    "sol": {
-    "hi": "चंद्रयान-3 को उसकी ऐतिहासिक चंद्र उपलब्धि के लिए 2026 में AIAA का गॉडार्ड एस्ट्रोनॉटिक्स अवॉर्ड प्रदान किया गया।",
-    "en": "Chandrayaan-3 was honoured with the 2026 Goddard Astronautics Award by the AIAA."
+    "hi": "73वें संविधान संशोधन अधिनियम (1992) द्वारा भाग IX और 11वीं अनुसूची जोड़कर पंचायतों को संवैधानिक दर्जा दिया गया।",
+    "en": "The 73rd Amendment Act, 1992 added Part IX and the Eleventh Schedule to confer constitutional status on Panchayati Raj Institutions."
    }
   },
   {
@@ -1970,26 +2105,26 @@
    "d": "e",
    "a": 1,
    "q": {
-    "hi": "मध्य प्रदेश का गठन वर्तमान राज्य के रूप में किस तिथि को हुआ था?",
-    "en": "On which date was Madhya Pradesh formed as a state following the States Reorganisation Act?"
+    "hi": "भारत में 'सिकल सेल एनीमिया उन्मूलन मिशन' किस वर्ष तक इस आनुवंशिक रोग के उन्मूलन का लक्ष्य रखता है?",
+    "en": "India's National Sickle Cell Anaemia Elimination Mission targets eliminating the genetic disorder by which year?"
    },
    "o": {
     "hi": [
-     "15 अगस्त 1956",
-     "1 नवंबर 1956",
-     "26 जनवरी 1950",
-     "1 नवंबर 2000"
+     "2030",
+     "2047",
+     "2035",
+     "2050"
     ],
     "en": [
-     "15 August 1956",
-     "1 November 1956",
-     "26 January 1950",
-     "1 November 2000"
+     "2030",
+     "2047",
+     "2035",
+     "2050"
     ]
    },
    "sol": {
-    "hi": "राज्य पुनर्गठन अधिनियम 1956 के तहत 1 नवंबर 1956 को मध्य प्रदेश का गठन हुआ। 1 नवंबर 2000 को छत्तीसगढ़ इससे अलग होकर नया राज्य बना।",
-    "en": "Madhya Pradesh was formed on 1 November 1956 under the States Reorganisation Act. Later, Chhattisgarh was carved out of it on 1 November 2000."
+    "hi": "शहडोल (मध्य प्रदेश) से 2023 में शुरू किए गए इस मिशन का लक्ष्य भारत की स्वतंत्रता के शताब्दी वर्ष 2047 तक सिकल सेल एनीमिया का उन्मूलन करना है।",
+    "en": "Launched from Shahdol, Madhya Pradesh in 2023, the mission aims to eliminate sickle cell anaemia as a public health problem by 2047."
    }
   },
   {
@@ -1997,53 +2132,53 @@
    "d": "m",
    "a": 2,
    "q": {
-    "hi": "मध्य प्रदेश की राजधानी भोपाल के अतिरिक्त मध्य प्रदेश उच्च न्यायालय की मुख्य पीठ कहाँ स्थित है?",
-    "en": "Where is the principal seat of the Madhya Pradesh High Court located?"
+    "hi": "वर्ष 2025 में लॉन्च किए गए 'यू-विन' पोर्टल का मुख्य कार्य निम्नलिखित में से क्या है?",
+    "en": "What is the primary purpose of India's U-WIN digital portal?"
    },
    "o": {
     "hi": [
-     "इंदौर",
-     "ग्वालियर",
+     "ग्रामीण सड़क निर्माण की निगरानी",
+     "उच्च शिक्षा छात्रवृत्ति का वितरण",
+     "गर्भवती महिलाओं और बच्चों के टीकाकरण का डिजिटल रिकॉर्ड",
+     "फसल बीमा दावों का निपटान"
+    ],
+    "en": [
+     "Monitoring rural road construction",
+     "Disbursing higher education scholarships",
+     "Digitally tracking vaccination of pregnant women and children",
+     "Settling crop insurance claims"
+    ]
+   },
+   "sol": {
+    "hi": "यू-विन पोर्टल सार्वभौमिक टीकाकरण कार्यक्रम के तहत गर्भवती महिलाओं और जन्म से 17 वर्ष तक के बच्चों के टीकाकरण का डिजिटल पंजीकरण व ट्रैकिंग करता है।",
+    "en": "U-WIN digitises India's Universal Immunisation Programme, maintaining electronic vaccination records for pregnant women and children."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "भारत की जनगणना 2011 के अनुसार, मध्य प्रदेश का कौन-सा जिला सर्वाधिक साक्षरता दर वाला जिला था?",
+    "en": "According to the 2011 Census of India, which district of Madhya Pradesh recorded the highest literacy rate?"
+   },
+   "o": {
+    "hi": [
      "जबलपुर",
-     "उज्जैन"
+     "इंदौर",
+     "भोपाल",
+     "ग्वालियर"
     ],
     "en": [
-     "Indore",
-     "Gwalior",
      "Jabalpur",
-     "Ujjain"
+     "Indore",
+     "Bhopal",
+     "Gwalior"
     ]
    },
    "sol": {
-    "hi": "मध्य प्रदेश उच्च न्यायालय की मुख्य पीठ जबलपुर में स्थित है, जबकि इसकी दो खंडपीठें इंदौर और ग्वालियर में हैं।",
-    "en": "The principal seat of the Madhya Pradesh High Court is in Jabalpur, with two benches located at Indore and Gwalior."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "मध्य प्रदेश में राज्यसभा की कुल कितनी सीटें निर्धारित हैं?",
-    "en": "How many seats are allocated to Madhya Pradesh in the Rajya Sabha?"
-   },
-   "o": {
-    "hi": [
-     "11",
-     "16",
-     "29",
-     "10"
-    ],
-    "en": [
-     "11",
-     "16",
-     "29",
-     "10"
-    ]
-   },
-   "sol": {
-    "hi": "मध्य प्रदेश से संसद के उच्च सदन राज्यसभा में 11 सदस्य निर्वाचित होते हैं, जबकि विधानसभा में 230 निर्वाचित सीटें हैं।",
-    "en": "Madhya Pradesh is allocated 11 seats in the Rajya Sabha (Council of States) and 230 elected seats in its Legislative Assembly."
+    "hi": "2011 की जनगणना के अनुसार जबलपुर 81.1% साक्षरता दर के साथ मध्य प्रदेश में प्रथम स्थान पर था, जिसके बाद इंदौर और भोपाल का स्थान था।",
+    "en": "Jabalpur topped Madhya Pradesh in the 2011 Census with an 81.1% literacy rate, ahead of Indore and Bhopal."
    }
   },
   {
@@ -2051,161 +2186,134 @@
    "d": "m",
    "a": 3,
    "q": {
-    "hi": "मध्य प्रदेश की सबसे लंबी नदी नर्मदा का उद्गम स्थल अमरकंटक किस जिले में स्थित है?",
-    "en": "Amarkantak, the origin of Madhya Pradesh's longest river Narmada, is located in which district?"
+    "hi": "मध्य प्रदेश का 'सिंगरौली' जिला निम्नलिखित में से किस ऊर्जा संसाधन के विशाल भंडार के कारण 'ऊर्जा राजधानी' कहलाता है?",
+    "en": "Due to vast reserves of which energy resource is Singrauli district called the 'Energy Capital' of Madhya Pradesh?"
    },
    "o": {
     "hi": [
-     "मंडला",
-     "शहडोल",
-     "डिंडोरी",
-     "अनूपपुर"
+     "प्राकृतिक गैस",
+     "पवन ऊर्जा",
+     "ज्वारीय ऊर्जा",
+     "कोयला"
     ],
     "en": [
-     "Mandla",
-     "Shahdol",
-     "Dindori",
-     "Anuppur"
+     "Natural gas",
+     "Wind energy",
+     "Tidal energy",
+     "Coal"
     ]
    },
    "sol": {
-    "hi": "अमरकंटक मध्य प्रदेश के अनूपपुर जिले में मैकल पर्वतमाला पर स्थित है, जहाँ से नर्मदा और सोन नदियों का उद्गम होता है।",
-    "en": "Amarkantak lies in Anuppur district of Madhya Pradesh in the Maikal Hills, where both the Narmada and Son rivers originate."
+    "hi": "सिंगरौली में कोयले की अत्यंत मोटी परतें और बड़े ताप विद्युत संयंत्र स्थित होने के कारण इसे मध्य प्रदेश की ऊर्जा राजधानी कहा जाता है।",
+    "en": "Singrauli hosts thick coal seams and major thermal power stations, earning it the title of Madhya Pradesh's Energy Capital."
    }
   },
   {
-   "s": "gk",
+   "s": "en",
    "d": "h",
-   "a": 1,
-   "q": {
-    "hi": "2026 में गोवा में ग्लोबल नेविगेशन सैटेलाइट सिस्टम्स (ICG) की अंतर्राष्ट्रीय समिति की कौन-सी बैठक आयोजित की गई?",
-    "en": "Which edition of the International Committee on Global Navigation Satellite Systems (ICG) meeting was hosted in Goa in October 2026?"
-   },
-   "o": {
-    "hi": [
-     "18वीं बैठक",
-     "20वीं बैठक",
-     "22वीं बैठक",
-     "15वीं बैठक"
-    ],
-    "en": [
-     "18th meeting",
-     "20th meeting",
-     "22nd meeting",
-     "15th meeting"
-    ]
-   },
-   "sol": {
-    "hi": "भारत ने अक्टूबर 2026 में गोवा में 20वीं ICG बैठक की मेजबानी की, जिसमें वैश्विक नेविगेशन उपग्रह प्रणालियों के सहयोग पर चर्चा हुई।",
-    "en": "India hosted the 20th meeting of the International Committee on Global Navigation Satellite Systems (ICG) in Goa in October 2026."
-   }
-  },
-  {
-   "s": "gk",
-   "d": "m",
    "a": 2,
    "q": {
-    "hi": "2026 का भौतिकी नोबेल पुरस्कार किस वैज्ञानिक को प्रदान किया गया?",
-    "en": "Which scientist received the 2026 Nobel Prize in Physics?"
+    "hi": "Select the most appropriate synonym of the word: OBSEQUIOUS",
+    "en": "Select the most appropriate synonym of the word: OBSEQUIOUS"
    },
    "o": {
     "hi": [
-     "जॉन हॉपफील्ड",
-     "ज्योफ्री हिंटन",
-     "फ्रांसिस हैल्जेन",
-     "अलेन एस्पेक्ट"
+     "Defiant",
+     "Candid",
+     "Sycophantic",
+     "Aloof"
     ],
     "en": [
-     "John Hopfield",
-     "Geoffrey Hinton",
-     "Francis Halzen",
-     "Alain Aspect"
+     "Defiant",
+     "Candid",
+     "Sycophantic",
+     "Aloof"
     ]
    },
    "sol": {
-    "hi": "आधिकारिक नोबेल सूची के अनुसार 2026 का भौतिकी नोबेल पुरस्कार फ्रांसिस हैल्जेन को प्रदान किया गया।",
-    "en": "According to the official Nobel Prize listing, Francis Halzen was awarded the 2026 Nobel Prize in Physics."
+    "hi": "'Obsequious' का अर्थ अत्यधिक चापलूस या आज्ञाकारी होता है, जिसका सटीक समानार्थी 'Sycophantic' है।",
+    "en": "'Obsequious' means excessively eager to please or flatter; its closest synonym is 'sycophantic'."
    }
   },
   {
-   "s": "gk",
-   "d": "e",
-   "a": 0,
-   "q": {
-    "hi": "भारत के सर्वोच्च नागरिक सम्मान 'भारत रत्न' के बाद दूसरा सबसे बड़ा नागरिक सम्मान कौन-सा है?",
-    "en": "Which is the second-highest civilian award of the Republic of India after the Bharat Ratna?"
-   },
-   "o": {
-    "hi": [
-     "पद्म विभूषण",
-     "पद्म भूषण",
-     "पद्म श्री",
-     "अशोक चक्र"
-    ],
-    "en": [
-     "Padma Vibhushan",
-     "Padma Bhushan",
-     "Padma Shri",
-     "Ashoka Chakra"
-    ]
-   },
-   "sol": {
-    "hi": "भारत के नागरिक सम्मानों का क्रम है—भारत रत्न, पद्म विभूषण, पद्म भूषण और पद्म श्री। अशोक चक्र शांतिकालीन वीरता पुरस्कार है।",
-    "en": "India's hierarchy of civilian honours is Bharat Ratna, followed by Padma Vibhushan, Padma Bhushan, and Padma Shri."
-   }
-  },
-  {
-   "s": "gk",
+   "s": "en",
    "d": "m",
    "a": 1,
    "q": {
-    "hi": "विश्व स्वास्थ्य दिवस प्रतिवर्ष 7 अप्रैल को क्यों मनाया जाता है?",
-    "en": "Why is World Health Day observed every year on 7 April?"
+    "hi": "Select the most appropriate antonym of the word: LACONIC",
+    "en": "Select the most appropriate antonym of the word: LACONIC"
    },
    "o": {
     "hi": [
-     "पल्स पोलियो अभियान की शुरुआत हुई थी",
-     "विश्व स्वास्थ्य संगठन की स्थापना हुई थी",
-     "यूनिसेफ का मुख्यालय खुला था",
-     "चेचक उन्मूलन की घोषणा हुई थी"
+     "Concise",
+     "Garrulous",
+     "Terse",
+     "Pithy"
     ],
     "en": [
-     "Pulse Polio campaign was launched",
-     "World Health Organization was founded",
-     "UNICEF headquarters opened",
-     "Smallpox eradication was declared"
+     "Concise",
+     "Garrulous",
+     "Terse",
+     "Pithy"
     ]
    },
    "sol": {
-    "hi": "7 अप्रैल 1948 को विश्व स्वास्थ्य संगठन (WHO) की स्थापना हुई थी। इसी उपलक्ष्य में हर वर्ष 7 अप्रैल को विश्व स्वास्थ्य दिवस मनाया जाता है।",
-    "en": "The World Health Organization (WHO) was founded on 7 April 1948, and its anniversary is observed globally as World Health Day."
+    "hi": "'Laconic' का अर्थ बहुत कम शब्दों में बात कहने वाला होता है। इसका विलोम 'Garrulous' (बातूनी) है।",
+    "en": "'Laconic' means using very few words; its opposite is 'garrulous', meaning excessively talkative."
    }
   },
   {
-   "s": "gk",
+   "s": "en",
    "d": "h",
-   "a": 3,
+   "a": 0,
    "q": {
-    "hi": "अक्टूबर 2026 में तुर्की के अंताल्या शहर में अंतर्राष्ट्रीय अंतरिक्ष यात्रियों से जुड़ा कौन-सा प्रमुख वैश्विक सम्मेलन आयोजित हुआ?",
-    "en": "Which major global space conference took place in Antalya, Türkiye, in October 2026?"
+    "hi": "Choose the correct meaning of the idiom: 'To throw down the gauntlet'",
+    "en": "Choose the correct meaning of the idiom: 'To throw down the gauntlet'"
    },
    "o": {
     "hi": [
-     "विश्व अंतरिक्ष शिखर सम्मेलन",
-     "एशियाई उपग्रह मंच",
-     "अंतर्राष्ट्रीय चंद्र संधि बैठक",
-     "77वीं अंतर्राष्ट्रीय एस्ट्रोनॉटिकल कांग्रेस"
+     "To issue a challenge",
+     "To surrender peacefully",
+     "To celebrate a victory",
+     "To hide one's intentions"
     ],
     "en": [
-     "World Space Summit",
-     "Asian Satellite Forum",
-     "International Lunar Treaty Meet",
-     "77th International Astronautical Congress"
+     "To issue a challenge",
+     "To surrender peacefully",
+     "To celebrate a victory",
+     "To hide one's intentions"
     ]
    },
    "sol": {
-    "hi": "77वीं अंतर्राष्ट्रीय एस्ट्रोनॉटिकल कांग्रेस (IAC) का आयोजन अक्टूबर 2026 में अंताल्या (तुर्की) में किया गया।",
-    "en": "The 77th International Astronautical Congress (IAC) was hosted in Antalya, Türkiye, in October 2026."
+    "hi": "'To throw down the gauntlet' मुहावरे का अर्थ किसी को खुली चुनौती देना होता है।",
+    "en": "'To throw down the gauntlet' means to openly issue a challenge to someone."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "Select the word that best substitutes the phrase: 'A person who is indifferent to pleasure or pain'",
+    "en": "Select the word that best substitutes the phrase: 'A person who is indifferent to pleasure or pain'"
+   },
+   "o": {
+    "hi": [
+     "Cynic",
+     "Epicure",
+     "Altruist",
+     "Stoic"
+    ],
+    "en": [
+     "Cynic",
+     "Epicure",
+     "Altruist",
+     "Stoic"
+    ]
+   },
+   "sol": {
+    "hi": "जो व्यक्ति सुख और दुख दोनों के प्रति उदासीन व स्थिर रहता है, उसे 'Stoic' (स्थितप्रज्ञ/संयमी) कहते हैं।",
+    "en": "A person who endures pleasure or pain without showing feelings or complaining is called a 'stoic'."
    }
   },
   {
@@ -2213,215 +2321,215 @@
    "d": "e",
    "a": 1,
    "q": {
-    "hi": "Choose the correct article to fill in the blank:\nShe is ___ honest nurse who works tirelessly in the rural clinic.",
-    "en": "Choose the correct article to fill in the blank:\nShe is ___ honest nurse who works tirelessly in the rural clinic."
+    "hi": "Identify the correctly spelt word.",
+    "en": "Identify the correctly spelt word."
    },
    "o": {
     "hi": [
-     "a",
+     "Accomodate",
+     "Accommodate",
+     "Acommodate",
+     "Accomodete"
+    ],
+    "en": [
+     "Accomodate",
+     "Accommodate",
+     "Acommodate",
+     "Accomodete"
+    ]
+   },
+   "sol": {
+    "hi": "सही वर्तनी 'Accommodate' है जिसमें दो बार 'c' और दो बार 'm' आते हैं।",
+    "en": "The correct spelling is 'accommodate', containing double 'c' and double 'm'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "Identify the segment that contains a grammatical error:\n'Neither the head nurse / nor the junior interns / was informed about / the sudden ward inspection.'",
+    "en": "Identify the segment that contains a grammatical error:\n'Neither the head nurse / nor the junior interns / was informed about / the sudden ward inspection.'"
+   },
+   "o": {
+    "hi": [
+     "Neither the head nurse",
+     "nor the junior interns",
+     "was informed about",
+     "the sudden ward inspection"
+    ],
+    "en": [
+     "Neither the head nurse",
+     "nor the junior interns",
+     "was informed about",
+     "the sudden ward inspection"
+    ]
+   },
+   "sol": {
+    "hi": "'Neither...nor' के साथ क्रिया अपने निकटतम कर्ता से मेल खाती है। निकटतम कर्ता 'interns' बहुवचन है, अतः 'was' के स्थान पर 'were' होगा।",
+    "en": "With 'neither...nor', the verb agrees with the nearer subject. Since 'junior interns' is plural, 'were informed about' should replace 'was informed about'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "Identify the segment that contains a grammatical error:\n'One of the most / effective vaccines available / have been shipped / to the district hospital.'",
+    "en": "Identify the segment that contains a grammatical error:\n'One of the most / effective vaccines available / have been shipped / to the district hospital.'"
+   },
+   "o": {
+    "hi": [
+     "have been shipped",
+     "One of the most",
+     "effective vaccines available",
+     "to the district hospital"
+    ],
+    "en": [
+     "have been shipped",
+     "One of the most",
+     "effective vaccines available",
+     "to the district hospital"
+    ]
+   },
+   "sol": {
+    "hi": "'One of + plural noun' के साथ सदैव एकवचन क्रिया का प्रयोग होता है, इसलिए 'have been shipped' के स्थान पर 'has been shipped' सही है।",
+    "en": "'One of' followed by a plural noun takes a singular verb, so 'has been shipped' must replace 'have been shipped'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "Select the option that best improves the underlined part:\n'No sooner had the doctor arrived **when** the patient collapsed.'",
+    "en": "Select the option that best improves the underlined part:\n'No sooner had the doctor arrived **when** the patient collapsed.'"
+   },
+   "o": {
+    "hi": [
+     "then",
+     "while",
+     "before",
+     "than"
+    ],
+    "en": [
+     "then",
+     "while",
+     "before",
+     "than"
+    ]
+   },
+   "sol": {
+    "hi": "'No sooner' के साथ सदैव 'than' का प्रयोग होता है, न कि 'when' या 'then' का।",
+    "en": "The correlative pair 'no sooner' always takes 'than', not 'when' or 'then'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "Change the sentence into Passive Voice:\n'The pharmacist carefully dispensed the antibiotics to the outpatients.'",
+    "en": "Change the sentence into Passive Voice:\n'The pharmacist carefully dispensed the antibiotics to the outpatients.'"
+   },
+   "o": {
+    "hi": [
+     "The antibiotics are carefully dispensed to the outpatients by the pharmacist.",
+     "The antibiotics were carefully dispensed to the outpatients by the pharmacist.",
+     "The antibiotics had been carefully dispensed to the outpatients by the pharmacist.",
+     "The outpatients were carefully dispensed by the antibiotics."
+    ],
+    "en": [
+     "The antibiotics are carefully dispensed to the outpatients by the pharmacist.",
+     "The antibiotics were carefully dispensed to the outpatients by the pharmacist.",
+     "The antibiotics had been carefully dispensed to the outpatients by the pharmacist.",
+     "The outpatients were carefully dispensed by the antibiotics."
+    ]
+   },
+   "sol": {
+    "hi": "Simple Past ('dispensed') का कर्मवाच्य 'were + V₃' ('were carefully dispensed') से बनता है क्योंकि 'antibiotics' बहुवचन है।",
+    "en": "In passive voice, Simple Past 'dispensed' with plural object 'the antibiotics' becomes 'were carefully dispensed'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "Change the sentence into Indirect Speech:\n'The surgeon said to the assistant, \"Did you sterilise the forceps yesterday?\"'",
+    "en": "Change the sentence into Indirect Speech:\n'The surgeon said to the assistant, \"Did you sterilise the forceps yesterday?\"'"
+   },
+   "o": {
+    "hi": [
+     "The surgeon asked the assistant if he sterilised the forceps yesterday.",
+     "The surgeon told the assistant whether he had sterilised the forceps the previous day.",
+     "The surgeon asked the assistant if he had sterilised the forceps the previous day.",
+     "The surgeon asked the assistant had he sterilised the forceps the previous day."
+    ],
+    "en": [
+     "The surgeon asked the assistant if he sterilised the forceps yesterday.",
+     "The surgeon told the assistant whether he had sterilised the forceps the previous day.",
+     "The surgeon asked the assistant if he had sterilised the forceps the previous day.",
+     "The surgeon asked the assistant had he sterilised the forceps the previous day."
+    ]
+   },
+   "sol": {
+    "hi": "प्रश्नवाचक वाक्य में 'asked + if/whether', Simple Past का Past Perfect ('had sterilised') तथा 'yesterday' का 'the previous day' हो जाता है।",
+    "en": "For a yes/no question in indirect speech, 'said to' becomes 'asked', Simple Past shifts to Past Perfect ('had sterilised'), and 'yesterday' becomes 'the previous day'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "Fill in the blank with the most appropriate preposition:\n'The patient is allergic ______ penicillin and must be given an alternative antibiotic.'",
+    "en": "Fill in the blank with the most appropriate preposition:\n'The patient is allergic ______ penicillin and must be given an alternative antibiotic.'"
+   },
+   "o": {
+    "hi": [
+     "to",
+     "with",
+     "for",
+     "from"
+    ],
+    "en": [
+     "to",
+     "with",
+     "for",
+     "from"
+    ]
+   },
+   "sol": {
+    "hi": "'Allergic' विशेषण के बाद सदैव पूर्वसर्ग 'to' का प्रयोग होता है।",
+    "en": "The adjective 'allergic' takes the fixed preposition 'to'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "Fill in the blank with the most appropriate article:\n'She completed her internship at ______ university hospital in Indore.'",
+    "en": "Fill in the blank with the most appropriate article:\n'She completed her internship at ______ university hospital in Indore.'"
+   },
+   "o": {
+    "hi": [
      "an",
      "the",
-     "no article"
+     "no article",
+     "a"
     ],
     "en": [
-     "a",
      "an",
      "the",
-     "no article"
+     "no article",
+     "a"
     ]
    },
    "sol": {
-    "hi": "'honest' में 'h' अनुच्चारित (साइलेंट) रहता है और उच्चारण स्वर ध्वनि 'ऑ' से शुरू होता है, इसलिए इसके पहले 'an' लगेगा।",
-    "en": "The letter 'h' in 'honest' is silent, so the word begins with a vowel sound and takes the indefinite article 'an'."
-   }
-  },
-  {
-   "s": "en",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "Choose the correct verb form to complete the sentence:\nNeither the doctor nor the nurses ___ aware of the sudden change in the ward schedule.",
-    "en": "Choose the correct verb form to complete the sentence:\nNeither the doctor nor the nurses ___ aware of the sudden change in the ward schedule."
-   },
-   "o": {
-    "hi": [
-     "were",
-     "was",
-     "is",
-     "has been"
-    ],
-    "en": [
-     "were",
-     "was",
-     "is",
-     "has been"
-    ]
-   },
-   "sol": {
-    "hi": "'neither ... nor' से जुड़े कर्ताओं में क्रिया अपने सबसे नजदीकी कर्ता ('nurses', बहुवचन) के अनुसार आती है, अतः 'were' सही है।",
-    "en": "With 'neither...nor', the verb agrees with the nearer subject ('nurses', plural), making 'were' correct."
-   }
-  },
-  {
-   "s": "en",
-   "d": "e",
-   "a": 2,
-   "q": {
-    "hi": "Choose the correct determiner:\nThere is very ___ water left in the kettle, so we cannot make four cups of tea.",
-    "en": "Choose the correct determiner:\nThere is very ___ water left in the kettle, so we cannot make four cups of tea."
-   },
-   "o": {
-    "hi": [
-     "few",
-     "many",
-     "little",
-     "several"
-    ],
-    "en": [
-     "few",
-     "many",
-     "little",
-     "several"
-    ]
-   },
-   "sol": {
-    "hi": "'water' अगणनीय (अनकाउंटेबल) संज्ञा है और वाक्य नकारात्मक भाव (लगभग नहीं के बराबर) दे रहा है, इसलिए 'little' सही है।",
-    "en": "'Water' is uncountable and the context implies scarcity ('almost none'), so 'little' is the appropriate determiner."
-   }
-  },
-  {
-   "s": "en",
-   "d": "m",
-   "a": 3,
-   "q": {
-    "hi": "Choose the correct word to complete the sentence:\nThe committee ___ divided in its opinion regarding the new hospital wing.",
-    "en": "Choose the correct word to complete the sentence:\nThe committee ___ divided in its opinion regarding the new hospital wing."
-   },
-   "o": {
-    "hi": [
-     "was",
-     "is",
-     "has",
-     "were"
-    ],
-    "en": [
-     "was",
-     "is",
-     "has",
-     "were"
-    ]
-   },
-   "sol": {
-    "hi": "जब समूहवाचक संज्ञा ('committee') के सदस्य अलग-अलग मत या विभाजन दर्शाएँ, तो इसके साथ बहुवचन क्रिया ('were') का प्रयोग होता है।",
-    "en": "When a collective noun like 'committee' acts as individuals with divided opinions, it takes a plural verb ('were')."
-   }
-  },
-  {
-   "s": "en",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "hi": "Select the synonym of the word 'DILIGENT':",
-    "en": "Select the synonym of the word 'DILIGENT':"
-   },
-   "o": {
-    "hi": [
-     "Lazy",
-     "Industrious",
-     "Reckless",
-     "Indifferent"
-    ],
-    "en": [
-     "Lazy",
-     "Industrious",
-     "Reckless",
-     "Indifferent"
-    ]
-   },
-   "sol": {
-    "hi": "'Diligent' का अर्थ परिश्रमी या मेहनती होता है, जिसका सही पर्यायवाची 'Industrious' है।",
-    "en": "'Diligent' means showing careful and persistent effort; 'Industrious' is its closest synonym."
-   }
-  },
-  {
-   "s": "en",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "Select the antonym of the word 'METICULOUS':",
-    "en": "Select the antonym of the word 'METICULOUS':"
-   },
-   "o": {
-    "hi": [
-     "Careless",
-     "Precise",
-     "Thorough",
-     "Cautious"
-    ],
-    "en": [
-     "Careless",
-     "Precise",
-     "Thorough",
-     "Cautious"
-    ]
-   },
-   "sol": {
-    "hi": "'Meticulous' का अर्थ अत्यंत सावधान और बारीकी से काम करने वाला होता है। इसका विलोम 'Careless' (लापरवाह) है।",
-    "en": "'Meticulous' means showing great attention to detail. Its opposite is 'Careless'."
-   }
-  },
-  {
-   "s": "en",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "Identify the part of the sentence that contains a grammatical error:\n(A) Each of the students / (B) in the laboratory / (C) have submitted / (D) the practical record.",
-    "en": "Identify the part of the sentence that contains a grammatical error:\n(A) Each of the students / (B) in the laboratory / (C) have submitted / (D) the practical record."
-   },
-   "o": {
-    "hi": [
-     "Each of the students",
-     "in the laboratory",
-     "have submitted",
-     "the practical record"
-    ],
-    "en": [
-     "Each of the students",
-     "in the laboratory",
-     "have submitted",
-     "the practical record"
-    ]
-   },
-   "sol": {
-    "hi": "'Each of' के बाद संज्ञा बहुवचन आती है लेकिन क्रिया सदैव एकवचन होती है। इसलिए 'have submitted' के स्थान पर 'has submitted' होना चाहिए।",
-    "en": "'Each of' takes a plural noun followed by a singular verb; hence 'have submitted' should be corrected to 'has submitted'."
-   }
-  },
-  {
-   "s": "en",
-   "d": "e",
-   "a": 3,
-   "q": {
-    "hi": "Fill in the blank with the correct article:\n___ Ganga is considered a sacred river in India.",
-    "en": "Fill in the blank with the correct article:\n___ Ganga is considered a sacred river in India."
-   },
-   "o": {
-    "hi": [
-     "A",
-     "An",
-     "No article",
-     "The"
-    ],
-    "en": [
-     "A",
-     "An",
-     "No article",
-     "The"
-    ]
-   },
-   "sol": {
-    "hi": "नदियों के नाम के पहले निश्चित आर्टिकल 'The' का प्रयोग किया जाता है।",
-    "en": "The definite article 'The' is always used before the names of rivers."
+    "hi": "'University' का उच्चारण व्यंजन ध्वनि 'य' (/juː/) से शुरू होता है, इसलिए इससे पहले अनिश्चित उपपद 'a' का प्रयोग होगा।",
+    "en": "Because 'university' begins with a consonant sound (/juː/), the indefinite article 'a' is used."
    }
   },
   {
@@ -2429,53 +2537,26 @@
    "d": "h",
    "a": 1,
    "q": {
-    "hi": "Choose the grammatically correct sentence:",
-    "en": "Choose the grammatically correct sentence:"
+    "hi": "Choose the most appropriate word to fill in the blank:\n'Because the evidence remained ______, the ethics committee deferred its final approval.'",
+    "en": "Choose the most appropriate word to fill in the blank:\n'Because the evidence remained ______, the ethics committee deferred its final approval.'"
    },
    "o": {
     "hi": [
-     "A number of patients is waiting outside.",
-     "A number of patients are waiting outside.",
-     "The number of patients are increasing fast.",
-     "A number of patient are waiting outside."
+     "unequivocal",
+     "inconclusive",
+     "irrefutable",
+     "definitive"
     ],
     "en": [
-     "A number of patients is waiting outside.",
-     "A number of patients are waiting outside.",
-     "The number of patients are increasing fast.",
-     "A number of patient are waiting outside."
+     "unequivocal",
+     "inconclusive",
+     "irrefutable",
+     "definitive"
     ]
    },
    "sol": {
-    "hi": "'A number of' के साथ बहुवचन संज्ञा और बहुवचन क्रिया ('are') आती है, जबकि 'The number of' के साथ एकवचन क्रिया लगती है।",
-    "en": "'A number of' takes a plural noun and plural verb ('are'), whereas 'The number of' takes a singular verb."
-   }
-  },
-  {
-   "s": "en",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "Choose the word that best fills the blank:\nThe doctor advised the patient to ___ from spicy food until the infection cleared.",
-    "en": "Choose the word that best fills the blank:\nThe doctor advised the patient to ___ from spicy food until the infection cleared."
-   },
-   "o": {
-    "hi": [
-     "abstain",
-     "persist",
-     "indulge",
-     "derive"
-    ],
-    "en": [
-     "abstain",
-     "persist",
-     "indulge",
-     "derive"
-    ]
-   },
-   "sol": {
-    "hi": "'abstain from' का अर्थ किसी चीज़ से परहेज़ करना होता है, जो वाक्य के चिकित्सा संदर्भ में बिल्कुल उपयुक्त है।",
-    "en": "'Abstain from' means to restrain oneself from consuming or doing something, fitting the medical advice in the sentence."
+    "hi": "समिति ने अंतिम मंजूरी टाल दी क्योंकि साक्ष्य अभी निर्णायक नहीं थे; इसलिए 'inconclusive' (अनिर्णायक) सर्वाधिक उपयुक्त है।",
+    "en": "Since the committee deferred final approval, the evidence must have been 'inconclusive' (not leading to a firm conclusion)."
    }
   },
   {
@@ -2483,188 +2564,26 @@
    "d": "m",
    "a": 2,
    "q": {
-    "hi": "Select the synonym of the word 'RESILIENT':",
-    "en": "Select the synonym of the word 'RESILIENT':"
+    "hi": "Arrange the following sentences into a coherent paragraph:\nP. This rapid decline prompted strict regulatory checks on antibiotic sales.\nQ. Overuse of broad-spectrum drugs soon led to widespread bacterial resistance.\nR. Consequently, common infections became increasingly difficult to cure.\nS. Antibiotics initially transformed modern medicine by saving millions of lives.",
+    "en": "Arrange the following sentences into a coherent paragraph:\nP. This rapid decline prompted strict regulatory checks on antibiotic sales.\nQ. Overuse of broad-spectrum drugs soon led to widespread bacterial resistance.\nR. Consequently, common infections became increasingly difficult to cure.\nS. Antibiotics initially transformed modern medicine by saving millions of lives."
    },
    "o": {
     "hi": [
-     "Fragile",
-     "Rigid",
-     "Adaptable",
-     "Weary"
+     "QSRP",
+     "SPQR",
+     "SQRP",
+     "SRQP"
     ],
     "en": [
-     "Fragile",
-     "Rigid",
-     "Adaptable",
-     "Weary"
+     "QSRP",
+     "SPQR",
+     "SQRP",
+     "SRQP"
     ]
    },
    "sol": {
-    "hi": "'Resilient' का अर्थ कठिन परिस्थितियों से उबरने वाला या लचीला होता है। अतः इसका समानार्थी 'Adaptable' है।",
-    "en": "'Resilient' means able to recover quickly from difficulties; 'Adaptable' is the best synonym among the choices."
-   }
-  },
-  {
-   "s": "en",
-   "d": "h",
-   "a": 3,
-   "q": {
-    "hi": "Choose the correct article pair:\n___ European tourist stayed at ___ university guesthouse near the lake.",
-    "en": "Choose the correct article pair:\n___ European tourist stayed at ___ university guesthouse near the lake."
-   },
-   "o": {
-    "hi": [
-     "An, an",
-     "An, a",
-     "The, an",
-     "A, a"
-    ],
-    "en": [
-     "An, an",
-     "An, a",
-     "The, an",
-     "A, a"
-    ]
-   },
-   "sol": {
-    "hi": "'European' और 'university' दोनों की शुरुआत व्यंजन ध्वनि 'य' (/j/) से होती है, इसलिए दोनों के पहले 'A' / 'a' लगेगा।",
-    "en": "Both 'European' and 'university' begin with a consonant /j/ ('you') sound, so both require the article 'a'."
-   }
-  },
-  {
-   "s": "en",
-   "d": "e",
-   "a": 1,
-   "q": {
-    "hi": "Select the antonym of the word 'AMBIGUOUS':",
-    "en": "Select the antonym of the word 'AMBIGUOUS':"
-   },
-   "o": {
-    "hi": [
-     "Vague",
-     "Explicit",
-     "Doubtful",
-     "Obscure"
-    ],
-    "en": [
-     "Vague",
-     "Explicit",
-     "Doubtful",
-     "Obscure"
-    ]
-   },
-   "sol": {
-    "hi": "'Ambiguous' का अर्थ अस्पष्ट या द्विअर्थी होता है। इसका सटीक विलोम 'Explicit' (स्पष्ट) है।",
-    "en": "'Ambiguous' means unclear or open to multiple interpretations. Its antonym is 'Explicit'."
-   }
-  },
-  {
-   "s": "en",
-   "d": "m",
-   "a": 0,
-   "q": {
-    "hi": "Choose the correct verb form:\nBread and butter ___ his usual breakfast every morning.",
-    "en": "Choose the correct verb form:\nBread and butter ___ his usual breakfast every morning."
-   },
-   "o": {
-    "hi": [
-     "is",
-     "are",
-     "were",
-     "have been"
-    ],
-    "en": [
-     "is",
-     "are",
-     "were",
-     "have been"
-    ]
-   },
-   "sol": {
-    "hi": "जब 'bread and butter' एक ही संयुक्त विचार या भोजन को दर्शाते हैं, तो एकवचन क्रिया ('is') का प्रयोग होता है।",
-    "en": "When two nouns joined by 'and' represent a single combined dish or idea ('bread and butter'), a singular verb ('is') is used."
-   }
-  },
-  {
-   "s": "en",
-   "d": "m",
-   "a": 2,
-   "q": {
-    "hi": "Identify the sentence with the correct subject-verb agreement:",
-    "en": "Identify the sentence with the correct subject-verb agreement:"
-   },
-   "o": {
-    "hi": [
-     "Mathematics are my favourite subject.",
-     "Ten kilometres are a long walk for him.",
-     "The news is encouraging for the staff.",
-     "His spectacles is on the desk."
-    ],
-    "en": [
-     "Mathematics are my favourite subject.",
-     "Ten kilometres are a long walk for him.",
-     "The news is encouraging for the staff.",
-     "His spectacles is on the desk."
-    ]
-   },
-   "sol": {
-    "hi": "'news' दिखने में बहुवचन लगता है पर यह एकवचन संज्ञा है और 'is' लेता है। अन्य तीनों वाक्यों में क्रिया असंगत है।",
-    "en": "'News' is plural in form but singular in meaning, so it correctly takes 'is'. The other sentences have agreement errors."
-   }
-  },
-  {
-   "s": "en",
-   "d": "h",
-   "a": 3,
-   "q": {
-    "hi": "Read the passage and answer the question:\nCommunity health workers form the vital bridge between rural households and formal healthcare institutions. By conducting home visits, promoting maternal nutrition, and maintaining vaccination records, they detect warning signs long before an illness becomes critical. Although their duties often demand travel across difficult terrain with modest resources, sustained training and digital reporting tools have steadily improved their efficiency. Experts note that strengthening primary prevention at the village level reduces hospital overcrowding and saves families from catastrophic medical expenses.\n\nWhat is the main role of community health workers according to the passage?",
-    "en": "Read the passage and answer the question:\nCommunity health workers form the vital bridge between rural households and formal healthcare institutions. By conducting home visits, promoting maternal nutrition, and maintaining vaccination records, they detect warning signs long before an illness becomes critical. Although their duties often demand travel across difficult terrain with modest resources, sustained training and digital reporting tools have steadily improved their efficiency. Experts note that strengthening primary prevention at the village level reduces hospital overcrowding and saves families from catastrophic medical expenses.\n\nWhat is the main role of community health workers according to the passage?"
-   },
-   "o": {
-    "hi": [
-     "Performing complex surgical operations",
-     "Manufacturing essential medicines locally",
-     "Replacing tertiary care hospitals",
-     "Connecting rural homes to healthcare"
-    ],
-    "en": [
-     "Performing complex surgical operations",
-     "Manufacturing essential medicines locally",
-     "Replacing tertiary care hospitals",
-     "Connecting rural homes to healthcare"
-    ]
-   },
-   "sol": {
-    "hi": "गद्यांश की पहली पंक्ति के अनुसार सामुदायिक स्वास्थ्य कार्यकर्ता ग्रामीण परिवारों और औपचारिक स्वास्थ्य संस्थानों के बीच महत्वपूर्ण सेतु का कार्य करते हैं।",
-    "en": "The opening sentence explicitly states that community health workers form a vital bridge between rural households and formal healthcare institutions."
-   }
-  },
-  {
-   "s": "en",
-   "d": "m",
-   "a": 1,
-   "q": {
-    "hi": "Based on the above passage, which two factors have steadily improved the efficiency of community health workers?",
-    "en": "Based on the above passage, which two factors have steadily improved the efficiency of community health workers?"
-   },
-   "o": {
-    "hi": [
-     "Luxury vehicles and private clinics",
-     "Sustained training and digital tools",
-     "Foreign funding and urban transfers",
-     "Longer holidays and smaller villages"
-    ],
-    "en": [
-     "Luxury vehicles and private clinics",
-     "Sustained training and digital tools",
-     "Foreign funding and urban transfers",
-     "Longer holidays and smaller villages"
-    ]
-   },
-   "sol": {
-    "hi": "गद्यांश के अनुसार निरंतर प्रशिक्षण (sustained training) और डिजिटल रिपोर्टिंग उपकरणों (digital reporting tools) ने उनकी कार्यक्षमता बढ़ाई है।",
-    "en": "The passage states that 'sustained training and digital reporting tools have steadily improved their efficiency'."
+    "hi": "प्रारंभिक वाक्य S एंटीबायोटिक के महत्व को बताता है, उसके बाद अति-उपयोग Q, फिर परिणाम R, और अंत में नियामक जाँच P आता है।",
+    "en": "S introduces antibiotics, Q presents their overuse causing resistance, R states the consequence on infections, and P notes the resulting regulation."
    }
   },
   {
@@ -2672,26 +2591,53 @@
    "d": "e",
    "a": 0,
    "q": {
-    "hi": "Based on the above passage, what does the word 'modest' most nearly mean in the phrase 'modest resources'?",
-    "en": "Based on the above passage, what does the word 'modest' most nearly mean in the phrase 'modest resources'?"
+    "hi": "Select the incorrectly spelt word.",
+    "en": "Select the incorrectly spelt word."
    },
    "o": {
     "hi": [
-     "Limited",
-     "Excessive",
-     "Luxury",
-     "Harmful"
+     "Haemorrhagee",
+     "Hygienic",
+     "Maintenance",
+     "Quarantine"
     ],
     "en": [
-     "Limited",
-     "Excessive",
-     "Luxury",
-     "Harmful"
+     "Haemorrhagee",
+     "Hygienic",
+     "Maintenance",
+     "Quarantine"
     ]
    },
    "sol": {
-    "hi": "'modest resources' के संदर्भ में 'modest' का अर्थ सीमित या साधारण संसाधन होता है।",
-    "en": "In the context of 'modest resources', 'modest' means limited or relatively small in amount."
+    "hi": "सही वर्तनी 'Haemorrhage' है, न कि अंत में दो 'e' के साथ 'Haemorrhagee'।",
+    "en": "The correct spelling is 'haemorrhage' (ending in a single 'e'), making 'Haemorrhagee' incorrect."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "Read the passage carefully and answer the question:\n'Antimicrobial resistance occurs when bacteria, viruses, fungi, and parasites evolve over time and stop responding to medicines, making infections harder to treat. Although mutation is a natural phenomenon, the misuse and overuse of antimicrobials in human healthcare and livestock farming accelerate this process dramatically. Preventing the spread of resistant microbes requires not only stricter prescribing practices, but also improved hospital hygiene, vaccination, and public awareness.'\n\nWhat is the primary cause accelerating antimicrobial resistance according to the passage?",
+    "en": "Read the passage carefully and answer the question:\n'Antimicrobial resistance occurs when bacteria, viruses, fungi, and parasites evolve over time and stop responding to medicines, making infections harder to treat. Although mutation is a natural phenomenon, the misuse and overuse of antimicrobials in human healthcare and livestock farming accelerate this process dramatically. Preventing the spread of resistant microbes requires not only stricter prescribing practices, but also improved hospital hygiene, vaccination, and public awareness.'\n\nWhat is the primary cause accelerating antimicrobial resistance according to the passage?"
+   },
+   "o": {
+    "hi": [
+     "Excessive vaccination in rural clinics",
+     "Misuse and overuse of antimicrobials in healthcare and farming",
+     "Elimination of hospital hygiene protocols",
+     "Total absence of natural microbial mutation"
+    ],
+    "en": [
+     "Excessive vaccination in rural clinics",
+     "Misuse and overuse of antimicrobials in healthcare and farming",
+     "Elimination of hospital hygiene protocols",
+     "Total absence of natural microbial mutation"
+    ]
+   },
+   "sol": {
+    "hi": "गद्यांश में स्पष्ट रूप से लिखा है कि मानव स्वास्थ्य सेवा और पशुपालन में रोगाणुरोधी दवाओं का दुरुपयोग और अति-उपयोग इस प्रक्रिया को तीव्र करता है।",
+    "en": "The passage explicitly states that the misuse and overuse of antimicrobials in human healthcare and livestock farming dramatically accelerate resistance."
    }
   },
   {
@@ -2699,53 +2645,107 @@
    "d": "m",
    "a": 2,
    "q": {
-    "hi": "Based on the above passage, what benefit does village-level primary prevention provide?",
-    "en": "Based on the above passage, what benefit does village-level primary prevention provide?"
+    "hi": "Based on the above passage, which of the following is NOT listed as a measure to prevent the spread of resistant microbes?",
+    "en": "Based on the above passage, which of the following is NOT listed as a measure to prevent the spread of resistant microbes?"
    },
    "o": {
     "hi": [
-     "It eliminates the need for doctors",
-     "It increases hospital admissions",
-     "It reduces hospital overcrowding",
-     "It stops vaccination programmes"
+     "Stricter prescribing practices",
+     "Improved hospital hygiene",
+     "Unregulated over-the-counter sales",
+     "Public awareness and vaccination"
     ],
     "en": [
-     "It eliminates the need for doctors",
-     "It increases hospital admissions",
-     "It reduces hospital overcrowding",
-     "It stops vaccination programmes"
+     "Stricter prescribing practices",
+     "Improved hospital hygiene",
+     "Unregulated over-the-counter sales",
+     "Public awareness and vaccination"
     ]
    },
    "sol": {
-    "hi": "अंतिम वाक्य के अनुसार ग्राम स्तर पर प्राथमिक रोकथाम से अस्पतालों की भीड़ कम होती है और परिवार भारी चिकित्सा खर्च से बचते हैं।",
-    "en": "The final sentence notes that strengthening primary prevention reduces hospital overcrowding and saves families from catastrophic medical costs."
+    "hi": "गद्यांश में सख्त नुस्खा नियम, बेहतर अस्पताल स्वच्छता, टीकाकरण और जन-जागरूकता का उल्लेख है, जबकि अनियंत्रित बिक्री रोकथाम का उपाय नहीं है।",
+    "en": "The passage lists stricter prescribing, improved hygiene, vaccination, and public awareness; unregulated over-the-counter sales is not a preventive measure."
    }
   },
   {
    "s": "en",
    "d": "h",
-   "a": 3,
+   "a": 0,
    "q": {
-    "hi": "Choose the correct determiner to complete the sentence:\nHardly ___ student could solve the final numerical without guidance.",
-    "en": "Choose the correct determiner to complete the sentence:\nHardly ___ student could solve the final numerical without guidance."
+    "hi": "Based on the above passage, what does the word 'accelerate' mean as used in the text?",
+    "en": "Based on the above passage, what does the word 'accelerate' mean as used in the text?"
    },
    "o": {
     "hi": [
-     "some",
-     "every",
-     "many",
-     "any"
+     "Speed up",
+     "Suppress",
+     "Reverse",
+     "Postpone"
     ],
     "en": [
-     "some",
-     "every",
-     "many",
-     "any"
+     "Speed up",
+     "Suppress",
+     "Reverse",
+     "Postpone"
     ]
    },
    "sol": {
-    "hi": "'Hardly' एक नकारात्मक अर्थ देने वाला शब्द है और इसके साथ 'any' का प्रयोग सही माना जाता है।",
-    "en": "'Hardly' carries a negative sense, so 'any' is the grammatically correct determiner to follow it."
+    "hi": "गद्यांश के संदर्भ में 'accelerate' का अर्थ किसी प्रक्रिया की गति को तेज करना ('speed up') होता है।",
+    "en": "In context, 'accelerate' means to cause a process to happen faster or 'speed up'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "Based on the above passage, which tone best describes the author's writing?",
+    "en": "Based on the above passage, which tone best describes the author's writing?"
+   },
+   "o": {
+    "hi": [
+     "Sarcastic",
+     "Nostalgic",
+     "Humorous",
+     "Informative and cautionary"
+    ],
+    "en": [
+     "Sarcastic",
+     "Nostalgic",
+     "Humorous",
+     "Informative and cautionary"
+    ]
+   },
+   "sol": {
+    "hi": "लेखक तथ्यों को स्पष्ट रूप से समझाते हुए सावधानी और रोकथाम के उपायों पर बल देता है, इसलिए शैली सूचनात्मक और सचेत करने वाली है।",
+    "en": "The author presents factual mechanisms alongside preventive steps, making the tone informative and cautionary."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "Choose the sentence that is grammatically correct.",
+    "en": "Choose the sentence that is grammatically correct."
+   },
+   "o": {
+    "hi": [
+     "Hardly the alarm had rung when the nurses rushed to the ICU.",
+     "Hardly had the alarm rung when the nurses rushed to the ICU.",
+     "Hardly had the alarm rang than the nurses rushed to the ICU.",
+     "Hardly did the alarm rung when the nurses rushed to the ICU."
+    ],
+    "en": [
+     "Hardly the alarm had rung when the nurses rushed to the ICU.",
+     "Hardly had the alarm rung when the nurses rushed to the ICU.",
+     "Hardly had the alarm rang than the nurses rushed to the ICU.",
+     "Hardly did the alarm rung when the nurses rushed to the ICU."
+    ]
+   },
+   "sol": {
+    "hi": "वाक्य के आरंभ में 'Hardly' आने पर व्युत्क्रमण (inversion) होता है: 'Hardly had + subject + V₃ + when'।",
+    "en": "When 'hardly' begins a sentence, inversion is required: 'Hardly had + subject + past participle + when'."
    }
   }
  ]

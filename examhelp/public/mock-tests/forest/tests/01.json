@@ -1,1 +1,2752 @@
-{"test": 1, "exam": "forest", "title": {"hi": "MP वनरक्षक, क्षेत्ररक्षक एवं जेल प्रहरी भर्ती परीक्षा — मॉक टेस्ट 1", "en": "MP Forest Guard, Field Guard and Jail Prahari Recruitment Test — Mock Test 1"}, "minutes": 120, "marks": {"c": 1, "w": -0.25}, "sections": [{"key": "gk", "label": {"hi": "सामान्य ज्ञान", "en": "General Knowledge"}}, {"key": "hin", "label": {"hi": "सामान्य हिन्दी", "en": "General Hindi"}}, {"key": "en", "label": {"hi": "सामान्य अंग्रेज़ी", "en": "General English"}}, {"key": "ma", "label": {"hi": "सामान्य गणित", "en": "General Mathematics"}}, {"key": "sc", "label": {"hi": "सामान्य विज्ञान", "en": "General Science"}}], "questions": [{"s": "gk", "d": "e", "a": 1, "q": {"hi": "प्राचीन भारत के किस महाजनपद की उत्तरी राजधानी उज्जयिनी और दक्षिणी राजधानी महिष्मती थी?", "en": "Which ancient Indian Mahajanapada had Ujjayini as its northern capital and Mahishmati as its southern capital?"}, "o": {"hi": ["चेदि", "अवंति", "वत्स", "शूरसेन"], "en": ["Chedi", "Avanti", "Vatsa", "Surasena"]}, "sol": {"hi": "अवंति महाजनपद दो भागों में बँटा था—उत्तरी अवंति की राजधानी उज्जयिनी और दक्षिणी अवंति की राजधानी महिष्मती थी।", "en": "The Avanti Mahajanapada was divided into two parts: northern Avanti with its capital at Ujjayini and southern Avanti with its capital at Mahishmati."}}, {"s": "gk", "d": "m", "a": 2, "q": {"hi": "मध्य प्रदेश के विदिशा में स्थित प्रसिद्ध हेलियोडोरस गरुड़ स्तंभ किस राजवंश के शासनकाल में स्थापित किया गया था?", "en": "During the reign of which dynasty was the famous Heliodorus Garuda Pillar at Vidisha in Madhya Pradesh erected?"}, "o": {"hi": ["मौर्य वंश", "गुप्त वंश", "शुंग वंश", "सातवाहन वंश"], "en": ["Maurya dynasty", "Gupta dynasty", "Shunga dynasty", "Satavahana dynasty"]}, "sol": {"hi": "यूनानी राजदूत हेलियोडोरस ने शुंग शासक भागभद्र के दरबार के समय लगभग 113 ईसा पूर्व में विदिशा में यह गरुड़ स्तंभ स्थापित कराया था।", "en": "Greek ambassador Heliodorus erected the Garuda Pillar at Vidisha around 113 BCE during the reign of Shunga ruler Bhagabhadra."}}, {"s": "gk", "d": "m", "a": 0, "q": {"hi": "सागर जिले में स्थित एरण अभिलेख (510 ईस्वी) किस ऐतिहासिक प्रथा का भारत में पहला अभिलेखीय प्रमाण माना जाता है?", "en": "The Eran inscription (510 CE) in Sagar district is regarded as the earliest epigraphic evidence in India of which historical practice?"}, "o": {"hi": ["सती प्रथा", "जौहर प्रथा", "दास प्रथा", "बाल विवाह प्रथा"], "en": ["Sati practice", "Jauhar practice", "Slavery practice", "Child marriage"]}, "sol": {"hi": "गुप्त शासक भानुगुप्त के समय के एरण अभिलेख में सेनापति गोपराज की मृत्यु पर उनकी पत्नी के सती होने का पहला लिखित अभिलेखीय उल्लेख मिलता है।", "en": "The Eran inscription of Gupta ruler Bhanugupta records the first epigraphic mention of sati, describing the wife of general Gopraja."}}, {"s": "gk", "d": "e", "a": 3, "q": {"hi": "परमार वंश के प्रसिद्ध शासक राजा भोज की राजधानी मध्य प्रदेश के किस नगर में थी?", "en": "In which city of Madhya Pradesh was the capital of the famous Paramara ruler Raja Bhoj located?"}, "o": {"hi": ["ग्वालियर", "चंदेरी", "ओरछा", "धार"], "en": ["Gwalior", "Chanderi", "Orchha", "Dhar"]}, "sol": {"hi": "परमार वंश के सबसे प्रतापी राजा भोज ने धार (प्राचीन धारा नगरी) को अपनी राजधानी बनाया था और वहाँ भोजशाला की स्थापना की थी।", "en": "Raja Bhoj, the most celebrated ruler of the Paramara dynasty, made Dhar (ancient Dharanagari) his capital and established the Bhojshala there."}}, {"s": "gk", "d": "m", "a": 1, "q": {"hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ओरछा राज्य की स्थापना बुंदेला शासक रुद्र प्रताप सिंह ने की थी।\n2. ओरछा बेतवा नदी के किनारे स्थित है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?", "en": "Consider the following statements:\n1. The Orchha state was founded by the Bundela ruler Rudra Pratap Singh.\n2. Orchha is situated on the bank of the Betwa river.\nWhich of the above statements is/are correct?"}, "o": {"hi": ["केवल 1", "1 और 2 दोनों", "केवल 2", "न तो 1 और न ही 2"], "en": ["1 only", "Both 1 and 2", "2 only", "Neither 1 nor 2"]}, "sol": {"hi": "रुद्र प्रताप सिंह बुंदेला ने 1501 ईस्वी के आसपास ओरछा राज्य की नींव रखी थी और यह ऐतिहासिक नगर बेतवा नदी के तट पर बसा है।", "en": "Rudra Pratap Singh Bundela founded the Orchha state around 1501 CE, and the historic town lies along the Betwa river."}}, {"s": "gk", "d": "h", "a": 2, "q": {"hi": "मध्य प्रदेश के निम्नलिखित ऐतिहासिक किलों और उनके प्रमुख शासकों/निर्माताओं का सही मिलान चुनिए:\nसूची-I (किला) — सूची-II (शासक/निर्माता)\n(a) असीरगढ़ किला — (1) राजा मान सिंह तोमर\n(b) गुजरी महल — (2) राजा सूरज सेन\n(c) ग्वालियर किला — (3) आसा अहीर\n(d) राइसेन किला — (4) राजा राजबसंती", "en": "Match the following historic forts of Madhya Pradesh with their associated builders/rulers:\nList-I (Fort) — List-II (Builder/Ruler)\n(a) Asirgarh Fort — (1) Raja Man Singh Tomar\n(b) Gujari Mahal — (2) Raja Suraj Sen\n(c) Gwalior Fort — (3) Asa Ahir\n(d) Raisen Fort — (4) Raja Rajbasanti"}, "o": {"hi": ["(a)-2, (b)-3, (c)-4, (d)-1", "(a)-1, (b)-2, (c)-3, (d)-4", "(a)-3, (b)-1, (c)-2, (d)-4", "(a)-4, (b)-1, (c)-2, (d)-3"], "en": ["(a)-2, (b)-3, (c)-4, (d)-1", "(a)-1, (b)-2, (c)-3, (d)-4", "(a)-3, (b)-1, (c)-2, (d)-4", "(a)-4, (b)-1, (c)-2, (d)-3"]}, "sol": {"hi": "असीरगढ़ किले को आसा अहीर से जोड़ा जाता है, गुजरी महल राजा मान सिंह तोमर ने बनवाया, ग्वालियर किला राजा सूरज सेन द्वारा और राइसेन किला राजा राजबसंती द्वारा निर्मित माना जाता है।", "en": "Asirgarh Fort is traditionally linked to Asa Ahir, Gujari Mahal was built by Raja Man Singh Tomar, Gwalior Fort is attributed to Raja Suraj Sen, and Raisen Fort to Raja Rajbasanti."}}, {"s": "gk", "d": "e", "a": 0, "q": {"hi": "मांडू के प्रसिद्ध 'जहाज महल' का निर्माण किस सुल्तान के शासनकाल में करवाया गया था?", "en": "During the reign of which Sultan was the famous 'Jahaz Mahal' of Mandu built?"}, "o": {"hi": ["गियासुद्दीन खिलजी", "होशंग शाह", "दिलावर खान", "बाज बहादुर"], "en": ["Ghiyas-ud-din Khalji", "Hoshang Shah", "Dilawar Khan", "Baz Bahadur"]}, "sol": {"hi": "मांडू स्थित जहाज महल का निर्माण मालवा के सुल्तान गियासुद्दीन खिलजी ने 15वीं शताब्दी के उत्तरार्ध में दो तालाबों के बीच करवाया था।", "en": "The Jahaz Mahal at Mandu was built by Sultan Ghiyas-ud-din Khalji of Malwa in the late 15th century between two artificial lakes."}}, {"s": "gk", "d": "m", "a": 3, "q": {"hi": "गोंडवाना की वीरांगना रानी दुर्गावती ने 1564 ईस्वी में मुगल सेनानायक आसफ खान के विरुद्ध युद्ध करते हुए किस स्थान पर वीरगति प्राप्त की थी?", "en": "At which place did Rani Durgavati of Gondwana attain martyrdom in 1564 CE while fighting the Mughal commander Asaf Khan?"}, "o": {"hi": ["मदन महल", "गढ़ा कटंगा", "रामगढ़", "नर्रई नाला"], "en": ["Madan Mahal", "Garha Katanga", "Ramgarh", "Narrai Nala"]}, "sol": {"hi": "जबलपुर के पास नर्रई नाले के समीप मुगल सेनापति आसफ खान से लड़ते हुए घायल होने पर रानी दुर्गावती ने 24 जून 1564 को स्वयं बलिदान दिया था।", "en": "During the battle against Mughal general Asaf Khan near Narrai Nala close to Jabalpur, Rani Durgavati sacrificed her life on 24 June 1564."}}, {"s": "gk", "d": "e", "a": 2, "q": {"hi": "लोकमाता देवी अहिल्याबाई होलकर ने इंदौर से अपनी राजधानी स्थानांतरित करके किस नगर को बनाया था?", "en": "To which town did Devi Ahilyabai Holkar shift her capital from Indore?"}, "o": {"hi": ["ओंकारेश्वर", "उज्जैन", "महेश्वर", "बड़वानी"], "en": ["Omkareshwar", "Ujjain", "Maheshwar", "Barwani"]}, "sol": {"hi": "देवी अहिल्याबाई होलकर ने नर्मदा नदी के तट पर स्थित महेश्वर को अपनी राजधानी बनाया था और उसे स्थापत्य व बुनाई का प्रमुख केंद्र विकसित किया।", "en": "Devi Ahilyabai Holkar shifted her capital to Maheshwar on the bank of the Narmada river and turned it into a major centre of architecture and handloom weaving."}}, {"s": "gk", "d": "m", "a": 1, "q": {"hi": "1857 के विद्रोह के दौरान मध्य प्रदेश के नीमच छावनी में सैनिक विद्रोह किस तिथि को प्रारंभ हुआ था?", "en": "On which date did the military uprising begin at the Neemuch cantonment in Madhya Pradesh during the Revolt of 1857?"}, "o": {"hi": ["10 मई 1857", "3 जून 1857", "14 जून 1857", "1 जुलाई 1857"], "en": ["10 May 1857", "3 June 1857", "14 June 1857", "1 July 1857"]}, "sol": {"hi": "मध्य प्रदेश में 1857 के प्रथम स्वतंत्रता संग्राम की शुरुआत नीमच छावनी से 3 जून 1857 को हुई थी, जिसे बाद में अन्य छावनियों में समर्थन मिला।", "en": "In Madhya Pradesh, the Revolt of 1857 began at the Neemuch cantonment on 3 June 1857 before spreading to other garrisons."}}, {"s": "gk", "d": "h", "a": 0, "q": {"hi": "1939 का त्रिपुरी कांग्रेस अधिवेशन मध्य प्रदेश के किस शहर के निकट हुआ था?", "en": "The 1939 Tripuri session of the Congress was held near which city of Madhya Pradesh?"}, "o": {"hi": ["जबलपुर", "सागर", "रायसेन", "मंडला"], "en": ["Jabalpur", "Sagar", "Raisen", "Mandla"]}, "sol": {"hi": "त्रिपुरी जबलपुर के पास नर्मदा के किनारे है।", "en": "Tripuri lies near Jabalpur on the Narmada."}}, {"s": "gk", "d": "m", "a": 3, "q": {"hi": "वर्ष 1930 का प्रसिद्ध 'जंगल सत्याग्रह' मध्य प्रदेश में टुरिया स्थान पर किस जिले में हुआ था?", "en": "In which district of Madhya Pradesh did the famous 1930 'Jungle Satyagraha' at Turia take place?"}, "o": {"hi": ["बैतूल", "छिंदवाड़ा", "बालाघाट", "सिवनी"], "en": ["Betul", "Chhindwara", "Balaghat", "Seoni"]}, "sol": {"hi": "अक्टूबर 1930 में टुरिया जंगल सत्याग्रह सिवनी जिले में दुर्गा शंकर मेहता के नेतृत्व में वन कानूनों के विरोध में किया गया था।", "en": "The Turia Jungle Satyagraha of October 1930 took place in Seoni district under Durga Shankar Mehta in protest against colonial forest laws."}}, {"s": "gk", "d": "m", "a": 2, "q": {"hi": "14 जनवरी 1931 को मकर संक्रांति के अवसर पर किस स्थान पर हुई गोलीबारी को 'मध्य प्रदेश का जलियाँवाला बाग' कहा जाता है?", "en": "The firing incident on Makar Sankranti, 14 January 1931, at which place is called the 'Jallianwala Bagh of Madhya Pradesh'?"}, "o": {"hi": ["घोड़ा डोंगरी", "पांढुर्णा", "चरण पादुका", "अंजड़"], "en": ["Ghoda Dongri", "Pandhurna", "Charan Paduka", "Anjad"]}, "sol": {"hi": "छतरपुर जिले में उर्मिल नदी के किनारे चरण पादुका में शांतिपूर्ण सभा पर ब्रिटिश एजेंट फिशर द्वारा गोली चलवाई गई थी, इसलिए इसे मध्य प्रदेश का जलियाँवाला बाग कहा जाता है।", "en": "At Charan Paduka on the bank of the Urmil river in Chhatarpur district, British agent Fisher ordered firing on a peaceful gathering, earning it the name Jallianwala Bagh of Madhya Pradesh."}}, {"s": "gk", "d": "h", "a": 1, "q": {"hi": "1 नवंबर 1956 को मध्य प्रदेश के गठन के समय कुल कितने जिले शामिल थे?", "en": "How many districts were included in Madhya Pradesh when it was formed on 1 November 1956?"}, "o": {"hi": ["38 जिले", "43 जिले", "45 जिले", "49 जिले"], "en": ["38 districts", "43 districts", "45 districts", "49 districts"]}, "sol": {"hi": "राज्य पुनर्गठन अधिनियम 1956 के तहत 1 नवंबर 1956 को नवगठित मध्य प्रदेश में 43 जिले और 8 संभाग शामिल थे।", "en": "Under the States Reorganisation Act of 1956, the newly formed Madhya Pradesh comprised 43 districts and 8 divisions on 1 November 1956."}}, {"s": "gk", "d": "e", "a": 0, "q": {"hi": "मध्य प्रदेश का उच्च न्यायालय कहाँ स्थित है और इसकी खंडपीठें किन दो नगरों में हैं?", "en": "Where is the High Court of Madhya Pradesh located, and in which two cities are its benches situated?"}, "o": {"hi": ["जबलपुर; खंडपीठें इंदौर और ग्वालियर", "भोपाल; खंडपीठें इंदौर और उज्जैन", "इंदौर; खंडपीठें जबलपुर और ग्वालियर", "ग्वालियर; खंडपीठें भोपाल और रीवा"], "en": ["Jabalpur; benches at Indore and Gwalior", "Bhopal; benches at Indore and Ujjain", "Indore; benches at Jabalpur and Gwalior", "Gwalior; benches at Bhopal and Rewa"]}, "sol": {"hi": "1 नवंबर 1956 को मध्य प्रदेश उच्च न्यायालय की स्थापना जबलपुर में हुई थी और इसकी दो स्थायी खंडपीठें इंदौर और ग्वालियर में हैं।", "en": "Established on 1 November 1956, the Madhya Pradesh High Court has its principal seat at Jabalpur and two benches at Indore and Gwalior."}}, {"s": "gk", "d": "m", "a": 2, "q": {"hi": "राष्ट्रीय वन्यजीव बोर्ड का पदेन अध्यक्ष कौन होता है?", "en": "Who is the ex-officio chairperson of the National Board for Wildlife in India?"}, "o": {"hi": ["भारत के राष्ट्रपति", "केंद्रीय पर्यावरण मंत्री", "भारत के प्रधानमंत्री", "भारत के मुख्य न्यायाधीश"], "en": ["President of India", "Union Environment Minister", "Prime Minister of India", "Chief Justice of India"]}, "sol": {"hi": "वन्यजीव संरक्षण अधिनियम 1972 के प्रावधानों के अनुसार राष्ट्रीय वन्यजीव बोर्ड के अध्यक्ष भारत के प्रधानमंत्री होते हैं।", "en": "Under the provisions of the Wildlife Protection Act, 1972, the Prime Minister of India serves as the ex-officio chairperson of the National Board for Wildlife."}}, {"s": "gk", "d": "e", "a": 3, "q": {"hi": "विश्व वानिकी दिवस प्रतिवर्ष किस तिथि को मनाया जाता है?", "en": "On which date is the International Day of Forests observed every year?"}, "o": {"hi": ["5 जून", "22 अप्रैल", "16 सितंबर", "21 मार्च"], "en": ["5 June", "22 April", "16 September", "21 March"]}, "sol": {"hi": "संयुक्त राष्ट्र महासभा के अनुसार वनों के महत्व के प्रति जागरूकता बढ़ाने के लिए प्रतिवर्ष 21 मार्च को विश्व वानिकी दिवस मनाया जाता है।", "en": "The United Nations observes 21 March every year as the International Day of Forests to raise awareness about the importance of all types of forests."}}, {"s": "gk", "d": "m", "a": 1, "q": {"hi": "भारत में 'अर्जुन पुरस्कार' किस क्षेत्र में उत्कृष्ट प्रदर्शन के लिए प्रदान किया जाता है?", "en": "In which field is the 'Arjuna Award' conferred for outstanding performance in India?"}, "o": {"hi": ["शास्त्रीय संगीत", "खेल और क्रीड़ा", "साहित्य लेखन", "पर्यावरण संरक्षण"], "en": ["Classical music", "Sports and games", "Literary writing", "Environmental protection"]}, "sol": {"hi": "अर्जुन पुरस्कार की स्थापना वर्ष 1961 में हुई थी और यह भारत सरकार के युवा कार्यक्रम एवं खेल मंत्रालय द्वारा खिलाड़ियों को दिया जाता है।", "en": "Instituted in 1961, the Arjuna Award is presented by the Ministry of Youth Affairs and Sports for consistent outstanding performance in sports."}}, {"s": "gk", "d": "h", "a": 0, "q": {"hi": "मध्य प्रदेश शासन का प्रसिद्ध 'कालिदास सम्मान' कितनी विधाओं में प्रदान किया जाता है?", "en": "In how many disciplines is the prestigious 'Kalidas Samman' of the Madhya Pradesh Government awarded?"}, "o": {"hi": ["चार विधाओं में", "दो विधाओं में", "तीन विधाओं में", "पाँच विधाओं में"], "en": ["Four disciplines", "Two disciplines", "Three disciplines", "Five disciplines"]}, "sol": {"hi": "कालिदास सम्मान शास्त्रीय संगीत, शास्त्रीय नृत्य, रंगकर्म और रूपांकर कला—इन चार विधाओं में उत्कृष्ट योगदान के लिए दिया जाता है।", "en": "The Kalidas Samman is conferred in four disciplines: classical music, classical dance, theatre, and plastic arts."}}, {"s": "gk", "d": "m", "a": 2, "q": {"hi": "भारत के नियंत्रक एवं महालेखा परीक्षक की नियुक्ति संविधान के किस अनुच्छेद के अंतर्गत की जाती है?", "en": "Under which Article of the Constitution of India is the Comptroller and Auditor General appointed?"}, "o": {"hi": ["अनुच्छेद 124", "अनुच्छेद 136", "अनुच्छेद 148", "अनुच्छेद 155"], "en": ["Article 124", "Article 136", "Article 148", "Article 155"]}, "sol": {"hi": "संविधान के अनुच्छेद 148 के अनुसार भारत के राष्ट्रपति द्वारा नियंत्रक एवं महालेखा परीक्षक की नियुक्ति की जाती है।", "en": "Under Article 148 of the Constitution of India, the Comptroller and Auditor General is appointed by the President of India."}}, {"s": "hin", "d": "e", "a": 2, "q": {"hi": "हिन्दी वर्णमाला में स्वरों की संख्या (मानक देवनागरी लिपि के अनुसार) कितनी मानी जाती है?", "en": "हिन्दी वर्णमाला में स्वरों की संख्या (मानक देवनागरी लिपि के अनुसार) कितनी मानी जाती है?"}, "o": {"hi": ["9", "10", "11", "13"], "en": ["9", "10", "11", "13"]}, "sol": {"hi": "मानक हिन्दी वर्णमाला में अ से औ तक कुल 11 स्वर होते हैं; अं और अः को अयोगवाह माना जाता है।", "en": "मानक हिन्दी वर्णमाला में अ से औ तक कुल 11 स्वर होते हैं; अं और अः को अयोगवाह माना जाता है।"}}, {"s": "hin", "d": "e", "a": 0, "q": {"hi": "'क', 'ख', 'ग', 'घ', 'ङ' वर्णों का उच्चारण स्थान कौन-सा है?", "en": "'क', 'ख', 'ग', 'घ', 'ङ' वर्णों का उच्चारण स्थान कौन-सा है?"}, "o": {"hi": ["कंठ", "तालु", "मूर्धा", "दंत"], "en": ["कंठ", "तालु", "मूर्धा", "दंत"]}, "sol": {"hi": "कवर्ग (क, ख, ग, घ, ङ) तथा 'अ', 'आ', 'ह' का उच्चारण कंठ से होता है, इसलिए ये कंठ्य वर्ण कहलाते हैं।", "en": "कवर्ग (क, ख, ग, घ, ङ) तथा 'अ', 'आ', 'ह' का उच्चारण कंठ से होता है, इसलिए ये कंठ्य वर्ण कहलाते हैं।"}}, {"s": "hin", "d": "m", "a": 3, "q": {"hi": "निम्नलिखित में से कौन-सा वर्ण 'अंतःस्थ व्यंजन' की श्रेणी में आता है?", "en": "निम्नलिखित में से कौन-सा वर्ण 'अंतःस्थ व्यंजन' की श्रेणी में आता है?"}, "o": {"hi": ["श", "ष", "ह", "व"], "en": ["श", "ष", "ह", "व"]}, "sol": {"hi": "य, र, ल और व अंतःस्थ व्यंजन होते हैं, जबकि श, ष, स और ह ऊष्म व्यंजन कहलाते हैं।", "en": "य, र, ल और व अंतःस्थ व्यंजन होते हैं, जबकि श, ष, स और ह ऊष्म व्यंजन कहलाते हैं।"}}, {"s": "hin", "d": "m", "a": 1, "q": {"hi": "प्रत्येक वर्ग के प्रथम, तृतीय और पंचम वर्ण किस श्रेणी के व्यंजन कहलाते हैं?", "en": "प्रत्येक वर्ग के प्रथम, तृतीय और पंचम वर्ण किस श्रेणी के व्यंजन कहलाते हैं?"}, "o": {"hi": ["महाप्राण", "अल्पप्राण", "अघोष", "ऊष्म"], "en": ["महाप्राण", "अल्पप्राण", "अघोष", "ऊष्म"]}, "sol": {"hi": "जिन व्यंजनों के उच्चारण में वायु कम मात्रा में निकलती है, उन्हें अल्पप्राण कहते हैं; प्रत्येक वर्ग के 1, 3 और 5 वर्ण अल्पप्राण होते हैं।", "en": "जिन व्यंजनों के उच्चारण में वायु कम मात्रा में निकलती है, उन्हें अल्पप्राण कहते हैं; प्रत्येक वर्ग के 1, 3 और 5 वर्ण अल्पप्राण होते हैं।"}}, {"s": "hin", "d": "e", "a": 1, "q": {"hi": "'सूर्योदय' शब्द में कौन-सी संधि है?", "en": "'सूर्योदय' शब्द में कौन-सी संधि है?"}, "o": {"hi": ["दीर्घ संधि", "गुण संधि", "वृद्धि संधि", "यण संधि"], "en": ["दीर्घ संधि", "गुण संधि", "वृद्धि संधि", "यण संधि"]}, "sol": {"hi": "सूर्य + उदय = सूर्योदय; यहाँ 'अ' + 'उ' मिलकर 'ओ' बन रहा है, जो गुण स्वर संधि का नियम है।", "en": "सूर्य + उदय = सूर्योदय; यहाँ 'अ' + 'उ' मिलकर 'ओ' बन रहा है, जो गुण स्वर संधि का नियम है।"}}, {"s": "hin", "d": "m", "a": 0, "q": {"hi": "'इत्यादि' शब्द का सही संधि-विच्छेद क्या है?", "en": "'इत्यादि' शब्द का सही संधि-विच्छेद क्या है?"}, "o": {"hi": ["इति + आदि", "इत्य + आदि", "इत + आदि", "इती + अदि"], "en": ["इति + आदि", "इत्य + आदि", "इत + आदि", "इती + अदि"]}, "sol": {"hi": "यहाँ 'इ' के बाद भिन्न स्वर 'आ' आने पर 'इ' का 'य्' हो गया है (इति + आदि = इत्यादि), यह यण स्वर संधि का उदाहरण है।", "en": "यहाँ 'इ' के बाद भिन्न स्वर 'आ' आने पर 'इ' का 'य्' हो गया है (इति + आदि = इत्यादि), यह यण स्वर संधि का उदाहरण है।"}}, {"s": "hin", "d": "m", "a": 2, "q": {"hi": "'जगन्नाथ' शब्द का सही संधि-विच्छेद चुनिए।", "en": "'जगन्नाथ' शब्द का सही संधि-विच्छेद चुनिए।"}, "o": {"hi": ["जग + नाथ", "जगन + नाथ", "जगत् + नाथ", "जगद् + नाथ"], "en": ["जग + नाथ", "जगन + नाथ", "जगत् + नाथ", "जगद् + नाथ"]}, "sol": {"hi": "व्यंजन संधि के नियम के अनुसार 'त्' के बाद अनुनासिक 'न' आने पर 'त्' अपने वर्ग के पंचम वर्ण 'न्' में बदल जाता है।", "en": "व्यंजन संधि के नियम के अनुसार 'त्' के बाद अनुनासिक 'न' आने पर 'त्' अपने वर्ग के पंचम वर्ण 'न्' में बदल जाता है।"}}, {"s": "hin", "d": "h", "a": 3, "q": {"hi": "'मनोरथ' शब्द किस संधि का उदाहरण है?", "en": "'मनोरथ' शब्द किस संधि का उदाहरण है?"}, "o": {"hi": ["गुण स्वर संधि", "दीर्घ स्वर संधि", "व्यंजन संधि", "विसर्ग संधि"], "en": ["गुण स्वर संधि", "दीर्घ स्वर संधि", "व्यंजन संधि", "विसर्ग संधि"]}, "sol": {"hi": "मनः + रथ = मनोरथ; यहाँ विसर्ग के पहले 'अ' और बाद में 'र' होने से विसर्ग 'ओ' में परिवर्तित हो गया है।", "en": "मनः + रथ = मनोरथ; यहाँ विसर्ग के पहले 'अ' और बाद में 'र' होने से विसर्ग 'ओ' में परिवर्तित हो गया है।"}}, {"s": "hin", "d": "m", "a": 0, "q": {"hi": "'सदैव' शब्द में प्रयुक्त संधि की पहचान कीजिए।", "en": "'सदैव' शब्द में प्रयुक्त संधि की पहचान कीजिए।"}, "o": {"hi": ["वृद्धि संधि", "अयादि संधि", "यण संधि", "गुण संधि"], "en": ["वृद्धि संधि", "अयादि संधि", "यण संधि", "गुण संधि"]}, "sol": {"hi": "सदा + एव = सदैव; 'आ' और 'ए' के मेल से 'ऐ' बनता है, इसलिए यह वृद्धि स्वर संधि है।", "en": "सदा + एव = सदैव; 'आ' और 'ए' के मेल से 'ऐ' बनता है, इसलिए यह वृद्धि स्वर संधि है।"}}, {"s": "hin", "d": "h", "a": 1, "q": {"hi": "संधि-विच्छेद और संधि के प्रकार का सही मिलान कीजिए:\n(a) नयन — (1) व्यंजन संधि\n(b) उज्ज्वल — (2) विसर्ग संधि\n(c) निश्चल — (3) अयादि संधि\n(d) महोत्सव — (4) गुण संधि", "en": "संधि-विच्छेद और संधि के प्रकार का सही मिलान कीजिए:\n(a) नयन — (1) व्यंजन संधि\n(b) उज्ज्वल — (2) विसर्ग संधि\n(c) निश्चल — (3) अयादि संधि\n(d) महोत्सव — (4) गुण संधि"}, "o": {"hi": ["(a)-1, (b)-3, (c)-2, (d)-4", "(a)-3, (b)-1, (c)-2, (d)-4", "(a)-3, (b)-2, (c)-1, (d)-4", "(a)-4, (b)-1, (c)-2, (d)-3"], "en": ["(a)-1, (b)-3, (c)-2, (d)-4", "(a)-3, (b)-1, (c)-2, (d)-4", "(a)-3, (b)-2, (c)-1, (d)-4", "(a)-4, (b)-1, (c)-2, (d)-3"]}, "sol": {"hi": "नयन (ने+अन) अयादि, उज्ज्वल (उत्+ज्वल) व्यंजन, निश्चल (निः+चल) विसर्ग तथा महोत्सव (महा+उत्सव) गुण संधि का उदाहरण है।", "en": "नयन (ने+अन) अयादि, उज्ज्वल (उत्+ज्वल) व्यंजन, निश्चल (निः+चल) विसर्ग तथा महोत्सव (महा+उत्सव) गुण संधि का उदाहरण है।"}}, {"s": "hin", "d": "e", "a": 2, "q": {"hi": "'मूर्धन्य' व्यंजनों का सही समूह कौन-सा है?", "en": "'मूर्धन्य' व्यंजनों का सही समूह कौन-सा है?"}, "o": {"hi": ["च, छ, ज, झ", "त, थ, द, ध", "ट, ठ, ड, ढ", "प, फ, ब, भ"], "en": ["च, छ, ज, झ", "त, थ, द, ध", "ट, ठ, ड, ढ", "प, फ, ब, भ"]}, "sol": {"hi": "टवर्ग (ट, ठ, ड, ढ, ण) का उच्चारण जीभ के मूर्धा से स्पर्श करने पर होता है, इसलिए ये मूर्धन्य व्यंजन हैं।", "en": "टवर्ग (ट, ठ, ड, ढ, ण) का उच्चारण जीभ के मूर्धा से स्पर्श करने पर होता है, इसलिए ये मूर्धन्य व्यंजन हैं।"}}, {"s": "hin", "d": "m", "a": 3, "q": {"hi": "'क्ष' संयुक्त व्यंजन किन दो वर्णों के योग से बनता है?", "en": "'क्ष' संयुक्त व्यंजन किन दो वर्णों के योग से बनता है?"}, "o": {"hi": ["क् + स", "त् + र", "ज् + ञ", "क् + ष"], "en": ["क् + स", "त् + र", "ज् + ञ", "क् + ष"]}, "sol": {"hi": "हिन्दी वर्णमाला के चार संयुक्त व्यंजनों में 'क्ष' वर्ण क् और ष (क् + ष) के संयोग से बनता है।", "en": "हिन्दी वर्णमाला के चार संयुक्त व्यंजनों में 'क्ष' वर्ण क् और ष (क् + ष) के संयोग से बनता है।"}}, {"s": "hin", "d": "m", "a": 0, "q": {"hi": "वर्तनी की दृष्टि से निम्नलिखित में से कौन-सा शब्द शुद्ध है?", "en": "वर्तनी की दृष्टि से निम्नलिखित में से कौन-सा शब्द शुद्ध है?"}, "o": {"hi": ["कवयित्री", "कविइत्री", "कवयित्रि", "कवयीत्री"], "en": ["कवयित्री", "कविइत्री", "कवयित्रि", "कवयीत्री"]}, "sol": {"hi": "'कवि' का शुद्ध स्त्रीलिंग रूप 'कवयित्री' होता है, जिसमें 'य' पर छोटी इ की मात्रा और 'त्री' पर बड़ी ई की मात्रा होती है।", "en": "'कवि' का शुद्ध स्त्रीलिंग रूप 'कवयित्री' होता है, जिसमें 'य' पर छोटी इ की मात्रा और 'त्री' पर बड़ी ई की मात्रा होती है।"}}, {"s": "hin", "d": "e", "a": 1, "q": {"hi": "निम्नलिखित में से कौन-सा विराम चिह्न 'अल्पविराम' को दर्शाता है?", "en": "निम्नलिखित में से कौन-सा विराम चिह्न 'अल्पविराम' को दर्शाता है?"}, "o": {"hi": [";", ",", "।", "—"], "en": [";", ",", "।", "—"]}, "sol": {"hi": "वाक्य में थोड़ा रुकने के लिए अल्पविराम (,) का प्रयोग होता है, जबकि ';' अर्धविराम और '।' पूर्णविराम है।", "en": "वाक्य में थोड़ा रुकने के लिए अल्पविराम (,) का प्रयोग होता है, जबकि ';' अर्धविराम और '।' पूर्णविराम है।"}}, {"s": "hin", "d": "h", "a": 2, "q": {"hi": "'अभ्युदय' शब्द का सही संधि-विच्छेद और संधि प्रकार क्या है?", "en": "'अभ्युदय' शब्द का सही संधि-विच्छेद और संधि प्रकार क्या है?"}, "o": {"hi": ["अभ + उदय (गुण संधि)", "अभी + उदय (दीर्घ संधि)", "अभि + उदय (यण संधि)", "अभ्य + दय (अयादि संधि)"], "en": ["अभ + उदय (गुण संधि)", "अभी + उदय (दीर्घ संधि)", "अभि + उदय (यण संधि)", "अभ्य + दय (अयादि संधि)"]}, "sol": {"hi": "अभि + उदय में 'इ' के बाद असमान स्वर 'उ' आने पर 'इ' का 'य्' बन गया है और उसमें 'उ' जुड़कर 'यु' हुआ है, अतः यह यण संधि है।", "en": "अभि + उदय में 'इ' के बाद असमान स्वर 'उ' आने पर 'इ' का 'य्' बन गया है और उसमें 'उ' जुड़कर 'यु' हुआ है, अतः यह यण संधि है।"}}, {"s": "hin", "d": "m", "a": 3, "q": {"hi": "निम्नलिखित में से किस वर्ण का उच्चारण स्थान 'ओष्ठ' है?", "en": "निम्नलिखित में से किस वर्ण का उच्चारण स्थान 'ओष्ठ' है?"}, "o": {"hi": ["ग", "च", "न", "प"], "en": ["ग", "च", "न", "प"]}, "sol": {"hi": "पवर्ग (प, फ, ब, भ, म) तथा 'उ', 'ऊ' का उच्चारण दोनों ओठों के स्पर्श से होता है, इसलिए ये ओष्ठ्य वर्ण कहलाते हैं।", "en": "पवर्ग (प, फ, ब, भ, म) तथा 'उ', 'ऊ' का उच्चारण दोनों ओठों के स्पर्श से होता है, इसलिए ये ओष्ठ्य वर्ण कहलाते हैं।"}}, {"s": "hin", "d": "e", "a": 2, "q": {"hi": "निम्नलिखित गद्यांश को पढ़कर प्रश्न का उत्तर दीजिए:\n\"वन पृथ्वी के फेफड़े कहलाते हैं क्योंकि वे कार्बन डाइऑक्साइड को अवशोषित कर ऑक्सीजन छोड़ते हैं। वनों की जड़ें वर्षा के जल को मिट्टी में रोककर भूजल स्तर बनाए रखती हैं और मृदा अपरदन को कम करती हैं। स्थानीय समुदायों की आजीविका भी तेंदूपत्ता, महुआ और बाँस जैसे वनोपजों पर निर्भर करती है। इसलिए वनों का संरक्षण केवल सरकार की नहीं, बल्कि प्रत्येक नागरिक की साझा जिम्मेदारी है।\"\n\nगद्यांश के अनुसार वनों को 'पृथ्वी के फेफड़े' क्यों कहा गया है?", "en": "निम्नलिखित गद्यांश को पढ़कर प्रश्न का उत्तर दीजिए:\n\"वन पृथ्वी के फेफड़े कहलाते हैं क्योंकि वे कार्बन डाइऑक्साइड को अवशोषित कर ऑक्सीजन छोड़ते हैं। वनों की जड़ें वर्षा के जल को मिट्टी में रोककर भूजल स्तर बनाए रखती हैं और मृदा अपरदन को कम करती हैं। स्थानीय समुदायों की आजीविका भी तेंदूपत्ता, महुआ और बाँस जैसे वनोपजों पर निर्भर करती है। इसलिए वनों का संरक्षण केवल सरकार की नहीं, बल्कि प्रत्येक नागरिक की साझा जिम्मेदारी है।\"\n\nगद्यांश के अनुसार वनों को 'पृथ्वी के फेफड़े' क्यों कहा गया है?"}, "o": {"hi": ["क्योंकि वे इमारती लकड़ी देते हैं", "क्योंकि वे पहाड़ों पर उगते हैं", "क्योंकि वे कार्बन डाइऑक्साइड सोखकर ऑक्सीजन छोड़ते हैं", "क्योंकि वे वर्षा रोक देते हैं"], "en": ["क्योंकि वे इमारती लकड़ी देते हैं", "क्योंकि वे पहाड़ों पर उगते हैं", "क्योंकि वे कार्बन डाइऑक्साइड सोखकर ऑक्सीजन छोड़ते हैं", "क्योंकि वे वर्षा रोक देते हैं"]}, "sol": {"hi": "गद्यांश के प्रथम वाक्य में स्पष्ट कहा गया है कि वन कार्बन डाइऑक्साइड को अवशोषित कर ऑक्सीजन छोड़ते हैं।", "en": "गद्यांश के प्रथम वाक्य में स्पष्ट कहा गया है कि वन कार्बन डाइऑक्साइड को अवशोषित कर ऑक्सीजन छोड़ते हैं।"}}, {"s": "hin", "d": "m", "a": 0, "q": {"hi": "उपर्युक्त गद्यांश के आधार पर वनों की जड़ों का मुख्य कार्य क्या बताया गया है?", "en": "उपर्युक्त गद्यांश के आधार पर वनों की जड़ों का मुख्य कार्य क्या बताया गया है?"}, "o": {"hi": ["भूजल स्तर बनाए रखना और मृदा अपरदन कम करना", "मिट्टी की लवणता बढ़ाना", "तेंदूपत्ता तैयार करना", "वायु की गति बढ़ाना"], "en": ["भूजल स्तर बनाए रखना और मृदा अपरदन कम करना", "मिट्टी की लवणता बढ़ाना", "तेंदूपत्ता तैयार करना", "वायु की गति बढ़ाना"]}, "sol": {"hi": "गद्यांश के अनुसार पेड़ों की जड़ें वर्षा जल को मिट्टी में रोककर भूजल स्तर बनाए रखती हैं और मिट्टी के कटाव को कम करती हैं।", "en": "गद्यांश के अनुसार पेड़ों की जड़ें वर्षा जल को मिट्टी में रोककर भूजल स्तर बनाए रखती हैं और मिट्टी के कटाव को कम करती हैं।"}}, {"s": "hin", "d": "m", "a": 3, "q": {"hi": "उपर्युक्त गद्यांश के आधार पर 'संरक्षण' शब्द में किस उपसर्ग का प्रयोग हुआ है?", "en": "उपर्युक्त गद्यांश के आधार पर 'संरक्षण' शब्द में किस उपसर्ग का प्रयोग हुआ है?"}, "o": {"hi": ["सं", "स", "सन्", "सम्"], "en": ["सं", "स", "सन्", "सम्"]}, "sol": {"hi": "'संरक्षण' शब्द 'सम्' उपसर्ग और 'रक्षण' मूल शब्द के योग से बना है।", "en": "'संरक्षण' शब्द 'सम्' उपसर्ग और 'रक्षण' मूल शब्द के योग से बना है।"}}, {"s": "hin", "d": "h", "a": 1, "q": {"hi": "निम्नलिखित में से किस शब्द में 'दीर्घ स्वर संधि' नहीं है?", "en": "निम्नलिखित में से किस शब्द में 'दीर्घ स्वर संधि' नहीं है?"}, "o": {"hi": ["विद्यालय", "नरेंद्र", "गिरीश", "भानूदय"], "en": ["विद्यालय", "नरेंद्र", "गिरीश", "भानूदय"]}, "sol": {"hi": "विद्यालय (विद्या+आलय), गिरीश (गिरि+ईश) और भानूदय (भानु+उदय) दीर्घ संधि हैं, जबकि नरेंद्र (नर+इंद्र) गुण स्वर संधि है।", "en": "विद्यालय (विद्या+आलय), गिरीश (गिरि+ईश) और भानूदय (भानु+उदय) दीर्घ संधि हैं, जबकि नरेंद्र (नर+इंद्र) गुण स्वर संधि है।"}}, {"s": "en", "d": "e", "a": 1, "q": {"hi": "Fill in the blank with the most appropriate article:\nHe is _____ honest officer who never accepts bribes.", "en": "Fill in the blank with the most appropriate article:\nHe is _____ honest officer who never accepts bribes."}, "o": {"hi": ["a", "an", "the", "no article"], "en": ["a", "an", "the", "no article"]}, "sol": {"hi": "The word 'honest' begins with a silent 'h' and a vowel sound (/ɒ/), so the indefinite article 'an' is used before it.", "en": "The word 'honest' begins with a silent 'h' and a vowel sound (/ɒ/), so the indefinite article 'an' is used before it."}}, {"s": "en", "d": "e", "a": 2, "q": {"hi": "Choose the correct article to complete the sentence:\n_____ Narmada is the longest west-flowing river in Madhya Pradesh.", "en": "Choose the correct article to complete the sentence:\n_____ Narmada is the longest west-flowing river in Madhya Pradesh."}, "o": {"hi": ["A", "An", "The", "No article"], "en": ["A", "An", "The", "No article"]}, "sol": {"hi": "We use the definite article 'the' before the names of rivers, oceans, seas, and mountain ranges.", "en": "We use the definite article 'the' before the names of rivers, oceans, seas, and mountain ranges."}}, {"s": "en", "d": "m", "a": 0, "q": {"hi": "Identify the part of speech of the underlined/quoted word in the sentence:\nThe guard spoke 'calmly' to the anxious visitors.", "en": "Identify the part of speech of the underlined/quoted word in the sentence:\nThe guard spoke 'calmly' to the anxious visitors."}, "o": {"hi": ["Adverb", "Adjective", "Preposition", "Conjunction"], "en": ["Adverb", "Adjective", "Preposition", "Conjunction"]}, "sol": {"hi": "'Calmly' modifies the verb 'spoke' by telling us how the action was performed, so it is an adverb of manner.", "en": "'Calmly' modifies the verb 'spoke' by telling us how the action was performed, so it is an adverb of manner."}}, {"s": "en", "d": "m", "a": 3, "q": {"hi": "Choose the correct determiner:\nThere is very _____ water left in the canteen, so please drink sparingly.", "en": "Choose the correct determiner:\nThere is very _____ water left in the canteen, so please drink sparingly."}, "o": {"hi": ["few", "many", "several", "little"], "en": ["few", "many", "several", "little"]}, "sol": {"hi": "'Water' is an uncountable noun, and the context indicates a small insufficient amount, so 'little' is the correct determiner.", "en": "'Water' is an uncountable noun, and the context indicates a small insufficient amount, so 'little' is the correct determiner."}}, {"s": "en", "d": "e", "a": 1, "q": {"hi": "Which of the following is a collective noun?", "en": "Which of the following is a collective noun?"}, "o": {"hi": ["Bravery", "Flock", "Copper", "Village"], "en": ["Bravery", "Flock", "Copper", "Village"]}, "sol": {"hi": "'Flock' refers to a group of birds or sheep considered as one unit, making it a collective noun. Bravery is abstract, copper is material, and village is a common noun.", "en": "'Flock' refers to a group of birds or sheep considered as one unit, making it a collective noun. Bravery is abstract, copper is material, and village is a common noun."}}, {"s": "en", "d": "m", "a": 2, "q": {"hi": "Select the correct plural form of the noun 'criterion':", "en": "Select the correct plural form of the noun 'criterion':"}, "o": {"hi": ["Criterions", "Criteries", "Criteria", "Criterias"], "en": ["Criterions", "Criteries", "Criteria", "Criterias"]}, "sol": {"hi": "'Criterion' is a Greek-origin noun whose standard plural form is 'criteria' (just as 'phenomenon' becomes 'phenomena').", "en": "'Criterion' is a Greek-origin noun whose standard plural form is 'criteria' (just as 'phenomenon' becomes 'phenomena')."}}, {"s": "en", "d": "h", "a": 0, "q": {"hi": "Choose the grammatically correct sentence regarding pronoun usage:", "en": "Choose the grammatically correct sentence regarding pronoun usage:"}, "o": {"hi": ["Between you and me, the plan seems risky.", "Between you and I, the plan seems risky.", "Between your and me, the plan seems risky.", "Between yourself and I, the plan seems risky."], "en": ["Between you and me, the plan seems risky.", "Between you and I, the plan seems risky.", "Between your and me, the plan seems risky.", "Between yourself and I, the plan seems risky."]}, "sol": {"hi": "A preposition such as 'between' takes object pronouns ('you' and 'me'), not the subject pronoun 'I'.", "en": "A preposition such as 'between' takes object pronouns ('you' and 'me'), not the subject pronoun 'I'."}}, {"s": "en", "d": "m", "a": 3, "q": {"hi": "Fill in the blank with the correct relative pronoun:\nThe ranger _____ rescued the injured deer was commended by the department.", "en": "Fill in the blank with the correct relative pronoun:\nThe ranger _____ rescued the injured deer was commended by the department."}, "o": {"hi": ["which", "whom", "whose", "who"], "en": ["which", "whom", "whose", "who"]}, "sol": {"hi": "The relative pronoun refers to a person ('the ranger') and acts as the subject of the verb 'rescued', so 'who' is required.", "en": "The relative pronoun refers to a person ('the ranger') and acts as the subject of the verb 'rescued', so 'who' is required."}}, {"s": "en", "d": "e", "a": 0, "q": {"hi": "Identify the abstract noun in the following sentence:\nPatience is essential while tracking wildlife in dense forests.", "en": "Identify the abstract noun in the following sentence:\nPatience is essential while tracking wildlife in dense forests."}, "o": {"hi": ["Patience", "Wildlife", "Forests", "Dense"], "en": ["Patience", "Wildlife", "Forests", "Dense"]}, "sol": {"hi": "'Patience' names a quality that cannot be touched or seen physically, so it is an abstract noun.", "en": "'Patience' names a quality that cannot be touched or seen physically, so it is an abstract noun."}}, {"s": "en", "d": "m", "a": 1, "q": {"hi": "Choose the correct option to replace the blank:\nShe bought _____ umbrella and _____ uniform before joining duty.", "en": "Choose the correct option to replace the blank:\nShe bought _____ umbrella and _____ uniform before joining duty."}, "o": {"hi": ["a, an", "an, a", "an, an", "a, a"], "en": ["a, an", "an, a", "an, an", "a, a"]}, "sol": {"hi": "'Umbrella' begins with a vowel sound (/ʌ/), taking 'an', whereas 'uniform' begins with a consonant sound (/j/), taking 'a'.", "en": "'Umbrella' begins with a vowel sound (/ʌ/), taking 'an', whereas 'uniform' begins with a consonant sound (/j/), taking 'a'."}}, {"s": "en", "d": "h", "a": 2, "q": {"hi": "Select the sentence that uses a reflexive pronoun correctly:", "en": "Select the sentence that uses a reflexive pronoun correctly:"}, "o": {"hi": ["Myself wrote the inspection report.", "He introduced myself to the warden.", "The trainees prepared themselves for the drill.", "They blamed ourself for the delay."], "en": ["Myself wrote the inspection report.", "He introduced myself to the warden.", "The trainees prepared themselves for the drill.", "They blamed ourself for the delay."]}, "sol": {"hi": "A reflexive pronoun must match the subject in person and number. 'Themselves' correctly refers back to the plural subject 'The trainees'.", "en": "A reflexive pronoun must match the subject in person and number. 'Themselves' correctly refers back to the plural subject 'The trainees'."}}, {"s": "en", "d": "m", "a": 3, "q": {"hi": "Choose the correct determiner:\n_____ student in the hall must carry a valid identity card.", "en": "Choose the correct determiner:\n_____ student in the hall must carry a valid identity card."}, "o": {"hi": ["All", "Many", "Few", "Every"], "en": ["All", "Many", "Few", "Every"]}, "sol": {"hi": "'Student' is a singular countable noun, which pairs with the singular distributive determiner 'Every' (not 'all', 'many', or 'few').", "en": "'Student' is a singular countable noun, which pairs with the singular distributive determiner 'Every' (not 'all', 'many', or 'few')."}}, {"s": "en", "d": "m", "a": 0, "q": {"hi": "Spot the part of the sentence that contains a grammatical error:\n(A) The news of / (B) the forest fire / (C) are spreading / (D) very quickly.", "en": "Spot the part of the sentence that contains a grammatical error:\n(A) The news of / (B) the forest fire / (C) are spreading / (D) very quickly."}, "o": {"hi": ["(C) are spreading", "(A) The news of", "(B) the forest fire", "(D) very quickly"], "en": ["(C) are spreading", "(A) The news of", "(B) the forest fire", "(D) very quickly"]}, "sol": {"hi": "'News' is an uncountable noun that looks plural but takes a singular verb. Therefore, 'are spreading' should be replaced by 'is spreading'.", "en": "'News' is an uncountable noun that looks plural but takes a singular verb. Therefore, 'are spreading' should be replaced by 'is spreading'."}}, {"s": "en", "d": "e", "a": 2, "q": {"hi": "Choose the possessive pronoun to complete the sentence:\nThis lantern is mine, and the one beside the tent is _____.", "en": "Choose the possessive pronoun to complete the sentence:\nThis lantern is mine, and the one beside the tent is _____."}, "o": {"hi": ["your", "you", "yours", "yourself"], "en": ["your", "you", "yours", "yourself"]}, "sol": {"hi": "A possessive pronoun stands alone without a following noun. 'Yours' correctly completes the sentence, whereas 'your' is a possessive adjective.", "en": "A possessive pronoun stands alone without a following noun. 'Yours' correctly completes the sentence, whereas 'your' is a possessive adjective."}}, {"s": "en", "d": "h", "a": 1, "q": {"hi": "Which sentence demonstrates the correct use of articles before proper nouns?", "en": "Which sentence demonstrates the correct use of articles before proper nouns?"}, "o": {"hi": ["He climbed the Mount Everest last spring.", "We crossed the Vindhya range by road.", "She speaks the Hindi fluently.", "They live in the Bhopal."], "en": ["He climbed the Mount Everest last spring.", "We crossed the Vindhya range by road.", "She speaks the Hindi fluently.", "They live in the Bhopal."]}, "sol": {"hi": "The definite article 'the' is used before mountain ranges ('the Vindhya range'), but not before individual peaks, languages, or city names.", "en": "The definite article 'the' is used before mountain ranges ('the Vindhya range'), but not before individual peaks, languages, or city names."}}, {"s": "en", "d": "m", "a": 3, "q": {"hi": "Select the noun form of the adjective 'wise':", "en": "Select the noun form of the adjective 'wise':"}, "o": {"hi": ["Wisely", "Wisen", "Wiser", "Wisdom"], "en": ["Wisely", "Wisen", "Wiser", "Wisdom"]}, "sol": {"hi": "'Wisdom' is the abstract noun derived from the adjective 'wise', whereas 'wisely' is an adverb and 'wiser' is a comparative adjective.", "en": "'Wisdom' is the abstract noun derived from the adjective 'wise', whereas 'wisely' is an adverb and 'wiser' is a comparative adjective."}}, {"s": "en", "d": "e", "a": 0, "q": {"hi": "Read the passage carefully and answer the question:\n\"Early every morning, forest guards patrol narrow dirt tracks before the heat rises. By inspecting footprints and broken twigs, they can detect illegal timber cutting or injured animals. Their quiet observation protects both rare trees and shy wildlife. Without these routine walks, small fires or traps could easily go unnoticed until serious damage occurs.\"\n\nWhy do forest guards patrol early in the morning according to the passage?", "en": "Read the passage carefully and answer the question:\n\"Early every morning, forest guards patrol narrow dirt tracks before the heat rises. By inspecting footprints and broken twigs, they can detect illegal timber cutting or injured animals. Their quiet observation protects both rare trees and shy wildlife. Without these routine walks, small fires or traps could easily go unnoticed until serious damage occurs.\"\n\nWhy do forest guards patrol early in the morning according to the passage?"}, "o": {"hi": ["Before the heat rises", "After the rain stops", "During market hours", "Only on weekends"], "en": ["Before the heat rises", "After the rain stops", "During market hours", "Only on weekends"]}, "sol": {"hi": "The opening sentence explicitly states that guards patrol narrow dirt tracks early every morning before the heat rises.", "en": "The opening sentence explicitly states that guards patrol narrow dirt tracks early every morning before the heat rises."}}, {"s": "en", "d": "m", "a": 2, "q": {"hi": "Based on the above passage, which clue helps guards detect illegal activity or injured animals?", "en": "Based on the above passage, which clue helps guards detect illegal activity or injured animals?"}, "o": {"hi": ["Loud radio signals", "Painted road markers", "Footprints and broken twigs", "Weather charts"], "en": ["Loud radio signals", "Painted road markers", "Footprints and broken twigs", "Weather charts"]}, "sol": {"hi": "The passage says guards inspect footprints and broken twigs to detect illegal timber cutting or injured animals.", "en": "The passage says guards inspect footprints and broken twigs to detect illegal timber cutting or injured animals."}}, {"s": "en", "d": "m", "a": 1, "q": {"hi": "Based on the above passage, what is the part of speech of the word 'quiet' in 'Their quiet observation'?", "en": "Based on the above passage, what is the part of speech of the word 'quiet' in 'Their quiet observation'?"}, "o": {"hi": ["Adverb", "Adjective", "Verb", "Pronoun"], "en": ["Adverb", "Adjective", "Verb", "Pronoun"]}, "sol": {"hi": "'Quiet' describes the noun 'observation', so it functions as an adjective in this phrase.", "en": "'Quiet' describes the noun 'observation', so it functions as an adjective in this phrase."}}, {"s": "en", "d": "h", "a": 3, "q": {"hi": "Choose the correct pair of determiners to complete the sentence:\nI have _____ books on forestry, so you may borrow _____ of them.", "en": "Choose the correct pair of determiners to complete the sentence:\nI have _____ books on forestry, so you may borrow _____ of them."}, "o": {"hi": ["little, some", "much, any", "few, every", "several, any"], "en": ["little, some", "much, any", "few, every", "several, any"]}, "sol": {"hi": "'Books' is a plural countable noun, so 'several' fits the first blank. 'Any' correctly conveys permission to choose from those books.", "en": "'Books' is a plural countable noun, so 'several' fits the first blank. 'Any' correctly conveys permission to choose from those books."}}, {"s": "ma", "d": "e", "a": 2, "q": {"hi": "चार अंकों की वह सबसे छोटी संख्या कौन-सी है जो 12, 15 और 18 तीनों से पूर्णतः विभाज्य है?", "en": "What is the smallest four-digit number that is exactly divisible by 12, 15, and 18?"}, "o": {"hi": ["1020", "1050", "1080", "1120"], "en": ["1020", "1050", "1080", "1120"]}, "sol": {"hi": "12, 15 और 18 का ल.स. (LCM) = 180 है। 1000 को 180 से भाग देने पर 5.55 आता है, अतः सबसे छोटी 4-अंकीय संख्या = 180 × 6 = 1080।", "en": "The LCM of 12, 15, and 18 is 180. Dividing 1000 by 180 gives 5.55, so the smallest 4-digit multiple is 180 × 6 = 1080."}}, {"s": "ma", "d": "e", "a": 0, "q": {"hi": "दो संख्याओं का म.स. (HCF) 14 और ल.स. (LCM) 294 है। यदि एक संख्या 42 है, तो दूसरी संख्या ज्ञात कीजिए।", "en": "The HCF of two numbers is 14 and their LCM is 294. If one of the numbers is 42, find the other number."}, "o": {"hi": ["98", "84", "102", "112"], "en": ["98", "84", "102", "112"]}, "sol": {"hi": "सूत्र: पहली संख्या × दूसरी संख्या = म.स. × ल.स.। अतः दूसरी संख्या = (14 × 294) / 42 = 294 / 3 = 98।", "en": "Using the identity Product = HCF × LCM, the other number = (14 × 294) / 42 = 294 / 3 = 98."}}, {"s": "ma", "d": "m", "a": 1, "q": {"hi": "संख्या 7³⁵ के प्रसार में इकाई का अंक क्या होगा?", "en": "What will be the unit digit in the expansion of 7³⁵?"}, "o": {"hi": ["1", "3", "7", "9"], "en": ["1", "3", "7", "9"]}, "sol": {"hi": "7 की घातों का इकाई अंक 4 के चक्र (7, 9, 3, 1) में दोहराता है। 35 को 4 से भाग देने पर शेषफल 3 मिलता है, इसलिए इकाई का अंक 7³ का इकाई अंक अर्थात् 3 होगा।", "en": "The unit digits of powers of 7 repeat in a cycle of 4 (7, 9, 3, 1). Since 35 ÷ 4 leaves remainder 3, the unit digit matches 7³, which is 3."}}, {"s": "ma", "d": "m", "a": 3, "q": {"hi": "यदि पाँच अंकों की संख्या 42x35 संख्या 9 से पूर्णतः विभाज्य है, तो x का मान क्या है?", "en": "If the five-digit number 42x35 is completely divisible by 9, what is the value of the digit x?"}, "o": {"hi": ["2", "3", "5", "4"], "en": ["2", "3", "5", "4"]}, "sol": {"hi": "9 से विभाज्यता के नियम से अंकों का योग = 4 + 2 + x + 3 + 5 = 14 + x। यह 9 से विभाज्य तभी होगा जब 14 + x = 18 हो, अर्थात् x = 4।", "en": "By the divisibility rule for 9, the digit sum 4 + 2 + x + 3 + 5 = 14 + x must be a multiple of 9. Thus 14 + x = 18, giving x = 4."}}, {"s": "ma", "d": "e", "a": 1, "q": {"hi": "प्रथम 25 विषम प्राकृत संख्याओं का योग कितना होगा?", "en": "What is the sum of the first 25 odd natural numbers?"}, "o": {"hi": ["600", "625", "650", "675"], "en": ["600", "625", "650", "675"]}, "sol": {"hi": "प्रथम n विषम प्राकृत संख्याओं का योग n² होता है। अतः 25² = 625।", "en": "The sum of the first n odd natural numbers is n². Therefore, 25² = 625."}}, {"s": "ma", "d": "m", "a": 2, "q": {"hi": "√0.000196 का मान ज्ञात कीजिए।", "en": "Find the value of √0.000196."}, "o": {"hi": ["0.0014", "0.14", "0.014", "0.016"], "en": ["0.0014", "0.14", "0.014", "0.016"]}, "sol": {"hi": "196 का वर्गमूल 14 होता है। दशमलव के बाद 6 अंक हैं, इसलिए वर्गमूल में दशमलव के बाद 3 अंक होंगे: 0.014।", "en": "The square root of 196 is 14. Since there are 6 decimal places inside the root, the square root has 3 decimal places: 0.014."}}, {"s": "ma", "d": "m", "a": 0, "q": {"hi": "आवर्ती दशमलव 0.363636... का सरलतम भिन्न रूप क्या है?", "en": "What is the simplest fraction form of the recurring decimal 0.363636...?"}, "o": {"hi": ["4/11", "9/25", "6/17", "12/35"], "en": ["4/11", "9/25", "6/17", "12/35"]}, "sol": {"hi": "0.36 बार = 36/99। अंश और हर को 9 से भाग देने पर सरलतम भिन्न 4/11 प्राप्त होता है।", "en": "The recurring decimal 0.3636... equals 36/99. Dividing numerator and denominator by 9 gives 4/11."}}, {"s": "ma", "d": "h", "a": 3, "q": {"hi": "(17² + 19) को 6 से विभाजित करने पर शेषफल क्या प्राप्त होगा?", "en": "What remainder is obtained when (17² + 19) is divided by 6?"}, "o": {"hi": ["0", "1", "4", "2"], "en": ["0", "1", "4", "2"]}, "sol": {"hi": "17² + 19 = 289 + 19 = 308। 308 को 6 से भाग देने पर 6 × 51 = 306, अतः शेषफल 2 बचेगा।", "en": "17² + 19 = 289 + 19 = 308. Dividing 308 by 6 gives 51 with remainder 2 (since 6 × 51 = 306)."}}, {"s": "ma", "d": "m", "a": 0, "q": {"hi": "30 और 60 के बीच कुल कितनी अभाज्य संख्याएँ स्थित हैं?", "en": "How many prime numbers lie strictly between 30 and 60?"}, "o": {"hi": ["7", "6", "8", "9"], "en": ["7", "6", "8", "9"]}, "sol": {"hi": "30 और 60 के बीच की अभाज्य संख्याएँ 31, 37, 41, 43, 47, 53 और 59 हैं। इनकी कुल संख्या 7 है।", "en": "The prime numbers between 30 and 60 are 31, 37, 41, 43, 47, 53, and 59, making a total of 7."}}, {"s": "ma", "d": "h", "a": 1, "q": {"hi": "वह सबसे बड़ी संख्या कौन-सी है जिससे 125 और 161 को भाग देने पर प्रत्येक स्थिति में शेषफल 5 बचता है?", "en": "What is the greatest number that divides 125 and 161 leaving a remainder of 5 in each case?"}, "o": {"hi": ["8", "12", "15", "18"], "en": ["8", "12", "15", "18"]}, "sol": {"hi": "प्रत्येक संख्या से 5 घटाएँ: 125 − 5 = 120 और 161 − 5 = 156। अब 120 और 156 का म.स. (HCF) = 12।", "en": "Subtract the remainder 5 from each: 125 − 5 = 120 and 161 − 5 = 156. The HCF of 120 and 156 is 12."}}, {"s": "ma", "d": "m", "a": 2, "q": {"hi": "यदि 2^(x+3) = 64 है, तो 3^x का मान ज्ञात कीजिए।", "en": "If 2^(x+3) = 64, find the value of 3^x."}, "o": {"hi": ["9", "18", "27", "81"], "en": ["9", "18", "27", "81"]}, "sol": {"hi": "64 = 2⁶, इसलिए x + 3 = 6 ⇒ x = 3। अतः 3^x = 3³ = 27।", "en": "Since 64 = 2⁶, we get x + 3 = 6, so x = 3. Therefore, 3^x = 3³ = 27."}}, {"s": "ma", "d": "e", "a": 3, "q": {"hi": "480 का 35% + 320 का 25% का मान कितना होगा?", "en": "What is the value of 35% of 480 + 25% of 320?"}, "o": {"hi": ["228", "236", "242", "248"], "en": ["228", "236", "242", "248"]}, "sol": {"hi": "480 का 35% = 0.35 × 480 = 168 तथा 320 का 25% = 320 / 4 = 80। दोनों का योग = 168 + 80 = 248।", "en": "35% of 480 = 0.35 × 480 = 168, and 25% of 320 = 80. Their sum is 168 + 80 = 248."}}, {"s": "ma", "d": "e", "a": 0, "q": {"hi": "किसी संख्या में पहले 20% की वृद्धि की जाती है और फिर 20% की कमी की जाती है। परिणामी संख्या में शुद्ध परिवर्तन क्या होगा?", "en": "A number is first increased by 20% and then decreased by 20%. What is the net percentage change in the number?"}, "o": {"hi": ["4% की कमी", "4% की वृद्धि", "2% की कमी", "कोई परिवर्तन नहीं"], "en": ["4% decrease", "4% increase", "2% decrease", "No change"]}, "sol": {"hi": "मान लीजिए संख्या 100 है। 20% बढ़ने पर 120 और फिर 20% घटने पर 120 × 0.8 = 96 हो जाती है। अतः शुद्ध परिवर्तन = 4% की कमी।", "en": "Let the number be 100. After a 20% increase it becomes 120; after a 20% decrease it becomes 120 × 0.8 = 96. That is a 4% decrease."}}, {"s": "ma", "d": "m", "a": 2, "q": {"hi": "यदि किसी संख्या का 60% मान 132 है, तो उस संख्या का 75% कितना होगा?", "en": "If 60% of a number is 132, what is 75% of that number?"}, "o": {"hi": ["155", "160", "165", "175"], "en": ["155", "160", "165", "175"]}, "sol": {"hi": "संख्या = 132 / 0.60 = 220। अब 220 का 75% = 220 × (3/4) = 165।", "en": "The number is 132 / 0.60 = 220. Therefore, 75% of 220 = 220 × (3/4) = 165."}}, {"s": "ma", "d": "h", "a": 1, "q": {"hi": "एक परीक्षा में उत्तीर्ण होने के लिए 35% अंक आवश्यक हैं। एक अभ्यर्थी को 156 अंक मिले और वह 19 अंकों से अनुत्तीर्ण हो गया। परीक्षा के कुल अधिकतम अंक कितने थे?", "en": "A candidate needs 35% marks to pass an examination. If a student scores 156 marks and fails by 19 marks, what are the maximum marks?"}, "o": {"hi": ["450", "500", "550", "600"], "en": ["450", "500", "550", "600"]}, "sol": {"hi": "उत्तीर्णांक = 156 + 19 = 175। चूँकि अधिकतम अंकों का 35% = 175 है, इसलिए अधिकतम अंक = (175 × 100) / 35 = 500।", "en": "Passing marks = 156 + 19 = 175. Since 35% of maximum marks equals 175, maximum marks = (175 × 100) / 35 = 500."}}, {"s": "ma", "d": "m", "a": 3, "q": {"hi": "दो संख्याओं का अनुपात 4 : 7 है और उनका अंतर 36 है। दोनों संख्याओं का योग कितना होगा?", "en": "Two numbers are in the ratio 4 : 7 and their difference is 36. What is the sum of the two numbers?"}, "o": {"hi": ["108", "120", "124", "132"], "en": ["108", "120", "124", "132"]}, "sol": {"hi": "अनुपात का अंतर = 7 − 4 = 3 इकाई = 36 ⇒ 1 इकाई = 12। अतः योग = (4 + 7) × 12 = 11 × 12 = 132।", "en": "The difference in ratio parts is 7 − 4 = 3 parts = 36, so 1 part = 12. Their sum is (4 + 7) × 12 = 132."}}, {"s": "ma", "d": "e", "a": 0, "q": {"hi": "5 क्रमागत सम संख्याओं का औसत 34 है। इनमें से सबसे बड़ी संख्या कौन-सी है?", "en": "The average of 5 consecutive even numbers is 34. What is the largest of these numbers?"}, "o": {"hi": ["38", "36", "40", "42"], "en": ["38", "36", "40", "42"]}, "sol": {"hi": "क्रमागत सम संख्याओं का औसत मध्य संख्या होती है, अतः संख्याएँ 30, 32, 34, 36, 38 हैं। सबसे बड़ी संख्या 38 है।", "en": "The average of consecutive even numbers is the middle number, so the sequence is 30, 32, 34, 36, 38. The largest number is 38."}}, {"s": "ma", "d": "m", "a": 2, "q": {"hi": "यदि a + b = 10 और ab = 21 है, तो a² + b² का मान क्या होगा?", "en": "If a + b = 10 and ab = 21, what is the value of a² + b²?"}, "o": {"hi": ["52", "56", "58", "62"], "en": ["52", "56", "58", "62"]}, "sol": {"hi": "सर्वसमिका: a² + b² = (a + b)² − 2ab = 10² − 2(21) = 100 − 42 = 58।", "en": "Using the identity a² + b² = (a + b)² − 2ab, we get 10² − 2(21) = 100 − 42 = 58."}}, {"s": "ma", "d": "m", "a": 1, "q": {"hi": "एक त्रिभुज के दो अंतःकोण क्रमशः 48° और 67° हैं। इसके तीसरे अंतःकोण का मान क्या होगा?", "en": "Two interior angles of a triangle measure 48° and 67°. What is the measure of the third interior angle?"}, "o": {"hi": ["55°", "65°", "70°", "75°"], "en": ["55°", "65°", "70°", "75°"]}, "sol": {"hi": "त्रिभुज के तीनों अंतःकोणों का योग 180° होता है। अतः तीसरा कोण = 180° − (48° + 67°) = 180° − 115° = 65°।", "en": "The sum of interior angles of a triangle is 180°. Therefore, the third angle = 180° − (48° + 67°) = 65°."}}, {"s": "ma", "d": "h", "a": 3, "q": {"hi": "एक आयताकार वन-खंड की लंबाई 45 m और चौड़ाई 28 m है। ₹25 प्रति m की दर से इसके चारों ओर बाड़ लगाने का कुल खर्च कितना होगा?", "en": "A rectangular forest plot is 45 m long and 28 m wide. What is the total cost of fencing around it at ₹25 per metre?"}, "o": {"hi": ["₹3250", "₹3400", "₹3550", "₹3650"], "en": ["₹3250", "₹3400", "₹3550", "₹3650"]}, "sol": {"hi": "आयत का परिमाप = 2(45 + 28) = 2 × 73 = 146 m। कुल खर्च = 146 × 25 = ₹3650।", "en": "Perimeter of the rectangle = 2(45 + 28) = 146 m. Total fencing cost = 146 × 25 = ₹3650."}}, {"s": "sc", "d": "e", "a": 0, "q": {"hi": "रक्त का थक्का जमाने के लिए आवश्यक खनिज आयन कौन-सा है?", "en": "Which mineral ion is essential for blood clotting in humans?"}, "o": {"hi": ["कैल्शियम आयन", "मैग्नीशियम आयन", "पोटैशियम आयन", "सोडियम आयन"], "en": ["Calcium ion", "Magnesium ion", "Potassium ion", "Sodium ion"]}, "sol": {"hi": "कैल्शियम आयन (Ca²⁺) प्रोथ्रॉम्बिन को थ्रॉम्बिन में बदलने की प्रक्रिया को सक्रिय करता है, जो फाइब्रिन जाल बनाकर रक्त का थक्का जमाने में अनिवार्य है।", "en": "Calcium ions (Ca²⁺) activate the conversion of prothrombin to thrombin, which is required to form the fibrin mesh during blood clotting."}}, {"s": "sc", "d": "m", "a": 2, "q": {"hi": "पौधों की जड़ों में कौन-सी विशेष कोशिकाएँ मिट्टी से जल और घुले हुए खनिजों को सक्रिय रूप से अवशोषित करती हैं?", "en": "Which specialised cells in plant roots actively absorb water and dissolved minerals from soil?"}, "o": {"hi": ["द्वार कोशिकाएँ", "चालनी नलिकाएँ", "मूल रोम कोशिकाएँ", "दृढ़ोतक कोशिकाएँ"], "en": ["Guard cells", "Sieve tubes", "Root hair cells", "Sclerenchyma cells"]}, "sol": {"hi": "मूल रोम कोशिकाएँ मिट्टी में जड़ का पृष्ठीय क्षेत्रफल बढ़ाकर परासरण और सक्रिय परिवहन द्वारा जल एवं खनिज लवणों का अवशोषण करती हैं।", "en": "Root hair cells increase the surface area of roots in soil, enabling efficient absorption of water and dissolved minerals by osmosis and active transport."}}, {"s": "sc", "d": "e", "a": 0, "q": {"hi": "मानव नेत्र में प्रवेश करने वाले प्रकाश की मात्रा को कौन-सा भाग नियंत्रित करता है?", "en": "Which part of the human eye regulates the amount of light entering the eye?"}, "o": {"hi": ["पुतली (आइरिस द्वारा)", "रेटीना", "कॉर्निया", "लेंस"], "en": ["Pupil (via iris)", "Retina", "Cornea", "Lens"]}, "sol": {"hi": "परितारिका (आइरिस) पुतली के आकार को छोटा या बड़ा करके नेत्र में प्रवेश करने वाले प्रकाश की मात्रा को नियंत्रित करती है।", "en": "The iris adjusts the size of the pupil to control the amount of light entering the human eye."}}, {"s": "sc", "d": "m", "a": 1, "q": {"hi": "ब्रेक ऑयल या हाइड्रोलिक लिफ्ट किस वैज्ञानिक सिद्धांत पर कार्य करते हैं?", "en": "Hydraulic brakes and hydraulic lifts operate on which scientific principle?"}, "o": {"hi": ["बर्नौली का सिद्धांत", "पास्कल का नियम", "हुक का नियम", "फैराडे का नियम"], "en": ["Bernoulli's principle", "Pascal's law", "Hooke's law", "Faraday's law"]}, "sol": {"hi": "पास्कल के नियम के अनुसार किसी बंद पात्र में रखे द्रव के किसी बिंदु पर लगाया गया दाब सभी दिशाओं में समान रूप से संचरित होता है।", "en": "According to Pascal's law, pressure applied to an enclosed fluid is transmitted equally and undiminished in all directions throughout the fluid."}}, {"s": "sc", "d": "m", "a": 1, "q": {"hi": "दो प्रतिरोधक 6 Ω और 3 Ω समांतर क्रम में जोड़े गए हैं। इस संयोजन का तुल्य प्रतिरोध कितना होगा?", "en": "Two resistors of 6 Ω and 3 Ω are connected in parallel. What is the equivalent resistance of the combination?"}, "o": {"hi": ["9 Ω", "2 Ω", "4.5 Ω", "1.5 Ω"], "en": ["9 Ω", "2 Ω", "4.5 Ω", "1.5 Ω"]}, "sol": {"hi": "समांतर क्रम सूत्र: 1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2। अतः तुल्य प्रतिरोध R = 2 Ω।", "en": "In parallel connection, 1/R = 1/6 + 1/3 = 3/6 = 1/2, so the equivalent resistance R = 2 Ω."}}, {"s": "sc", "d": "e", "a": 2, "q": {"hi": "विद्युत प्रतिरोधकता (विशिष्ट प्रतिरोध) का SI मात्रक क्या होता है?", "en": "What is the SI unit of electrical resistivity?"}, "o": {"hi": ["ओम (Ω)", "वोल्ट-मीटर", "ओम-मीटर (Ω·m)", "एम्पियर-सेकंड"], "en": ["Ohm (Ω)", "Volt-metre", "Ohm-metre (Ω·m)", "Ampere-second"]}, "sol": {"hi": "सूत्र ρ = R·A / l से प्रतिरोधकता का SI मात्रक Ω × m² / m = Ω·m (ओम-मीटर) प्राप्त होता है।", "en": "From the relation ρ = R·A / l, the SI unit of resistivity is Ω × m² / m = Ω·m (ohm-metre)."}}, {"s": "sc", "d": "h", "a": 0, "q": {"hi": "किसी विद्युत परिपथ में प्रवाहित धारा I के कारण प्रतिरोध R में समय t तक उत्पन्न ऊष्मा का जूल नियम सूत्र क्या है?", "en": "According to Joule's law of heating, what is the heat H produced in a resistor R carrying current I for time t?"}, "o": {"hi": ["H = I² R t", "H = I R² t", "H = V² R t", "H = I R / t"], "en": ["H = I² R t", "H = I R² t", "H = V² R t", "H = I R / t"]}, "sol": {"hi": "जूल के तापन नियम के अनुसार उत्पन्न ऊष्मा धारा के वर्ग, प्रतिरोध और समय के गुणनफल के बराबर होती है: H = I²Rt।", "en": "Joule's law states that the heat produced is directly proportional to the square of current, resistance, and time: H = I²Rt."}}, {"s": "sc", "d": "m", "a": 3, "q": {"hi": "अत्यधिक कम ऊष्मीय प्रसार के कारण प्रयोगशाला के बीकर बनाने में किस प्रकार के काँच को प्राथमिकता दी जाती है?", "en": "Which type of glass is preferred for making laboratory beakers due to its very low thermal expansion?"}, "o": {"hi": ["फ्लिंट काँच", "क्रुक्स काँच", "सोडा-लाइम काँच", "बोरोसिलिकेट काँच"], "en": ["Flint glass", "Crookes glass", "Soda-lime glass", "Borosilicate glass"]}, "sol": {"hi": "बोरोसिलिकेट काँच (पाइरेक्स) में बोरॉन ऑक्साइड मिला होता है, जिससे इसका ऊष्मीय प्रसार बहुत कम होता है और यह अचानक गर्म या ठंडा होने पर टूटता नहीं।", "en": "Borosilicate glass contains boron trioxide, giving it a very low coefficient of thermal expansion so laboratory glassware resists shattering under sudden temperature changes."}}, {"s": "sc", "d": "m", "a": 0, "q": {"hi": "मनुष्य के पाचन तंत्र में 'ब्रूनर ग्रंथियाँ' किस अंग की दीवार में पाई जाती हैं?", "en": "In which part of the human digestive tract are Brunner's glands located?"}, "o": {"hi": ["ग्रहणी", "आमाशय", "ग्रसिका", "बड़ी आँत"], "en": ["Duodenum", "Stomach", "Oesophagus", "Large intestine"]}, "sol": {"hi": "ब्रूनर ग्रंथियाँ छोटी आँत के प्रारंभिक भाग ग्रहणी (ड्यूओडेनम) में स्थित होती हैं और क्षारीय श्लेष्मा स्रावित कर आमाशय के अम्ल को निष्प्रभावी करती हैं।", "en": "Brunner's glands lie in the submucosa of the duodenum and secrete alkaline mucus that protects the intestinal wall from gastric acid."}}, {"s": "sc", "d": "e", "a": 2, "q": {"hi": "ध्वनि की चाल निम्नलिखित में से किस माध्यम में सर्वाधिक होती है?", "en": "In which of the following media is the speed of sound the highest at room temperature?"}, "o": {"hi": ["वायु", "शुद्ध जल", "इस्पात", "निर्वात"], "en": ["Air", "Pure water", "Steel", "Vacuum"]}, "sol": {"hi": "ठोसों में कण अत्यंत पास-पास और प्रत्यास्थ होते हैं, इसलिए ध्वनि की चाल इस्पात जैसे ठोस में सबसे अधिक और निर्वात में शून्य होती है।", "en": "Sound travels fastest in solids like steel because particles are tightly packed and elastic; it cannot travel through a vacuum."}}, {"s": "sc", "d": "m", "a": 0, "q": {"hi": "यदि किसी ध्वनि तरंग की आवृत्ति 500 Hz और तरंगदैर्घ्य 0.68 m है, तो ध्वनि की चाल कितनी होगी?", "en": "If a sound wave has a frequency of 500 Hz and a wavelength of 0.68 m, what is its speed?"}, "o": {"hi": ["340 m/s", "280 m/s", "320 m/s", "360 m/s"], "en": ["340 m/s", "280 m/s", "320 m/s", "360 m/s"]}, "sol": {"hi": "तरंग चाल सूत्र: v = f × λ = 500 × 0.68 = 340 m/s।", "en": "Using the wave equation v = f × λ, we get 500 × 0.68 = 340 m/s."}}, {"s": "sc", "d": "h", "a": 3, "q": {"hi": "एक 220 V लाइन से जुड़े विद्युत हीटर में 5 A की धारा प्रवाहित होती है। हीटर की विद्युत शक्ति कितनी है?", "en": "An electric heater connected to a 220 V supply draws a current of 5 A. What is the power of the heater?"}, "o": {"hi": ["44 W", "440 W", "880 W", "1100 W"], "en": ["44 W", "440 W", "880 W", "1100 W"]}, "sol": {"hi": "विद्युत शक्ति P = V × I = 220 × 5 = 1100 W (अर्थात् 1.1 kW)।", "en": "Electrical power P = V × I = 220 × 5 = 1100 W (or 1.1 kW)."}}, {"s": "sc", "d": "m", "a": 1, "q": {"hi": "निम्नलिखित में से कौन-सा नियम बल की परिभाषा और जड़त्व की अवधारणा से संबंधित है?", "en": "Which law of motion defines force qualitatively through the concept of inertia?"}, "o": {"hi": ["न्यूटन का तृतीय नियम", "न्यूटन का प्रथम नियम", "न्यूटन का द्वितीय नियम", "ओम का नियम"], "en": ["Newton's third law", "Newton's first law", "Newton's second law", "Ohm's law"]}, "sol": {"hi": "न्यूटन के गति के प्रथम नियम को जड़त्व का नियम भी कहते हैं; यह बताता है कि बाह्य असंतुलित बल के बिना वस्तु अपनी अवस्था बनाए रखती है।", "en": "Newton's first law, also known as the law of inertia, states that a body maintains its state of rest or uniform motion unless acted upon by a net external force."}}, {"s": "sc", "d": "m", "a": 2, "q": {"hi": "किसी द्रव के भीतर दाब की माप से संबंधित निम्नलिखित कथनों पर विचार कीजिए:\n1. गहराई बढ़ने के साथ द्रव का दाब बढ़ता है।\n2. एक ही गहराई पर द्रव का दाब सभी दिशाओं में समान होता है।\nसही विकल्प चुनिए।", "en": "Consider the following statements about pressure inside a liquid:\n1. Liquid pressure increases with increasing depth.\n2. At the same depth, liquid pressure acts equally in all directions.\nChoose the correct option."}, "o": {"hi": ["केवल 1 सही है", "केवल 2 सही है", "1 और 2 दोनों सही हैं", "न तो 1 और न ही 2 सही है"], "en": ["Only 1 is correct", "Only 2 is correct", "Both 1 and 2 are correct", "Neither 1 nor 2 is correct"]}, "sol": {"hi": "द्रव दाब P = hρg होता है, अतः गहराई (h) बढ़ने पर दाब बढ़ता है और किसी एक बिंदु पर यह सभी दिशाओं में समान रूप से कार्य करता है।", "en": "Liquid pressure is given by P = hρg, so it increases with depth and acts equally in all directions at a given depth."}}, {"s": "sc", "d": "e", "a": 2, "q": {"hi": "चींटी और बिच्छू के डंक में प्राकृतिक रूप से कौन-सा अम्ल पाया जाता है?", "en": "Which organic acid is naturally present in the sting of red ants?"}, "o": {"hi": ["सिट्रिक अम्ल", "टार्टरिक अम्ल", "मेथेनॉइक अम्ल", "ऑक्जैलिक अम्ल"], "en": ["Citric acid", "Tartaric acid", "Methanoic acid", "Oxalic acid"]}, "sol": {"hi": "चींटी के डंक में मेथेनॉइक अम्ल (फॉर्मिक अम्ल, HCOOH) होता है, जिसके कारण त्वचा पर जलन और सूजन आती है।", "en": "Red ant stings inject methanoic acid (formic acid, HCOOH), which causes burning irritation and localized swelling on the skin."}}, {"s": "sc", "d": "e", "a": 3, "q": {"hi": "पौधों की पत्तियों में भोजन (स्टार्च) के निर्माण की प्रक्रिया को क्या कहा जाता है?", "en": "What is the process by which green plants synthesize food using sunlight in their leaves?"}, "o": {"hi": ["वाष्पोत्सर्जन", "किण्वन", "श्वसन", "प्रकाश संश्लेषण"], "en": ["Transpiration", "Fermentation", "Respiration", "Photosynthesis"]}, "sol": {"hi": "प्रकाश संश्लेषण वह प्रक्रिया है जिसमें हरे पौधे क्लोरोफिल और सूर्य के प्रकाश की सहायता से CO₂ व जल से ग्लूकोज बनाते हैं।", "en": "Photosynthesis is the process by which green plants use sunlight and chlorophyll to convert carbon dioxide and water into glucose."}}, {"s": "sc", "d": "m", "a": 1, "q": {"hi": "ध्वनि की किस विशेषता के कारण एक ही स्वर पर बजने वाले बाँसुरी और तबले की आवाज़ में अंतर पहचाना जाता है?", "en": "Which characteristic of sound distinguishes a flute from a sitar playing the exact same note and loudness?"}, "o": {"hi": ["तारत्व", "गुणता", "प्रबलता", "आयाम"], "en": ["Pitch", "Timbre", "Loudness", "Amplitude"]}, "sol": {"hi": "गुणता (टिम्बर) किसी ध्वनि के अधिस्वरकों (ओवरटोन्स) के संयोजन पर निर्भर करती है, जिससे समान आवृत्ति और प्रबलता पर भी अलग-अलग वाद्यों की पहचान होती है।", "en": "Timbre (quality) depends on the overtone composition of a sound wave, allowing us to distinguish different instruments playing the same pitch and loudness."}}, {"s": "sc", "d": "h", "a": 2, "q": {"hi": "पौधों में पत्तियों से बने भोजन को अन्य भागों तक पहुँचाने वाले संवहनी ऊतक को क्या कहते हैं?", "en": "What is the vascular tissue in plants responsible for transporting prepared food from leaves to other parts?"}, "o": {"hi": ["जाइलम", "कॉर्टेक्स", "फ्लोएम", "एपिडर्मिस"], "en": ["Xylem", "Cortex", "Phloem", "Epidermis"]}, "sol": {"hi": "फ्लोएम स्थानांतरण प्रक्रिया द्वारा पत्तियों में बने शर्करायुक्त भोजन को पौधे के सभी भागों तक पहुँचाता है, जबकि जाइलम जल का संवहन करता है।", "en": "Phloem transports organic food synthesized in leaves throughout the plant via translocation, whereas xylem conducts water and minerals."}}, {"s": "sc", "d": "h", "a": 0, "q": {"hi": "ओजोन परत का क्षरण करने वाले क्लोरोफ्लोरोकार्बन के उपयोग को सीमित करने हेतु वर्ष 1987 में कौन-सा अंतर्राष्ट्रीय समझौता किया गया था?", "en": "Which international agreement was signed in 1987 to phase out substances responsible for ozone depletion?"}, "o": {"hi": ["मॉन्ट्रियल प्रोटोकॉल", "क्योटो प्रोटोकॉल", "पेरिस समझौता", "बेसल सम्मेलन"], "en": ["Montreal Protocol", "Kyoto Protocol", "Paris Agreement", "Basel Convention"]}, "sol": {"hi": "16 सितंबर 1987 को हस्ताक्षरित मॉन्ट्रियल प्रोटोकॉल का उद्देश्य क्लोरोफ्लोरोकार्बन जैसे ओजोन-क्षरणकारी पदार्थों का उत्पादन रोकना था।", "en": "Signed on 16 September 1987, the Montreal Protocol aims to phase out ozone-depleting substances such as chlorofluorocarbons."}}, {"s": "sc", "d": "m", "a": 3, "q": {"hi": "भारत में हाथियों के संरक्षण के लिए 'प्रोजेक्ट एलीफेंट' किस वर्ष प्रारंभ किया गया था?", "en": "In which year was 'Project Elephant' launched in India for the conservation of wild elephants?"}, "o": {"hi": ["1973", "1981", "1986", "1992"], "en": ["1973", "1981", "1986", "1992"]}, "sol": {"hi": "जंगली एशियाई हाथियों और उनके आवासों व गलियारों की सुरक्षा हेतु भारत सरकार ने फरवरी 1992 में प्रोजेक्ट एलीफेंट शुरू किया था।", "en": "The Government of India launched Project Elephant in February 1992 to protect wild Asian elephants, their habitats, and migratory corridors."}}]}
+{
+ "test": 1,
+ "exam": "forest",
+ "title": {
+  "hi": "MP वनरक्षक, क्षेत्ररक्षक एवं जेल प्रहरी भर्ती परीक्षा — मॉक टेस्ट 1",
+  "en": "MP Forest Guard, Field Guard and Jail Prahari Recruitment Test — Mock Test 1"
+ },
+ "minutes": 120,
+ "marks": {
+  "c": 1,
+  "w": -0.25
+ },
+ "sections": [
+  {
+   "key": "gk",
+   "label": {
+    "hi": "सामान्य ज्ञान",
+    "en": "General Knowledge"
+   }
+  },
+  {
+   "key": "hin",
+   "label": {
+    "hi": "सामान्य हिन्दी",
+    "en": "General Hindi"
+   }
+  },
+  {
+   "key": "en",
+   "label": {
+    "hi": "सामान्य अंग्रेज़ी",
+    "en": "General English"
+   }
+  },
+  {
+   "key": "ma",
+   "label": {
+    "hi": "सामान्य गणित",
+    "en": "General Mathematics"
+   }
+  },
+  {
+   "key": "sc",
+   "label": {
+    "hi": "सामान्य विज्ञान",
+    "en": "General Science"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "मध्य प्रदेश के इतिहास में 'परमार वंश' के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. राजा मुंज ने धार में 'मुंज सागर' झील का निर्माण कराया था।\n2. राजा भोज ने भोपाल के पास भोजपुर में शिव मंदिर और विशाल भोजताल का निर्माण कराया था।\n3. परमारों की प्रारंभिक राजधानी उज्जैन थी, जिसे बाद में धार स्थानांतरित किया गया।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "en": "Consider the following statements regarding the Paramara dynasty in Madhya Pradesh history:\n1. King Munja built the Munja Sagar lake at Dhar.\n2. King Bhoja constructed the Shiva temple at Bhojpur near Bhopal and the vast Bhojtal lake.\n3. The early capital of the Paramaras was Ujjain, which was later shifted to Dhar.\nWhich of the statements given above are correct?"
+   },
+   "o": {
+    "hi": [
+     "केवल 1 और 2",
+     "1, 2 और 3",
+     "केवल 2 और 3",
+     "केवल 1 और 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "1, 2 and 3",
+     "2 and 3 only",
+     "1 and 3 only"
+    ]
+   },
+   "sol": {
+    "hi": "तीनों कथन सही हैं। परमार शासकों की प्रारंभिक राजधानी उज्जैन थी जिसे वाक्पति मुंज/वैरिसिंह द्वितीय के काल में धार लाया गया। राजा मुंज ने धार में मुंज सागर और राजा भोज ने भोजपुर शिव मंदिर व भोजताल का निर्माण कराया।",
+    "en": "All three statements are correct. The early Paramara capital was Ujjain before shifting to Dhar. King Munja built Munja Sagar at Dhar, and King Bhoja commissioned the Bhojpur Shiva temple and Bhojtal."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "मध्य प्रदेश के किस ऐतिहासिक स्थल पर 'रानी रूपमती महल' और 'बाज़ बहादुर महल' स्थित हैं?",
+    "en": "At which historical site in Madhya Pradesh are the Rani Roopmati Pavilion and Baz Bahadur Palace located?"
+   },
+   "o": {
+    "hi": [
+     "मांडू",
+     "ओरछा",
+     "बुरहानपुर",
+     "महेश्वर"
+    ],
+    "en": [
+     "Mandu",
+     "Orchha",
+     "Burhanpur",
+     "Maheshwar"
+    ]
+   },
+   "sol": {
+    "hi": "धार जिले में विंध्य पहाड़ियों पर स्थित मांडू (मांडवगढ़) मालवा सल्तनत की राजधानी था और यहाँ रानी रूपमती महल, बाज़ बहादुर महल व जहाज़ महल स्थित हैं।",
+    "en": "Mandu in Dhar district on the Vindhya hills served as the capital of the Malwa Sultanate and houses the Rani Roopmati Pavilion, Baz Bahadur Palace, and Jahaz Mahal."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित मध्य प्रदेश के राजवंशों को उनके शासन क्षेत्र से सही सुमेलित कीजिए:\n1. बुंदेला — (क) इंदौर\n2. होलकर — (ख) ओरछा\n3. सिंधिया — (ग) रीवा\n4. बघेल — (घ) ग्वालियर",
+    "en": "Match the following dynasties of Madhya Pradesh with their principal seats of power:\n1. Bundela — (a) Indore\n2. Holkar — (b) Orchha\n3. Scindia — (c) Rewa\n4. Baghel — (d) Gwalior"
+   },
+   "o": {
+    "hi": [
+     "1-क, 2-ख, 3-ग, 4-घ",
+     "1-ख, 2-घ, 3-क, 4-ग",
+     "1-ख, 2-क, 3-घ, 4-ग",
+     "1-घ, 2-क, 3-ख, 4-ग"
+    ],
+    "en": [
+     "1-a, 2-b, 3-c, 4-d",
+     "1-b, 2-d, 3-a, 4-c",
+     "1-b, 2-a, 3-d, 4-c",
+     "1-d, 2-a, 3-b, 4-c"
+    ]
+   },
+   "sol": {
+    "hi": "बुंदेला शासकों का केंद्र ओरछा, होलकरों का इंदौर, सिंधिया का ग्वालियर और बघेल राजवंश का रीवा था। इसलिए सही कूट 1-ख, 2-क, 3-घ, 4-ग है।",
+    "en": "The Bundelas ruled from Orchha, the Holkars from Indore, the Scindias from Gwalior, and the Baghels from Rewa. Hence the correct code is 1-b, 2-a, 3-d, 4-c."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "कथन (A): मध्य प्रदेश में 1857 के विद्रोह के दौरान इंदौर में शहादत खाँ और महू में भागीरथ सिलावट ने क्रांति का नेतृत्व किया।\nकारण (R): होलकर राज्य के शासक तुकोजीराव द्वितीय ने खुले तौर पर अंग्रेज़ों के विरुद्ध विद्रोह की घोषणा कर दी थी।\nसही विकल्प चुनिए:",
+    "en": "Assertion (A): During the Revolt of 1857 in Madhya Pradesh, Saadat Khan led the uprising in Indore with support from Bhagirath Silawat.\nReason (R): The Holkar ruler Tukojirao II openly declared war against the British East India Company.\nChoose the correct option:"
+   },
+   "o": {
+    "hi": [
+     "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सही हैं किंतु R, A की सही व्याख्या नहीं है",
+     "A गलत है किंतु R सही है",
+     "A सही है किंतु R गलत है"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is false but R is true",
+     "A is true but R is false"
+    ]
+   },
+   "sol": {
+    "hi": "जुलाई 1857 में इंदौर रेजीडेंसी पर विद्रोह का नेतृत्व शहादत खाँ ने किया था। परंतु होलकर शासक तुकोजीराव द्वितीय ने अंग्रेज़ों के विरुद्ध खुला युद्ध घोषित नहीं किया था बल्कि औपचारिक रूप से ब्रिटिश पक्ष का साथ दिया।",
+    "en": "Saadat Khan led the July 1857 attack on the Indore Residency alongside Bhagirath Silawat. However, Tukojirao II did not openly declare war against the British; he maintained official loyalty to the Company."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "1923 में मध्य प्रदेश में 'झंडा सत्याग्रह' मुख्य रूप से किस शहर से आरंभ हुआ था?",
+    "en": "From which city in Madhya Pradesh did the Flag Satyagraha of 1923 primarily begin?"
+   },
+   "o": {
+    "hi": [
+     "सागर",
+     "जबलपुर",
+     "इंदौर",
+     "सतना"
+    ],
+    "en": [
+     "Sagar",
+     "Jabalpur",
+     "Indore",
+     "Satna"
+    ]
+   },
+   "sol": {
+    "hi": "वर्ष 1923 का झंडा सत्याग्रह जबलपुर में प्रारंभ हुआ था और बाद में इसे नागपुर में व्यापक रूप से चलाया गया। यह राष्ट्रीय ध्वज फहराने के अधिकार से जुड़ा आंदोलन था।",
+    "en": "The 1923 Flag Satyagraha began in Jabalpur over the right to hoist the nationalist flag, and later spread prominently to Nagpur."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "मध्य प्रदेश का एकमात्र 'हिल स्टेशन' पचमढ़ी किस जिले में स्थित है?",
+    "en": "In which district is Pachmarhi, the only hill station of Madhya Pradesh, located?"
+   },
+   "o": {
+    "hi": [
+     "बैतूल",
+     "छिंदवाड़ा",
+     "नर्मदापुरम",
+     "सिवनी"
+    ],
+    "en": [
+     "Betul",
+     "Chhindwara",
+     "Narmadapuram",
+     "Seoni"
+    ]
+   },
+   "sol": {
+    "hi": "सतपुड़ा पर्वत श्रेणी में स्थित पचमढ़ी नर्मदापुरम (पूर्व नाम होशंगाबाद) जिले में स्थित है और यह राज्य का प्रमुख जैवमंडल आरक्षित क्षेत्र भी है।",
+    "en": "Pachmarhi lies in the Satpura range within Narmadapuram district and is part of the Pachmarhi Biosphere Reserve."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सी नदी मध्य प्रदेश में पूर्व से पश्चिम की ओर नहीं बहती है?",
+    "en": "Which of the following rivers does NOT flow from east to west in Madhya Pradesh?"
+   },
+   "o": {
+    "hi": [
+     "सोन",
+     "नर्मदा",
+     "ताप्ती",
+     "माही"
+    ],
+    "en": [
+     "Son",
+     "Narmada",
+     "Tapi",
+     "Mahi"
+    ]
+   },
+   "sol": {
+    "hi": "नर्मदा, ताप्ती और माही तीनों नदियाँ पश्चिम की ओर बहकर अरब सागर में गिरती हैं। सोन नदी अमरकंटक से निकलकर उत्तर-पूर्व की ओर बहती हुई पटना के पास गंगा में मिलती है।",
+    "en": "The Narmada, Tapi, and Mahi flow westward into the Arabian Sea. The Son originates at Amarkantak and flows northeastward to join the Ganga near Patna."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "मध्य प्रदेश के भौतिक विभागों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मालवा का पठार राज्य का सबसे बड़ा भौतिक विभाग है।\n2. बुंदेलखंड पठार की सबसे ऊँची चोटी 'सिद्धबाबा' है।\n3. बघेलखंड पठार राज्य का क्षेत्रफल की दृष्टि से सबसे छोटा भौतिक विभाग है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "en": "Consider the following statements about the physiographic divisions of Madhya Pradesh:\n1. The Malwa Plateau is the largest physiographic division of the state.\n2. Siddhbaba is the highest peak of the Bundelkhand Plateau.\n3. The Baghelkhand Plateau is the smallest physiographic division by area.\nWhich of the statements given above are correct?"
+   },
+   "o": {
+    "hi": [
+     "केवल 1 और 2",
+     "केवल 2 और 3",
+     "केवल 1 और 3",
+     "1, 2 और 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "sol": {
+    "hi": "तीनों कथन सही हैं। मालवा का पठार लगभग 28% क्षेत्रफल के साथ सबसे बड़ा, सिद्धबाबा (1,172 मीटर) बुंदेलखंड की सर्वोच्च चोटी और बघेलखंड का पठार (लगभग 7%) सबसे छोटा भौतिक विभाग है।",
+    "en": "All three statements are true. Malwa Plateau (~28% area) is the largest, Siddhbaba (1,172 m) is Bundelkhand's highest peak, and Baghelkhand Plateau (~7%) is the smallest division."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "कर्क रेखा मध्य प्रदेश के कितने जिलों से होकर गुजरती है?",
+    "en": "Through how many districts of Madhya Pradesh does the Tropic of Cancer pass?"
+   },
+   "o": {
+    "hi": [
+     "12",
+     "13",
+     "14",
+     "15"
+    ],
+    "en": [
+     "12",
+     "13",
+     "14",
+     "15"
+    ]
+   },
+   "sol": {
+    "hi": "कर्क रेखा (23°30' उत्तरी अक्षांश) मध्य प्रदेश के 14 जिलों (रतलाम, उज्जैन, आगर मालवा, राजगढ़, सीहोर, भोपाल, विदिशा, रायसेन, सागर, दमोह, कटनी, जबलपुर, उमरिया, शहडोल) से गुजरती है।",
+    "en": "The Tropic of Cancer (23°30' N) passes through 14 districts of Madhya Pradesh, from Ratlam in the west to Shahdol in the east."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "मध्य प्रदेश की किस जनजाति को उसके पारंपरिक कृषि रूप 'बेवर' (स्थानांतरित कृषि) के लिए जाना जाता है?",
+    "en": "Which tribe of Madhya Pradesh is traditionally associated with the shifting cultivation practice called 'Bewar'?"
+   },
+   "o": {
+    "hi": [
+     "बैगा",
+     "गोंड",
+     "भील",
+     "सहरिया"
+    ],
+    "en": [
+     "Baiga",
+     "Gond",
+     "Bhil",
+     "Sahariya"
+    ]
+   },
+   "sol": {
+    "hi": "बैगा जनजाति धरती को माता मानती है इसलिए उस पर हल चलाना वर्जित समझती है और पारंपरिक झूम/बेवर कृषि प्रणाली का प्रयोग करती है।",
+    "en": "The Baiga tribe traditionally considers ploughing the earth taboo and is well known for practicing shifting cultivation called Bewar."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "मध्य प्रदेश में 'तवा बाँध' किस नदी पर स्थित है और यह किस राष्ट्रीय उद्यान के निकट है?",
+    "en": "On which river is the Tawa Dam located, and which national park lies close to it?"
+   },
+   "o": {
+    "hi": [
+     "बेतवा — पन्ना",
+     "तवा — सतपुड़ा",
+     "चंबल — कूनो",
+     "वेनगंगा — पेंच"
+    ],
+    "en": [
+     "Betwa — Panna",
+     "Tawa — Satpura",
+     "Chambal — Kuno",
+     "Wainganga — Pench"
+    ]
+   },
+   "sol": {
+    "hi": "तवा बाँध नर्मदा की प्रमुख सहायक नदी तवा पर नर्मदापुरम जिले में बना है और यह सतपुड़ा राष्ट्रीय उद्यान की उत्तरी सीमा के निकट स्थित है।",
+    "en": "The Tawa Dam is built on the Tawa River (a major tributary of the Narmada) in Narmadapuram district, bordering Satpura National Park."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "मध्य प्रदेश का राजकीय लोक नृत्य 'राई' मुख्य रूप से राज्य के किस अंचल से संबंधित है?",
+    "en": "In which division/region of Madhya Pradesh is the traditional folk theatre 'Rai' primarily recognized as the state folk dance?"
+   },
+   "o": {
+    "hi": [
+     "मालवा",
+     "निमाड़",
+     "बघेलखंड",
+     "बुंदेलखंड"
+    ],
+    "en": [
+     "Malwa",
+     "Nimar",
+     "Baghelkhand",
+     "Bundelkhand"
+    ]
+   },
+   "sol": {
+    "hi": "'राई' मध्य प्रदेश का राजकीय लोक नृत्य है और यह मुख्य रूप से बुंदेलखंड क्षेत्र में किसी शुभ अवसर या उत्सव पर किया जाता है।",
+    "en": "Rai is the official state folk dance of Madhya Pradesh and is primarily associated with the Bundelkhand region."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "भारत वन स्थिति रिपोर्ट के अनुसार कुल वन क्षेत्रफल की दृष्टि से मध्य प्रदेश का देश में कौन-सा स्थान है?",
+    "en": "What is the rank of Madhya Pradesh among Indian states in terms of total forest cover area?"
+   },
+   "o": {
+    "hi": [
+     "प्रथम",
+     "द्वितीय",
+     "तृतीय",
+     "चतुर्थ"
+    ],
+    "en": [
+     "First",
+     "Second",
+     "Third",
+     "Fourth"
+    ]
+   },
+   "sol": {
+    "hi": "भारत वन स्थिति रिपोर्ट के अनुसार कुल वन क्षेत्रफल की दृष्टि से मध्य प्रदेश देश में प्रथम स्थान पर है।",
+    "en": "According to the India State of Forest Report, Madhya Pradesh ranks first in the country in total forest cover area."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "मध्य प्रदेश के 'बायोस्फीयर रिज़र्व' के सही युग्म चुनिए:\n1. पचमढ़ी — 1999\n2. अचानकमार-अमरकंटक — 2005\n3. पन्ना — 2011\nसही कूट चुनिए:",
+    "en": "Select the correctly matched pairs of Biosphere Reserves in Madhya Pradesh with their year of notification by the Government of India:\n1. Pachmarhi — 1999\n2. Achanakmar-Amarkantak — 2005\n3. Panna — 2011\nChoose the correct code:"
+   },
+   "o": {
+    "hi": [
+     "केवल 1 और 2",
+     "केवल 2 और 3",
+     "1, 2 और 3",
+     "केवल 1 और 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1, 2 and 3",
+     "1 and 3 only"
+    ]
+   },
+   "sol": {
+    "hi": "मध्य प्रदेश के तीनों जैवमंडल आरक्षित क्षेत्रों के अधिसूचना वर्ष सही हैं: पचमढ़ी (1999), अचानकमार-अमरकंटक (2005) और पन्ना (2011)।",
+    "en": "All three notification years are correct: Pachmarhi (1999), Achanakmar-Amarkantak (2005), and Panna (2011)."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "भारत के संविधान का कौन-सा अनुच्छेद राज्य को पर्यावरण के संरक्षण तथा संवर्धन और वन तथा वन्यजीवों की रक्षा का निर्देश देता है?",
+    "en": "Which Article of the Constitution of India directs the State to protect and improve the environment and safeguard forests and wildlife?"
+   },
+   "o": {
+    "hi": [
+     "अनुच्छेद 44",
+     "अनुच्छेद 48A",
+     "अनुच्छेद 49",
+     "अनुच्छेद 50"
+    ],
+    "en": [
+     "Article 44",
+     "Article 48A",
+     "Article 49",
+     "Article 50"
+    ]
+   },
+   "sol": {
+    "hi": "42वें संविधान संशोधन (1976) द्वारा जोड़ा गया अनुच्छेद 48A राज्य के नीति निदेशक तत्वों के अंतर्गत पर्यावरण, वन और वन्यजीव संरक्षण का निर्देश देता है।",
+    "en": "Added by the 42nd Constitutional Amendment (1976), Article 48A under DPSP directs the State to protect and improve the environment, forests, and wildlife."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "भारतीय वन्यजीव (संरक्षण) अधिनियम किस वर्ष अधिनियमित किया गया था?",
+    "en": "In which year was the Wildlife (Protection) Act of India enacted?"
+   },
+   "o": {
+    "hi": [
+     "1968",
+     "1970",
+     "1975",
+     "1972"
+    ],
+    "en": [
+     "1968",
+     "1970",
+     "1975",
+     "1972"
+    ]
+   },
+   "sol": {
+    "hi": "भारत में वन्य जीवों और उनके आवासों के संरक्षण हेतु वन्यजीव (संरक्षण) अधिनियम वर्ष 1972 में लागू किया गया था।",
+    "en": "The Wildlife (Protection) Act was enacted in 1972 to safeguard wild animals, birds, and plants across India."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित में से किस संवैधानिक संशोधन द्वारा 'वन' को राज्य सूची से समवर्ती सूची में स्थानांतरित किया गया था?",
+    "en": "By which Constitutional Amendment was the subject 'Forests' transferred from the State List to the Concurrent List?"
+   },
+   "o": {
+    "hi": [
+     "42वाँ संशोधन",
+     "44वाँ संशोधन",
+     "52वाँ संशोधन",
+     "73वाँ संशोधन"
+    ],
+    "en": [
+     "42nd Amendment",
+     "44th Amendment",
+     "52nd Amendment",
+     "73rd Amendment"
+    ]
+   },
+   "sol": {
+    "hi": "42वें संविधान संशोधन अधिनियम, 1976 के द्वारा वन और वन्य जीव संरक्षण सहित पाँच विषयों को राज्य सूची से समवर्ती सूची में स्थानांतरित किया गया।",
+    "en": "The 42nd Amendment Act, 1976 transferred five subjects, including forests and protection of wild animals and birds, from the State List to the Concurrent List."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "मध्य प्रदेश में 'लाड़ली बहना योजना' और राज्य की महिला सशक्तिकरण नीतियों के संदर्भ में, मुख्यमंत्री लाड़ली बहना योजना की शुरुआत किस वर्ष की गई थी?",
+    "en": "In which year was the Mukhyamantri Ladli Behna Yojana launched in Madhya Pradesh?"
+   },
+   "o": {
+    "hi": [
+     "2021",
+     "2023",
+     "2022",
+     "2024"
+    ],
+    "en": [
+     "2021",
+     "2023",
+     "2022",
+     "2024"
+    ]
+   },
+   "sol": {
+    "hi": "मध्य प्रदेश सरकार ने महिलाओं के आर्थिक स्वावलंबन हेतु मुख्यमंत्री लाड़ली बहना योजना की शुरुआत वर्ष 2023 (मार्च 2023 में घोषणा व जून 2023 में प्रथम किस्त) में की थी।",
+    "en": "The Madhya Pradesh government launched the Mukhyamantri Ladli Behna Yojana in 2023 to promote women's economic empowerment."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सा प्राचीन स्थल मध्य प्रदेश में नर्मदा घाटी के मानव जीवाश्म 'नर्मदा मानव' (होमो इरेक्टस) की खोज से जुड़ा है?",
+    "en": "Which prehistoric site in Madhya Pradesh is famous for the discovery of the 'Narmada Man' hominid fossil?"
+   },
+   "o": {
+    "hi": [
+     "कायथा",
+     "नागदा",
+     "हथनोरा",
+     "आदमगढ़"
+    ],
+    "en": [
+     "Kayatha",
+     "Nagda",
+     "Hathnora",
+     "Adamgarh"
+    ]
+   },
+   "sol": {
+    "hi": "सीहोर जिले में नर्मदा के तट पर स्थित हथनोरा से 1982 में अरुण सोनकिया ने भारत का सबसे प्राचीन मानव कपाल जीवाश्म (नर्मदा मानव) खोजा था।",
+    "en": "At Hathnora on the Narmada bank in Sehore district, Arun Sonakia discovered the Narmada Man fossil cranium in 1982."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "भारत में 'प्रोजेक्ट टाइगर' की शुरुआत किस राष्ट्रीय उद्यान से वर्ष 1973 में हुई थी?",
+    "en": "From which national park was Project Tiger launched in India in 1973?"
+   },
+   "o": {
+    "hi": [
+     "बांधवगढ़ राष्ट्रीय उद्यान",
+     "काजीरंगा राष्ट्रीय उद्यान",
+     "गिर राष्ट्रीय उद्यान",
+     "जिम कॉर्बेट राष्ट्रीय उद्यान"
+    ],
+    "en": [
+     "Bandhavgarh National Park",
+     "Kaziranga National Park",
+     "Gir National Park",
+     "Jim Corbett National Park"
+    ]
+   },
+   "sol": {
+    "hi": "प्रोजेक्ट टाइगर का शुभारंभ 1 अप्रैल 1973 को उत्तराखंड के जिम कॉर्बेट राष्ट्रीय उद्यान से किया गया था।",
+    "en": "Project Tiger was formally launched on 1 April 1973 at Jim Corbett National Park in Uttarakhand."
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित में से किस शब्द में 'बहुव्रीहि समास' है?",
+    "en": "निम्नलिखित में से किस शब्द में 'बहुव्रीहि समास' है?"
+   },
+   "o": {
+    "hi": [
+     "यथाशक्ति",
+     "नीलकमल",
+     "चक्रपाणि",
+     "राजपुत्र"
+    ],
+    "en": [
+     "यथाशक्ति",
+     "नीलकमल",
+     "चक्रपाणि",
+     "राजपुत्र"
+    ]
+   },
+   "sol": {
+    "hi": "'चक्रपाणि' का विग्रह है— 'चक्र है पाणि (हाथ) में जिसके' अर्थात् विष्णु। अन्य पद प्रधान होने से इसमें बहुव्रीहि समास है। यथाशक्ति में अव्ययीभाव, नीलकमल में कर्मधारय तथा राजपुत्र में तत्पुरुष समास है।",
+    "en": "'चक्रपाणि' का विग्रह है— 'चक्र है पाणि (हाथ) में जिसके' अर्थात् विष्णु। अन्य पद प्रधान होने से इसमें बहुव्रीहि समास है। यथाशक्ति में अव्ययीभाव, नीलकमल में कर्मधारय तथा राजपुत्र में तत्पुरुष समास है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "'निष्काम' शब्द का सही संधि-विच्छेद कौन-सा है?",
+    "en": "'निष्काम' शब्द का सही संधि-विच्छेद कौन-सा है?"
+   },
+   "o": {
+    "hi": [
+     "निः + काम",
+     "निष् + काम",
+     "नि + काम",
+     "निस + काम"
+    ],
+    "en": [
+     "निः + काम",
+     "निष् + काम",
+     "नि + काम",
+     "निस + काम"
+    ]
+   },
+   "sol": {
+    "hi": "विसर्ग संधि के नियम से 'इ/उ' के बाद विसर्ग और उसके आगे 'क, ख, प, फ' आने पर विसर्ग 'ष्' में बदल जाता है। अतः निः + काम = निष्काम।",
+    "en": "विसर्ग संधि के नियम से 'इ/उ' के बाद विसर्ग और उसके आगे 'क, ख, प, फ' आने पर विसर्ग 'ष्' में बदल जाता है। अतः निः + काम = निष्काम।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "'कंगाली में आटा गीला होना' लोकोक्ति का सटीक अर्थ क्या है?",
+    "en": "'कंगाली में आटा गीला होना' लोकोक्ति का सटीक अर्थ क्या है?"
+   },
+   "o": {
+    "hi": [
+     "गरीब व्यक्ति का भोजन नष्ट हो जाना",
+     "विपत्ति में और अधिक विपत्ति आ पड़ना",
+     "मेहनत का उचित फल न मिलना",
+     "धनवान होकर भी कंजूसी करना"
+    ],
+    "en": [
+     "गरीब व्यक्ति का भोजन नष्ट हो जाना",
+     "विपत्ति में और अधिक विपत्ति आ पड़ना",
+     "मेहनत का उचित फल न मिलना",
+     "धनवान होकर भी कंजूसी करना"
+    ]
+   },
+   "sol": {
+    "hi": "'कंगाली में आटा गीला होना' का अर्थ पहले से ही अभाव या संकट में होने पर एक और समस्या आ पड़ना है।",
+    "en": "'कंगाली में आटा गीला होना' का अर्थ पहले से ही अभाव या संकट में होने पर एक और समस्या आ पड़ना है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द कौन-सा है?",
+    "en": "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द कौन-सा है?"
+   },
+   "o": {
+    "hi": [
+     "कवियित्री",
+     "कविईत्री",
+     "कवयित्रीं",
+     "कवयित्री"
+    ],
+    "en": [
+     "कवियित्री",
+     "कविईत्री",
+     "कवयित्रीं",
+     "कवयित्री"
+    ]
+   },
+   "sol": {
+    "hi": "'कवि' का शुद्ध स्त्रीलिंग रूप और मानक वर्तनी 'कवयित्री' है।",
+    "en": "'कवि' का शुद्ध स्त्रीलिंग रूप और मानक वर्तनी 'कवयित्री' है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "'कनक कनक ते सौ गुनी, मादकता अधिकाय। वा खाए बौराय जग, वा पाए बौराय।' पंक्ति में कौन-सा अलंकार है?",
+    "en": "'कनक कनक ते सौ गुनी, मादकता अधिकाय। वा खाए बौराय जग, वा पाए बौराय।' पंक्ति में कौन-सा अलंकार है?"
+   },
+   "o": {
+    "hi": [
+     "श्लेष अलंकार",
+     "अनुप्रास अलंकार",
+     "यमक अलंकार",
+     "रूपक अलंकार"
+    ],
+    "en": [
+     "श्लेष अलंकार",
+     "अनुप्रास अलंकार",
+     "यमक अलंकार",
+     "रूपक अलंकार"
+    ]
+   },
+   "sol": {
+    "hi": "जहाँ एक ही शब्द एक से अधिक बार आए और हर बार उसका अर्थ भिन्न हो, वहाँ यमक अलंकार होता है। यहाँ 'कनक' का एक अर्थ सोना और दूसरा धतूरा है।",
+    "en": "जहाँ एक ही शब्द एक से अधिक बार आए और हर बार उसका अर्थ भिन्न हो, वहाँ यमक अलंकार होता है। यहाँ 'कनक' का एक अर्थ सोना और दूसरा धतूरा है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "'आर्द्र' शब्द का सही विलोम शब्द कौन-सा है?",
+    "en": "'आर्द्र' शब्द का सही विलोम शब्द कौन-सा है?"
+   },
+   "o": {
+    "hi": [
+     "शुष्क",
+     "शीतल",
+     "उष्ण",
+     "तरल"
+    ],
+    "en": [
+     "शुष्क",
+     "शीतल",
+     "उष्ण",
+     "तरल"
+    ]
+   },
+   "sol": {
+    "hi": "'आर्द्र' का अर्थ गीला या नम होता है, जिसका सही विलोम 'शुष्क' है। शीतल का विलोम उष्ण होता है।",
+    "en": "'आर्द्र' का अर्थ गीला या नम होता है, जिसका सही विलोम 'शुष्क' है। शीतल का विलोम उष्ण होता है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सा शब्द 'तत्सम' है?",
+    "en": "निम्नलिखित में से कौन-सा शब्द 'तत्सम' है?"
+   },
+   "o": {
+    "hi": [
+     "आँख",
+     "घृत",
+     "हल्दी",
+     "सूरज"
+    ],
+    "en": [
+     "आँख",
+     "घृत",
+     "हल्दी",
+     "सूरज"
+    ]
+   },
+   "sol": {
+    "hi": "'घृत' तत्सम शब्द है जिसका तद्भव रूप 'घी' होता है। आँख, हल्दी और सूरज क्रमशः अक्षि, हरिद्रा और सूर्य के तद्भव रूप हैं।",
+    "en": "'घृत' तत्सम शब्द है जिसका तद्भव रूप 'घी' होता है। आँख, हल्दी और सूरज क्रमशः अक्षि, हरिद्रा और सूर्य के तद्भव रूप हैं।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "'जिसकी उपमा न दी जा सके' इस वाक्यांश के लिए एक उपयुक्त शब्द कौन-सा है?",
+    "en": "'जिसकी उपमा न दी जा सके' इस वाक्यांश के लिए एक उपयुक्त शब्द कौन-सा है?"
+   },
+   "o": {
+    "hi": [
+     "अद्वितीय",
+     "अतुलनीय",
+     "अलौकिक",
+     "अनुपम"
+    ],
+    "en": [
+     "अद्वितीय",
+     "अतुलनीय",
+     "अलौकिक",
+     "अनुपम"
+    ]
+   },
+   "sol": {
+    "hi": "जिसकी उपमा न दी जा सके उसे 'अनुपम' कहते हैं। जिसकी तुलना न हो सके उसे अतुलनीय और जिसके समान कोई दूसरा न हो उसे अद्वितीय कहते हैं।",
+    "en": "जिसकी उपमा न दी जा सके उसे 'अनुपम' कहते हैं। जिसकी तुलना न हो सके उसे अतुलनीय और जिसके समान कोई दूसरा न हो उसे अद्वितीय कहते हैं।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "'मुझसे अब चला नहीं जाता।' इस वाक्य में कौन-सा वाच्य है?",
+    "en": "'मुझसे अब चला नहीं जाता।' इस वाक्य में कौन-सा वाच्य है?"
+   },
+   "o": {
+    "hi": [
+     "भाववाच्य",
+     "कर्तृवाच्य",
+     "कर्मवाच्य",
+     "मिश्रवाच्य"
+    ],
+    "en": [
+     "भाववाच्य",
+     "कर्तृवाच्य",
+     "कर्मवाच्य",
+     "मिश्रवाच्य"
+    ]
+   },
+   "sol": {
+    "hi": "जहाँ क्रिया कर्ता या कर्म के बजाय भाव की प्रधानता दिखाए और सामान्यतः अकर्मक क्रिया एकवचन, पुल्लिंग, अन्य पुरुष में हो, वहाँ भाववाच्य होता है।",
+    "en": "जहाँ क्रिया कर्ता या कर्म के बजाय भाव की प्रधानता दिखाए और सामान्यतः अकर्मक क्रिया एकवचन, पुल्लिंग, अन्य पुरुष में हो, वहाँ भाववाच्य होता है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "'दुःसाहस' शब्द में कौन-सा उपसर्ग प्रयुक्त हुआ है?",
+    "en": "'दुःसाहस' शब्द में कौन-सा उपसर्ग प्रयुक्त हुआ है?"
+   },
+   "o": {
+    "hi": [
+     "दु",
+     "दुर",
+     "दुस्",
+     "दुः"
+    ],
+    "en": [
+     "दु",
+     "दुर",
+     "दुस्",
+     "दुः"
+    ]
+   },
+   "sol": {
+    "hi": "संस्कृत उपसर्ग नियमों के अनुसार 'दुःसाहस' में 'दुस्' उपसर्ग होता है, जो 'स' के संयोग से विसर्ग संधि के रूप में 'दुःसाहस' लिखा जाता है।",
+    "en": "संस्कृत उपसर्ग नियमों के अनुसार 'दुःसाहस' में 'दुस्' उपसर्ग होता है, जो 'स' के संयोग से विसर्ग संधि के रूप में 'दुःसाहस' लिखा जाता है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "'अमृत' शब्द का पर्यायवाची निम्न में से कौन-सा नहीं है?",
+    "en": "'अमृत' शब्द का पर्यायवाची निम्न में से कौन-सा नहीं है?"
+   },
+   "o": {
+    "hi": [
+     "सुधा",
+     "वसुधा",
+     "सोम",
+     "अमिय"
+    ],
+    "en": [
+     "सुधा",
+     "वसुधा",
+     "सोम",
+     "अमिय"
+    ]
+   },
+   "sol": {
+    "hi": "सुधा, सोम और अमिय अमृत के पर्यायवाची हैं। 'वसुधा' का अर्थ पृथ्वी होता है।",
+    "en": "सुधा, सोम और अमिय अमृत के पर्यायवाची हैं। 'वसुधा' का अर्थ पृथ्वी होता है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "'धार्मिक' शब्द में कौन-सा प्रत्यय जुड़ा हुआ है?",
+    "en": "'धार्मिक' शब्द में कौन-सा प्रत्यय जुड़ा हुआ है?"
+   },
+   "o": {
+    "hi": [
+     "क",
+     "मिक",
+     "अक",
+     "इक"
+    ],
+    "en": [
+     "क",
+     "मिक",
+     "अक",
+     "इक"
+    ]
+   },
+   "sol": {
+    "hi": "'धर्म' मूल शब्द में 'इक' तद्धित प्रत्यय जोड़ने पर आदि स्वर 'अ' का दीर्घीकरण 'आ' हो जाता है और 'धार्मिक' शब्द बनता है।",
+    "en": "'धर्म' मूल शब्द में 'इक' तद्धित प्रत्यय जोड़ने पर आदि स्वर 'अ' का दीर्घीकरण 'आ' हो जाता है और 'धार्मिक' शब्द बनता है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "रस सिद्धांत के अनुसार 'उत्साह' किस रस का स्थायी भाव है?",
+    "en": "रस सिद्धांत के अनुसार 'उत्साह' किस रस का स्थायी भाव है?"
+   },
+   "o": {
+    "hi": [
+     "वीर रस",
+     "रौद्र रस",
+     "अद्भुत रस",
+     "करुण रस"
+    ],
+    "en": [
+     "वीर रस",
+     "रौद्र रस",
+     "अद्भुत रस",
+     "करुण रस"
+    ]
+   },
+   "sol": {
+    "hi": "वीर रस का स्थायी भाव 'उत्साह' होता है। रौद्र का क्रोध, अद्भुत का विस्मय तथा करुण रस का स्थायी भाव शोक है।",
+    "en": "वीर रस का स्थायी भाव 'उत्साह' होता है। रौद्र का क्रोध, अद्भुत का विस्मय तथा करुण रस का स्थायी भाव शोक है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "'दोहा' छंद के प्रत्येक चरण में मात्राओं का सही क्रम कौन-सा होता है?",
+    "en": "'दोहा' छंद के प्रत्येक चरण में मात्राओं का सही क्रम कौन-सा होता है?"
+   },
+   "o": {
+    "hi": [
+     "11-13, 11-13",
+     "16-16, 16-16",
+     "13-11, 13-11",
+     "12-7, 12-7"
+    ],
+    "en": [
+     "11-13, 11-13",
+     "16-16, 16-16",
+     "13-11, 13-11",
+     "12-7, 12-7"
+    ]
+   },
+   "sol": {
+    "hi": "दोहा अर्धसम मात्रिक छंद है। इसके विषम चरणों (प्रथम व तृतीय) में 13-13 मात्राएँ और सम चरणों (द्वितीय व चतुर्थ) में 11-11 मात्राएँ होती हैं।",
+    "en": "दोहा अर्धसम मात्रिक छंद है। इसके विषम चरणों (प्रथम व तृतीय) में 13-13 मात्राएँ और सम चरणों (द्वितीय व चतुर्थ) में 11-11 मात्राएँ होती हैं।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "'वह पुस्तक पढ़ने लगा।' संरचना के आधार पर यह किस प्रकार का वाक्य है?",
+    "en": "'वह पुस्तक पढ़ने लगा।' संरचना के आधार पर यह किस प्रकार का वाक्य है?"
+   },
+   "o": {
+    "hi": [
+     "मिश्र वाक्य",
+     "सरल वाक्य",
+     "संयुक्त वाक्य",
+     "संदेहवाचक वाक्य"
+    ],
+    "en": [
+     "मिश्र वाक्य",
+     "सरल वाक्य",
+     "संयुक्त वाक्य",
+     "संदेहवाचक वाक्य"
+    ]
+   },
+   "sol": {
+    "hi": "जिस वाक्य में एक ही उद्देश्य और एक ही विधेय हो, उसे सरल (साधारण) वाक्य कहते हैं।",
+    "en": "जिस वाक्य में एक ही उद्देश्य और एक ही विधेय हो, उसे सरल (साधारण) वाक्य कहते हैं।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "'नौ दो ग्यारह होना' मुहावरे का क्या अर्थ है?",
+    "en": "'नौ दो ग्यारह होना' मुहावरे का क्या अर्थ है?"
+   },
+   "o": {
+    "hi": [
+     "गणना करना",
+     "एकजुट होना",
+     "धोखा देना",
+     "भाग जाना"
+    ],
+    "en": [
+     "गणना करना",
+     "एकजुट होना",
+     "धोखा देना",
+     "भाग जाना"
+    ]
+   },
+   "sol": {
+    "hi": "'नौ दो ग्यारह होना' एक प्रसिद्ध मुहावरा है जिसका अर्थ चुपचाप या तेजी से भाग जाना होता है।",
+    "en": "'नौ दो ग्यारह होना' एक प्रसिद्ध मुहावरा है जिसका अर्थ चुपचाप या तेजी से भाग जाना होता है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित में से अशुद्ध वाक्य की पहचान कीजिए:",
+    "en": "निम्नलिखित में से अशुद्ध वाक्य की पहचान कीजिए:"
+   },
+   "o": {
+    "hi": [
+     "मैं आपका दर्शन करने आया हूँ।",
+     "कृपया शांत रहें।",
+     "वह प्रतिदिन व्यायाम करता है।",
+     "यह पुस्तक अत्यंत उपयोगी है।"
+    ],
+    "en": [
+     "मैं आपका दर्शन करने आया हूँ।",
+     "कृपया शांत रहें।",
+     "वह प्रतिदिन व्यायाम करता है।",
+     "यह पुस्तक अत्यंत उपयोगी है।"
+    ]
+   },
+   "sol": {
+    "hi": "'दर्शन' सदैव बहुवचन में प्रयुक्त होने वाला शब्द है। अतः शुद्ध वाक्य 'मैं आपके दर्शन करने आया हूँ।' होना चाहिए।",
+    "en": "'दर्शन' सदैव बहुवचन में प्रयुक्त होने वाला शब्द है। अतः शुद्ध वाक्य 'मैं आपके दर्शन करने आया हूँ।' होना चाहिए।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "हिन्दी वर्णमाला में 'क्ष, त्र, ज्ञ, श्र' को किस वर्ग में रखा जाता है?",
+    "en": "हिन्दी वर्णमाला में 'क्ष, त्र, ज्ञ, श्र' को किस वर्ग में रखा जाता है?"
+   },
+   "o": {
+    "hi": [
+     "अंतःस्थ व्यंजन",
+     "ऊष्म व्यंजन",
+     "संयुक्त व्यंजन",
+     "अयोगवाह"
+    ],
+    "en": [
+     "अंतःस्थ व्यंजन",
+     "ऊष्म व्यंजन",
+     "संयुक्त व्यंजन",
+     "अयोगवाह"
+    ]
+   },
+   "sol": {
+    "hi": "दो व्यंजनों के मेल से बनने के कारण क्ष (क्+ष), त्र (त्+र), ज्ञ (ज्+ञ) और श्र (श्+र) को संयुक्त व्यंजन कहा जाता है।",
+    "en": "दो व्यंजनों के मेल से बनने के कारण क्ष (क्+ष), त्र (त्+र), ज्ञ (ज्+ञ) और श्र (श्+र) को संयुक्त व्यंजन कहा जाता है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "'साधु' शब्द का सही बहुवचन रूप क्या होगा (प्रसंग: 'सभी ___ पधारे')?",
+    "en": "'साधु' शब्द का सही बहुवचन रूप क्या होगा (प्रसंग: 'सभी ___ पधारे')?"
+   },
+   "o": {
+    "hi": [
+     "साधुएँ",
+     "साधु",
+     "साधुओं",
+     "साधुन"
+    ],
+    "en": [
+     "साधुएँ",
+     "साधु",
+     "साधुओं",
+     "साधुन"
+    ]
+   },
+   "sol": {
+    "hi": "उकारांत पुल्लिंग शब्दों (जैसे साधु, गुरु) का निर्विभक्ति बहुवचन रूप अपरिवर्तित रहता है। अतः 'सभी साधु पधारे' शुद्ध है।",
+    "en": "उकारांत पुल्लिंग शब्दों (जैसे साधु, गुरु) का निर्विभक्ति बहुवचन रूप अपरिवर्तित रहता है। अतः 'सभी साधु पधारे' शुद्ध है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "'विदुषी' शब्द का सही पुल्लिंग रूप क्या है?",
+    "en": "'विदुषी' शब्द का सही पुल्लिंग रूप क्या है?"
+   },
+   "o": {
+    "hi": [
+     "विद्वता",
+     "विदुर",
+     "विद्वानत",
+     "विद्वान"
+    ],
+    "en": [
+     "विद्वता",
+     "विदुर",
+     "विद्वानत",
+     "विद्वान"
+    ]
+   },
+   "sol": {
+    "hi": "ज्ञानी स्त्री के लिए 'विदुषी' और ज्ञानी पुरुष के लिए 'विद्वान' शब्द का प्रयोग होता है।",
+    "en": "ज्ञानी स्त्री के लिए 'विदुषी' और ज्ञानी पुरुष के लिए 'विद्वान' शब्द का प्रयोग होता है।"
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "Select the most appropriate SYNONYM of the given word:\nOBSEQUIOUS",
+    "en": "Select the most appropriate SYNONYM of the given word:\nOBSEQUIOUS"
+   },
+   "o": {
+    "hi": [
+     "Defiant",
+     "Sycophantic",
+     "Laconic",
+     "Candid"
+    ],
+    "en": [
+     "Defiant",
+     "Sycophantic",
+     "Laconic",
+     "Candid"
+    ]
+   },
+   "sol": {
+    "hi": "'Obsequious' means obedient or attentive to an excessive or servile degree. 'Sycophantic' is its closest synonym.",
+    "en": "'Obsequious' means obedient or attentive to an excessive or servile degree. 'Sycophantic' is its closest synonym."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "Select the most appropriate ANTONYM of the given word:\nEPHEMERAL",
+    "en": "Select the most appropriate ANTONYM of the given word:\nEPHEMERAL"
+   },
+   "o": {
+    "hi": [
+     "Transient",
+     "Fleeting",
+     "Perpetual",
+     "Fragile"
+    ],
+    "en": [
+     "Transient",
+     "Fleeting",
+     "Perpetual",
+     "Fragile"
+    ]
+   },
+   "sol": {
+    "hi": "'Ephemeral' means lasting for a very short time. Its antonym is 'perpetual', which means continuing forever or for a very long time.",
+    "en": "'Ephemeral' means lasting for a very short time. Its antonym is 'perpetual', which means continuing forever or for a very long time."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "Identify the segment in the sentence which contains a grammatical error:\nNeither the chief engineer nor his assistants (A) / was present at the briefing (B) / held earlier this morning (C) / in the control room. (D)",
+    "en": "Identify the segment in the sentence which contains a grammatical error:\nNeither the chief engineer nor his assistants (A) / was present at the briefing (B) / held earlier this morning (C) / in the control room. (D)"
+   },
+   "o": {
+    "hi": [
+     "was present at the briefing",
+     "Neither the chief engineer nor his assistants",
+     "held earlier this morning",
+     "in the control room."
+    ],
+    "en": [
+     "was present at the briefing",
+     "Neither the chief engineer nor his assistants",
+     "held earlier this morning",
+     "in the control room."
+    ]
+   },
+   "sol": {
+    "hi": "With 'neither...nor', the verb agrees with the nearer subject ('his assistants', which is plural). Therefore, 'was' must be replaced with 'were'.",
+    "en": "With 'neither...nor', the verb agrees with the nearer subject ('his assistants', which is plural). Therefore, 'was' must be replaced with 'were'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "Select the most appropriate meaning of the given idiom:\nTO BURN THE MIDNIGHT OIL",
+    "en": "Select the most appropriate meaning of the given idiom:\nTO BURN THE MIDNIGHT OIL"
+   },
+   "o": {
+    "hi": [
+     "To waste valuable resources",
+     "To cause a minor quarrel",
+     "To travel at great speed",
+     "To study or work late into the night"
+    ],
+    "en": [
+     "To waste valuable resources",
+     "To cause a minor quarrel",
+     "To travel at great speed",
+     "To study or work late into the night"
+    ]
+   },
+   "sol": {
+    "hi": "'To burn the midnight oil' means to read, study, or work late into the night.",
+    "en": "'To burn the midnight oil' means to read, study, or work late into the night."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "Select the option that expresses the given sentence in passive voice:\nThe committee has already rejected the revised proposal.",
+    "en": "Select the option that expresses the given sentence in passive voice:\nThe committee has already rejected the revised proposal."
+   },
+   "o": {
+    "hi": [
+     "The revised proposal was already rejected by the committee.",
+     "The revised proposal has already been rejected by the committee.",
+     "The revised proposal is already being rejected by the committee.",
+     "The revised proposal had already been rejected by the committee."
+    ],
+    "en": [
+     "The revised proposal was already rejected by the committee.",
+     "The revised proposal has already been rejected by the committee.",
+     "The revised proposal is already being rejected by the committee.",
+     "The revised proposal had already been rejected by the committee."
+    ]
+   },
+   "sol": {
+    "hi": "Active present perfect ('has + V3') changes to passive present perfect ('has + been + V3'): 'has already been rejected'.",
+    "en": "Active present perfect ('has + V3') changes to passive present perfect ('has + been + V3'): 'has already been rejected'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "Select the option that expresses the given sentence in indirect speech:\nHe said to me, \"Do you know when the train arrives?\"",
+    "en": "Select the option that expresses the given sentence in indirect speech:\nHe said to me, \"Do you know when the train arrives?\""
+   },
+   "o": {
+    "hi": [
+     "He asked me that if I knew when the train arrived.",
+     "He asked me did I know when the train arrived.",
+     "He asked me whether I knew when the train arrived.",
+     "He told me if I know when the train arrives."
+    ],
+    "en": [
+     "He asked me that if I knew when the train arrived.",
+     "He asked me did I know when the train arrived.",
+     "He asked me whether I knew when the train arrived.",
+     "He told me if I know when the train arrives."
+    ]
+   },
+   "sol": {
+    "hi": "A yes/no question uses 'if/whether' without 'that', converts to statement word order, and shifts simple present ('know', 'arrives') to simple past ('knew', 'arrived').",
+    "en": "A yes/no question uses 'if/whether' without 'that', converts to statement word order, and shifts simple present ('know', 'arrives') to simple past ('knew', 'arrived')."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "Select the correctly spelt word:",
+    "en": "Select the correctly spelt word:"
+   },
+   "o": {
+    "hi": [
+     "Accommodation",
+     "Accomodation",
+     "Acommodation",
+     "Accommadation"
+    ],
+    "en": [
+     "Accommodation",
+     "Accomodation",
+     "Acommodation",
+     "Accommadation"
+    ]
+   },
+   "sol": {
+    "hi": "'Accommodation' is spelled with double 'c' and double 'm' (a-c-c-o-m-m-o-d-a-t-i-o-n).",
+    "en": "'Accommodation' is spelled with double 'c' and double 'm' (a-c-c-o-m-m-o-d-a-t-i-o-n)."
+   }
+  },
+  {
+   "s": "en",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "Select the most appropriate word for the given group of words:\nA person who loves mankind",
+    "en": "Select the most appropriate word for the given group of words:\nA person who loves mankind"
+   },
+   "o": {
+    "hi": [
+     "Misanthrope",
+     "Iconoclast",
+     "Altruism",
+     "Philanthropist"
+    ],
+    "en": [
+     "Misanthrope",
+     "Iconoclast",
+     "Altruism",
+     "Philanthropist"
+    ]
+   },
+   "sol": {
+    "hi": "A 'philanthropist' is a person who seeks to promote the welfare of others and loves mankind. A 'misanthrope' dislikes humankind.",
+    "en": "A 'philanthropist' is a person who seeks to promote the welfare of others and loves mankind. A 'misanthrope' dislikes humankind."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "Fill in the blank with the most appropriate preposition:\nShe is remarkably proficient ______ solving complex algebraic equations.",
+    "en": "Fill in the blank with the most appropriate preposition:\nShe is remarkably proficient ______ solving complex algebraic equations."
+   },
+   "o": {
+    "hi": [
+     "at",
+     "in",
+     "on",
+     "for"
+    ],
+    "en": [
+     "at",
+     "in",
+     "on",
+     "for"
+    ]
+   },
+   "sol": {
+    "hi": "The standard preposition collocation with 'proficient' when referring to a skill or field is 'in' ('proficient in').",
+    "en": "The standard preposition collocation with 'proficient' when referring to a skill or field is 'in' ('proficient in')."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "Choose the most appropriate option to improve the underlined part:\nOne of the most promising athletes *have* withdrawn from the tournament.",
+    "en": "Choose the most appropriate option to improve the underlined part:\nOne of the most promising athletes *have* withdrawn from the tournament."
+   },
+   "o": {
+    "hi": [
+     "are withdrawing",
+     "were withdrawn",
+     "has withdrawn",
+     "have been withdrawn"
+    ],
+    "en": [
+     "are withdrawing",
+     "were withdrawn",
+     "has withdrawn",
+     "have been withdrawn"
+    ]
+   },
+   "sol": {
+    "hi": "The phrase 'One of the + plural noun' takes a singular verb because the subject is 'One'. Hence 'has withdrawn' is correct.",
+    "en": "The phrase 'One of the + plural noun' takes a singular verb because the subject is 'One'. Hence 'has withdrawn' is correct."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "Select the most appropriate SYNONYM of the given word:\nTACITURN",
+    "en": "Select the most appropriate SYNONYM of the given word:\nTACITURN"
+   },
+   "o": {
+    "hi": [
+     "Reticent",
+     "Garrulous",
+     "Loquacious",
+     "Verbose"
+    ],
+    "en": [
+     "Reticent",
+     "Garrulous",
+     "Loquacious",
+     "Verbose"
+    ]
+   },
+   "sol": {
+    "hi": "'Taciturn' means reserved or uncommunicative in speech. 'Reticent' is its closest synonym; the other three mean overly talkative.",
+    "en": "'Taciturn' means reserved or uncommunicative in speech. 'Reticent' is its closest synonym; the other three mean overly talkative."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "Select the most appropriate meaning of the idiom:\nTO PLAY DEVIL'S ADVOCATE",
+    "en": "Select the most appropriate meaning of the idiom:\nTO PLAY DEVIL'S ADVOCATE"
+   },
+   "o": {
+    "hi": [
+     "To act ruthlessly for personal gain",
+     "To refuse to take a firm stand",
+     "To support a dishonest person",
+     "To argue against a view just to test its strength"
+    ],
+    "en": [
+     "To act ruthlessly for personal gain",
+     "To refuse to take a firm stand",
+     "To support a dishonest person",
+     "To argue against a view just to test its strength"
+    ]
+   },
+   "sol": {
+    "hi": "To play devil's advocate is to express a contentious opinion or counter-argument in order to provoke debate or test the strength of the opposing view.",
+    "en": "To play devil's advocate is to express a contentious opinion or counter-argument in order to provoke debate or test the strength of the opposing view."
+   }
+  },
+  {
+   "s": "en",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "Fill in the blank with the correct article:\nHe is ______ honest officer who never accepts a bribe.",
+    "en": "Fill in the blank with the correct article:\nHe is ______ honest officer who never accepts a bribe."
+   },
+   "o": {
+    "hi": [
+     "a",
+     "an",
+     "the",
+     "no article"
+    ],
+    "en": [
+     "a",
+     "an",
+     "the",
+     "no article"
+    ]
+   },
+   "sol": {
+    "hi": "The 'h' in 'honest' is silent, so it begins with a vowel sound (/ɒ/). Therefore, the indefinite article 'an' is required.",
+    "en": "The 'h' in 'honest' is silent, so it begins with a vowel sound (/ɒ/). Therefore, the indefinite article 'an' is required."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "Identify the grammatical error in the sentence:\nScarcely had we stepped outside (A) / than the heavy downpour began (B) / drenching the entire courtyard (C) / within seconds. (D)",
+    "en": "Identify the grammatical error in the sentence:\nScarcely had we stepped outside (A) / than the heavy downpour began (B) / drenching the entire courtyard (C) / within seconds. (D)"
+   },
+   "o": {
+    "hi": [
+     "Scarcely had we stepped outside",
+     "drenching the entire courtyard",
+     "than the heavy downpour began",
+     "within seconds."
+    ],
+    "en": [
+     "Scarcely had we stepped outside",
+     "drenching the entire courtyard",
+     "than the heavy downpour began",
+     "within seconds."
+    ]
+   },
+   "sol": {
+    "hi": "The correlative pair is 'Scarcely/Hardly...when' (or 'No sooner...than'). Hence 'than' must be replaced with 'when'.",
+    "en": "The correlative pair is 'Scarcely/Hardly...when' (or 'No sooner...than'). Hence 'than' must be replaced with 'when'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "Select the most appropriate one-word substitute:\nA speech delivered without prior preparation",
+    "en": "Select the most appropriate one-word substitute:\nA speech delivered without prior preparation"
+   },
+   "o": {
+    "hi": [
+     "Extempore",
+     "Monologue",
+     "Soliloquy",
+     "Verbatim"
+    ],
+    "en": [
+     "Extempore",
+     "Monologue",
+     "Soliloquy",
+     "Verbatim"
+    ]
+   },
+   "sol": {
+    "hi": "'Extempore' refers to something spoken or done without preparation.",
+    "en": "'Extempore' refers to something spoken or done without preparation."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "Identify the option with the correct spelling of the word denoting government by officials:",
+    "en": "Identify the option with the correct spelling of the word denoting government by officials:"
+   },
+   "o": {
+    "hi": [
+     "Bureaucrasy",
+     "Burocracy",
+     "Bureacracy",
+     "Bureaucracy"
+    ],
+    "en": [
+     "Bureaucrasy",
+     "Burocracy",
+     "Bureacracy",
+     "Bureaucracy"
+    ]
+   },
+   "sol": {
+    "hi": "The correct spelling is 'bureaucracy' (b-u-r-e-a-u-c-r-a-c-y).",
+    "en": "The correct spelling is 'bureaucracy' (b-u-r-e-a-u-c-r-a-c-y)."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "Fill in the blank with the appropriate tense:\nBy the time the rescue team reaches the valley, the hikers ______ for twelve hours.",
+    "en": "Fill in the blank with the appropriate tense:\nBy the time the rescue team reaches the valley, the hikers ______ for twelve hours."
+   },
+   "o": {
+    "hi": [
+     "are waiting",
+     "will have been waiting",
+     "waited",
+     "have waited"
+    ],
+    "en": [
+     "are waiting",
+     "will have been waiting",
+     "waited",
+     "have waited"
+    ]
+   },
+   "sol": {
+    "hi": "'By the time + simple present' combined with a duration ('for twelve hours') calls for the future perfect continuous tense: 'will have been waiting'.",
+    "en": "'By the time + simple present' combined with a duration ('for twelve hours') calls for the future perfect continuous tense: 'will have been waiting'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "Select the most appropriate ANTONYM of the given word:\nSANGUINE",
+    "en": "Select the most appropriate ANTONYM of the given word:\nSANGUINE"
+   },
+   "o": {
+    "hi": [
+     "Optimistic",
+     "Buoyant",
+     "Pessimistic",
+     "Cheerful"
+    ],
+    "en": [
+     "Optimistic",
+     "Buoyant",
+     "Pessimistic",
+     "Cheerful"
+    ]
+   },
+   "sol": {
+    "hi": "'Sanguine' means cheerfully optimistic, especially in a difficult situation. Its direct antonym is 'pessimistic'.",
+    "en": "'Sanguine' means cheerfully optimistic, especially in a difficult situation. Its direct antonym is 'pessimistic'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "Select the correct question tag:\nShe seldom visits her hometown, ______?",
+    "en": "Select the correct question tag:\nShe seldom visits her hometown, ______?"
+   },
+   "o": {
+    "hi": [
+     "does she",
+     "doesn't she",
+     "is she",
+     "did she"
+    ],
+    "en": [
+     "does she",
+     "doesn't she",
+     "is she",
+     "did she"
+    ]
+   },
+   "sol": {
+    "hi": "'Seldom' gives the statement a negative sense, so the question tag must be positive and in the simple present: 'does she?'.",
+    "en": "'Seldom' gives the statement a negative sense, so the question tag must be positive and in the simple present: 'does she?'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "Choose the sentence that is grammatically correct:",
+    "en": "Choose the sentence that is grammatically correct:"
+   },
+   "o": {
+    "hi": [
+     "He is senior than me by four years.",
+     "He is more senior to me by four years.",
+     "He is senior from me by four years.",
+     "He is senior to me by four years."
+    ],
+    "en": [
+     "He is senior than me by four years.",
+     "He is more senior to me by four years.",
+     "He is senior from me by four years.",
+     "He is senior to me by four years."
+    ]
+   },
+   "sol": {
+    "hi": "Latin comparatives ending in '-ior' (senior, junior, superior, inferior) take 'to', not 'than', and do not use 'more'.",
+    "en": "Latin comparatives ending in '-ior' (senior, junior, superior, inferior) take 'to', not 'than', and do not use 'more'."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "एक दुकानदार किसी वस्तु पर क्रय मूल्य से 40% अधिक मूल्य अंकित करता है। वह पहले 15% की छूट देता है और फिर नकद भुगतान पर 10% की अतिरिक्त छूट देता है। यदि अंतिम विक्रय मूल्य ₹1,071 है, तो वस्तु का क्रय मूल्य कितना होगा?",
+    "en": "A shopkeeper marks an article 40% above its cost price. He allows a discount of 15% first and then an additional 10% discount on cash payment. If the final selling price is ₹1,071, what is the cost price of the article?"
+   },
+   "o": {
+    "hi": [
+     "₹950",
+     "₹1,000",
+     "₹1,050",
+     "₹1,100"
+    ],
+    "en": [
+     "₹950",
+     "₹1,000",
+     "₹1,050",
+     "₹1,100"
+    ]
+   },
+   "sol": {
+    "hi": "माना CP = 100 → MP = 140 → 15% छूट के बाद = 140 × 0.85 = 119 → 10% छूट के बाद = 119 × 0.9 = 107.1। जब 107.1 = ₹1,071 है, तो 100 = ₹1,000।",
+    "en": "Let CP = 100 → MP = 140 → after 15% discount = 140 × 0.85 = 119 → after 10% discount = 119 × 0.9 = 107.1. Since 107.1 corresponds to ₹1,071, CP = ₹1,000."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "₹8,000 की धनराशि पर 2 वर्षों के लिए वार्षिक चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ₹128 है। वार्षिक ब्याज दर ज्ञात कीजिए।",
+    "en": "The difference between the compound interest (compounded annually) and simple interest on ₹8,000 for 2 years is ₹128. Find the annual rate of interest."
+   },
+   "o": {
+    "hi": [
+     "10%",
+     "12%",
+     "12.65%",
+     "15%"
+    ],
+    "en": [
+     "10%",
+     "12%",
+     "12.65%",
+     "15%"
+    ]
+   },
+   "sol": {
+    "hi": "2 वर्षों के लिए अंतर = P × (r/100)² → 128 = 8000 × r²/10000 → r² = 128 × 10 / 8 = 160 → r = √160 ≈ 12.65%।",
+    "en": "Difference for 2 years = P × (r/100)² → 128 = 8000 × r²/10000 → r² = 160 → r = √160 ≈ 12.65%."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "A एक कार्य को 12 दिनों में और B उसे 18 दिनों में पूरा कर सकता है। दोनों ने मिलकर 4 दिन कार्य किया और फिर A कार्य छोड़कर चला गया। शेष कार्य को B अकेले कितने दिनों में पूरा करेगा?",
+    "en": "A can complete a piece of work in 12 days and B in 18 days. They work together for 4 days and then A leaves. In how many more days will B alone finish the remaining work?"
+   },
+   "o": {
+    "hi": [
+     "8 दिन",
+     "6 दिन",
+     "10 दिन",
+     "9 दिन"
+    ],
+    "en": [
+     "8 days",
+     "6 days",
+     "10 days",
+     "9 days"
+    ]
+   },
+   "sol": {
+    "hi": "कुल कार्य = LCM(12, 18) = 36 इकाई। A = 3 इकाई/दिन, B = 2 इकाई/दिन। 4 दिन में कार्य = 4 × 5 = 20 इकाई। शेष कार्य = 16 इकाई। B द्वारा लिया गया समय = 16/2 = 8 दिन।",
+    "en": "Total work = LCM(12, 18) = 36 units. A = 3 units/day, B = 2 units/day. Work in 4 days = 4 × 5 = 20 units. Remaining = 16 units. Time for B = 16/2 = 8 days."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "एक 180 मीटर लंबी रेलगाड़ी 72 km/h की चाल से चल रही है। वह 300 मीटर लंबे प्लेटफॉर्म को पार करने में कितने सेकंड लेगी?",
+    "en": "A 180 m long train is running at 72 km/h. How many seconds will it take to cross a 300 m long platform?"
+   },
+   "o": {
+    "hi": [
+     "18 सेकंड",
+     "20 सेकंड",
+     "22 सेकंड",
+     "24 सेकंड"
+    ],
+    "en": [
+     "18 seconds",
+     "20 seconds",
+     "22 seconds",
+     "24 seconds"
+    ]
+   },
+   "sol": {
+    "hi": "चाल = 72 × 5/18 = 20 m/s। कुल दूरी = 180 + 300 = 480 मीटर। समय = 480 / 20 = 24 सेकंड।",
+    "en": "Speed = 72 × 5/18 = 20 m/s. Total distance = 180 + 300 = 480 m. Time = 480 / 20 = 24 seconds."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "यदि x + 1/x = 5 हो, तो x³ + 1/x³ का मान ज्ञात कीजिए।",
+    "en": "If x + 1/x = 5, find the value of x³ + 1/x³."
+   },
+   "o": {
+    "hi": [
+     "105",
+     "110",
+     "115",
+     "125"
+    ],
+    "en": [
+     "105",
+     "110",
+     "115",
+     "125"
+    ]
+   },
+   "sol": {
+    "hi": "सूत्र: x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 5³ − 3(5) = 125 − 15 = 110।",
+    "en": "Using the identity x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 125 − 15 = 110."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "दो संख्याओं का HCF 12 और LCM 360 है। यदि एक संख्या 72 हो, तो दूसरी संख्या ज्ञात कीजिए।",
+    "en": "The HCF and LCM of two numbers are 12 and 360 respectively. If one of the numbers is 72, find the other number."
+   },
+   "o": {
+    "hi": [
+     "48",
+     "54",
+     "60",
+     "84"
+    ],
+    "en": [
+     "48",
+     "54",
+     "60",
+     "84"
+    ]
+   },
+   "sol": {
+    "hi": "दोनों संख्याओं का गुणनफल = HCF × LCM → 72 × दूसरी संख्या = 12 × 360 → दूसरी संख्या = (12 × 360)/72 = 60।",
+    "en": "Product of the two numbers = HCF × LCM → 72 × other = 12 × 360 → other = 60."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक बर्तन में 40 लीटर शुद्ध दूध है। इसमें से 8 लीटर दूध निकालकर उतना ही पानी मिला दिया गया। यह प्रक्रिया एक बार और दोहराई गई। अब बर्तन में कितना शुद्ध दूध बचा है?",
+    "en": "A vessel contains 40 litres of pure milk. 8 litres of milk is taken out and replaced with water. This process is repeated once more. How much pure milk is left in the vessel?"
+   },
+   "o": {
+    "hi": [
+     "25.6 लीटर",
+     "24 लीटर",
+     "28.8 लीटर",
+     "26.4 लीटर"
+    ],
+    "en": [
+     "25.6 litres",
+     "24 litres",
+     "28.8 litres",
+     "26.4 litres"
+    ]
+   },
+   "sol": {
+    "hi": "शेष दूध = 40 × (1 − 8/40)² = 40 × (4/5)² = 40 × 16/25 = 640/25 = 25.6 लीटर।",
+    "en": "Remaining milk = 40 × (1 − 8/40)² = 40 × (4/5)² = 40 × 16/25 = 25.6 litres."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "6 सेमी त्रिज्या वाले एक ठोस धातु के गोले को पिघलाकर 2 सेमी त्रिज्या की छोटी गोलियाँ बनाई जाती हैं। कुल कितनी गोलियाँ बनेंगी?",
+    "en": "A solid metallic sphere of radius 6 cm is melted and recast into small spheres of radius 2 cm. How many small spheres are formed?"
+   },
+   "o": {
+    "hi": [
+     "9",
+     "18",
+     "24",
+     "27"
+    ],
+    "en": [
+     "9",
+     "18",
+     "24",
+     "27"
+    ]
+   },
+   "sol": {
+    "hi": "गोलियों की संख्या = बड़े गोले का आयतन / छोटी गोली का आयतन = (R/r)³ = (6/2)³ = 3³ = 27।",
+    "en": "Number of spheres = (R/r)³ = (6/2)³ = 3³ = 27."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "पिता और पुत्र की वर्तमान आयु का अनुपात 5 : 2 है। 6 वर्ष बाद यह अनुपात 2 : 1 हो जाता है। पिता की वर्तमान आयु क्या है?",
+    "en": "The ratio of the present ages of a father and his son is 5 : 2. Six years from now, the ratio becomes 2 : 1. What is the father's present age?"
+   },
+   "o": {
+    "hi": [
+     "25 वर्ष",
+     "30 वर्ष",
+     "35 वर्ष",
+     "40 वर्ष"
+    ],
+    "en": [
+     "25 years",
+     "30 years",
+     "35 years",
+     "40 years"
+    ]
+   },
+   "sol": {
+    "hi": "माना आयु 5x और 2x। (5x + 6)/(2x + 6) = 2/1 → 5x + 6 = 4x + 12 → x = 6। पिता की वर्तमान आयु = 5 × 6 = 30 वर्ष।",
+    "en": "Let ages be 5x and 2x. (5x + 6)/(2x + 6) = 2/1 → 5x + 6 = 4x + 12 → x = 6. Father's age = 5 × 6 = 30 years."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "यदि किसी संख्या का 35% उस संख्या के 20% से 45 अधिक है, तो वह संख्या क्या है?",
+    "en": "If 35% of a number exceeds 20% of the same number by 45, what is the number?"
+   },
+   "o": {
+    "hi": [
+     "250",
+     "280",
+     "300",
+     "350"
+    ],
+    "en": [
+     "250",
+     "280",
+     "300",
+     "350"
+    ]
+   },
+   "sol": {
+    "hi": "(35% − 20%) = 15% = 45 → 1% = 3 → 100% = 300।",
+    "en": "(35% − 20%) = 15% = 45 → 1% = 3 → 100% = 300."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक नाव धारा के अनुकूल 36 km की दूरी 3 घंटे में और धारा के प्रतिकूल वही दूरी 4.5 घंटे में तय करती है। शांत जल में नाव की चाल ज्ञात कीजिए।",
+    "en": "A boat travels 36 km downstream in 3 hours and returns the same distance upstream in 4.5 hours. Find the speed of the boat in still water."
+   },
+   "o": {
+    "hi": [
+     "10 km/h",
+     "9 km/h",
+     "11 km/h",
+     "12 km/h"
+    ],
+    "en": [
+     "10 km/h",
+     "9 km/h",
+     "11 km/h",
+     "12 km/h"
+    ]
+   },
+   "sol": {
+    "hi": "धारा के अनुकूल चाल = 36/3 = 12 km/h। प्रतिकूल चाल = 36/4.5 = 8 km/h। शांत जल में चाल = (12 + 8)/2 = 10 km/h।",
+    "en": "Downstream speed = 36/3 = 12 km/h. Upstream speed = 36/4.5 = 8 km/h. Speed in still water = (12 + 8)/2 = 10 km/h."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "एक त्रिभुज के कोणों का अनुपात 2 : 3 : 4 है। सबसे बड़े कोण का माप क्या होगा?",
+    "en": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the measure of the largest angle?"
+   },
+   "o": {
+    "hi": [
+     "60°",
+     "70°",
+     "75°",
+     "80°"
+    ],
+    "en": [
+     "60°",
+     "70°",
+     "75°",
+     "80°"
+    ]
+   },
+   "sol": {
+    "hi": "2x + 3x + 4x = 180° → 9x = 180° → x = 20°। सबसे बड़ा कोण = 4 × 20° = 80°।",
+    "en": "2x + 3x + 4x = 180° → 9x = 180° → x = 20°. Largest angle = 4 × 20° = 80°."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "एक आयत की लंबाई 15 सेमी और चौड़ाई 8 सेमी है। उसके विकर्ण की लंबाई क्या है?",
+    "en": "The length and breadth of a rectangle are 15 cm and 8 cm respectively. What is the length of its diagonal?"
+   },
+   "o": {
+    "hi": [
+     "16 सेमी",
+     "17 सेमी",
+     "18 सेमी",
+     "19 सेमी"
+    ],
+    "en": [
+     "16 cm",
+     "17 cm",
+     "18 cm",
+     "19 cm"
+    ]
+   },
+   "sol": {
+    "hi": "पाइथागोरस प्रमेय से विकर्ण = √(15² + 8²) = √(225 + 64) = √289 = 17 सेमी।",
+    "en": "By Pythagoras theorem, diagonal = √(15² + 8²) = √(225 + 64) = √289 = 17 cm."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "यदि sin θ = 3/5 हो और θ न्यूनकोण हो, तो (tan θ + sec θ) का मान क्या होगा?",
+    "en": "If sin θ = 3/5 and θ is an acute angle, what is the value of (tan θ + sec θ)?"
+   },
+   "o": {
+    "hi": [
+     "1.5",
+     "1.75",
+     "2",
+     "2.25"
+    ],
+    "en": [
+     "1.5",
+     "1.75",
+     "2",
+     "2.25"
+    ]
+   },
+   "sol": {
+    "hi": "sin θ = 3/5 → आधार = √(5² − 3²) = 4 → cos θ = 4/5। अतः tan θ = 3/4 और sec θ = 5/4। योग = 3/4 + 5/4 = 8/4 = 2।",
+    "en": "sin θ = 3/5 → base = 4 → cos θ = 4/5. Hence tan θ = 3/4 and sec θ = 5/4. Sum = 3/4 + 5/4 = 2."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "प्रथम 9 अभाज्य संख्याओं की माध्यिका ज्ञात कीजिए।",
+    "en": "Find the median of the first 9 prime numbers."
+   },
+   "o": {
+    "hi": [
+     "11",
+     "7",
+     "13",
+     "9"
+    ],
+    "en": [
+     "11",
+     "7",
+     "13",
+     "9"
+    ]
+   },
+   "sol": {
+    "hi": "प्रथम 9 अभाज्य संख्याएँ हैं: 2, 3, 5, 7, 11, 13, 17, 19, 23। मध्य (5वाँ) पद = 11।",
+    "en": "The first 9 prime numbers are 2, 3, 5, 7, 11, 13, 17, 19, 23. The middle (5th) term is 11."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "एक वृत्त की परिधि और व्यास का अंतर 30 सेमी है। वृत्त की त्रिज्या ज्ञात कीजिए (π = 22/7 मानें)।",
+    "en": "The difference between the circumference and the diameter of a circle is 30 cm. Find the radius of the circle (take π = 22/7)."
+   },
+   "o": {
+    "hi": [
+     "5 सेमी",
+     "6 सेमी",
+     "6.5 सेमी",
+     "7 सेमी"
+    ],
+    "en": [
+     "5 cm",
+     "6 cm",
+     "6.5 cm",
+     "7 cm"
+    ]
+   },
+   "sol": {
+    "hi": "2πr − 2r = 30 → 2r(22/7 − 1) = 30 → 2r × 15/7 = 30 → r = 7 सेमी।",
+    "en": "2πr − 2r = 30 → 2r(22/7 − 1) = 30 → 2r × 15/7 = 30 → r = 7 cm."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "10 व्यक्तियों के एक समूह की औसत आयु 2 वर्ष बढ़ जाती है जब उनमें से 24 वर्ष आयु के एक व्यक्ति के स्थान पर एक नया व्यक्ति आ जाता है। नए व्यक्ति की आयु क्या है?",
+    "en": "The average age of a group of 10 persons increases by 2 years when one person aged 24 years is replaced by a new person. What is the age of the new person?"
+   },
+   "o": {
+    "hi": [
+     "40 वर्ष",
+     "44 वर्ष",
+     "46 वर्ष",
+     "48 वर्ष"
+    ],
+    "en": [
+     "40 years",
+     "44 years",
+     "46 years",
+     "48 years"
+    ]
+   },
+   "sol": {
+    "hi": "कुल आयु में वृद्धि = 10 × 2 = 20 वर्ष। नए व्यक्ति की आयु = 24 + 20 = 44 वर्ष।",
+    "en": "Total increase in age = 10 × 2 = 20 years. Age of the new person = 24 + 20 = 44 years."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "एक वस्तु ₹720 में बेचने पर 20% का लाभ होता है। वस्तु का क्रय मूल्य क्या है?",
+    "en": "By selling an article for ₹720, a trader gains 20%. What is the cost price of the article?"
+   },
+   "o": {
+    "hi": [
+     "₹540",
+     "₹576",
+     "₹600",
+     "₹620"
+    ],
+    "en": [
+     "₹540",
+     "₹576",
+     "₹600",
+     "₹620"
+    ]
+   },
+   "sol": {
+    "hi": "क्रय मूल्य = 720 × 100 / 120 = ₹600।",
+    "en": "Cost price = 720 × 100 / 120 = ₹600."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "दो पाइप A और B एक टंकी को क्रमशः 20 मिनट और 30 मिनट में भर सकते हैं। एक तीसरा पाइप C भरी टंकी को 60 मिनट में खाली कर सकता है। यदि तीनों पाइप एक साथ खोल दिए जाएँ, तो टंकी कितने मिनट में भर जाएगी?",
+    "en": "Two pipes A and B can fill a tank in 20 minutes and 30 minutes respectively, while a third pipe C can empty it in 60 minutes. If all three pipes are opened together, in how many minutes will the tank be filled?"
+   },
+   "o": {
+    "hi": [
+     "15 मिनट",
+     "12 मिनट",
+     "18 मिनट",
+     "20 मिनट"
+    ],
+    "en": [
+     "15 minutes",
+     "12 minutes",
+     "18 minutes",
+     "20 minutes"
+    ]
+   },
+   "sol": {
+    "hi": "कुल धारिता = LCM(20, 30, 60) = 60 इकाई। दर = 3 + 2 − 1 = 4 इकाई/मिनट। समय = 60/4 = 15 मिनट।",
+    "en": "Total capacity = LCM(20, 30, 60) = 60 units. Net rate = 3 + 2 − 1 = 4 units/min. Time = 60/4 = 15 minutes."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "किसी वर्ग का परिमाप और क्षेत्रफल संख्यात्मक रूप से बराबर हैं। उस वर्ग की भुजा की लंबाई क्या होगी?",
+    "en": "The perimeter and area of a square are numerically equal. What is the length of each side of the square?"
+   },
+   "o": {
+    "hi": [
+     "2 इकाई",
+     "3 इकाई",
+     "8 इकाई",
+     "4 इकाई"
+    ],
+    "en": [
+     "2 units",
+     "3 units",
+     "8 units",
+     "4 units"
+    ]
+   },
+   "sol": {
+    "hi": "वर्ग का परिमाप = 4a, क्षेत्रफल = a²। प्रश्नानुसार a² = 4a → a(a − 4) = 0 → a = 4 इकाई।",
+    "en": "Perimeter = 4a and Area = a². Given a² = 4a → a = 4 units (since a > 0)."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "एक विद्युत हीटर 220 V की आपूर्ति से 5 A की धारा लेता है। 2 घंटे में इसके द्वारा व्यय की गई विद्युत ऊर्जा (kWh में) कितनी होगी?",
+    "en": "An electric heater draws a current of 5 A from a 220 V supply. How much electrical energy (in kWh) does it consume in 2 hours?"
+   },
+   "o": {
+    "hi": [
+     "1.1 kWh",
+     "2.2 kWh",
+     "3.3 kWh",
+     "4.4 kWh"
+    ],
+    "en": [
+     "1.1 kWh",
+     "2.2 kWh",
+     "3.3 kWh",
+     "4.4 kWh"
+    ]
+   },
+   "sol": {
+    "hi": "शक्ति P = V × I = 220 × 5 = 1100 W = 1.1 kW। 2 घंटे में ऊर्जा E = P × t = 1.1 × 2 = 2.2 kWh।",
+    "en": "Power P = V × I = 220 × 5 = 1100 W = 1.1 kW. Energy in 2 hours = P × t = 1.1 × 2 = 2.2 kWh."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "एक अवतल दर्पण की वक्रता त्रिज्या 40 सेमी है। यदि किसी वस्तु को दर्पण के सामने 30 सेमी की दूरी पर रखा जाए, तो प्रतिबिंब की स्थिति क्या होगी?",
+    "en": "The radius of curvature of a concave mirror is 40 cm. If an object is placed 30 cm in front of the mirror, where is the image formed?"
+   },
+   "o": {
+    "hi": [
+     "दर्पण के पीछे 60 सेमी",
+     "दर्पण के सामने 30 सेमी",
+     "दर्पण के सामने 60 सेमी",
+     "दर्पण के सामने 15 सेमी"
+    ],
+    "en": [
+     "60 cm behind the mirror",
+     "30 cm in front of the mirror",
+     "60 cm in front of the mirror",
+     "15 cm in front of the mirror"
+    ]
+   },
+   "sol": {
+    "hi": "f = R/2 = −20 सेमी, u = −30 सेमी। दर्पण सूत्र: 1/v = 1/f − 1/u = −1/20 − (−1/30) = −3/60 + 2/60 = −1/60 → v = −60 सेमी (दर्पण के सामने)।",
+    "en": "f = R/2 = −20 cm, u = −30 cm. Mirror formula: 1/v = 1/f − 1/u = −1/20 + 1/30 = −1/60 → v = −60 cm (in front of the mirror)."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "एक विलयन में 40 g नमक को 360 g जल में घोला गया है। विलयन की द्रव्यमान प्रतिशत सांद्रता कितनी होगी?",
+    "en": "A solution contains 40 g of common salt dissolved in 360 g of water. What is the concentration of the solution in terms of mass by mass percentage?"
+   },
+   "o": {
+    "hi": [
+     "10%",
+     "11.1%",
+     "9%",
+     "12.5%"
+    ],
+    "en": [
+     "10%",
+     "11.1%",
+     "9%",
+     "12.5%"
+    ]
+   },
+   "sol": {
+    "hi": "कुल विलयन का द्रव्यमान = 40 + 360 = 400 g। द्रव्यमान प्रतिशत = (40 / 400) × 100 = 10%।",
+    "en": "Total mass of solution = 40 + 360 = 400 g. Mass percentage = (40 / 400) × 100 = 10%."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "कथनों पर विचार कीजिए:\n1. जाइलम जल और खनिज लवणों का संवहन जड़ों से पत्तियों की ओर करता है।\n2. फ्लोएम भोजन (कार्बनिक पदार्थों) का संवहन द्विदिशात्मक रूप से करता है।\n3. वाष्पोत्सर्जन की प्रक्रिया मुख्यतः रंध्रों के माध्यम से होती है।\nकौन-से कथन सही हैं?",
+    "en": "Consider the following statements:\n1. Xylem transports water and minerals from roots to leaves.\n2. Phloem translocates food bidirectionally.\n3. Transpiration occurs predominantly through stomata.\nWhich of the statements given above are correct?"
+   },
+   "o": {
+    "hi": [
+     "केवल 1 और 2",
+     "केवल 2 और 3",
+     "केवल 1 और 3",
+     "1, 2 और 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "sol": {
+    "hi": "तीनों कथन सही हैं। जाइलम एकदिशात्मक (ऊपर की ओर) जल संवहन करता है, फ्लोएम द्विदिशात्मक रूप से भोजन पहुँचाता है और वाष्पोत्सर्जन रंध्रों द्वारा होता है।",
+    "en": "All three statements are correct. Xylem conducts water unidirectionally upwards, phloem translocates sugars bidirectionally, and transpiration occurs mainly via stomata."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "मानव शरीर में रक्त का सामान्य pH मान कितना होता है?",
+    "en": "What is the normal pH value of human blood?"
+   },
+   "o": {
+    "hi": [
+     "6.4",
+     "7.4",
+     "8.4",
+     "7.0"
+    ],
+    "en": [
+     "6.4",
+     "7.4",
+     "8.4",
+     "7.0"
+    ]
+   },
+   "sol": {
+    "hi": "मानव रक्त हल्का क्षारीय होता है और इसका सामान्य pH मान लगभग 7.35 से 7.45 (औसत 7.4) होता है।",
+    "en": "Human blood is slightly alkaline, with a normal pH around 7.35 to 7.45 (commonly cited as 7.4)."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सा हॉर्मोन पौधों में कोशिका विभाजन को प्रेरित करता है और वृद्धत्व को रोकता है?",
+    "en": "Which plant hormone promotes cell division and helps delay senescence in leaves?"
+   },
+   "o": {
+    "hi": [
+     "एब्सिसिक अम्ल",
+     "एथिलीन",
+     "साइटोकाइनिन",
+     "ऑक्सिन"
+    ],
+    "en": [
+     "Abscisic acid",
+     "Ethylene",
+     "Cytokinin",
+     "Auxin"
+    ]
+   },
+   "sol": {
+    "hi": "साइटोकाइनिन कोशिका विभाजन को प्रोत्साहित करता है और पत्तियों के पीले पड़ने (जीर्णता) को विलंबित करता है। एब्सिसिक अम्ल वृद्धि अवरोधक और एथिलीन फलों को पकाने वाला हॉर्मोन है।",
+    "en": "Cytokinin promotes cell division and delays leaf senescence. Abscisic acid inhibits growth and ethylene ripens fruits."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक 2 kg की वस्तु को 5 m/s² से त्वरित करने के लिए आवश्यक बल, 4 kg की वस्तु को 2.5 m/s² से त्वरित करने के आवश्यक बल से किस प्रकार संबंधित है?",
+    "en": "How does the force required to accelerate a 2 kg mass at 5 m/s² compare with the force required to accelerate a 4 kg mass at 2.5 m/s²?"
+   },
+   "o": {
+    "hi": [
+     "दोनों बराबर हैं",
+     "पहला दूसरे का दोगुना है",
+     "दूसरा पहले का दोगुना है",
+     "पहला दूसरे का आधा है"
+    ],
+    "en": [
+     "Both are equal",
+     "First is twice the second",
+     "Second is twice the first",
+     "First is half the second"
+    ]
+   },
+   "sol": {
+    "hi": "F₁ = 2 × 5 = 10 N और F₂ = 4 × 2.5 = 10 N। इसलिए दोनों बल बराबर हैं।",
+    "en": "F₁ = m₁a₁ = 2 × 5 = 10 N and F₂ = m₂a₂ = 4 × 2.5 = 10 N. Both forces are equal."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "धावन सोडा का रासायनिक सूत्र क्या है?",
+    "en": "What is the chemical formula of washing soda?"
+   },
+   "o": {
+    "hi": [
+     "NaHCO₃",
+     "Na₂CO₃",
+     "CaOCl₂",
+     "Na₂CO₃·10H₂O"
+    ],
+    "en": [
+     "NaHCO₃",
+     "Na₂CO₃",
+     "CaOCl₂",
+     "Na₂CO₃·10H₂O"
+    ]
+   },
+   "sol": {
+    "hi": "धावन सोडा सोडियम कार्बोनेट डेकाहाइड्रेट (Na₂CO₃·10H₂O) है। NaHCO₃ बेकिंग सोडा और CaOCl₂ विरंजक चूर्ण है।",
+    "en": "Washing soda is sodium carbonate decahydrate (Na₂CO₃·10H₂O). NaHCO₃ is baking soda and CaOCl₂ is bleaching powder."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "कोशिका का 'पावर हाउस' (ऊर्जा गृह) किसे कहा जाता है?",
+    "en": "Which cell organelle is known as the powerhouse of the cell?"
+   },
+   "o": {
+    "hi": [
+     "राइबोसोम",
+     "माइटोकॉन्ड्रिया",
+     "लाइसोसोम",
+     "गॉल्जी काय"
+    ],
+    "en": [
+     "Ribosome",
+     "Mitochondria",
+     "Lysosome",
+     "Golgi apparatus"
+    ]
+   },
+   "sol": {
+    "hi": "माइटोकॉन्ड्रिया कोशिकीय श्वसन द्वारा ATP के रूप में ऊर्जा उत्पन्न करता है, इसलिए इसे कोशिका का ऊर्जा गृह कहा जाता है।",
+    "en": "Mitochondria generate cellular energy in the form of ATP through aerobic respiration, earning them the name powerhouse of the cell."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "यदि किसी चालक तार की लंबाई दोगुनी कर दी जाए और उसका अनुप्रस्थ काट क्षेत्रफल आधा कर दिया जाए, तो उसका नया विद्युत प्रतिरोध पहले प्रतिरोध का कितने गुना होगा?",
+    "en": "If the length of a conducting wire is doubled and its cross-sectional area is halved, how many times will its new resistance be compared to the original resistance?"
+   },
+   "o": {
+    "hi": [
+     "2 गुना",
+     "अपरिवर्तित",
+     "4 गुना",
+     "8 गुना"
+    ],
+    "en": [
+     "2 times",
+     "Unchanged",
+     "4 times",
+     "8 times"
+    ]
+   },
+   "sol": {
+    "hi": "R = ρL/A। नई लंबाई L' = 2L और नया क्षेत्रफल A' = A/2 रखने पर R' = ρ(2L)/(A/2) = 4(ρL/A) = 4R।",
+    "en": "R = ρL/A. With L' = 2L and A' = A/2, the new resistance is R' = ρ(2L)/(A/2) = 4R."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "मानव नेत्र में 'मायोपिया' (निकट दृष्टि दोष) के संशोधन के लिए किस प्रकार के लेंस का उपयोग किया जाता है?",
+    "en": "Which type of lens is used to correct myopia (nearsightedness) in the human eye?"
+   },
+   "o": {
+    "hi": [
+     "अवतल लेंस",
+     "उत्तल लेंस",
+     "समतल लेंस",
+     "बेलनाकार लेंस"
+    ],
+    "en": [
+     "Concave lens",
+     "Convex lens",
+     "Plane lens",
+     "Cylindrical lens"
+    ]
+   },
+   "sol": {
+    "hi": "निकट दृष्टि दोष में दूर की वस्तु का प्रतिबिंब रेटिना के पहले बनता है, इसलिए अपसारी (अवतल) लेंस का उपयोग किया जाता है।",
+    "en": "In myopia, distant objects focus in front of the retina, so a diverging (concave) lens of suitable power is used to shift the image onto the retina."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सा ऊष्माक्षेपी अभिक्रिया का उदाहरण है?",
+    "en": "Which of the following is an example of an exothermic reaction?"
+   },
+   "o": {
+    "hi": [
+     "प्रकाश संश्लेषण",
+     "बर्फ का पिघलना",
+     "जल का विद्युत अपघटन",
+     "श्वसन"
+    ],
+    "en": [
+     "Photosynthesis",
+     "Melting of ice",
+     "Electrolysis of water",
+     "Respiration"
+    ]
+   },
+   "sol": {
+    "hi": "श्वसन में ग्लूकोज के ऑक्सीकरण से ऊर्जा (ऊष्मा) मुक्त होती है, इसलिए यह ऊष्माक्षेपी अभिक्रिया है। शेष तीनों प्रक्रियाओं में ऊर्जा अवशोषित होती है।",
+    "en": "Respiration releases energy during the breakdown of glucose, making it an exothermic reaction. The other three absorb energy."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "एक पारिस्थितिकी तंत्र में 10% नियम के अनुसार, यदि उत्पादक स्तर पर 10,000 J ऊर्जा उपलब्ध है, तो तृतीयक उपभोक्ता स्तर तक कितनी ऊर्जा पहुँचेगी?",
+    "en": "According to the 10% law in an ecosystem, if 10,000 J of energy is available at the producer level, how much energy reaches the tertiary consumer level?"
+   },
+   "o": {
+    "hi": [
+     "100 J",
+     "10 J",
+     "1 J",
+     "1,000 J"
+    ],
+    "en": [
+     "100 J",
+     "10 J",
+     "1 J",
+     "1,000 J"
+    ]
+   },
+   "sol": {
+    "hi": "उत्पादक = 10,000 J → प्राथमिक उपभोक्ता = 1,000 J → द्वितीयक उपभोक्ता = 100 J → तृतीयक उपभोक्ता = 10 J।",
+    "en": "Producers (10,000 J) → primary consumers (1,000 J) → secondary consumers (100 J) → tertiary consumers (10 J)."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "आवर्त सारणी के आधुनिक नियम के अनुसार तत्वों के गुणधर्म किसके आवर्ती फलन होते हैं?",
+    "en": "According to the Modern Periodic Law, the properties of elements are a periodic function of their:"
+   },
+   "o": {
+    "hi": [
+     "परमाणु द्रव्यमान",
+     "न्यूट्रॉन संख्या",
+     "परमाणु क्रमांक",
+     "द्रव्यमान संख्या"
+    ],
+    "en": [
+     "Atomic mass",
+     "Number of neutrons",
+     "Atomic number",
+     "Mass number"
+    ]
+   },
+   "sol": {
+    "hi": "हेनरी मोजले द्वारा प्रतिपादित आधुनिक आवर्त नियम के अनुसार तत्वों के भौतिक व रासायनिक गुण उनके परमाणु क्रमांक (प्रोटॉन संख्या) के आवर्ती फलन होते हैं।",
+    "en": "Henry Moseley's Modern Periodic Law states that the properties of elements are periodic functions of their atomic numbers."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "मानव हृदय में ऑक्सीकृत रक्त फेफड़ों से किस रक्त वाहिका द्वारा बाएँ अलिंद में आता है?",
+    "en": "Through which blood vessel does oxygenated blood return from the lungs to the left atrium of the human heart?"
+   },
+   "o": {
+    "hi": [
+     "फुफ्फुस शिरा",
+     "फुफ्फुस धमनी",
+     "महाधमनी",
+     "महाशिरा"
+    ],
+    "en": [
+     "Pulmonary vein",
+     "Pulmonary artery",
+     "Aorta",
+     "Vena cava"
+    ]
+   },
+   "sol": {
+    "hi": "फुफ्फुस शिरा एकमात्र ऐसी शिरा है जो शुद्ध (ऑक्सीकृत) रक्त को फेफड़ों से हृदय के बाएँ अलिंद तक पहुँचाती है।",
+    "en": "The pulmonary vein is the exception among veins that carries oxygenated blood from the lungs directly into the left atrium."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "ध्वनि तरंगों की चाल किस माध्यम में सर्वाधिक होती है?",
+    "en": "In which of the following media is the speed of sound waves the highest at room temperature?"
+   },
+   "o": {
+    "hi": [
+     "वायु",
+     "शुद्ध जल",
+     "निर्वात",
+     "इस्पात"
+    ],
+    "en": [
+     "Air",
+     "Pure water",
+     "Vacuum",
+     "Steel"
+    ]
+   },
+   "sol": {
+    "hi": "ध्वनि यांत्रिक तरंग है और ठोसों में कण सबसे पास व प्रत्यास्थ होने के कारण इसकी चाल सर्वाधिक होती है। निर्वात में ध्वनि नहीं चल सकती।",
+    "en": "Sound travels fastest in solids like steel due to high elasticity and closely packed particles. Sound cannot travel through a vacuum."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "जब कार्बनिक यौगिक एथेनॉल (C₂H₅OH) को सांद्र H₂SO₄ की उपस्थिति में 443 K पर गर्म किया जाता है, तो मुख्य उत्पाद क्या बनता है?",
+    "en": "When ethanol (C₂H₅OH) is heated at 443 K with excess concentrated H₂SO₄, what is the main organic product formed?"
+   },
+   "o": {
+    "hi": [
+     "एथेन",
+     "एथीन",
+     "मेथीन",
+     "एथेनोइक अम्ल"
+    ],
+    "en": [
+     "Ethane",
+     "Ethene",
+     "Methene",
+     "Ethanoic acid"
+    ]
+   },
+   "sol": {
+    "hi": "सांद्र H₂SO₄ निर्जलीकारक के रूप में कार्य करता है और एथेनॉल से जल का एक अणु निकालकर एथीन (C₂H₄) बनाता है।",
+    "en": "Concentrated H₂SO₄ acts as a dehydrating agent, removing a water molecule from ethanol to produce ethene (C₂H₄)."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "विटामिन D की कमी से बच्चों में कौन-सा रोग होता है?",
+    "en": "Which deficiency disease occurs in children due to lack of Vitamin D?"
+   },
+   "o": {
+    "hi": [
+     "स्कर्वी",
+     "बेरी-बेरी",
+     "रिकेट्स",
+     "रतौंधी"
+    ],
+    "en": [
+     "Scurvy",
+     "Beriberi",
+     "Rickets",
+     "Night blindness"
+    ]
+   },
+   "sol": {
+    "hi": "विटामिन D की कमी से बच्चों की हड्डियाँ कमजोर व मुड़ जाती हैं, जिसे रिकेट्स (सूखा रोग) कहते हैं।",
+    "en": "Deficiency of Vitamin D causes weak, soft bones in children, a condition known as rickets."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "मेंडल के एकसंकर क्रॉस में F2 पीढ़ी का लक्षणप्ररूप अनुपात क्या होता है?",
+    "en": "What is the phenotypic ratio observed in the F2 generation of Mendel's monohybrid cross?"
+   },
+   "o": {
+    "hi": [
+     "3 : 1",
+     "1 : 2 : 1",
+     "9 : 3 : 3 : 1",
+     "2 : 1"
+    ],
+    "en": [
+     "3 : 1",
+     "1 : 2 : 1",
+     "9 : 3 : 3 : 1",
+     "2 : 1"
+    ]
+   },
+   "sol": {
+    "hi": "एकसंकर क्रॉस की F2 पीढ़ी में लक्षणप्ररूप अनुपात 3 : 1 (तीन प्रभावी : एक अप्रभावी) तथा जीनप्ररूप अनुपात 1 : 2 : 1 होता है।",
+    "en": "In Mendel's monohybrid cross, the F2 phenotypic ratio is 3 : 1, while the genotypic ratio is 1 : 2 : 1."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सा मिश्र धातु तांबा और टिन से मिलकर बना है?",
+    "en": "Which alloy is primarily composed of copper and tin?"
+   },
+   "o": {
+    "hi": [
+     "पीतल",
+     "सोल्डर",
+     "स्टेनलेस स्टील",
+     "काँसा"
+    ],
+    "en": [
+     "Brass",
+     "Solder",
+     "Stainless steel",
+     "Bronze"
+    ]
+   },
+   "sol": {
+    "hi": "काँसा तांबा और टिन की मिश्र धातु है। पीतल तांबा और जस्ता से तथा सोल्डर सीसा और टिन से बनता है।",
+    "en": "Bronze is an alloy of copper and tin, whereas brass is copper and zinc, and solder is lead and tin."
+   }
+  }
+ ]
+}
