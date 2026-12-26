@@ -2,9 +2,11 @@ import React, { memo, useEffect, useMemo, useRef, useState } from "react";
 import { Alert, KeyboardAvoidingView, ScrollView, TextInput, View } from "react-native";
 import { useFonts } from "expo-font";
 import { useKeepAwake } from "expo-keep-awake";
-import { Loading, Txt } from "@/components/ui";
-import { useT } from "@/lib/i18n";
+import { Chip, Loading, Txt } from "@/components/ui";
+import { useT, type Bi } from "@/lib/i18n";
 import { brand, font, radius, space, useColors } from "@/lib/theme";
+import { useExternalKeyboard } from "@/typing/keyboard";
+import type { FormatId } from "@/typing/lib";
 
 const KRUTIDEV = "TTHKrutidev";
 /** Kruti Dev draws Hindi on English keys, so its passages need their own font (Noto Sans Devanagari based, OFL). */
@@ -34,6 +36,7 @@ export function TypingPad({ words, krutidev, paused, onText, onWork }: {
   const { p } = useT();
   const c = useColors();
   const fontReady = useKrutidev();
+  const external = useExternalKeyboard((s) => s.external);
   const input = useRef<TextInput>(null);
   const scroll = useRef<ScrollView>(null);
   const text = useRef("");
@@ -99,6 +102,8 @@ export function TypingPad({ words, krutidev, paused, onText, onWork }: {
           accessibilityLabel={p({ hi: "टाइपिंग बॉक्स", en: "Typing box" })}
           multiline
           editable={!paused}
+          autoFocus={external}
+          showSoftInputOnFocus={!external}
           onChangeText={change}
           placeholder={p({ hi: "यहाँ टाइप करें", en: "Type here" })}
           placeholderTextColor={c.muted}
@@ -115,6 +120,35 @@ export function TypingPad({ words, krutidev, paused, onText, onWork }: {
         />
       </View>
     </KeyboardAvoidingView>
+  );
+}
+
+const TIPS: Record<"phone" | "external", Record<FormatId, Bi>> = {
+  phone: {
+    english: { hi: "फ़ोन का अंग्रेज़ी कीबोर्ड चालू रखें।", en: "Keep the phone keyboard in English." },
+    "hindi-unicode": { hi: "फ़ोन का हिंदी कीबोर्ड चालू करें, जैसे Gboard हिंदी।", en: "Switch the phone keyboard to Hindi, for example Gboard Hindi." },
+    krutidev: { hi: "कीबोर्ड अंग्रेज़ी में ही रखें। कृतिदेव अंग्रेज़ी के बटनों से टाइप होता है।", en: "Keep the keyboard in English. Krutidev is typed on the English keys." },
+  },
+  external: {
+    english: { hi: "कीबोर्ड को USB या Bluetooth से जोड़ें। फ़ोन का कीबोर्ड नहीं खुलेगा।", en: "Connect the keyboard by USB or Bluetooth. The phone keyboard will not open." },
+    "hindi-unicode": { hi: "फ़ोन की Settings में Physical keyboard का लेआउट हिंदी चुनें। फ़ोन का कीबोर्ड नहीं खुलेगा।", en: "In the phone's Settings, set the Physical keyboard layout to Hindi. The phone keyboard will not open." },
+    krutidev: { hi: "कीबोर्ड का लेआउट अंग्रेज़ी ही रखें। फ़ोन का कीबोर्ड नहीं खुलेगा।", en: "Keep the keyboard layout in English. The phone keyboard will not open." },
+  },
+};
+
+/** Phone keyboard or an external one, with what to set up for the chosen script. */
+export function KeyboardChoice({ format }: { format: FormatId }) {
+  const { p } = useT();
+  const { external, setExternal } = useExternalKeyboard();
+  return (
+    <View style={{ gap: 6 }}>
+      <Txt w="semibold" size={14}>{p({ hi: "कीबोर्ड", en: "Keyboard" })}</Txt>
+      <View style={{ flexDirection: "row", flexWrap: "wrap", rowGap: 8 }}>
+        <Chip label={p({ hi: "फ़ोन का", en: "Phone" })} active={!external} onPress={() => setExternal(false)} />
+        <Chip label={p({ hi: "बाहरी (USB / Bluetooth)", en: "External (USB / Bluetooth)" })} active={external} onPress={() => setExternal(true)} />
+      </View>
+      <Txt size={13} muted>{p(TIPS[external ? "external" : "phone"][format])}</Txt>
+    </View>
   );
 }
 

@@ -4,7 +4,7 @@ import { router, useLocalSearchParams } from "expo-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { BackHeader } from "@/components/BackHeader";
 import { Button, Card, Chip, ErrorState, Loading, Screen, Txt } from "@/components/ui";
-import { Review, Stats, TypingBar, TypingClock, TypingPad } from "@/components/TypingPad";
+import { KeyboardChoice, Review, Stats, TypingBar, TypingClock, TypingPad } from "@/components/TypingPad";
 import { useUid } from "@/hooks/data";
 import { useT } from "@/lib/i18n";
 import { brand, space } from "@/lib/theme";
@@ -121,9 +121,9 @@ function Part({ n, lang }: { n: number; lang: CpctLang }) {
                   <Chip label={p({ hi: "मंगल (Unicode)", en: "Mangal (Unicode)" })} active={!krutidev} onPress={() => setKrutidev(false)} />
                   <Chip label={p({ hi: "कृतिदेव 010", en: "Krutidev 010" })} active={krutidev} onPress={() => setKrutidev(true)} />
                 </View>
-                <Txt size={13} muted>{krutidev ? p({ hi: "कीबोर्ड अंग्रेज़ी में ही रखें। कृतिदेव अंग्रेज़ी के बटनों से टाइप होता है।", en: "Keep the keyboard in English. Krutidev is typed on the English keys." }) : p({ hi: "फ़ोन का हिंदी कीबोर्ड चालू करें, जैसे Gboard हिंदी।", en: "Switch the phone keyboard to Hindi, for example Gboard Hindi." })}</Txt>
               </View>
             ) : null}
+            <KeyboardChoice format={lang === "en" ? "english" : krutidev ? "krutidev" : "hindi-unicode"} />
             <Button title={p({ hi: "शुरू करें", en: "Start" })} onPress={() => setStage("run")} />
           </Card>
         )}

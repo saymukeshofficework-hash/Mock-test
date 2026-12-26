@@ -5,17 +5,17 @@ import { useQuery } from "@tanstack/react-query";
 import { BackHeader } from "@/components/BackHeader";
 import { ChevronRight } from "@/components/icons";
 import { Button, Card, Chip, Screen, Txt } from "@/components/ui";
-import { Stats } from "@/components/TypingPad";
+import { KeyboardChoice, Stats } from "@/components/TypingPad";
 import { useUid } from "@/hooks/data";
 import { useT, type Bi } from "@/lib/i18n";
 import { radius, space, useColors } from "@/lib/theme";
 import { listTyping } from "@/typing/history";
 import type { Difficulty, FormatId, PassageLength } from "@/typing/lib";
 
-export const FORMATS: { id: FormatId; title: Bi; sub: Bi; tip: Bi }[] = [
-  { id: "english", title: { hi: "अंग्रेज़ी", en: "English" }, sub: { hi: "अंग्रेज़ी टाइपिंग", en: "English typing" }, tip: { hi: "फ़ोन का अंग्रेज़ी कीबोर्ड चालू रखें।", en: "Keep the phone keyboard in English." } },
-  { id: "hindi-unicode", title: { hi: "हिंदी (Unicode / मंगल)", en: "Hindi (Unicode / Mangal)" }, sub: { hi: "हिंदी कीबोर्ड से", en: "With a Hindi keyboard" }, tip: { hi: "फ़ोन का हिंदी कीबोर्ड चालू करें, जैसे Gboard हिंदी।", en: "Switch the phone keyboard to Hindi, for example Gboard Hindi." } },
-  { id: "krutidev", title: { hi: "कृतिदेव 010", en: "Krutidev 010" }, sub: { hi: "रेमिंगटन लेआउट", en: "Remington layout" }, tip: { hi: "कीबोर्ड अंग्रेज़ी में ही रखें। कृतिदेव अंग्रेज़ी के बटनों से टाइप होता है।", en: "Keep the keyboard in English. Krutidev is typed on the English keys." } },
+export const FORMATS: { id: FormatId; title: Bi; sub: Bi }[] = [
+  { id: "english", title: { hi: "अंग्रेज़ी", en: "English" }, sub: { hi: "अंग्रेज़ी टाइपिंग", en: "English typing" } },
+  { id: "hindi-unicode", title: { hi: "हिंदी (Unicode / मंगल)", en: "Hindi (Unicode / Mangal)" }, sub: { hi: "हिंदी कीबोर्ड से", en: "With a Hindi keyboard" } },
+  { id: "krutidev", title: { hi: "कृतिदेव 010", en: "Krutidev 010" }, sub: { hi: "रेमिंगटन लेआउट", en: "Remington layout" } },
 ];
 const MINUTES = [1, 2, 5, 10, 15];
 const LEVELS: { id: Difficulty; label: Bi }[] = [
@@ -70,8 +70,8 @@ export default function TypingHome() {
                 <Txt size={12} muted>{p(f.sub)}</Txt>
               </Pressable>
             ))}
-            <Txt size={13} muted>{p(FORMATS.find((f) => f.id === format)!.tip)}</Txt>
           </View>
+          <KeyboardChoice format={format} />
           {row({ hi: "समय", en: "Time" }, MINUTES.map((m) => ({ id: m, label: { hi: `${m} मिनट`, en: `${m} min` } })), minutes, setMinutes)}
           {row({ hi: "स्तर", en: "Level" }, LEVELS, level, setLevel)}
           {row({ hi: "पैसेज", en: "Passage" }, LENGTHS, length, setLength)}
