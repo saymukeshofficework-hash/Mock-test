@@ -196,6 +196,27 @@ const PRODUCTS: Record<string, { amount: number; file: string; downloadName: str
     downloadName: "",
     title: "MP PNST — 25 मॉक टेस्ट / MP PNST — 25 Mock Tests",
   },
+  "g2aeo-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "g2aeo", // private bucket "tests": g2aeo/02.json … g2aeo/25.json; test 1 is public
+    downloadName: "",
+    title: "MP कृषि विस्तार अधिकारी — 25 मॉक टेस्ट / MP Agriculture Extension Officer — 25 Mock Tests",
+  },
+  "g3civil-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "g3civil", // private bucket "tests": g3civil/02.json … g3civil/25.json; test 1 is public
+    downloadName: "",
+    title: "MP उप यंत्री (सिविल) — 25 मॉक टेस्ट / MP Sub Engineer (Civil) — 25 Mock Tests",
+  },
+  "g5nurse-tests": {
+    amount: 9900,
+    kind: "tests",
+    file: "g5nurse", // private bucket "tests": g5nurse/02.json … g5nurse/25.json; test 1 is public
+    downloadName: "",
+    title: "MP स्टाफ नर्स — 25 मॉक टेस्ट / MP Staff Nurse — 25 Mock Tests",
+  },
   "sscmts-tests": {
     amount: 9900,
     kind: "tests",

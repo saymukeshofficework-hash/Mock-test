@@ -98,6 +98,30 @@ export default async function Page() {
         </div>
         <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
       </Link>
+      <Link href="/mp-krishi-vistar-adhikari-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>
+          <p className="mt-1 text-lg font-extrabold text-brand-900">{lang === "hi" ? "MP कृषि विस्तार अधिकारी (समूह-2 उप समूह-1) — 25 मॉक टेस्ट" : "MP Agriculture Extension Officer (Group-2 SG-1) — 25 Mock Tests"}</p>
+          <p className="mt-1 text-sm text-ink-600">{lang === "hi" ? "200 प्रश्न · 180 मिनट · हिंदी/English · टेस्ट 1 फ्री" : "200 Qs · 180 min · Hindi/English · Test 1 free"}</p>
+        </div>
+        <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
+      </Link>
+      <Link href="/mp-sub-engineer-civil-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>
+          <p className="mt-1 text-lg font-extrabold text-brand-900">{lang === "hi" ? "MP उप यंत्री (सिविल) समूह-3 — 25 मॉक टेस्ट" : "MP Sub Engineer (Civil) Group-3 — 25 Mock Tests"}</p>
+          <p className="mt-1 text-sm text-ink-600">{lang === "hi" ? "200 प्रश्न · 180 मिनट · हिंदी/English · टेस्ट 1 फ्री" : "200 Qs · 180 min · Hindi/English · Test 1 free"}</p>
+        </div>
+        <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
+      </Link>
+      <Link href="/mp-staff-nurse-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>
+          <p className="mt-1 text-lg font-extrabold text-brand-900">{lang === "hi" ? "MP स्टाफ नर्स (समूह-5) — 25 मॉक टेस्ट" : "MP Staff Nurse (Group-5) — 25 Mock Tests"}</p>
+          <p className="mt-1 text-sm text-ink-600">{lang === "hi" ? "100 प्रश्न · 120 मिनट · हिंदी/English · टेस्ट 1 फ्री" : "100 Qs · 120 min · Hindi/English · Test 1 free"}</p>
+        </div>
+        <span className="btn-primary shrink-0">{lang === "hi" ? "टेस्ट चुनें →" : "Choose tests →"}</span>
+      </Link>
       <Link href="/mp-pnst-mock-tests" className="card mt-4 flex flex-col gap-3 border-2 border-brand-700 p-5 transition hover:shadow-md sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="text-xs font-bold uppercase tracking-wide text-accent-700">{lang === "hi" ? "नया" : "New"}</p>
