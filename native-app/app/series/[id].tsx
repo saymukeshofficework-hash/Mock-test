@@ -13,6 +13,7 @@ import { useAttempts, useUid } from "@/hooks/data";
 import { fetchTest } from "@/services/tests";
 import { listDownloads, saveTest } from "@/services/offline";
 import { markingText } from "@/lib/marking";
+import { listTyping, paperTyping } from "@/typing/history";
 
 export default function SeriesScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -24,6 +25,9 @@ export default function SeriesScreen() {
   const attempts = useAttempts();
   const [busyN, setBusyN] = useState<number | null>(null);
   const downloads = useQuery({ queryKey: ["downloads", uid], enabled: !!uid, queryFn: () => listDownloads(uid!) });
+
+  const cpct = series?.id === "cpct-exam"; // a CPCT paper = MCQ + English typing + Hindi typing
+  const typing = useQuery({ queryKey: ["typing", uid], enabled: !!uid && cpct, queryFn: () => listTyping(uid!) });
 
   const byTest = useMemo(() => {
     const m = new Map<string, { inProgress: boolean; pending: boolean; best: number | null; max: number | null; tries: number }>();
@@ -77,6 +81,7 @@ export default function SeriesScreen() {
                 <Txt w="semibold">{t("pattern")}</Txt>
                 <Txt size={14} muted>{markingText(series.scoring, lang)}</Txt>
                 <Txt size={13} muted>{`${series.count}/${series.count} ${t("openForYou")}`}</Txt>
+                {cpct ? <Txt size={13} muted>{p({ hi: "हर पेपर के 3 भाग: MCQ 75 मिनट, अंग्रेज़ी टाइपिंग 15 मिनट, हिंदी टाइपिंग 15 मिनट", en: "Each paper has 3 parts: MCQ 75 min, English typing 15 min, Hindi typing 15 min" })}</Txt> : null}
                 {series.examIds[0] ? (
                   <Pressable onPress={() => router.push({ pathname: "/exam-info/[id]", params: { id: series.examIds[0]! } })}>
                     <Txt size={14} color={brand.blue} w="medium">{t("examDetails")} →</Txt>
@@ -89,7 +94,7 @@ export default function SeriesScreen() {
         renderItem={({ item: n }) => {
           const key = testKey(series.id, n);
           const info = byTest.get(key);
-          return (
+          const card = (
             <Card style={{ marginHorizontal: space.lg, flexDirection: "row", alignItems: "center", gap: space.md, padding: space.md }}
               onPress={() => router.push({ pathname: "/test/[key]", params: { key } })}
               accessibilityLabel={`${t("test")} ${n}`}>
@@ -112,6 +117,22 @@ export default function SeriesScreen() {
               ) : null}
               {info?.inProgress ? <PlayCircle color={brand.review} size={24} /> : info?.tries ? <RotateCcw color={brand.navy} size={22} /> : <CheckCircle2 color={brand.navy} size={22} />}
             </Card>
+          );
+          if (!cpct) return card;
+          const best = paperTyping(typing.data ?? [], n);
+          return (
+            <View style={{ gap: 6 }}>
+              {card}
+              <View style={{ flexDirection: "row", gap: 6, marginHorizontal: space.lg, marginBottom: space.sm }}>
+                {(["en", "hi"] as const).map((l) => (
+                  <Pressable key={l} onPress={() => router.push({ pathname: "/typing/cpct", params: { n, lang: l } })} accessibilityRole="button" accessibilityLabel={`${t("test")} ${n} ${l === "en" ? "English typing" : "Hindi typing"}`}
+                    style={({ pressed }) => ({ flex: 1, minHeight: 44, borderRadius: 10, backgroundColor: c.chip, alignItems: "center", justifyContent: "center", paddingHorizontal: 6, opacity: pressed ? 0.8 : 1 })}>
+                    <Txt w="semibold" size={13} color={c.accent}>{l === "en" ? p({ hi: "⌨️ अंग्रेज़ी टाइपिंग", en: "⌨️ English typing" }) : p({ hi: "⌨️ हिंदी टाइपिंग", en: "⌨️ Hindi typing" })}</Txt>
+                    {best[l] !== undefined ? <Txt size={11} muted>{`${best[l]} Net WPM`}</Txt> : null}
+                  </Pressable>
+                ))}
+              </View>
+            </View>
           );
         }}
       />

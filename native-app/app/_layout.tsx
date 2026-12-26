@@ -101,6 +101,9 @@ function App() {
               <Stack.Screen name="bookmarks" />
               <Stack.Screen name="ebooks/index" />
               <Stack.Screen name="ebooks/[id]" />
+              <Stack.Screen name="typing/index" />
+              <Stack.Screen name="typing/practice" options={{ gestureEnabled: false }} />
+              <Stack.Screen name="typing/cpct" options={{ gestureEnabled: false }} />
               <Stack.Screen name="change-password" />
             </Stack.Protected>
           </Stack>

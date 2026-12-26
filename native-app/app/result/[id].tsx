@@ -117,6 +117,7 @@ export default function Result() {
       ) : null}
 
       <View style={{ paddingHorizontal: space.lg, gap: space.sm, marginTop: space.md }}>
+        {parsed?.series.id === "cpct-exam" ? <Button title={p({ hi: "अगला: भाग 2, अंग्रेज़ी टाइपिंग", en: "Next: Part 2, English typing" })} onPress={() => router.push({ pathname: "/typing/cpct", params: { n: parsed.n, lang: "en" } })} /> : null}
         {hasSolutions ? (
           <>
             <Button title={t("solutions")} icon={<BookOpenCheck color="#fff" size={18} />} onPress={() => router.push({ pathname: "/solutions/[id]", params: { id: a.id } })} />

@@ -1,4 +1,5 @@
 import * as SQLite from "expo-sqlite";
+import { wipeTyping } from "@/typing/history";
 
 let dbp: Promise<SQLite.SQLiteDatabase> | null = null;
 
@@ -41,6 +42,7 @@ export function db(): Promise<SQLite.SQLiteDatabase> {
 
 /** Removes everything stored for one account (logout / account switch). */
 export async function wipeUser(userId: string) {
+  await wipeTyping(userId).catch(() => undefined);
   const d = await db();
   for (const t of ["attempts", "bookmarks", "offline_tests", "ca_bookmarks", "ca_quiz"]) {
     await d.runAsync(`DELETE FROM ${t} WHERE user_id = ?`, userId);

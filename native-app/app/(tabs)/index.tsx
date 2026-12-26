@@ -22,10 +22,11 @@ const HOME_TILES = [
   ],
   [
     { id: "ca", emoji: "📰", title: "Current Affairs", sub: { hi: "रोज़ का करंट अफेयर्स", en: "Daily Current Affairs" }, color: "#B45309", href: "/current-affairs" },
-    { id: "cpct", emoji: "⌨️", title: "MP CPCT Test", sub: { hi: "CPCT मॉक टेस्ट", en: "CPCT Mock Tests" }, color: "#DB2777", href: "/series/cpct-exam" },
+    { id: "cpct", emoji: "💻", title: "MP CPCT Test", sub: { hi: "मॉक टेस्ट + टाइपिंग", en: "Mock Tests + Typing" }, color: "#DB2777", href: "/series/cpct-exam" },
   ],
   [
     { id: "ebooks", emoji: "📖", title: "E-books / PDF Notes", sub: { hi: "डिजिटल अध्ययन सामग्री", en: "Digital Study Materials" }, color: "#BE185D", href: "/ebooks" },
+    { id: "typing", emoji: "⌨️", title: "Typing Practice", sub: { hi: "अंग्रेज़ी, हिंदी, कृतिदेव", en: "English, Hindi, Krutidev" }, color: "#1D4ED8", href: "/typing" },
   ],
 ];
 const SOCIAL = [
