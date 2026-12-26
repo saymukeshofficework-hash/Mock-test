@@ -8,7 +8,7 @@ import { timedFetch } from "@/lib/net";
  * "New update" screen. The website file examhelp/public/app-update.json says what the newest Play Store version is.
  * Change that file only after Google Play shows the new version; without the file nothing is shown.
  */
-export type AppUpdate = { versionCode: number; version: string; date?: Bi; intro?: Bi; sections: { title: Bi; items: Bi[] }[] };
+export type AppUpdate = { versionCode: number; version: string; intro?: Bi; sections: { title: Bi; items: Bi[] }[] };
 
 const DISMISSED = "tth-update-dismissed";
 const REMIND_MS = 24 * 60 * 60 * 1000; // closed with ✕: ask again after a day
