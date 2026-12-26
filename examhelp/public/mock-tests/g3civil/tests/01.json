@@ -1,0 +1,5473 @@
+{
+ "test": 1,
+ "exam": "g3civil",
+ "title": {
+  "hi": "MP उप यंत्री (सिविल) समूह-3 — मॉक टेस्ट 1",
+  "en": "MP Sub Engineer (Civil) Group-3 — Mock Test 1"
+ },
+ "minutes": 180,
+ "marks": {
+  "c": 1,
+  "w": 0
+ },
+ "sections": [
+  {
+   "key": "gk",
+   "label": {
+    "hi": "सामान्य ज्ञान (भारत एवं मध्य प्रदेश)",
+    "en": "General Knowledge (India & MP)"
+   }
+  },
+  {
+   "key": "hin",
+   "label": {
+    "hi": "सामान्य हिंदी",
+    "en": "General Hindi"
+   }
+  },
+  {
+   "key": "en",
+   "label": {
+    "hi": "सामान्य अंग्रेजी",
+    "en": "General English"
+   }
+  },
+  {
+   "key": "ma",
+   "label": {
+    "hi": "सामान्य गणित",
+    "en": "General Mathematics"
+   }
+  },
+  {
+   "key": "re",
+   "label": {
+    "hi": "सामान्य तर्कशक्ति",
+    "en": "General Reasoning"
+   }
+  },
+  {
+   "key": "sc",
+   "label": {
+    "hi": "सामान्य विज्ञान",
+    "en": "General Science"
+   }
+  },
+  {
+   "key": "co",
+   "label": {
+    "hi": "कंप्यूटर ज्ञान",
+    "en": "Computer Knowledge"
+   }
+  },
+  {
+   "key": "ce",
+   "label": {
+    "hi": "सिविल इंजीनियरिंग",
+    "en": "Civil Engineering"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "सूची-I (मध्य प्रदेश के पुरातात्विक स्थल) को सूची-II (संबंधित संस्कृति/काल) से सुमेलित कीजिए:\nA. एरण (सागर) — 1. गुप्तकालीन सती अभिलेख\nB. आवरा (मंदसौर) — 2. ताम्रपाषाण एवं प्रारंभिक ऐतिहासिक संस्कृति\nC. नागोद (सतना) — 3. शुंगकालीन बौद्ध स्तूप परंपरा\nD. आदमगढ़ (नर्मदापुरम) — 4. मध्यपाषाणकालीन शैलाश्रय",
+    "en": "Match List-I (Archaeological sites of Madhya Pradesh) with List-II (Associated culture/period):\nA. Eran (Sagar) — 1. Gupta-era Sati inscription\nB. Awra (Mandsaur) — 2. Chalcolithic and early historic culture\nC. Nagod (Satna) — 3. Shunga-era Buddhist stupa tradition\nD. Adamgarh (Narmadapuram) — 4. Mesolithic rock shelters"
+   },
+   "o": {
+    "hi": [
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "en": [
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-2, C-1, D-3"
+    ]
+   },
+   "sol": {
+    "hi": "एरण में भानुगुप्त का 510 ईस्वी का सती अभिलेख मिला है। आवरा ताम्रपाषाण एवं प्रारंभिक ऐतिहासिक स्थल है, सतना जिले का नागोद क्षेत्र भरहुत की शुंगकालीन स्तूप परंपरा से जुड़ा है और आदमगढ़ मध्यपाषाणकालीन शैलाश्रयों के लिए प्रसिद्ध है।",
+    "en": "Eran yielded Bhanugupta's 510 CE Sati inscription. Awra is a Chalcolithic and early historic site, Nagod in Satna is linked with the Shunga-era Bharhut stupa tradition, and Adamgarh is famous for Mesolithic rock shelters."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "भारतीय संविधान के अनुच्छेद 243-I के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसके अंतर्गत राज्यपाल प्रत्येक पाँच वर्ष की समाप्ति पर राज्य वित्त आयोग का गठन करता है।\n2. यह आयोग पंचायतों की वित्तीय स्थिति की समीक्षा कर करों के बँटवारे और सहायता अनुदान के सिद्धांतों की सिफारिश करता है।\n3. इसकी सिफारिशों को राज्य विधानमंडल के समक्ष रखने के साथ की गई कार्रवाई का स्पष्टीकरण भी देना अनिवार्य है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "en": "Consider the following statements regarding Article 243-I of the Constitution of India:\n1. Under it, the Governor constitutes a State Finance Commission at the expiration of every fifth year.\n2. It reviews the financial position of Panchayats and recommends principles for tax devolution and grants-in-aid.\n3. Its recommendations must be laid before the State Legislature together with an explanatory memorandum of action taken.\nWhich of the statements given above are correct?"
+   },
+   "o": {
+    "hi": [
+     "1, 2 और 3",
+     "केवल 1 और 2",
+     "केवल 2 और 3",
+     "केवल 1 और 3"
+    ],
+    "en": [
+     "1, 2 and 3",
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only"
+    ]
+   },
+   "sol": {
+    "hi": "संविधान के अनुच्छेद 243-I(1) के अनुसार राज्यपाल हर पाँचवें वर्ष राज्य वित्त आयोग गठित करता है जो पंचायतों की वित्तीय स्थिति की समीक्षा करता है। अनुच्छेद 243-I(4) के तहत आयोग की सिफारिशों और की गई कार्रवाई के स्पष्टीकरण ज्ञापन को विधानमंडल के पटल पर रखना अनिवार्य है।",
+    "en": "Article 243-I(1) mandates the Governor to constitute a State Finance Commission every fifth year to review Panchayat finances. Article 243-I(4) requires laying its recommendations along with an explanatory memorandum of action taken before the State Legislature."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पुनर्गठन के पश्चात 1956 में मध्य प्रदेश के प्रथम राज्यपाल डॉ. पट्टाभि सीतारमैया बने थे।\n2. मध्य प्रदेश की प्रथम महिला मुख्यमंत्री उमा भारती थीं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+    "en": "Consider the following statements:\n1. After reorganisation in 1956, Dr. Pattabhi Sitaramayya became the first Governor of Madhya Pradesh.\n2. Uma Bharti was the first woman Chief Minister of Madhya Pradesh.\nWhich of the statements given above is/are correct?"
+   },
+   "o": {
+    "hi": [
+     "केवल 1",
+     "केवल 2",
+     "1 और 2 दोनों",
+     "न तो 1 और न ही 2"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ]
+   },
+   "sol": {
+    "hi": "1 नवंबर 1956 को राज्य पुनर्गठन के बाद डॉ. पट्टाभि सीतारमैया पहले राज्यपाल नियुक्त हुए थे, और दिसंबर 2003 में उमा भारती राज्य की प्रथम महिला मुख्यमंत्री बनीं।",
+    "en": "Dr. Pattabhi Sitaramayya became the first Governor after the 1 November 1956 reorganisation, and Uma Bharti became the first woman Chief Minister in December 2003."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "सूची-I (वन्यजीव अभयारण्य) को सूची-II (जिला) से सुमेलित कीजिए:\nA. नौरादेही — 1. रतलाम\nB. रातापानी — 2. मंदसौर\nC. सैलाना — 3. रायसेन\nD. गांधी सागर — 4. सागर",
+    "en": "Match List-I (Wildlife Sanctuary) with List-II (District):\nA. Nauradehi — 1. Ratlam\nB. Ratapani — 2. Mandsaur\nC. Sailana — 3. Raisen\nD. Gandhi Sagar — 4. Sagar"
+   },
+   "o": {
+    "hi": [
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "en": [
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-1, D-2"
+    ]
+   },
+   "sol": {
+    "hi": "नौरादेही सागर में, रातापानी रायसेन में, सैलाना (खरमोर अभयारण्य) रतलाम में और गांधी सागर मंदसौर जिले में स्थित है।",
+    "en": "Nauradehi is in Sagar, Ratapani in Raisen, Sailana (famous for lesser florican) in Ratlam, and Gandhi Sagar in Mandsaur district."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "मध्य प्रदेश का रहस्यमय गहरा प्राकृतिक कुंड 'भीमकुंड' किस जिले में स्थित है?",
+    "en": "In which district of Madhya Pradesh is the deep natural water pool known as 'Bhimkund' located?"
+   },
+   "o": {
+    "hi": [
+     "पन्ना",
+     "सागर",
+     "छतरपुर",
+     "दमोह"
+    ],
+    "en": [
+     "Panna",
+     "Sagar",
+     "Chhatarpur",
+     "Damoh"
+    ]
+   },
+   "sol": {
+    "hi": "भीमकुंड छतरपुर जिले के बाजना गाँव के पास स्थित एक गहरा प्राकृतिक चूना-पत्थर कुंड है, जो महाभारत कथाओं से जुड़ा माना जाता है।",
+    "en": "Bhimkund is a deep natural limestone sinkhole pool near Bajna village in Chhatarpur district, traditionally associated with the Mahabharata."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "मध्य प्रदेश का 'कुकड़ू' (कुकड़ू खामला) क्षेत्र किस फसल की खेती के लिए विशेष रूप से प्रसिद्ध है?",
+    "en": "The Kukru (Kukru Khamla) area of Madhya Pradesh is particularly known for the cultivation of which crop?"
+   },
+   "o": {
+    "hi": [
+     "केसर",
+     "चाय",
+     "कॉफी",
+     "इलायची"
+    ],
+    "en": [
+     "Saffron",
+     "Tea",
+     "Coffee",
+     "Cardamom"
+    ]
+   },
+   "sol": {
+    "hi": "बैतूल जिले की भैंसदेही तहसील में सतपुड़ा की ऊँची पहाड़ियों पर स्थित कुकड़ू क्षेत्र मध्य प्रदेश में कॉफी (कहवा) की खेती के लिए प्रसिद्ध है।",
+    "en": "Located in the high Satpura hills of Bhainsdehi tehsil in Betul district, Kukru is famous for coffee cultivation in Madhya Pradesh."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. भारतीय संविधान का अनुच्छेद 243-I प्रत्येक पाँच वर्ष में राज्य वित्त आयोग के गठन से संबंधित है।\n2. अनुच्छेद 243-K राज्य निर्वाचन आयोग को पंचायत चुनाव कराने का अधिकार देता है।\nसही उत्तर चुनिए।",
+    "en": "Consider the following statements:\n1. Article 243-I of the Indian Constitution deals with constituting a State Finance Commission every five years.\n2. Article 243-K empowers the State Election Commission to conduct Panchayat elections.\nChoose the correct answer."
+   },
+   "o": {
+    "hi": [
+     "केवल 1 सही है",
+     "1 और 2 दोनों सही हैं",
+     "केवल 2 सही है",
+     "दोनों कथन गलत हैं"
+    ],
+    "en": [
+     "Only 1 is correct",
+     "Both 1 and 2 are correct",
+     "Only 2 is correct",
+     "Both statements are incorrect"
+    ]
+   },
+   "sol": {
+    "hi": "73वें संविधान संशोधन अधिनियम, 1992 द्वारा जोड़े गए भाग IX में अनुच्छेद 243-I राज्य वित्त आयोग और अनुच्छेद 243-K राज्य निर्वाचन आयोग का प्रावधान करते हैं।",
+    "en": "Added by the 73rd Constitutional Amendment Act, 1992 in Part IX, Article 243-I provides for the State Finance Commission and Article 243-K for the State Election Commission."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "अभिकथन (A): नर्मदा और ताप्ती नदियाँ अरब सागर के मुहाने पर डेल्टा के बजाय ज्वारनदमुख (एश्चुअरी) बनाती हैं। कारण (R): ये नदियाँ भ्रंश घाटी में बहती हैं और अपेक्षाकृत कम गाद बहाकर लाती हैं। सही विकल्प चुनिए।",
+    "en": "Assertion (A): The Narmada and Tapi rivers form estuaries rather than deltas at their mouths in the Arabian Sea. Reason (R): These rivers flow through rift valleys and carry relatively less alluvial silt. Choose the correct option."
+   },
+   "o": {
+    "hi": [
+     "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सत्य हैं, पर R, A की सही व्याख्या नहीं है",
+     "A सत्य है, परंतु R असत्य है",
+     "A असत्य है, परंतु R सत्य है"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ]
+   },
+   "sol": {
+    "hi": "कठोर चट्टानी भ्रंश घाटियों से प्रवाहित होने के कारण नर्मदा और ताप्ती बहुत कम अवसाद लाती हैं, अतः वे डेल्टा न बनाकर एश्चुअरी का निर्माण करती हैं।",
+    "en": "Because they flow through hard-rock rift valleys, the Narmada and Tapi carry very little sediment and therefore form estuaries instead of deltas."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "भारत में केंद्र और राज्यों के बीच संबंधों की समीक्षा हेतु 'सरकारिया आयोग' का गठन किस वर्ष किया गया था?",
+    "en": "In which year was the Sarkaria Commission constituted to examine Centre-State relations in India?"
+   },
+   "o": {
+    "hi": [
+     "1978",
+     "1983",
+     "1989",
+     "1992"
+    ],
+    "en": [
+     "1978",
+     "1983",
+     "1989",
+     "1992"
+    ]
+   },
+   "sol": {
+    "hi": "न्यायमूर्ति आर.एस. सरकारिया की अध्यक्षता में सरकारिया आयोग का गठन जून 1983 में किया गया था और इसने 1988 में अपनी रिपोर्ट सौंपी थी।",
+    "en": "Chaired by Justice R.S. Sarkaria, the Sarkaria Commission was set up in June 1983 and submitted its report in 1988."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "सूची-I (प्राचीन ग्रंथ) को सूची-II (रचनाकार) से सुमेलित कीजिए:\nA. मुद्राराक्षस — 1. कल्हण\nB. मृच्छकटिकम् — 2. बाणभट्ट\nC. कादम्बरी — 3. शूद्रक\nD. राजतरंगिणी — 4. विशाखदत्त",
+    "en": "Match List-I (Ancient Text) with List-II (Author):\nA. Mudrarakshasa — 1. Kalhana\nB. Mrichchhakatika — 2. Banabhatta\nC. Kadambari — 3. Shudraka\nD. Rajatarangini — 4. Vishakhadatta"
+   },
+   "o": {
+    "hi": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "en": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-3, C-4, D-1"
+    ]
+   },
+   "sol": {
+    "hi": "मुद्राराक्षस विशाखदत्त, मृच्छकटिकम् शूद्रक, कादम्बरी बाणभट्ट और कश्मीर के इतिहास पर आधारित राजतरंगिणी कल्हण की रचना है।",
+    "en": "Mudrarakshasa was written by Vishakhadatta, Mrichchhakatika by Shudraka, Kadambari by Banabhatta, and Rajatarangini (history of Kashmir) by Kalhana."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "भारतीय संविधान के किस संशोधन द्वारा मतदान की न्यूनतम आयु 21 वर्ष से घटाकर 18 वर्ष कर दी गई थी?",
+    "en": "Which Constitutional Amendment lowered the minimum voting age in India from 21 years to 18 years?"
+   },
+   "o": {
+    "hi": [
+     "44वाँ संशोधन",
+     "52वाँ संशोधन",
+     "73वाँ संशोधन",
+     "61वाँ संशोधन"
+    ],
+    "en": [
+     "44th Amendment",
+     "52nd Amendment",
+     "73rd Amendment",
+     "61st Amendment"
+    ]
+   },
+   "sol": {
+    "hi": "61वें संविधान संशोधन अधिनियम, 1988 (1989 से प्रभावी) ने अनुच्छेद 326 में संशोधन कर लोकसभा व विधानसभा चुनावों में मतदान की आयु 21 से 18 वर्ष की।",
+    "en": "The 61st Amendment Act, 1988 (effective 1989) amended Article 326 to reduce the voting age from 21 to 18 years."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. भारिया जनजाति मुख्य रूप से छिंदवाड़ा जिले की पातालकोट घाटी में निवास करती है।\n2. सहरिया जनजाति मुख्यतः मध्य प्रदेश के उत्तर-पश्चिमी जिलों जैसे श्योपुर और शिवपुरी में पाई जाती है।\nकौन-सा/से कथन सही है/हैं?",
+    "en": "Consider the following statements:\n1. The Bharia tribe mainly inhabits the Patalkot valley of Chhindwara district.\n2. The Sahariya tribe is found predominantly in north-western districts of Madhya Pradesh such as Sheopur and Shivpuri.\nWhich of the statements is/are correct?"
+   },
+   "o": {
+    "hi": [
+     "1 और 2 दोनों",
+     "केवल 1",
+     "केवल 2",
+     "दोनों गलत हैं"
+    ],
+    "en": [
+     "Both 1 and 2",
+     "1 only",
+     "2 only",
+     "Both are incorrect"
+    ]
+   },
+   "sol": {
+    "hi": "बैगा, भारिया और सहरिया मध्य प्रदेश की तीन विशेष रूप से कमजोर जनजातीय समूह (PVTG) हैं। भारिया पातालकोट (छिंदवाड़ा) और सहरिया श्योपुर-शिवपुरी क्षेत्र में केंद्रित हैं।",
+    "en": "Baiga, Bharia, and Sahariya are the three PVTGs of Madhya Pradesh. Bharias are concentrated in Patalkot (Chhindwara) and Sahariyas in Sheopur-Shivpuri."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "मध्य प्रदेश सरकार द्वारा स्थापित शास्त्रीय गायन का 'ध्रुपद केंद्र' किस शहर में स्थित है?",
+    "en": "In which city is the 'Dhrupad Kendra' established by the Madhya Pradesh government located?"
+   },
+   "o": {
+    "hi": [
+     "भोपाल",
+     "इंदौर",
+     "जबलपुर",
+     "रीवा"
+    ],
+    "en": [
+     "Bhopal",
+     "Indore",
+     "Jabalpur",
+     "Rewa"
+    ]
+   },
+   "sol": {
+    "hi": "मध्य प्रदेश संस्कृति विभाग के अंतर्गत स्थापित ध्रुपद केंद्र भोपाल में स्थित है, जो पारंपरिक ध्रुपद गायन का प्रशिक्षण देता है।",
+    "en": "The Dhrupad Kendra, functioning under the MP Department of Culture to preserve classical Dhrupad singing, is located in Bhopal."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सी पर्वत श्रृंखला मध्य प्रदेश में नर्मदा घाटी और ताप्ती घाटी के बीच जल-विभाजक का कार्य करती है?",
+    "en": "Which mountain range acts as the divide between the Narmada valley and the Tapi valley in Madhya Pradesh?"
+   },
+   "o": {
+    "hi": [
+     "अरावली श्रृंखला",
+     "कैमूर श्रृंखला",
+     "सतपुड़ा श्रृंखला",
+     "मालवा पठार"
+    ],
+    "en": [
+     "Aravalli Range",
+     "Kaimur Range",
+     "Satpura Range",
+     "Malwa Plateau"
+    ]
+   },
+   "sol": {
+    "hi": "सतपुड़ा पर्वत श्रृंखला उत्तर में नर्मदा भ्रंश घाटी और दक्षिण में ताप्ती भ्रंश घाटी के मध्य स्थित प्राकृतिक जल-विभाजक है।",
+    "en": "The Satpura Range rises between the Narmada rift valley to its north and the Tapi rift valley to its south."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "मध्य प्रदेश का प्रसिद्ध जैन तीर्थ 'बावनगजा' (चूलगिरि) किस जिले में स्थित है?",
+    "en": "In which district of Madhya Pradesh is the famous Jain pilgrimage site 'Bawan Gaja' (Chulgiri) located?"
+   },
+   "o": {
+    "hi": [
+     "खरगोन",
+     "बड़वानी",
+     "धार",
+     "अलीराजपुर"
+    ],
+    "en": [
+     "Khargone",
+     "Barwani",
+     "Dhar",
+     "Alirajpur"
+    ]
+   },
+   "sol": {
+    "hi": "भगवान ऋषभदेव की विशाल एकपत्थर प्रतिमा के लिए प्रसिद्ध बावनगजा तीर्थ बड़वानी जिले में सतपुड़ा की पहाड़ियों पर स्थित है।",
+    "en": "Bawan Gaja, known for its colossal monolithic statue of Lord Rishabhanatha, is located in the Satpura hills of Barwani district."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "मध्य प्रदेश के छतरपुर जिले में स्थित प्रसिद्ध 'रनेह जलप्रपात' किस नदी द्वारा ग्रेनाइट घाटी को काटकर बनता है?",
+    "en": "The renowned Raneh Falls in Chhatarpur district of Madhya Pradesh is formed by which river carving through a granite canyon?"
+   },
+   "o": {
+    "hi": [
+     "बेतवा नदी",
+     "धसान नदी",
+     "केन नदी",
+     "टोंस नदी"
+    ],
+    "en": [
+     "Betwa River",
+     "Dhasan River",
+     "Ken River",
+     "Tons River"
+    ]
+   },
+   "sol": {
+    "hi": "छतरपुर जिले में खजुराहो के निकट रनेह जलप्रपात केन नदी द्वारा क्रिस्टलीय ग्रेनाइट घाटी में निर्मित होता है।",
+    "en": "Located near Khajuraho in Chhatarpur district, Raneh Falls is carved by the Ken River through a deep crystalline granite canyon."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मध्य प्रदेश का 'शरबती गेहूँ' मुख्य रूप से सीहोर और विदिशा क्षेत्रों से संबंधित है।\n2. बालाघाट जिले के 'चिन्नौर चावल' को भौगोलिक संकेतक (GI टैग) प्राप्त है।\nसही विकल्प चुनिए।",
+    "en": "Consider the following statements:\n1. Sharbati wheat of Madhya Pradesh is primarily associated with the Sehore and Vidisha regions.\n2. Chinnor rice from Balaghat district has received a Geographical Indication (GI) tag.\nChoose the correct option."
+   },
+   "o": {
+    "hi": [
+     "केवल 1",
+     "केवल 2",
+     "न तो 1 और न ही 2",
+     "1 और 2 दोनों"
+    ],
+    "en": [
+     "1 only",
+     "2 only",
+     "Neither 1 nor 2",
+     "Both 1 and 2"
+    ]
+   },
+   "sol": {
+    "hi": "सीहोर-विदिशा क्षेत्र का शरबती गेहूँ अपनी मिठास के लिए प्रसिद्ध है तथा बालाघाट के सुगंधित चिन्नौर चावल को GI टैग प्रदान किया गया है।",
+    "en": "Sharbati wheat from Sehore-Vidisha is famed for its sweetness, and aromatic Chinnor rice from Balaghat holds a GI tag."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "अभिकथन (A): पश्चिमी घाट के पूर्वी ढलानों पर वर्षा की मात्रा पश्चिमी ढलानों की तुलना में काफी कम होती है।\nकारण (R): आर्द्र दक्षिण-पश्चिमी मानसून पवनें पश्चिमी ढलान से टकराकर ऊपर उठती हैं और संघनन के बाद पूर्व की ओर उतरते समय गर्म तथा शुष्क हो जाती हैं।\nसही विकल्प चुनिए:",
+    "en": "Assertion (A): The eastern slopes of the Western Ghats receive considerably less rainfall than the western slopes.\nReason (R): Moist southwest monsoon winds rise along the western slope, condense, and become warm and dry as they descend down the leeward eastern slope.\nChoose the correct option:"
+   },
+   "o": {
+    "hi": [
+     "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सत्य है, परंतु R असत्य है",
+     "A असत्य है, परंतु R सत्य है",
+     "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
+    ],
+    "en": [
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true",
+     "Both A and R are true and R is the correct explanation of A"
+    ]
+   },
+   "sol": {
+    "hi": "यह पर्वतीय वर्षा और वृष्टि-छाया क्षेत्र का सीधा उदाहरण है। दक्षिण-पश्चिमी मानसून की पवनें पश्चिमी ढाल पर भारी वर्षा कर देती हैं और पूर्वी ढाल पर उतरते समय रूद्धोष्म तापन के कारण शुष्क हो जाती हैं।",
+    "en": "This illustrates orographic rainfall and the rain-shadow effect. Moist monsoon winds shed precipitation on the windward western side and undergo adiabatic warming and drying while descending the eastern slope."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "भारतीय संसद की कार्यवाही में 'शून्य काल' (जीरो आवर) सामान्यतः किस सत्र के ठीक बाद प्रारंभ होता है?",
+    "en": "In Indian parliamentary proceedings, 'Zero Hour' normally begins immediately after which session?"
+   },
+   "o": {
+    "hi": [
+     "भोजन अवकाश",
+     "ध्यानाकर्षण प्रस्ताव",
+     "प्रश्न काल",
+     "स्थगन प्रस्ताव"
+    ],
+    "en": [
+     "Lunch recess",
+     "Calling attention motion",
+     "Question Hour",
+     "Adjournment motion"
+    ]
+   },
+   "sol": {
+    "hi": "शून्य काल भारतीय संसद की एक अनौपचारिक नवाचार प्रणाली है जो प्रतिदिन प्रश्न काल समाप्त होने के तुरंत बाद दोपहर 12 बजे से शुरू होती है।",
+    "en": "Zero Hour is an informal Indian parliamentary innovation that begins at 12 noon immediately after Question Hour concludes."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "होलकर वंश की किस शासिका ने अपनी राजधानी को इंदौर से नर्मदा तट स्थित महेश्वर स्थानांतरित किया था?",
+    "en": "Which ruler of the Holkar dynasty shifted the capital from Indore to Maheshwar on the banks of the Narmada?"
+   },
+   "o": {
+    "hi": [
+     "अहिल्याबाई होलकर",
+     "कृष्णाबाई होलकर",
+     "गौतमाबाई होलकर",
+     "रमाबाई होलकर"
+    ],
+    "en": [
+     "Ahilyabai Holkar",
+     "Krishnabai Holkar",
+     "Gautamabai Holkar",
+     "Ramabai Holkar"
+    ]
+   },
+   "sol": {
+    "hi": "राजमाता अहिल्याबाई होलकर ने 1767 के आसपास शासन की बागडोर संभालने के बाद अपनी राजधानी को महेश्वर बनाया और वहाँ अनेक घाट व मंदिर निर्मित कराए।",
+    "en": "After assuming power around 1767, Ahilyabai Holkar moved her capital to Maheshwar and built numerous ghats and temples there."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "सूची-I (ताप विद्युत केंद्र) को सूची-II (जिला) से सुमेलित कीजिए:\nA. सतपुड़ा — 1. खंडवा\nB. संजय गांधी — 2. अनूपपुर\nC. अमरकंटक — 3. उमरिया\nD. श्री सिंगाजी — 4. बैतूल",
+    "en": "Match List-I (Thermal Power Plant) with List-II (District):\nA. Satpura — 1. Khandwa\nB. Sanjay Gandhi — 2. Anuppur\nC. Amarkantak — 3. Umaria\nD. Shri Singaji — 4. Betul"
+   },
+   "o": {
+    "hi": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "en": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-2, D-1"
+    ]
+   },
+   "sol": {
+    "hi": "सतपुड़ा ताप विद्युत गृह सारणी (बैतूल), संजय गांधी बिरसिंहपुर (उमरिया), अमरकंटक चचाई (अनूपपुर) और श्री सिंगाजी दोंगलिया (खंडवा) में स्थित है।",
+    "en": "Satpura TPP is at Sarni (Betul), Sanjay Gandhi at Birsinghpur (Umaria), Amarkantak at Chachai (Anuppur), and Shri Singaji at Dongalia (Khandwa)."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "राज्यों को केंद्रीय सहायता आवंटन हेतु 'गाडगिल सूत्र' (फार्मूला) भारत की किस पंचवर्षीय योजना में अपनाया गया था?",
+    "en": "Under which Five-Year Plan of India was the 'Gadgil Formula' adopted to allocate central assistance to states?"
+   },
+   "o": {
+    "hi": [
+     "तीसरी पंचवर्षीय योजना",
+     "चौथी पंचवर्षीय योजना",
+     "पाँचवीं पंचवर्षीय योजना",
+     "छठी पंचवर्षीय योजना"
+    ],
+    "en": [
+     "Third Five-Year Plan",
+     "Fourth Five-Year Plan",
+     "Fifth Five-Year Plan",
+     "Sixth Five-Year Plan"
+    ]
+   },
+   "sol": {
+    "hi": "डी.आर. गाडगिल द्वारा तैयार गाडगिल सूत्र वर्ष 1969 में चौथी पंचवर्षीय योजना के दौरान राज्यों को केंद्र से मिलने वाली योजना सहायता के वितरण हेतु लागू किया गया था।",
+    "en": "Formulated by D.R. Gadgil, the Gadgil Formula was introduced in 1969 during the Fourth Five-Year Plan to distribute central plan assistance among states."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "निम्नलिखित ऐतिहासिक घटनाओं को उनके सही कालानुक्रम में व्यवस्थित कीजिए:\n1. पूना पैक्ट\n2. गांधी-इर्विन समझौता\n3. क्रिप्स मिशन का भारत आगमन\n4. अगस्त प्रस्ताव",
+    "en": "Arrange the following historical events in their correct chronological order:\n1. Poona Pact\n2. Gandhi-Irwin Pact\n3. Arrival of Cripps Mission in India\n4. August Offer"
+   },
+   "o": {
+    "hi": [
+     "1 - 2 - 4 - 3",
+     "2 - 1 - 4 - 3",
+     "2 - 4 - 1 - 3",
+     "4 - 2 - 1 - 3"
+    ],
+    "en": [
+     "1 - 2 - 4 - 3",
+     "2 - 1 - 4 - 3",
+     "2 - 4 - 1 - 3",
+     "4 - 2 - 1 - 3"
+    ]
+   },
+   "sol": {
+    "hi": "गांधी-इर्विन समझौता मार्च 1931 में, पूना पैक्ट सितंबर 1932 में, अगस्त प्रस्ताव अगस्त 1940 में और क्रिप्स मिशन मार्च 1942 में भारत आया। इसलिए सही क्रम 2 - 1 - 4 - 3 है।",
+    "en": "The Gandhi-Irwin Pact was signed in March 1931, the Poona Pact in September 1932, the August Offer in August 1940, and the Cripps Mission arrived in March 1942. Thus the order is 2 - 1 - 4 - 3."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "संविधान सभा में 'मौलिक अधिकारों और अल्पसंख्यकों पर परामर्श समिति' के अध्यक्ष कौन थे?",
+    "en": "Who was the chairman of the Advisory Committee on Fundamental Rights and Minorities in the Constituent Assembly?"
+   },
+   "o": {
+    "hi": [
+     "सरदार वल्लभभाई पटेल",
+     "डॉ. भीमराव अंबेडकर",
+     "डॉ. राजेंद्र प्रसाद",
+     "पंडित जवाहरलाल नेहरू"
+    ],
+    "en": [
+     "Sardar Vallabhbhai Patel",
+     "Dr. B. R. Ambedkar",
+     "Dr. Rajendra Prasad",
+     "Pandit Jawaharlal Nehru"
+    ]
+   },
+   "sol": {
+    "hi": "संविधान सभा में मौलिक अधिकारों, अल्पसंख्यकों तथा जनजातीय क्षेत्रों से संबंधित परामर्श समिति की अध्यक्षता सरदार वल्लभभाई पटेल ने की थी।",
+    "en": "Sardar Vallabhbhai Patel chaired the Advisory Committee on Fundamental Rights, Minorities, and Tribal and Excluded Areas in the Constituent Assembly."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "रानी अवंती बाई लोधी सागर परियोजना (बरगी बाँध) मध्य प्रदेश के किस जिले में निर्मित है?",
+    "en": "In which district of Madhya Pradesh is the Rani Avanti Bai Lodhi Sagar Project (Bargi Dam) built?"
+   },
+   "o": {
+    "hi": [
+     "जबलपुर",
+     "मंडला",
+     "सिवनी",
+     "नरसिंहपुर"
+    ],
+    "en": [
+     "Jabalpur",
+     "Mandla",
+     "Seoni",
+     "Narsinghpur"
+    ]
+   },
+   "sol": {
+    "hi": "बरगी बाँध (रानी अवंती बाई लोधी सागर परियोजना) नर्मदा नदी पर जबलपुर जिले में निर्मित प्रथम प्रमुख बाँध परियोजनाओं में से एक है।",
+    "en": "Bargi Dam (Rani Avanti Bai Lodhi Sagar Project) is built across the Narmada River in Jabalpur district."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "मध्य प्रदेश का प्रसिद्ध 'माही' परियोजना बांध मुख्यतः किस जिले में स्थित है?",
+    "en": "In which district of Madhya Pradesh is the famous Chitrakoot-area town of Maihar (known for the Sharda Devi temple and Ustad Allauddin Khan) now constituted as a separate district?"
+   },
+   "o": {
+    "hi": [
+     "मैहर (सतना से अलग)",
+     "सिवनी",
+     "अनूपपुर",
+     "आगर"
+    ],
+    "en": [
+     "Maihar (carved from Satna)",
+     "Seoni",
+     "Anuppur",
+     "Agar"
+    ]
+   },
+   "sol": {
+    "hi": "वर्ष 2023 में सतना जिले से अलग कर मैहर को मध्य प्रदेश के नए जिले के रूप में अधिसूचित किया गया था।",
+    "en": "Maihar, renowned for the Sharda Devi temple and Ustad Allauddin Khan, was carved out of Satna district as a separate district in 2023."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "मध्य प्रदेश में पंचायती राज व्यवस्था और 73वें संविधान संशोधन के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+    "en": "Which of the following statements regarding the Panchayati Raj system in Madhya Pradesh and the 73rd Constitutional Amendment is NOT correct?"
+   },
+   "o": {
+    "hi": [
+     "मध्य प्रदेश ने 1993 में पंचायत राज अधिनियम लागू कर त्रि-स्तरीय व्यवस्था अपनाई",
+     "ग्राम सभा को अनुच्छेद 243-A के अंतर्गत संवैधानिक दर्जा प्राप्त है",
+     "पंचायत का सामान्य कार्यकाल उसके गठन के लिए अधिसूचना जारी होने की तिथि से गिना जाता है",
+     "समयपूर्व विघटन होने पर छह माह के भीतर चुनाव कराना आवश्यक है"
+    ],
+    "en": [
+     "Madhya Pradesh adopted the three-tier structure through its Panchayat Raj Act of 1993",
+     "The Gram Sabha enjoys constitutional status under Article 243-A",
+     "The five-year term of a Panchayat is counted from the date of issue of notification for its constitution",
+     "If dissolved prematurely, elections must be held within six months"
+    ]
+   },
+   "sol": {
+    "hi": "अनुच्छेद 243-E के अनुसार पंचायत का पाँच वर्ष का कार्यकाल उसकी प्रथम बैठक के लिए नियत तिथि से गिना जाता है, न कि अधिसूचना जारी होने की तिथि से। अतः तीसरा कथन असत्य है।",
+    "en": "Under Article 243-E, a Panchayat's five-year duration is reckoned from the date appointed for its first meeting, not from the date of notification. Hence the third statement is incorrect."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "मगध साम्राज्य की प्रारंभिक राजधानी 'राजगृह' (गिरिव्रज) से पाटलिपुत्र स्थानांतरित करने वाला शासक कौन था?",
+    "en": "Which ruler shifted the early capital of Magadha from Rajagriha (Girivraja) to Pataliputra?"
+   },
+   "o": {
+    "hi": [
+     "बिंबिसार",
+     "अजातशत्रु",
+     "शिशुनाग",
+     "उदायिन"
+    ],
+    "en": [
+     "Bimbisara",
+     "Ajatashatru",
+     "Shishunaga",
+     "Udayin"
+    ]
+   },
+   "sol": {
+    "hi": "हर्यक वंश के शासक उदायिन ने गंगा और सोन नदियों के संगम पर पाटलिपुत्र नगर की स्थापना कर उसे मगध की राजधानी बनाया।",
+    "en": "Udayin of the Haryanka dynasty founded Pataliputra at the confluence of the Ganga and Son rivers and made it the capital of Magadha."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "भारतीय रिज़र्व बैंक की मौद्रिक नीति के संदर्भ में यदि केंद्रीय बैंक बाजार में खुले बाजार की क्रियाओं के तहत सरकारी प्रतिभूतियों की बिक्री बढ़ा देता है, तो इसका तात्कालिक परिणाम क्या होता है?",
+    "en": "In the context of monetary policy of the Reserve Bank of India, if the central bank increases the sale of government securities through open market operations, what is its immediate effect?"
+   },
+   "o": {
+    "hi": [
+     "बैंकिंग प्रणाली में तरलता कम होती है और अल्पकालिक ब्याज दरों पर बढ़ने का दबाव बनता है",
+     "बैंकिंग प्रणाली में मुद्रा आपूर्ति बढ़ती है और ऋण सस्ते हो जाते हैं",
+     "वैधानिक तरलता अनुपात स्वतः घटकर शून्य हो जाता है",
+     "सरकार का राजकोषीय घाटा तत्काल समाप्त हो जाता है"
+    ],
+    "en": [
+     "Liquidity in the banking system decreases and upward pressure builds on short-term interest rates",
+     "Money supply expands in the banking system and credit becomes cheaper",
+     "Statutory Liquidity Ratio automatically drops to zero",
+     "The fiscal deficit of the government is immediately eliminated"
+    ]
+   },
+   "sol": {
+    "hi": "सरकारी प्रतिभूतियों की बिक्री से बैंक और निवेशक नकदी केंद्रीय बैंक को देते हैं, जिससे बाजार में तरलता सोखी जाती है। तरलता घटने से मुद्रास्फीति पर नियंत्रण और ब्याज दरों में वृद्धि का दबाव उत्पन्न होता है।",
+    "en": "When the RBI sells government securities, banks absorb them by paying cash, draining liquidity from the system. Lower liquidity dampens inflationary pressures and pushes short-term interest rates upward."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "कच्छपघात शासकों द्वारा निर्मित प्रसिद्ध 'ककनमठ मंदिर' मध्य प्रदेश के किस जिले में स्थित है?",
+    "en": "In which district of Madhya Pradesh is the historic Kakanmath Temple built by the Kachchhapaghata rulers located?"
+   },
+   "o": {
+    "hi": [
+     "भिंड",
+     "मुरैना",
+     "शिवपुरी",
+     "ग्वालियर"
+    ],
+    "en": [
+     "Bhind",
+     "Morena",
+     "Shivpuri",
+     "Gwalior"
+    ]
+   },
+   "sol": {
+    "hi": "सिहोनिया (मुरैना) में स्थित 11वीं शताब्दी का ककनमठ शिव मंदिर कच्छपघात शासक कीर्तिराज द्वारा बिना गारे के शुष्क पत्थर तकनीक से निर्मित है।",
+    "en": "The 11th-century Kakanmath Shiva Temple at Sihoniya in Morena district was built by Kachchhapaghata ruler Kirttiraja."
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "निम्नलिखित में से किस शब्द-युग्म में तत्पुरुष समास का वही उपभेद नहीं है जो शेष तीनों में है?",
+    "en": "निम्नलिखित में से किस शब्द-युग्म में तत्पुरुष समास का वही उपभेद नहीं है जो शेष तीनों में है?"
+   },
+   "o": {
+    "hi": [
+     "देशनिकाला",
+     "रसोईघर",
+     "ऋणमुक्त",
+     "पथभ्रष्ट"
+    ],
+    "en": [
+     "देशनिकाला",
+     "रसोईघर",
+     "ऋणमुक्त",
+     "पथभ्रष्ट"
+    ]
+   },
+   "sol": {
+    "hi": "देशनिकाला (देश से निकाला), ऋणमुक्त (ऋण से मुक्त) और पथभ्रष्ट (पथ से भ्रष्ट) तीनों अपादान तत्पुरुष हैं क्योंकि यहाँ अलगाव का भाव है। जबकि 'रसोईघर' (रसोई के लिए घर) संप्रदान तत्पुरुष का उदाहरण है।",
+    "en": "देशनिकाला (देश से निकाला), ऋणमुक्त (ऋण से मुक्त) और पथभ्रष्ट (पथ से भ्रष्ट) तीनों अपादान तत्पुरुष हैं क्योंकि यहाँ अलगाव का भाव है। जबकि 'रसोईघर' (रसोई के लिए घर) संप्रदान तत्पुरुष का उदाहरण है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "'महर्षि' शब्द का सही संधि-विच्छेद कौन-सा है?",
+    "en": "'महर्षि' शब्द का सही संधि-विच्छेद कौन-सा है?"
+   },
+   "o": {
+    "hi": [
+     "मह + ऋषि",
+     "महि + ऋषि",
+     "महा + ऋषि",
+     "महर् + ऋषि"
+    ],
+    "en": [
+     "मह + ऋषि",
+     "महि + ऋषि",
+     "महा + ऋषि",
+     "महर् + ऋषि"
+    ]
+   },
+   "sol": {
+    "hi": "यहाँ 'आ + ऋ = अर्' के नियम से गुण स्वर संधि हुई है, इसलिए सही विच्छेद 'महा + ऋषि' है।",
+    "en": "यहाँ 'आ + ऋ = अर्' के नियम से गुण स्वर संधि हुई है, इसलिए सही विच्छेद 'महा + ऋषि' है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "'अरवाचीन' शब्द का सही विलोम शब्द कौन-सा है?",
+    "en": "'अरवाचीन' शब्द का सही विलोम शब्द कौन-सा है?"
+   },
+   "o": {
+    "hi": [
+     "प्राचीन",
+     "नवीन",
+     "आधुनिक",
+     "नूतन"
+    ],
+    "en": [
+     "प्राचीन",
+     "नवीन",
+     "आधुनिक",
+     "नूतन"
+    ]
+   },
+   "sol": {
+    "hi": "'अरवाचीन' का अर्थ नया या आधुनिक होता है, अतः इसका सटीक विलोम 'प्राचीन' (पुराना) है।",
+    "en": "'अरवाचीन' का अर्थ नया या आधुनिक होता है, अतः इसका सटीक विलोम 'प्राचीन' (पुराना) है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "'दशानन' शब्द में मुख्यतः कौन-सा समास माना जाता है?",
+    "en": "'दशानन' शब्द में मुख्यतः कौन-सा समास माना जाता है?"
+   },
+   "o": {
+    "hi": [
+     "तत्पुरुष समास",
+     "द्वंद्व समास",
+     "कर्मधारय समास",
+     "बहुव्रीहि समास"
+    ],
+    "en": [
+     "तत्पुरुष समास",
+     "द्वंद्व समास",
+     "कर्मधारय समास",
+     "बहुव्रीहि समास"
+    ]
+   },
+   "sol": {
+    "hi": "'दस हैं आनन जिसके अर्थात् रावण' — दोनों पद मिलकर किसी तीसरे विशिष्ट अर्थ (रावण) की ओर संकेत करते हैं, अतः बहुव्रीहि समास है।",
+    "en": "'दस हैं आनन जिसके अर्थात् रावण' — दोनों पद मिलकर किसी तीसरे विशिष्ट अर्थ (रावण) की ओर संकेत करते हैं, अतः बहुव्रीहि समास है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "'जो बहुत अधिक बोलता हो' — इस वाक्यांश के लिए एक उपयुक्त शब्द कौन-सा है?",
+    "en": "'जो बहुत अधिक बोलता हो' — इस वाक्यांश के लिए एक उपयुक्त शब्द कौन-सा है?"
+   },
+   "o": {
+    "hi": [
+     "मितभाषी",
+     "वाचाल",
+     "मूक",
+     "वाग्मी"
+    ],
+    "en": [
+     "मितभाषी",
+     "वाचाल",
+     "मूक",
+     "वाग्मी"
+    ]
+   },
+   "sol": {
+    "hi": "बहुत अधिक बोलने वाले व्यक्ति को 'वाचाल' कहते हैं, जबकि कम बोलने वाले को 'मितभाषी' कहा जाता है।",
+    "en": "बहुत अधिक बोलने वाले व्यक्ति को 'वाचाल' कहते हैं, जबकि कम बोलने वाले को 'मितभाषी' कहा जाता है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित विकल्पों में से शुद्ध वर्तनी वाला शब्द पहचानिए:",
+    "en": "निम्नलिखित विकल्पों में से शुद्ध वर्तनी वाला शब्द पहचानिए:"
+   },
+   "o": {
+    "hi": [
+     "परिस्थिती",
+     "परिस्थीति",
+     "परिस्थिति",
+     "पारीस्थिति"
+    ],
+    "en": [
+     "परिस्थिती",
+     "परिस्थीति",
+     "परिस्थिति",
+     "पारीस्थिति"
+    ]
+   },
+   "sol": {
+    "hi": "'परिस्थिति' शब्द में दोनों मात्राएँ ह्रस्व (इ की) लगती हैं, अतः यही मानक शुद्ध रूप है।",
+    "en": "'परिस्थिति' शब्द में दोनों मात्राएँ ह्रस्व (इ की) लगती हैं, अतः यही मानक शुद्ध रूप है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सा शब्द 'सरस्वती' का पर्यायवाची नहीं है?",
+    "en": "निम्नलिखित में से कौन-सा शब्द 'सरस्वती' का पर्यायवाची नहीं है?"
+   },
+   "o": {
+    "hi": [
+     "कमला",
+     "वीणापाणि",
+     "शारदा",
+     "भारती"
+    ],
+    "en": [
+     "कमला",
+     "वीणापाणि",
+     "शारदा",
+     "भारती"
+    ]
+   },
+   "sol": {
+    "hi": "वीणापाणि, शारदा और भारती माँ सरस्वती के पर्यायवाची हैं, जबकि 'कमला' देवी लक्ष्मी का पर्यायवाची है।",
+    "en": "वीणापाणि, शारदा और भारती माँ सरस्वती के पर्यायवाची हैं, जबकि 'कमला' देवी लक्ष्मी का पर्यायवाची है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "'उज्ज्वल' शब्द में प्रयुक्त उपसर्ग कौन-सा है?",
+    "en": "'उज्ज्वल' शब्द में प्रयुक्त उपसर्ग कौन-सा है?"
+   },
+   "o": {
+    "hi": [
+     "उ",
+     "उज",
+     "उत्",
+     "उज्ज"
+    ],
+    "en": [
+     "उ",
+     "उज",
+     "उत्",
+     "उज्ज"
+    ]
+   },
+   "sol": {
+    "hi": "व्यंजन संधि के नियम से 'उत् + ज्वल = उज्ज्वल' बनता है, अतः इसमें मूल उपसर्ग 'उत्' है।",
+    "en": "व्यंजन संधि के नियम से 'उत् + ज्वल = उज्ज्वल' बनता है, अतः इसमें मूल उपसर्ग 'उत्' है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "'ऊपर से तो वह बड़ा संकोची दिखता है, किंतु भीतर से स्वार्थी है'— इस भाव को व्यक्त करने वाली सबसे सटीक लोकोक्ति कौन-सी है?",
+    "en": "'ऊपर से तो वह बड़ा संकोची दिखता है, किंतु भीतर से स्वार्थी है'— इस भाव को व्यक्त करने वाली सबसे सटीक लोकोक्ति कौन-सी है?"
+   },
+   "o": {
+    "hi": [
+     "खोदा पहाड़ निकली चुहिया",
+     "अधजल गगरी छलकत जाय",
+     "ऊँट के मुँह में जीरा",
+     "मुँह में राम बगल में छुरी"
+    ],
+    "en": [
+     "खोदा पहाड़ निकली चुहिया",
+     "अधजल गगरी छलकत जाय",
+     "ऊँट के मुँह में जीरा",
+     "मुँह में राम बगल में छुरी"
+    ]
+   },
+   "sol": {
+    "hi": "'मुँह में राम बगल में छुरी' का अर्थ है ऊपर से भला और विनम्र दिखना किंतु मन में कपट या स्वार्थ रखना। शेष लोकोक्तियाँ क्रमशः व्यर्थ परिश्रम, अल्पज्ञान के दिखावे और अपर्याप्त वस्तु का बोध कराती हैं।",
+    "en": "'मुँह में राम बगल में छुरी' का अर्थ है ऊपर से भला और विनम्र दिखना किंतु मन में कपट या स्वार्थ रखना। शेष लोकोक्तियाँ क्रमशः व्यर्थ परिश्रम, अल्पज्ञान के दिखावे और अपर्याप्त वस्तु का बोध कराती हैं।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "'हरि पद कोमल कमल से' — इस पंक्ति में कौन-सा अलंकार प्रयुक्त हुआ है?",
+    "en": "'हरि पद कोमल कमल से' — इस पंक्ति में कौन-सा अलंकार प्रयुक्त हुआ है?"
+   },
+   "o": {
+    "hi": [
+     "रूपक अलंकार",
+     "उपमा अलंकार",
+     "यमक अलंकार",
+     "अतिशयोक्ति अलंकार"
+    ],
+    "en": [
+     "रूपक अलंकार",
+     "उपमा अलंकार",
+     "यमक अलंकार",
+     "अतिशयोक्ति अलंकार"
+    ]
+   },
+   "sol": {
+    "hi": "यहाँ वाचक शब्द 'से' के द्वारा ईश्वर के चरणों की तुलना कमल से की गई है, अतः उपमा अलंकार है।",
+    "en": "यहाँ वाचक शब्द 'से' के द्वारा ईश्वर के चरणों की तुलना कमल से की गई है, अतः उपमा अलंकार है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "वर्तनी की दृष्टि से निम्नलिखित में से कौन-सा विकल्प पूर्णतः शुद्ध है?",
+    "en": "वर्तनी की दृष्टि से निम्नलिखित में से कौन-सा विकल्प पूर्णतः शुद्ध है?"
+   },
+   "o": {
+    "hi": [
+     "अंत्याक्षरी",
+     "अंत्याक्षरि",
+     "अन्तक्षरी",
+     "अंतेक्षरी"
+    ],
+    "en": [
+     "अंत्याक्षरी",
+     "अंत्याक्षरि",
+     "अन्तक्षरी",
+     "अंतेक्षरी"
+    ]
+   },
+   "sol": {
+    "hi": "यह शब्द 'अंत्य + अक्षरी' से दीर्घ संधि द्वारा बना है, अतः शुद्ध रूप 'अंत्याक्षरी' है जिसमें 'त्य' पर आ की मात्रा और अंत में बड़ी ई की मात्रा आती है।",
+    "en": "यह शब्द 'अंत्य + अक्षरी' से दीर्घ संधि द्वारा बना है, अतः शुद्ध रूप 'अंत्याक्षरी' है जिसमें 'त्य' पर आ की मात्रा और अंत में बड़ी ई की मात्रा आती है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "'घबराहट' शब्द में कौन-सा प्रत्यय लगा है?",
+    "en": "'घबराहट' शब्द में कौन-सा प्रत्यय लगा है?"
+   },
+   "o": {
+    "hi": [
+     "हट",
+     "वट",
+     "आहट",
+     "अट"
+    ],
+    "en": [
+     "हट",
+     "वट",
+     "आहट",
+     "अट"
+    ]
+   },
+   "sol": {
+    "hi": "क्रिया शब्द 'घबराना' के मूल धातु 'घबर' में 'आहट' प्रत्यय जोड़कर भाववाचक संज्ञा 'घबराहट' बनी है।",
+    "en": "क्रिया शब्द 'घबराना' के मूल धातु 'घबर' में 'आहट' प्रत्यय जोड़कर भाववाचक संज्ञा 'घबराहट' बनी है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "'मोहन पुस्तक पढ़ता है' — इस वाक्य में क्रिया का काल कौन-सा है?",
+    "en": "'मोहन पुस्तक पढ़ता है' — इस वाक्य में क्रिया का काल कौन-सा है?"
+   },
+   "o": {
+    "hi": [
+     "अपूर्ण वर्तमान काल",
+     "सामान्य वर्तमान काल",
+     "पूर्ण वर्तमान काल",
+     "संदिग्ध वर्तमान काल"
+    ],
+    "en": [
+     "अपूर्ण वर्तमान काल",
+     "सामान्य वर्तमान काल",
+     "पूर्ण वर्तमान काल",
+     "संदिग्ध वर्तमान काल"
+    ]
+   },
+   "sol": {
+    "hi": "जिस क्रिया रूप से वर्तमान समय में किसी कार्य का सामान्य रूप से होना पाया जाए उसे सामान्य वर्तमान काल कहते हैं।",
+    "en": "जिस क्रिया रूप से वर्तमान समय में किसी कार्य का सामान्य रूप से होना पाया जाए उसे सामान्य वर्तमान काल कहते हैं।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित में से शुद्ध वाक्य का चयन कीजिए:",
+    "en": "निम्नलिखित में से शुद्ध वाक्य का चयन कीजिए:"
+   },
+   "o": {
+    "hi": [
+     "मैं कल दिल्ली जाऊँगा।",
+     "मेरे को कल दिल्ली जाना है।",
+     "मैं कल दिल्ली को जाऊँगा।",
+     "मैंनें कल दिल्ली जाना है।"
+    ],
+    "en": [
+     "मैं कल दिल्ली जाऊँगा।",
+     "मेरे को कल दिल्ली जाना है।",
+     "मैं कल दिल्ली को जाऊँगा।",
+     "मैंनें कल दिल्ली जाना है।"
+    ]
+   },
+   "sol": {
+    "hi": "कर्ता, कर्म और क्रिया के मानक व्याकरणिक प्रयोग के अनुसार केवल 'मैं कल दिल्ली जाऊँगा।' पूर्णतः शुद्ध वाक्य है।",
+    "en": "कर्ता, कर्म और क्रिया के मानक व्याकरणिक प्रयोग के अनुसार केवल 'मैं कल दिल्ली जाऊँगा।' पूर्णतः शुद्ध वाक्य है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "'अद्भुत रस' का स्थायी भाव निम्नलिखित में से क्या होता है?",
+    "en": "'अद्भुत रस' का स्थायी भाव निम्नलिखित में से क्या होता है?"
+   },
+   "o": {
+    "hi": [
+     "विस्मय",
+     "उत्साह",
+     "जुगुप्सा",
+     "निर्वेद"
+    ],
+    "en": [
+     "विस्मय",
+     "उत्साह",
+     "जुगुप्सा",
+     "निर्वेद"
+    ]
+   },
+   "sol": {
+    "hi": "किसी असाधारण या आश्चर्यजनक दृश्य अथवा घटना को देखकर मन में उत्पन्न भाव 'विस्मय' अद्भुत रस का स्थायी भाव है।",
+    "en": "किसी असाधारण या आश्चर्यजनक दृश्य अथवा घटना को देखकर मन में उत्पन्न भाव 'विस्मय' अद्भुत रस का स्थायी भाव है।"
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "Choose the word most similar in meaning to 'PRAGMATIC'.",
+    "en": "Choose the word most similar in meaning to 'PRAGMATIC'."
+   },
+   "o": {
+    "hi": [
+     "Idealistic",
+     "Practical",
+     "Reckless",
+     "Stubborn"
+    ],
+    "en": [
+     "Idealistic",
+     "Practical",
+     "Reckless",
+     "Stubborn"
+    ]
+   },
+   "sol": {
+    "hi": "'Pragmatic' means dealing with things sensibly and realistically, which matches 'Practical'.",
+    "en": "'Pragmatic' means dealing with things sensibly and realistically, which matches 'Practical'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "Choose the word opposite in meaning to 'BENEVOLENT'.",
+    "en": "Choose the word opposite in meaning to 'BENEVOLENT'."
+   },
+   "o": {
+    "hi": [
+     "Kindhearted",
+     "Generous",
+     "Charitable",
+     "Malevolent"
+    ],
+    "en": [
+     "Kindhearted",
+     "Generous",
+     "Charitable",
+     "Malevolent"
+    ]
+   },
+   "sol": {
+    "hi": "'Benevolent' means well-meaning and kindly, whereas 'Malevolent' means wishing harm to others.",
+    "en": "'Benevolent' means well-meaning and kindly, whereas 'Malevolent' means wishing harm to others."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "Fill in the blank with the correct preposition: The engineer insisted ___ checking the reinforcement bars before pouring concrete.",
+    "en": "Fill in the blank with the correct preposition: The engineer insisted ___ checking the reinforcement bars before pouring concrete."
+   },
+   "o": {
+    "hi": [
+     "on",
+     "at",
+     "for",
+     "with"
+    ],
+    "en": [
+     "on",
+     "at",
+     "for",
+     "with"
+    ]
+   },
+   "sol": {
+    "hi": "The verb 'insist' takes the fixed preposition 'on' before a gerund ('insisted on checking').",
+    "en": "The verb 'insist' takes the fixed preposition 'on' before a gerund ('insisted on checking')."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "Select the correctly spelt word related to construction documents.",
+    "en": "Select the correctly spelt word related to construction documents."
+   },
+   "o": {
+    "hi": [
+     "Maintenance",
+     "Maintainance",
+     "Maintanence",
+     "Meintenance"
+    ],
+    "en": [
+     "Maintenance",
+     "Maintainance",
+     "Maintanence",
+     "Meintenance"
+    ]
+   },
+   "sol": {
+    "hi": "The correct spelling is 'Maintenance' (with '-ten-', not '-tain-').",
+    "en": "The correct spelling is 'Maintenance' (with '-ten-', not '-tain-')."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "Identify the grammatical error in the sentence: 'Neither the supervisor nor the workers was aware of the revised schedule.'",
+    "en": "Identify the grammatical error in the sentence: 'Neither the supervisor nor the workers was aware of the revised schedule.'"
+   },
+   "o": {
+    "hi": [
+     "Neither the supervisor",
+     "was aware",
+     "nor the workers",
+     "of the revised schedule"
+    ],
+    "en": [
+     "Neither the supervisor",
+     "was aware",
+     "nor the workers",
+     "of the revised schedule"
+    ]
+   },
+   "sol": {
+    "hi": "With 'neither...nor', the verb agrees with the nearest subject ('workers', plural), so 'was aware' should be 'were aware'.",
+    "en": "With 'neither...nor', the verb agrees with the nearest subject ('workers', plural), so 'was aware' should be 'were aware'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "Identify the segment that contains a grammatical error:\nNeither the chief engineer nor the site supervisors (A) / was informed about the sudden revision (B) / in the concrete mix proportions (C) / before casting commenced. (D)",
+    "en": "Identify the segment that contains a grammatical error:\nNeither the chief engineer nor the site supervisors (A) / was informed about the sudden revision (B) / in the concrete mix proportions (C) / before casting commenced. (D)"
+   },
+   "o": {
+    "hi": [
+     "Segment A",
+     "Segment C",
+     "Segment B",
+     "Segment D"
+    ],
+    "en": [
+     "Segment A",
+     "Segment C",
+     "Segment B",
+     "Segment D"
+    ]
+   },
+   "sol": {
+    "hi": "With 'neither...nor', the verb agrees with the subject closer to it. Since 'the site supervisors' is plural, 'was informed' must be replaced with 'were informed'.",
+    "en": "With 'neither...nor', the verb agrees with the subject closer to it. Since 'the site supervisors' is plural, 'was informed' must be replaced with 'were informed'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "Convert the following sentence into passive voice: 'The contractor completed the culvert before the monsoon.'",
+    "en": "Convert the following sentence into passive voice: 'The contractor completed the culvert before the monsoon.'"
+   },
+   "o": {
+    "hi": [
+     "The culvert has been completed by the contractor before the monsoon.",
+     "The culvert is completed by the contractor before the monsoon.",
+     "The culvert was completed by the contractor before the monsoon.",
+     "The culvert had been completed by the contractor before the monsoon."
+    ],
+    "en": [
+     "The culvert has been completed by the contractor before the monsoon.",
+     "The culvert is completed by the contractor before the monsoon.",
+     "The culvert was completed by the contractor before the monsoon.",
+     "The culvert had been completed by the contractor before the monsoon."
+    ]
+   },
+   "sol": {
+    "hi": "Simple past active ('completed') converts to 'was/were + past participle' ('was completed') in passive voice.",
+    "en": "Simple past active ('completed') converts to 'was/were + past participle' ('was completed') in passive voice."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "Choose the word that is most OPPOSITE in meaning (antonym) to 'OBSEQUIOUS':",
+    "en": "Choose the word that is most OPPOSITE in meaning (antonym) to 'OBSEQUIOUS':"
+   },
+   "o": {
+    "hi": [
+     "Servile",
+     "Assertive",
+     "Sycophantic",
+     "Compliant"
+    ],
+    "en": [
+     "Servile",
+     "Assertive",
+     "Sycophantic",
+     "Compliant"
+    ]
+   },
+   "sol": {
+    "hi": "'Obsequious' means excessively eager to please or obey in a submissive manner. Its closest opposite is 'assertive', while the other three words are synonyms or near-synonyms.",
+    "en": "'Obsequious' means excessively eager to please or obey in a submissive manner. Its closest opposite is 'assertive', while the other three words are synonyms or near-synonyms."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "Change into indirect speech: The foreman said to the worker, 'Switch off the vibrator before leaving.'",
+    "en": "Change into indirect speech: The foreman said to the worker, 'Switch off the vibrator before leaving.'"
+   },
+   "o": {
+    "hi": [
+     "The foreman said to switch off the vibrator before leave.",
+     "The foreman instructed the worker to switch off the vibrator before leaving.",
+     "The foreman asked if the worker switched off the vibrator.",
+     "The foreman told the worker that switch off the vibrator."
+    ],
+    "en": [
+     "The foreman said to switch off the vibrator before leave.",
+     "The foreman instructed the worker to switch off the vibrator before leaving.",
+     "The foreman asked if the worker switched off the vibrator.",
+     "The foreman told the worker that switch off the vibrator."
+    ]
+   },
+   "sol": {
+    "hi": "Imperative direct speech is converted using a reporting verb like 'instructed/ordered' followed by the 'to + infinitive' form.",
+    "en": "Imperative direct speech is converted using a reporting verb like 'instructed/ordered' followed by the 'to + infinitive' form."
+   }
+  },
+  {
+   "s": "en",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "Fill in the blank with the appropriate article: He joined ___ university in Bhopal to pursue civil engineering.",
+    "en": "Fill in the blank with the appropriate article: He joined ___ university in Bhopal to pursue civil engineering."
+   },
+   "o": {
+    "hi": [
+     "a",
+     "an",
+     "the",
+     "no article"
+    ],
+    "en": [
+     "a",
+     "an",
+     "the",
+     "no article"
+    ]
+   },
+   "sol": {
+    "hi": "Although 'university' begins with the vowel letter 'u', it begins with a consonant 'y' sound (/juː/), so the indefinite article 'a' is used.",
+    "en": "Although 'university' begins with the vowel letter 'u', it begins with a consonant 'y' sound (/juː/), so the indefinite article 'a' is used."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "Choose the word most similar in meaning to 'MITIGATE'.",
+    "en": "Choose the word most similar in meaning to 'MITIGATE'."
+   },
+   "o": {
+    "hi": [
+     "Worsen",
+     "Intensify",
+     "Alleviate",
+     "Provoke"
+    ],
+    "en": [
+     "Worsen",
+     "Intensify",
+     "Alleviate",
+     "Provoke"
+    ]
+   },
+   "sol": {
+    "hi": "'Mitigate' means to make something less severe, painful, or harmful, which is closest in meaning to 'Alleviate'.",
+    "en": "'Mitigate' means to make something less severe, painful, or harmful, which is closest in meaning to 'Alleviate'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "Select the correctly punctuated sentence.",
+    "en": "Select the correctly punctuated sentence."
+   },
+   "o": {
+    "hi": [
+     "Please bring cement, sand and bricks tomorrow?",
+     "Please bring; cement, sand, and bricks tomorrow.",
+     "Please bring cement sand and bricks tomorrow!",
+     "Please bring cement, sand, and bricks tomorrow."
+    ],
+    "en": [
+     "Please bring cement, sand and bricks tomorrow?",
+     "Please bring; cement, sand, and bricks tomorrow.",
+     "Please bring cement sand and bricks tomorrow!",
+     "Please bring cement, sand, and bricks tomorrow."
+    ]
+   },
+   "sol": {
+    "hi": "A polite request ends with a full stop, and items in a list are separated by commas.",
+    "en": "A polite request ends with a full stop, and items in a list are separated by commas."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "Read the passage and answer the question: 'Regular curing keeps concrete moist so that cement hydration continues properly. Without curing, concrete loses water rapidly, develops shrinkage cracks, and fails to achieve its target strength.' What happens if concrete is not cured properly?",
+    "en": "Read the passage and answer the question: 'Regular curing keeps concrete moist so that cement hydration continues properly. Without curing, concrete loses water rapidly, develops shrinkage cracks, and fails to achieve its target strength.' What happens if concrete is not cured properly?"
+   },
+   "o": {
+    "hi": [
+     "Hydration speeds up permanently",
+     "It develops cracks and loses target strength",
+     "It becomes completely waterproof",
+     "Cement turns back into powder"
+    ],
+    "en": [
+     "Hydration speeds up permanently",
+     "It develops cracks and loses target strength",
+     "It becomes completely waterproof",
+     "Cement turns back into powder"
+    ]
+   },
+   "sol": {
+    "hi": "The passage directly states that without curing, concrete loses water rapidly, develops shrinkage cracks, and fails to reach its target strength.",
+    "en": "The passage directly states that without curing, concrete loses water rapidly, develops shrinkage cracks, and fails to reach its target strength."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "Select the option that correctly transforms the sentence into indirect speech:\nThe inspector said to the contractor, \"Why had you left the trench unbarricaded yesterday?\"",
+    "en": "Select the option that correctly transforms the sentence into indirect speech:\nThe inspector said to the contractor, \"Why had you left the trench unbarricaded yesterday?\""
+   },
+   "o": {
+    "hi": [
+     "The inspector asked the contractor why had he left the trench unbarricaded the previous day.",
+     "The inspector told the contractor why he left the trench unbarricaded yesterday.",
+     "The inspector asked the contractor why he has left the trench unbarricaded the day before.",
+     "The inspector asked the contractor why he had left the trench unbarricaded the previous day."
+    ],
+    "en": [
+     "The inspector asked the contractor why had he left the trench unbarricaded the previous day.",
+     "The inspector told the contractor why he left the trench unbarricaded yesterday.",
+     "The inspector asked the contractor why he has left the trench unbarricaded the day before.",
+     "The inspector asked the contractor why he had left the trench unbarricaded the previous day."
+    ]
+   },
+   "sol": {
+    "hi": "In indirect questions, the subject precedes the auxiliary verb ('why he had left'), past perfect remains unchanged, and 'yesterday' changes to 'the previous day'.",
+    "en": "In indirect questions, the subject precedes the auxiliary verb ('why he had left'), past perfect remains unchanged, and 'yesterday' changes to 'the previous day'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "Fill in the blank with the right tense: By next Friday, the team ___ the soil bearing test.",
+    "en": "Fill in the blank with the right tense: By next Friday, the team ___ the soil bearing test."
+   },
+   "o": {
+    "hi": [
+     "completes",
+     "completed",
+     "will have completed",
+     "is completing"
+    ],
+    "en": [
+     "completes",
+     "completed",
+     "will have completed",
+     "is completing"
+    ]
+   },
+   "sol": {
+    "hi": "Time expressions like 'By next Friday' indicate an action finished before a future point, requiring future perfect tense ('will have completed').",
+    "en": "Time expressions like 'By next Friday' indicate an action finished before a future point, requiring future perfect tense ('will have completed')."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "एक वस्तु का अंकित मूल्य उसके क्रय मूल्य से 60% अधिक रखा जाता है। 15% और 20% की दो क्रमिक छूट देने के बाद इसे ₹1088 में बेचा जाता है। यदि इसे केवल 25% की एकल छूट पर बेचा जाता, तो लाभ कितना होता?",
+    "en": "An article is marked 60% above its cost price. After two successive discounts of 15% and 20%, it is sold for ₹1088. If it were sold instead at a single discount of 25%, what would be the profit?"
+   },
+   "o": {
+    "hi": [
+     "₹180",
+     "₹200",
+     "₹240",
+     "₹225"
+    ],
+    "en": [
+     "₹180",
+     "₹200",
+     "₹240",
+     "₹225"
+    ]
+   },
+   "sol": {
+    "hi": "माना क्रय मूल्य = x, तो अंकित मूल्य = 1.6x। दो छूटों के बाद विक्रय मूल्य = 1.6x × 0.85 × 0.80 = 1.088x। प्रश्न से 1.088x = 1088 ⇒ x = ₹1000 तथा अंकित मूल्य = ₹1600। 25% की एकल छूट पर विक्रय मूल्य = 1600 × 0.75 = ₹1200, अतः लाभ = 1200 − 1000 = ₹200।",
+    "en": "Let CP = x, so MP = 1.6x. After discounts, SP = 1.6x × 0.85 × 0.80 = 1.088x = 1088 ⇒ x = ₹1000 and MP = ₹1600. At a single 25% discount, SP = 1600 × 0.75 = ₹1200, giving profit = 1200 − 1000 = ₹200."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "एक वस्तु को ₹800 में खरीदकर ₹940 में बेचा गया। लाभ प्रतिशत ज्ञात कीजिए।",
+    "en": "An article bought for Rs 800 is sold for Rs 940. Find the profit percentage."
+   },
+   "o": {
+    "hi": [
+     "14%",
+     "15.5%",
+     "17.5%",
+     "18%"
+    ],
+    "en": [
+     "14%",
+     "15.5%",
+     "17.5%",
+     "18%"
+    ]
+   },
+   "sol": {
+    "hi": "लाभ = 940 − 800 = ₹140। लाभ% = (140 / 800) × 100 = 17.5%।",
+    "en": "Profit = 940 − 800 = Rs 140. Profit% = (140 / 800) × 100 = 17.5%."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "₹12,500 की राशि पर वार्षिक चक्रवृद्धि ब्याज ज्ञात कीजिए, यदि ब्याज दर पहले वर्ष 8%, दूसरे वर्ष 10% और तीसरे वर्ष 12% वार्षिक हो।",
+    "en": "Find the total compound interest on ₹12,500 for 3 years compounded annually if the rates of interest are 8% for the first year, 10% for the second year, and 12% for the third year."
+   },
+   "o": {
+    "hi": [
+     "₹3,750",
+     "₹4,050",
+     "₹4,132",
+     "₹4,232"
+    ],
+    "en": [
+     "₹3,750",
+     "₹4,050",
+     "₹4,132",
+     "₹4,232"
+    ]
+   },
+   "sol": {
+    "hi": "मिश्रधन A = 12500 × 1.08 × 1.10 × 1.12। चरणवार: 12500 × 1.08 = 13500; 13500 × 1.10 = 14850; 14850 × 1.12 = 16632। चक्रवृद्धि ब्याज = 16632 − 12500 = ₹4,132।",
+    "en": "Amount A = 12500 × 1.08 × 1.10 × 1.12. Stepwise: 12500 × 1.08 = 13500; 13500 × 1.10 = 14850; 14850 × 1.12 = 16632. Compound interest = 16632 − 12500 = ₹4,132."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "₹10,000 पर 10% वार्षिक दर से 2 वर्षों का वार्षिक संयोजित चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+    "en": "Find the compound interest on Rs 10,000 at 10% per annum for 2 years, compounded annually."
+   },
+   "o": {
+    "hi": [
+     "₹2,000",
+     "₹2,050",
+     "₹2,200",
+     "₹2,100"
+    ],
+    "en": [
+     "Rs 2,000",
+     "Rs 2,050",
+     "Rs 2,200",
+     "Rs 2,100"
+    ]
+   },
+   "sol": {
+    "hi": "मिश्रधन A = 10000 × (1 + 10/100)² = 10000 × 1.21 = ₹12,100। चक्रवृद्धि ब्याज = 12100 − 10000 = ₹2,100।",
+    "en": "Amount A = 10000 × (1.1)² = Rs 12,100. Compound Interest = 12100 − 10000 = Rs 2,100."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "A, B और C अकेले किसी कार्य को क्रमशः 24, 36 और 48 दिनों में पूरा कर सकते हैं। तीनों एक साथ कार्य शुरू करते हैं। 4 दिन बाद A कार्य छोड़ देता है और कार्य समाप्त होने से 5 दिन पहले B भी कार्य छोड़ देता है। पूरा कार्य कितने दिनों में समाप्त हुआ?",
+    "en": "A, B, and C can individually complete a work in 24, 36, and 48 days respectively. All three start together. After 4 days A leaves, and B leaves 5 days before completion. In how many total days was the work completed?"
+   },
+   "o": {
+    "hi": [
+     "20 दिन",
+     "18 दिन",
+     "21 दिन",
+     "22 दिन"
+    ],
+    "en": [
+     "20 days",
+     "18 days",
+     "21 days",
+     "22 days"
+    ]
+   },
+   "sol": {
+    "hi": "कुल कार्य = ल.स.प.(24, 36, 48) = 144 इकाई। दक्षताएँ: A = 6, B = 4, C = 3 इकाई/दिन। पहले 4 दिन का कार्य = 4 × (6+4+3) = 52। अंतिम 5 दिन केवल C द्वारा कार्य = 5 × 3 = 15। शेष 144 − 52 − 15 = 77 इकाई (B+C) ने 77 / (4+3) = 11 दिनों में पूरी की। कुल समय = 4 + 11 + 5 = 20 दिन।",
+    "en": "Total work = LCM(24, 36, 48) = 144 units. Rates: A = 6, B = 4, C = 3 units/day. First 4 days (A+B+C) = 4 × 13 = 52. Last 5 days (C only) = 5 × 3 = 15. Remaining 77 units done by (B+C) at 7/day = 11 days. Total = 4 + 11 + 5 = 20 days."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "A एक कार्य को 12 दिनों में और B उसी कार्य को 18 दिनों में पूरा कर सकता है। दोनों मिलकर उसे कितने दिनों में पूरा करेंगे?",
+    "en": "A can complete a work in 12 days and B can complete it in 18 days. In how many days will they finish it together?"
+   },
+   "o": {
+    "hi": [
+     "6.5 दिन",
+     "8 दिन",
+     "7.2 दिन",
+     "9 दिन"
+    ],
+    "en": [
+     "6.5 days",
+     "8 days",
+     "7.2 days",
+     "9 days"
+    ]
+   },
+   "sol": {
+    "hi": "एक दिन का संयुक्त कार्य = 1/12 + 1/18 = (3 + 2)/36 = 5/36। अतः कुल समय = 36/5 = 7.2 दिन।",
+    "en": "Combined one-day work = 1/12 + 1/18 = 5/36. Total time = 36/5 = 7.2 days."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "150 मीटर लंबी एक रेलगाड़ी एक बिजली के खंभे को 6 सेकंड में पार करती है। रेलगाड़ी की चाल (किमी/घंटा में) क्या है?",
+    "en": "A 150 m long train crosses an electric pole in 6 seconds. What is the speed of the train in km/h?"
+   },
+   "o": {
+    "hi": [
+     "90 किमी/घंटा",
+     "72 किमी/घंटा",
+     "80 किमी/घंटा",
+     "96 किमी/घंटा"
+    ],
+    "en": [
+     "90 km/h",
+     "72 km/h",
+     "80 km/h",
+     "96 km/h"
+    ]
+   },
+   "sol": {
+    "hi": "चाल = 150 / 6 = 25 मीटर/सेकंड। किमी/घंटा में = 25 × (18/5) = 90 किमी/घंटा।",
+    "en": "Speed = 150 / 6 = 25 m/s. Converting to km/h: 25 × (18/5) = 90 km/h."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "पाँच संख्याओं का औसत 24 है। यदि उनमें से एक संख्या 32 हटा दी जाए, तो शेष चार संख्याओं का औसत क्या होगा?",
+    "en": "The average of five numbers is 24. If one number, 32, is excluded, what is the average of the remaining four numbers?"
+   },
+   "o": {
+    "hi": [
+     "20",
+     "21",
+     "23",
+     "22"
+    ],
+    "en": [
+     "20",
+     "21",
+     "23",
+     "22"
+    ]
+   },
+   "sol": {
+    "hi": "पाँच संख्याओं का योग = 5 × 24 = 120। शेष चार का योग = 120 − 32 = 88। नया औसत = 88 / 4 = 22।",
+    "en": "Sum of 5 numbers = 5 × 24 = 120. Sum of remaining 4 = 120 − 32 = 88. New average = 88 / 4 = 22."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "एक बर्तन में 80 लीटर शुद्ध दूध है। इसमें से 16 लीटर दूध निकालकर उतना ही पानी मिला दिया जाता है। यह प्रक्रिया दो बार और दोहराई जाती है (कुल 3 बार)। अंत में बर्तन में दूध और पानी का अनुपात क्या होगा?",
+    "en": "A vessel contains 80 litres of pure milk. 16 litres of milk is withdrawn and replaced with water. This operation is repeated twice more (3 times in total). What is the final ratio of milk to water?"
+   },
+   "o": {
+    "hi": [
+     "16 : 9",
+     "27 : 37",
+     "64 : 125",
+     "64 : 61"
+    ],
+    "en": [
+     "16 : 9",
+     "27 : 37",
+     "64 : 125",
+     "64 : 61"
+    ]
+   },
+   "sol": {
+    "hi": "प्रत्येक चरण में 16/80 = 1/5 भाग बदला जाता है, अतः 4/5 भाग दूध शेष रहता है। तीन बार के बाद दूध का अंश = (4/5)³ = 64/125। इसलिए पानी का अंश = 1 − 64/125 = 61/125, और दूध : पानी = 64 : 61।",
+    "en": "Each step replaces 16/80 = 1/5 of the mixture, retaining 4/5 of the existing milk. After 3 operations, milk fraction = (4/5)³ = 64/125, so water fraction = 61/125. Final ratio milk : water = 64 : 61."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "यदि x + 1/x = 5 हो, तो x⁵ + 1/x⁵ का मान क्या होगा?",
+    "en": "If x + 1/x = 5, what is the value of x⁵ + 1/x⁵?"
+   },
+   "o": {
+    "hi": [
+     "2530",
+     "2525",
+     "2515",
+     "2495"
+    ],
+    "en": [
+     "2530",
+     "2525",
+     "2515",
+     "2495"
+    ]
+   },
+   "sol": {
+    "hi": "x² + 1/x² = 5² − 2 = 23 तथा x³ + 1/x³ = 5³ − 3(5) = 110। सूत्र x⁵ + 1/x⁵ = (x² + 1/x²)(x³ + 1/x³) − (x + 1/x) से मान = 23 × 110 − 5 = 2530 − 5 = 2525।",
+    "en": "We have x² + 1/x² = 5² − 2 = 23 and x³ + 1/x³ = 5³ − 3(5) = 110. Using x⁵ + 1/x⁵ = (x² + 1/x²)(x³ + 1/x³) − (x + 1/x) = 23 × 110 − 5 = 2525."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "यदि x + 1/x = 5 है, तो x² + 1/x² का मान क्या होगा?",
+    "en": "If x + 1/x = 5, what is the value of x² + 1/x²?"
+   },
+   "o": {
+    "hi": [
+     "23",
+     "25",
+     "27",
+     "21"
+    ],
+    "en": [
+     "23",
+     "25",
+     "27",
+     "21"
+    ]
+   },
+   "sol": {
+    "hi": "दोनों पक्षों का वर्ग करने पर: (x + 1/x)² = x² + 1/x² + 2 = 25 ⇒ x² + 1/x² = 25 − 2 = 23।",
+    "en": "Squaring both sides: (x + 1/x)² = x² + 1/x² + 2 = 25 ⇒ x² + 1/x² = 25 − 2 = 23."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "दूध और पानी के 40 लीटर मिश्रण में 25% पानी है। इसमें 10 लीटर पानी और मिलाने पर नए मिश्रण में पानी का प्रतिशत कितना होगा?",
+    "en": "A 40-litre mixture of milk and water contains 25% water. If 10 litres of water are added, what percentage of the new mixture is water?"
+   },
+   "o": {
+    "hi": [
+     "30%",
+     "35%",
+     "45%",
+     "40%"
+    ],
+    "en": [
+     "30%",
+     "35%",
+     "45%",
+     "40%"
+    ]
+   },
+   "sol": {
+    "hi": "प्रारंभिक पानी = 40 का 25% = 10 लीटर। 10 लीटर पानी मिलाने पर नया पानी = 20 लीटर और कुल मिश्रण = 50 लीटर। प्रतिशत = (20/50) × 100 = 40%।",
+    "en": "Initial water = 25% of 40 = 10 L. After adding 10 L, water = 20 L and total mixture = 50 L. Water% = (20/50) × 100 = 40%."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "एक बेलनाकार नमूने की त्रिज्या 7 सेमी और ऊँचाई 10 सेमी है। इसका आयतन ज्ञात कीजिए (π = 22/7)।",
+    "en": "A cylindrical specimen has a radius of 7 cm and height of 10 cm. Find its volume (take π = 22/7)."
+   },
+   "o": {
+    "hi": [
+     "1320 घन सेमी",
+     "1540 घन सेमी",
+     "1680 घन सेमी",
+     "1440 घन सेमी"
+    ],
+    "en": [
+     "1320 cm³",
+     "1540 cm³",
+     "1680 cm³",
+     "1440 cm³"
+    ]
+   },
+   "sol": {
+    "hi": "बेलन का आयतन = πr²h = (22/7) × 7 × 7 × 10 = 22 × 70 = 1540 घन सेमी।",
+    "en": "Volume of cylinder = πr²h = (22/7) × 7 × 7 × 10 = 22 × 70 = 1540 cm³."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "शांत जल में एक नाव की चाल 12 किमी/घंटा और धारा की चाल 3 किमी/घंटा है। धारा की दिशा में 45 किमी जाने में नाव को कितना समय लगेगा?",
+    "en": "The speed of a boat in still water is 12 km/h and the stream speed is 3 km/h. How long will it take to go 45 km downstream?"
+   },
+   "o": {
+    "hi": [
+     "2.5 घंटे",
+     "4 घंटे",
+     "3 घंटे",
+     "5 घंटे"
+    ],
+    "en": [
+     "2.5 hours",
+     "4 hours",
+     "3 hours",
+     "5 hours"
+    ]
+   },
+   "sol": {
+    "hi": "धारा के अनुकूल चाल = 12 + 3 = 15 किमी/घंटा। समय = दूरी / चाल = 45 / 15 = 3 घंटे।",
+    "en": "Downstream speed = 12 + 3 = 15 km/h. Time = distance / speed = 45 / 15 = 3 hours."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "एक पाइप A एक टंकी को 15 घंटे में भरता है जबकि निकासी पाइप B भरी हुई टंकी को 30 घंटे में खाली करता है। यदि दोनों पाइप एक साथ खोल दिए जाएँ तो टंकी कितने घंटे में भरेगी?",
+    "en": "Pipe A fills a tank in 15 hours while outlet pipe B empties the full tank in 30 hours. If both are opened together, in how many hours will the tank fill?"
+   },
+   "o": {
+    "hi": [
+     "30 घंटे",
+     "20 घंटे",
+     "25 घंटे",
+     "45 घंटे"
+    ],
+    "en": [
+     "30 hours",
+     "20 hours",
+     "25 hours",
+     "45 hours"
+    ]
+   },
+   "sol": {
+    "hi": "1 घंटे का शुद्ध भराव = 1/15 − 1/30 = (2 − 1)/30 = 1/30। अतः पूरी टंकी 30 घंटे में भरेगी।",
+    "en": "Net fill per hour = 1/15 − 1/30 = 1/30. Therefore, the tank will fill in 30 hours."
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "कथन:\nकेवल कुछ पुल मेहराब हैं।\nकोई मेहराब ट्रस नहीं है।\nकुछ ट्रस केबल हैं।\nनिष्कर्ष:\nI. कुछ पुल ट्रस नहीं हैं।\nII. सभी केबलों के मेहराब होने की संभावना है।\nIII. कुछ केबल मेहराब नहीं हैं।\nकौन-सा/से निष्कर्ष निश्चित रूप से अनुसरण करता/करते हैं?",
+    "en": "Statements:\nOnly a few bridges are arches.\nNo arch is a truss.\nSome trusses are cables.\nConclusions:\nI. Some bridges are not trusses.\nII. All cables being arches is a possibility.\nIII. Some cables are not arches.\nWhich conclusion(s) definitely follow?"
+   },
+   "o": {
+    "hi": [
+     "केवल I अनुसरण करता है",
+     "केवल I और II अनुसरण करते हैं",
+     "केवल I और III अनुसरण करते हैं",
+     "केवल III अनुसरण करता है"
+    ],
+    "en": [
+     "Only I follows",
+     "Only I and II follow",
+     "Only I and III follow",
+     "Only III follows"
+    ]
+   },
+   "sol": {
+    "hi": "जो पुल मेहराब हैं, वे कोई मेहराब ट्रस नहीं होने से ट्रस नहीं हो सकते, इसलिए I सही है। जो केबल ट्रस हैं, वे भी मेहराब नहीं हो सकते, इसलिए III सही है और सभी केबलों के मेहराब होने की संभावना (II) गलत है।",
+    "en": "Bridges that are arches cannot be trusses (I follows). Cables that are trusses cannot be arches, so III follows definitely and possibility II is ruled out."
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "यदि किसी कूट भाषा में 'ROOF' को 'TQQH' लिखा जाता है, तो उसी कूट भाषा में 'WALL' को क्या लिखा जाएगा?",
+    "en": "If 'ROOF' is coded as 'TQQH' in a certain code language, how will 'WALL' be written in that code?"
+   },
+   "o": {
+    "hi": [
+     "YCMM",
+     "YCNN",
+     "XCNN",
+     "ZDNN"
+    ],
+    "en": [
+     "YCMM",
+     "YCNN",
+     "XCNN",
+     "ZDNN"
+    ]
+   },
+   "sol": {
+    "hi": "प्रत्येक अक्षर में +2 की वृद्धि की गई है: R→T, O→Q, O→Q, F→H। उसी प्रकार W→Y, A→C, L→N, L→N = YCNN।",
+    "en": "Each letter is shifted forward by +2: R→T, O→Q, O→Q, F→H. Similarly, W→Y, A→C, L→N, L→N gives YCNN."
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "एक तस्वीर की ओर इशारा करते हुए रवि ने कहा, 'वह मेरे पिता की एकमात्र पुत्री का इकलौता पुत्र है।' वह लड़का रवि से किस प्रकार संबंधित है?",
+    "en": "Pointing to a photograph, Ravi said, 'He is the only son of my father's only daughter.' How is the boy related to Ravi?"
+   },
+   "o": {
+    "hi": [
+     "भांजा",
+     "भाई",
+     "पुत्र",
+     "चाचा"
+    ],
+    "en": [
+     "Nephew",
+     "Brother",
+     "Son",
+     "Uncle"
+    ]
+   },
+   "sol": {
+    "hi": "रवि के पिता की एकमात्र पुत्री रवि की बहन होगी। बहन का इकलौता पुत्र रवि का भांजा होगा।",
+    "en": "Ravi's father's only daughter is Ravi's sister. Her only son is Ravi's nephew."
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "आशा उत्तर की ओर 6 किमी चलती है, फिर दाएँ मुड़कर पूर्व की ओर 8 किमी चलती है। वह अपने प्रारंभिक बिंदु से कितनी सीधी दूरी पर है?",
+    "en": "Asha walks 6 km north, then turns right and walks 8 km east. What is her straight-line distance from the starting point?"
+   },
+   "o": {
+    "hi": [
+     "14 किमी",
+     "12 किमी",
+     "9 किमी",
+     "10 किमी"
+    ],
+    "en": [
+     "14 km",
+     "12 km",
+     "9 km",
+     "10 km"
+    ]
+   },
+   "sol": {
+    "hi": "पाइथागोरस प्रमेय से सीधी दूरी = √(6² + 8²) = √(36 + 64) = √100 = 10 किमी।",
+    "en": "By the Pythagoras theorem, straight-line distance = √(6² + 8²) = √(36 + 64) = √100 = 10 km."
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "कथन: सभी सीमेंट बंधक हैं। कुछ बंधक बहुलक हैं।\nनिष्कर्ष: I. कुछ बहुलक सीमेंट हैं। II. कुछ बंधक सीमेंट हैं।\nसही उत्तर चुनिए।",
+    "en": "Statements: All cements are binders. Some binders are polymers.\nConclusions: I. Some polymers are cements. II. Some binders are cements.\nChoose the correct option."
+   },
+   "o": {
+    "hi": [
+     "केवल निष्कर्ष I अनुसरण करता है",
+     "केवल निष्कर्ष II अनुसरण करता है",
+     "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+     "न तो I और न ही II अनुसरण करता है"
+    ],
+    "en": [
+     "Only conclusion I follows",
+     "Only conclusion II follows",
+     "Both conclusions I and II follow",
+     "Neither I nor II follows"
+    ]
+   },
+   "sol": {
+    "hi": "सभी सीमेंट बंधक के अंदर हैं, इसलिए कुछ बंधक निश्चित रूप से सीमेंट हैं (II सत्य)। बहुलक और सीमेंट का सीधा संबंध निश्चित नहीं है (I असत्य)।",
+    "en": "Since all cements are inside binders, some binders must be cements (II follows). No direct relation between polymers and cements is guaranteed (I does not follow)."
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित संख्या श्रृंखला में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा?\n7, 14, 30, 58, 101, ?",
+    "en": "What will come in place of the question mark (?) in the following number series?\n7, 14, 30, 58, 101, ?"
+   },
+   "o": {
+    "hi": [
+     "162",
+     "159",
+     "166",
+     "156"
+    ],
+    "en": [
+     "162",
+     "159",
+     "166",
+     "156"
+    ]
+   },
+   "sol": {
+    "hi": "प्रथम अंतर क्रमशः 7, 16, 28, 43 हैं। इनके द्वितीय अंतर क्रमशः 9, 12, 15 हैं (+3 से बढ़ रहे हैं)। अगला द्वितीय अंतर 18 होगा, अतः अगला प्रथम अंतर = 43 + 18 = 61 तथा अगला पद = 101 + 61 = 162।",
+    "en": "First differences are 7, 16, 28, 43. Second differences are 9, 12, 15 (increasing by 3). Next second difference = 18, next first difference = 43 + 18 = 61, so next term = 101 + 61 = 162."
+   }
+  },
+  {
+   "s": "re",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित में से विषम विकल्प का चयन कीजिए:",
+    "en": "Choose the odd one out from the following:"
+   },
+   "o": {
+    "hi": [
+     "लीटर",
+     "मीटर",
+     "किलोमीटर",
+     "सेंटीमीटर"
+    ],
+    "en": [
+     "Litre",
+     "Metre",
+     "Kilometre",
+     "Centimetre"
+    ]
+   },
+   "sol": {
+    "hi": "मीटर, किलोमीटर और सेंटीमीटर लंबाई मापने की इकाइयाँ हैं, जबकि लीटर आयतन मापने की इकाई है।",
+    "en": "Metre, kilometre, and centimetre are units of length, whereas litre is a unit of volume."
+   }
+  },
+  {
+   "s": "re",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "30 विद्यार्थियों की एक पंक्ति में करण बाएँ छोर से 11वें स्थान पर है। दाएँ छोर से उसका स्थान क्या होगा?",
+    "en": "In a row of 30 students, Karan is 11th from the left end. What is his position from the right end?"
+   },
+   "o": {
+    "hi": [
+     "19वाँ",
+     "18वाँ",
+     "21वाँ",
+     "20वाँ"
+    ],
+    "en": [
+     "19th",
+     "18th",
+     "21st",
+     "20th"
+    ]
+   },
+   "sol": {
+    "hi": "दाएँ से स्थान = कुल विद्यार्थी − बाएँ से स्थान + 1 = 30 − 11 + 1 = 20वाँ।",
+    "en": "Position from right = Total − Position from left + 1 = 30 − 11 + 1 = 20th."
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "कथन: P > Q ≥ R = S < T ≤ U; V > T\nनिष्कर्ष:\nI. Q > S\nII. U > R\nIII. V > S\nकौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+    "en": "Statement: P > Q ≥ R = S < T ≤ U; V > T\nConclusions:\nI. Q > S\nII. U > R\nIII. V > S\nWhich conclusion(s) is/are definitely true?"
+   },
+   "o": {
+    "hi": [
+     "केवल I और II",
+     "केवल II",
+     "केवल I और III",
+     "केवल II और III"
+    ],
+    "en": [
+     "Only I and II",
+     "Only II",
+     "Only I and III",
+     "Only II and III"
+    ]
+   },
+   "sol": {
+    "hi": "Q ≥ R = S से केवल Q ≥ S निकलता है, अतः I निश्चित नहीं है। R = S < T ≤ U से U > R सिद्ध होता है (II सत्य)। S < T < V से V > S सिद्ध होता है (III सत्य)।",
+    "en": "From Q ≥ R = S we only get Q ≥ S, so I is not definite. From R = S < T ≤ U we get U > R (II true). From S < T < V we get V > S (III true)."
+   }
+  },
+  {
+   "s": "re",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "यदि 1 जनवरी 2026 को गुरुवार है, तो 1 फरवरी 2026 को कौन-सा दिन होगा?",
+    "en": "If 1 January 2026 is a Thursday, what day of the week will 1 February 2026 be?"
+   },
+   "o": {
+    "hi": [
+     "शुक्रवार",
+     "शनिवार",
+     "रविवार",
+     "सोमवार"
+    ],
+    "en": [
+     "Friday",
+     "Saturday",
+     "Sunday",
+     "Monday"
+    ]
+   },
+   "sol": {
+    "hi": "जनवरी में 31 दिन होते हैं। 31 ÷ 7 = 4 सप्ताह और 3 विषम दिन। गुरुवार + 3 दिन = रविवार।",
+    "en": "January has 31 days. 31 mod 7 = 3 odd days. Thursday + 3 days = Sunday."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "भौतिकी में 'आवेग' (इम्पल्स) का SI मात्रक निम्नलिखित में से किसके समतुल्य है?",
+    "en": "In physics, the SI unit of impulse is dimensionally equivalent to that of:"
+   },
+   "o": {
+    "hi": [
+     "कार्य",
+     "शक्ति",
+     "रेखीय संवेग",
+     "दाब"
+    ],
+    "en": [
+     "Work",
+     "Power",
+     "Linear momentum",
+     "Pressure"
+    ]
+   },
+   "sol": {
+    "hi": "आवेग = बल × समय = N·s = kg·m/s, जो रेखीय संवेग के मात्रक के बिल्कुल समान है।",
+    "en": "Impulse equals force × time (N·s = kg·m/s), which is identical to the SI unit of linear momentum."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "सोल्डर (टांका धातु) मुख्य रूप से किन दो धातुओं की मिश्रधातु है?",
+    "en": "Conventional electric solder is primarily an alloy of which two metals?"
+   },
+   "o": {
+    "hi": [
+     "सीसा और टिन",
+     "ताँबा और जस्ता",
+     "लोहा और क्रोमियम",
+     "एल्युमिनियम और ताँबा"
+    ],
+    "en": [
+     "Lead and tin",
+     "Copper and zinc",
+     "Iron and chromium",
+     "Aluminium and copper"
+    ]
+   },
+   "sol": {
+    "hi": "पारंपरिक विद्युत सोल्डर सीसा (लेड) और टिन की कम गलनांक वाली मिश्रधातु होती है।",
+    "en": "Conventional solder is a low-melting-point alloy of lead and tin used to join electrical components."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "मानव मस्तिष्क का कौन-सा भाग शरीर के संतुलन और पेशीय समन्वय को नियंत्रित करता है?",
+    "en": "Which part of the human brain primarily regulates posture, balance, and coordination of voluntary movements?"
+   },
+   "o": {
+    "hi": [
+     "सेरेब्रम",
+     "मेडुला ऑबलॉन्गेटा",
+     "थैलेमस",
+     "सेरिबेलम (अनुमस्तिष्क)"
+    ],
+    "en": [
+     "Cerebrum",
+     "Medulla oblongata",
+     "Thalamus",
+     "Cerebellum"
+    ]
+   },
+   "sol": {
+    "hi": "सेरिबेलम (अनुमस्तिष्क) शरीर की मुद्रा, संतुलन और ऐच्छिक गतियों के सटीक समन्वय को नियंत्रित करता है।",
+    "en": "The cerebellum coordinates voluntary muscle movements, balance, and posture."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "एक 1500 W के विद्युत हीटर को 20 मिनट तक चलाया जाता है। यदि इसके द्वारा उत्पन्न कुल ऊष्मा का उपयोग प्रारंभिक 25°C तापमान वाले 5 kg जल को गर्म करने में किया जाए (मान लें कोई ऊष्मा हानि नहीं है और जल की विशिष्ट ऊष्मा 4200 J/kg·K है), तो जल का अंतिम तापमान कितना होगा? (निकटतम पूर्णांक में)",
+    "en": "A 1500 W electric heater runs for 20 minutes. Assuming no heat loss, if all heat produced warms 5 kg of water initially at 25°C (specific heat capacity = 4200 J/kg·K), what is the approximate final temperature of the water?"
+   },
+   "o": {
+    "hi": [
+     "86°C",
+     "100°C",
+     "92°C",
+     "78°C"
+    ],
+    "en": [
+     "86°C",
+     "100°C",
+     "92°C",
+     "78°C"
+    ]
+   },
+   "sol": {
+    "hi": "दी गई ऊर्जा Q = P × t = 1500 × (20 × 60) = 1,800,000 J। तापमान वृद्धि ΔT = Q / (m·c) = 1,800,000 / (5 × 4200) = 1,800,000 / 21,000 ≈ 85.7°C। 25 + 85.7 = 110.7°C > 100°C, अतः सामान्य दाब पर जल उबलकर 100°C पर ही स्थिर रहेगा।",
+    "en": "Energy supplied Q = 1500 × 1200 = 1,800,000 J. Theoretical ΔT = 1,800,000 / (5 × 4200) ≈ 85.7°C, giving 25 + 85.7 = 110.7°C. Under normal atmospheric pressure, liquid water caps at its boiling point of 100°C."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "ब्लीचिंग पाउडर (विरंजक चूर्ण) का रासायनिक सूत्र क्या होता है?",
+    "en": "What is the chemical formula of bleaching powder?"
+   },
+   "o": {
+    "hi": [
+     "Ca(OH)2",
+     "CaCO3",
+     "CaOCl2",
+     "CaSO4"
+    ],
+    "en": [
+     "Ca(OH)2",
+     "CaCO3",
+     "CaOCl2",
+     "CaSO4"
+    ]
+   },
+   "sol": {
+    "hi": "ब्लीचिंग पाउडर को रासायनिक रूप से कैल्शियम ऑक्सीक्लोराइड (CaOCl2) कहा जाता है, जो जल कीटाणुशोधन में प्रयुक्त होता है।",
+    "en": "Bleaching powder is chemically calcium oxychloride (CaOCl2), widely used for disinfecting water."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "अग्न्याशय (पैंक्रियाज़) की बीटा कोशिकाओं से कौन-सा हार्मोन स्रावित होता है?",
+    "en": "Which hormone is secreted by the beta cells of the pancreas?"
+   },
+   "o": {
+    "hi": [
+     "इंसुलिन",
+     "ग्लूकागन",
+     "थायरोक्सिन",
+     "एड्रेनालाईन"
+    ],
+    "en": [
+     "Insulin",
+     "Glucagon",
+     "Thyroxine",
+     "Adrenaline"
+    ]
+   },
+   "sol": {
+    "hi": "लैंगरहैंस की द्वीपिकाओं की बीटा कोशिकाएँ इंसुलिन का स्राव करती हैं, जो रक्त में शर्करा की मात्रा को नियंत्रित करता है।",
+    "en": "Beta cells in the islets of Langerhans secrete insulin, which regulates blood glucose levels."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "रात्रि आकाश में तारों के टिमटिमाने की घटना किस प्रकाशीय सिद्धांत के कारण होती है?",
+    "en": "Which optical phenomenon causes stars to appear to twinkle in the night sky?"
+   },
+   "o": {
+    "hi": [
+     "प्रकाश का विवर्तन",
+     "प्रकाश का ध्रुवण",
+     "पूर्ण आंतरिक परावर्तन",
+     "वायुमंडलीय अपवर्तन"
+    ],
+    "en": [
+     "Diffraction of light",
+     "Polarisation of light",
+     "Total internal reflection",
+     "Atmospheric refraction"
+    ]
+   },
+   "sol": {
+    "hi": "पृथ्वी के वायुमंडल की बदलती सघनता से गुजरते समय तारों के प्रकाश का निरंतर अपवर्तन होता है, जिससे वे टिमटिमाते प्रतीत होते हैं।",
+    "en": "Starlight undergoes continuous refraction through atmospheric layers of varying density, making stars appear to twinkle."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "पादप कोशिका में कोशिका भित्ति (सेल वॉल) मुख्यतः किस कार्बनिक पदार्थ की बनी होती है?",
+    "en": "The cell wall in plant cells is primarily composed of which organic substance?"
+   },
+   "o": {
+    "hi": [
+     "सेलुलोज़",
+     "ग्लाइकोजन",
+     "काइटिन",
+     "लिपिड"
+    ],
+    "en": [
+     "Cellulose",
+     "Glycogen",
+     "Chitin",
+     "Lipid"
+    ]
+   },
+   "sol": {
+    "hi": "पौधों की कोशिका भित्ति मुख्यतः सेलुलोज़ से बनी होती है जो उन्हें कठोरता व संरचनात्मक सहारा प्रदान करती है। काइटिन कवक की भित्ति बनाता है।",
+    "en": "Plant cell walls are mainly made of cellulose, providing rigidity and structural support. Chitin forms fungal cell walls."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-से कथन प्रकाश के पूर्ण आंतरिक परावर्तन के लिए आवश्यक शर्तों के बारे में सही हैं?\n1. प्रकाश किरण सघन माध्यम से विरल माध्यम की ओर जा रही हो।\n2. आपतन कोण का मान दोनों माध्यमों के क्रांतिक कोण से अधिक हो।\n3. विरल माध्यम का अपवर्तनांक सघन माध्यम से अधिक होना चाहिए।",
+    "en": "Which of the following statements are correct regarding the necessary conditions for total internal reflection of light?\n1. The light ray must travel from an optically denser medium to a rarer medium.\n2. The angle of incidence must be greater than the critical angle for the pair of media.\n3. The refractive index of the rarer medium must exceed that of the denser medium."
+   },
+   "o": {
+    "hi": [
+     "1, 2 और 3",
+     "केवल 2 और 3",
+     "केवल 1 और 2",
+     "केवल 1 और 3"
+    ],
+    "en": [
+     "1, 2 and 3",
+     "2 and 3 only",
+     "1 and 2 only",
+     "1 and 3 only"
+    ]
+   },
+   "sol": {
+    "hi": "पूर्ण आंतरिक परावर्तन केवल तभी होता है जब प्रकाश सघन से विरल माध्यम में जाए (अर्थात् सघन माध्यम का अपवर्तनांक अधिक हो) और आपतन कोण क्रांतिक कोण से बड़ा हो। कथन 3 विपरीत और गलत है।",
+    "en": "Total internal reflection requires light moving from a denser to a rarer medium (so the denser medium has the higher refractive index) at an angle of incidence exceeding the critical angle. Statement 3 is incorrect."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "पृथ्वी की सतह से किसी पिंड के लिए पलायन वेग (एस्केप वेलोसिटी) का लगभग मान कितना होता है?",
+    "en": "What is the approximate escape velocity from the Earth's surface?"
+   },
+   "o": {
+    "hi": [
+     "7.9 किमी/से",
+     "9.8 किमी/से",
+     "11.2 किमी/से",
+     "14.5 किमी/से"
+    ],
+    "en": [
+     "7.9 km/s",
+     "9.8 km/s",
+     "11.2 km/s",
+     "14.5 km/s"
+    ]
+   },
+   "sol": {
+    "hi": "पृथ्वी के गुरुत्वाकर्षण क्षेत्र से पूरी तरह बाहर निकलने के लिए आवश्यक न्यूनतम वेग लगभग 11.2 किमी/से होता है।",
+    "en": "The minimum speed needed to break free from Earth's gravitational pull without further propulsion is about 11.2 km/s."
+   }
+  },
+  {
+   "s": "co",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "कंप्यूटर शब्दावली में 'ROM' का पूर्ण रूप क्या है?",
+    "en": "In computer terminology, what does 'ROM' stand for?"
+   },
+   "o": {
+    "hi": [
+     "रैंडम ऑर्डर मेमोरी",
+     "रीड ओनली मेमोरी",
+     "रियल ऑपरेशन मॉड्यूल",
+     "रैपिड आउटपुट मेमोरी"
+    ],
+    "en": [
+     "Random Order Memory",
+     "Read Only Memory",
+     "Real Operation Module",
+     "Rapid Output Memory"
+    ]
+   },
+   "sol": {
+    "hi": "ROM का अर्थ Read Only Memory है; यह एक स्थायी (नॉन-वोलेटाइल) मेमोरी है जिसमें स्टार्टअप निर्देश सुरक्षित रहते हैं।",
+    "en": "ROM stands for Read Only Memory; it is non-volatile memory that permanently stores essential startup firmware."
+   }
+  },
+  {
+   "s": "co",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "यदि MS Excel में सेल A1=10, A2=20, A3=30, A4=खाली और A5=\"Text\" हो, तो =COUNT(A1:A5) और =COUNTA(A1:A5) के मान क्रमशः क्या होंगे?",
+    "en": "In MS Excel, if cells contain A1=10, A2=20, A3=30, A4=(blank), and A5=\"Text\", what are the values returned by =COUNT(A1:A5) and =COUNTA(A1:A5) respectively?"
+   },
+   "o": {
+    "hi": [
+     "3 और 4",
+     "4 और 5",
+     "3 और 5",
+     "4 और 4"
+    ],
+    "en": [
+     "3 and 4",
+     "4 and 5",
+     "3 and 5",
+     "4 and 4"
+    ]
+   },
+   "sol": {
+    "hi": "COUNT केवल संख्यात्मक मानों वाले सेल गिनता है (A1, A2, A3 = 3), जबकि COUNTA सभी गैर-खाली सेल (संख्या और टेक्स्ट दोनों) गिनता है (A1, A2, A3, A5 = 4)।",
+    "en": "COUNT counts only cells containing numeric values (A1, A2, A3 = 3), whereas COUNTA counts all non-empty cells including text (A1, A2, A3, A5 = 4)."
+   }
+  },
+  {
+   "s": "co",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "कंप्यूटर नेटवर्क में एक बाइट (1 Byte) कितने बिट्स के बराबर होता है?",
+    "en": "In computing, how many bits are equal to 1 Byte?"
+   },
+   "o": {
+    "hi": [
+     "2 बिट्स",
+     "4 बिट्स",
+     "16 बिट्स",
+     "8 बिट्स"
+    ],
+    "en": [
+     "2 bits",
+     "4 bits",
+     "16 bits",
+     "8 bits"
+    ]
+   },
+   "sol": {
+    "hi": "मानक डिजिटल प्रणाली में 1 बाइट में 8 बिट्स होते हैं, जबकि 4 बिट्स को एक निबल कहा जाता है।",
+    "en": "In standard computing, 1 byte equals 8 bits, whereas 4 bits constitute one nibble."
+   }
+  },
+  {
+   "s": "co",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "एमएस एक्सेल में किसी सूत्र (फॉर्मूला) की शुरुआत सदैव किस चिह्न से की जाती है?",
+    "en": "With which symbol does a formula always begin in MS Excel?"
+   },
+   "o": {
+    "hi": [
+     "+",
+     "#",
+     "=",
+     "@"
+    ],
+    "en": [
+     "+",
+     "#",
+     "=",
+     "@"
+    ]
+   },
+   "sol": {
+    "hi": "एमएस एक्सेल को यह बताने के लिए कि सेल में प्रविष्ट सामग्री एक गणना सूत्र है, उसकी शुरुआत '=' चिह्न से की जाती है।",
+    "en": "A formula in MS Excel always starts with the equals sign ('=') so the software evaluates it as an expression."
+   }
+  },
+  {
+   "s": "co",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "इंटरनेट सुरक्षा में 'HTTPS' में अंतिम अक्षर 'S' किसका प्रतीक है?",
+    "en": "In internet security, what does the letter 'S' stand for in 'HTTPS'?"
+   },
+   "o": {
+    "hi": [
+     "सिस्टम",
+     "सिक्योर",
+     "स्टैंडर्ड",
+     "सर्वर"
+    ],
+    "en": [
+     "System",
+     "Secure",
+     "Standard",
+     "Server"
+    ]
+   },
+   "sol": {
+    "hi": "HTTPS का पूर्ण रूप Hypertext Transfer Protocol Secure है, जो TLS/SSL एन्क्रिप्शन के माध्यम से सुरक्षित डेटा आदान-प्रदान करता है।",
+    "en": "HTTPS stands for Hypertext Transfer Protocol Secure, indicating encrypted communication via TLS/SSL."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "सूची-I (बोग के यौगिक) को सूची-II (सीमेंट में मुख्य भूमिका/गुण) से सुमेलित कीजिए:\nA. C₃S (एलाइट) — 1. सीमेंट के जल-योजन की अधिकतम ऊष्मा तथा त्वरित प्रारंभिक जमना\nB. C₂S (बेलाइट) — 2. प्रारंभिक 7 से 28 दिनों की सामर्थ्य के लिए मुख्यतः उत्तरदायी\nC. C₃A (सेलाइट) — 3. दीर्घकालिक सामर्थ्य और कम जल-योजन ऊष्मा\nD. C₄AF (फेलाइट) — 4. सीमेंट का रंग तथा न्यूनतम सीमेंटिंग क्षमता",
+    "en": "Match List-I (Bogue's compounds) with List-II (Primary role/property in Portland cement):\nA. C₃S (Alite) — 1. Highest heat of hydration and flash setting tendency\nB. C₂S (Belite) — 2. Chiefly responsible for early strength gain (7–28 days)\nC. C₃A (Celite) — 3. Progressive later-age strength and low heat of hydration\nD. C₄AF (Felite) — 4. Contributes colour with poorest cementing value"
+   },
+   "o": {
+    "hi": [
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "en": [
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-2, D-4"
+    ]
+   },
+   "sol": {
+    "hi": "C₃S प्रारंभिक सामर्थ्य (7-28 दिन) देता है, C₂S दीर्घकालिक सामर्थ्य (28 दिन के बाद) और कम ऊष्मा उत्पन्न करता है, C₃A सबसे तेजी से क्रिया कर अधिकतम ऊष्मा निकालता है और C₄AF की बंधन क्षमता सबसे कम होती है।",
+    "en": "C₃S drives early strength, C₂S governs later-age strength with low heat of hydration, C₃A hydrates fastest releasing the highest heat, and C₄AF has the least cementing value while influencing colour."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "मानक मॉड्यूलर ईंट का वास्तविक आकार (बिना गारे के) क्या होता है?",
+    "en": "What is the standard actual size of a modular brick (without mortar) in India?"
+   },
+   "o": {
+    "hi": [
+     "19 सेमी × 9 सेमी × 9 सेमी",
+     "20 सेमी × 10 सेमी × 10 सेमी",
+     "23 सेमी × 11 सेमी × 7.5 सेमी",
+     "18 सेमी × 8 सेमी × 8 सेमी"
+    ],
+    "en": [
+     "19 cm × 9 cm × 9 cm",
+     "20 cm × 10 cm × 10 cm",
+     "23 cm × 11 cm × 7.5 cm",
+     "18 cm × 8 cm × 8 cm"
+    ]
+   },
+   "sol": {
+    "hi": "मॉड्यूलर ईंट का वास्तविक माप 19 × 9 × 9 सेमी होता है, जबकि गारे सहित नाममात्र (नॉमिनल) माप 20 × 10 × 10 सेमी होता है।",
+    "en": "The actual size of a standard modular brick is 19 cm × 9 cm × 9 cm, while its nominal size including mortar joints is 20 cm × 10 cm × 10 cm."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "IS 1077 के अनुसार प्रथम श्रेणी की ईंटों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. 24 घंटे ठंडे पानी में भिगोने पर जल अवशोषण उसके शुष्क भार के 20% से अधिक नहीं होना चाहिए।\n2. न्यूनतम संपीडन सामर्थ्य 10.5 N/mm² से कम नहीं होनी चाहिए।\n3. ईंट में उत्फुल्लन (लवण जमाव) अत्यधिक मात्रा में स्वीकार्य है।\nकौन-सा/से कथन सही हैं?",
+    "en": "Consider the following statements regarding first-class burnt clay bricks as per IS 1077:\n1. Water absorption after 24 hours of immersion in cold water shall not exceed 20% by dry weight.\n2. Minimum compressive strength shall not be less than 10.5 N/mm².\n3. Heavy efflorescence is permissible for structural first-class masonry.\nWhich of the statements given above are correct?"
+   },
+   "o": {
+    "hi": [
+     "केवल 1 और 2",
+     "केवल 2 और 3",
+     "केवल 1 और 3",
+     "1, 2 और 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "sol": {
+    "hi": "प्रथम श्रेणी ईंटों का जल अवशोषण 20% से अधिक नहीं होना चाहिए और न्यूनतम संपीडन सामर्थ्य सामान्यतः 10.5 N/mm² (कक्षा 10 के समकक्ष) होती है। इनमें उत्फुल्लन शून्य या अत्यंत अल्प ही मान्य है, अतः कथन 3 गलत है।",
+    "en": "First-class bricks limit 24-hour water absorption to 20% and typically require compressive strength of at least 10.5 N/mm². Heavy efflorescence is unacceptable, making statement 3 incorrect."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "ब्लेन वायु पारगम्यता विधि से परीक्षण करने पर साधारण पोर्टलैंड सीमेंट की न्यूनतम विशिष्ट सतह (सूक्ष्मता) कितनी होनी चाहिए?",
+    "en": "When tested by Blaine's air permeability method, what is the minimum specific surface area required for Ordinary Portland Cement?"
+   },
+   "o": {
+    "hi": [
+     "150 मी²/किग्रा",
+     "180 मी²/किग्रा",
+     "200 मी²/किग्रा",
+     "225 मी²/किग्रा"
+    ],
+    "en": [
+     "150 m²/kg",
+     "180 m²/kg",
+     "200 m²/kg",
+     "225 m²/kg"
+    ]
+   },
+   "sol": {
+    "hi": "भारतीय मानकों के अनुसार OPC की सूक्ष्मता (विशिष्ट सतह क्षेत्र) न्यूनतम 225 मी²/किग्रा (2250 सेमी²/ग्राम) होनी चाहिए।",
+    "en": "According to Indian Standards, the fineness (specific surface area) of OPC shall be not less than 225 m²/kg (2250 cm²/g)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "अभिकथन (A): कंक्रीट में फ्रीज़-थॉ स्थायित्व बढ़ाने के लिए वायु-प्रवेशक अधिमिश्रण मिलाया जाता है।\nकारण (R): अति सूक्ष्म एवं समान रूप से वितरित वायु बुलबुले पानी के जमने पर होने वाले आयतन विस्तार को समायोजित करने हेतु अतिरिक्त रिक्त स्थान प्रदान करते हैं।",
+    "en": "Assertion (A): Air-entraining admixtures are incorporated in concrete exposed to freezing and thawing cycles to enhance durability.\nReason (R): Microscopic, uniformly distributed air voids provide relief spaces that accommodate the volume expansion of freezing water inside capillary pores."
+   },
+   "o": {
+    "hi": [
+     "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सत्य है, परंतु R असत्य है",
+     "A असत्य है, परंतु R सत्य है",
+     "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
+    ],
+    "en": [
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true",
+     "Both A and R are true and R is the correct explanation of A"
+    ]
+   },
+   "sol": {
+    "hi": "जमते समय जल लगभग 9% तक फैलता है। वायु-प्रवेशक अधिमिश्रण द्वारा निर्मित सूक्ष्म बंद वायु बुलबुले इस विस्तार से उत्पन्न आंतरिक दाब को सुरक्षित रूप से कम कर देते हैं, जिससे कंक्रीट की दरारें और सतही पपड़ी रुकती है।",
+    "en": "Water expands roughly 9% on freezing. Microscopic air voids created by air-entraining admixtures relieve the resulting hydraulic pressure inside concrete pores, preventing freeze-thaw scaling."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "सीमेंट में मुक्त चूने (फ्री लाइम) के कारण होने वाली निर्दोषता (साउंडनेस) की जाँच किस उपकरण से की जाती है?",
+    "en": "Which apparatus is used to test the soundness of cement caused by excess free lime?"
+   },
+   "o": {
+    "hi": [
+     "ली-चैटेलियर उपकरण",
+     "विकाट उपकरण",
+     "ब्लेन उपकरण",
+     "लॉस एंजेलिस उपकरण"
+    ],
+    "en": [
+     "Le-Chatelier apparatus",
+     "Vicat apparatus",
+     "Blaine apparatus",
+     "Los Angeles apparatus"
+    ]
+   },
+   "sol": {
+    "hi": "मुक्त चूने से होने वाले आयतन विस्तार की जाँच ली-चैटेलियर उपकरण से की जाती है, जबकि चूने व मैग्नीशिया दोनों के लिए ऑटोक्लेव परीक्षण होता है।",
+    "en": "The Le-Chatelier apparatus detects expansion due to free lime; the autoclave test covers both free lime and magnesia."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "इमारती लकड़ी (टिम्बर) के संशोधन (सीजनिंग) का मुख्य उद्देश्य क्या है?",
+    "en": "What is the primary purpose of seasoning timber?"
+   },
+   "o": {
+    "hi": [
+     "लकड़ी का वजन बढ़ाना",
+     "लकड़ी का रंग बदलना",
+     "अतिरिक्त नमी हटाकर सामर्थ्य व टिकाऊपन बढ़ाना",
+     "लकड़ी को ज्वलनशील बनाना"
+    ],
+    "en": [
+     "Increase the weight of timber",
+     "Change the colour of timber",
+     "Remove excess moisture to improve strength and durability",
+     "Make timber more flammable"
+    ]
+   },
+   "sol": {
+    "hi": "सीजनिंग द्वारा लकड़ी की नमी लगभग 10–12% तक नियंत्रित की जाती है, जिससे सिकुड़न, ऐंठन और कवक आक्रमण कम होता है तथा सामर्थ्य बढ़ती है।",
+    "en": "Seasoning reduces moisture content to roughly 10–12%, preventing shrinkage, warping, and decay while improving strength."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "IS 383 के अनुसार सड़कों और रनवे जैसी घिसाव वाली सतहों के कंक्रीट में प्रयुक्त गिट्टी (एग्रीगेट) का क्रशिंग मान अधिकतम कितना होना चाहिए?",
+    "en": "As per IS 383, what is the maximum permissible aggregate crushing value for concrete used in wearing surfaces such as roads and runways?"
+   },
+   "o": {
+    "hi": [
+     "15%",
+     "20%",
+     "45%",
+     "30%"
+    ],
+    "en": [
+     "15%",
+     "20%",
+     "45%",
+     "30%"
+    ]
+   },
+   "sol": {
+    "hi": "IS 383 के अनुसार घिसाव सतहों (सड़क/रनवे) के लिए अधिकतम क्रशिंग मान 30% और अन्य साधारण संरचनात्मक कंक्रीट के लिए 45% निर्धारित है।",
+    "en": "Per IS 383, the aggregate crushing value must not exceed 30% for concrete wearing surfaces and 45% for other concrete."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "ईंट चिनाई के किस बंध (बॉन्ड) में एकांतर रद्दों (कोर्स) में केवल हेडर और स्ट्रेचर रखे जाते हैं?",
+    "en": "In which type of brick masonry bond are alternate courses composed entirely of headers and stretchers?"
+   },
+   "o": {
+    "hi": [
+     "फ्लेमिश बॉन्ड",
+     "इंग्लिश बॉन्ड",
+     "स्ट्रेचर बॉन्ड",
+     "हेडर बॉन्ड"
+    ],
+    "en": [
+     "Flemish bond",
+     "English bond",
+     "Stretcher bond",
+     "Header bond"
+    ]
+   },
+   "sol": {
+    "hi": "इंग्लिश बॉन्ड में एक रद्दा पूरी तरह हेडर का और अगला रद्दा पूरी तरह स्ट्रेचर का होता है; इसे सबसे मजबूत ईंट बंध माना जाता है।",
+    "en": "English bond alternates full courses of headers and full courses of stretchers, and is widely regarded as the strongest masonry bond."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "सीमेंट के ले-शैटेलियर परीक्षण के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+    "en": "Which of the following statements is correct regarding the Le Chatelier test on Portland cement?"
+   },
+   "o": {
+    "hi": [
+     "यह मुक्त चूने और मैग्नीशिया दोनों के कारण प्रसार को अलग-अलग मापता है",
+     "यह मुख्यतः मुक्त चूने के कारण होने वाले अस्थायीपन प्रसार को मापता है और साधारण पोर्टलैंड सीमेंट के लिए सीमा 10 mm है",
+     "यह केवल सीमेंट की संपीडन सामर्थ्य निर्धारित करने के लिए किया जाता है",
+     "इस परीक्षण में नमूने को 100°C पर 24 घंटे तक ओवन में सुखाया जाता है"
+    ],
+    "en": [
+     "It separately quantifies expansion due to both free lime and magnesia",
+     "It detects unsoundness primarily caused by free lime, with an OPC limit of 10 mm",
+     "It is conducted solely to determine the compressive strength of cement",
+     "It requires oven-drying the paste specimen at 100°C for 24 hours"
+    ]
+   },
+   "sol": {
+    "hi": "IS 4031 (भाग 3) के अनुसार ले-शैटेलियर उपकरण केवल मुक्त चूने (CaO) से होने वाले प्रसार को पकड़ता है। OPC के लिए इसका अधिकतम अनुमेय प्रसार 10 mm होता है। मैग्नीशिया के प्रसार के लिए ऑटोक्लेव परीक्षण किया जाता है।",
+    "en": "Per IS 4031 (Part 3), the Le Chatelier apparatus measures unsoundness primarily due to free lime, capped at 10 mm for OPC. Expansion due to magnesia requires the autoclave test."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "प्रिज्मीय कम्पास सर्वेक्षण में किसी रेखा AB का अग्र दिक्मान 124°30' है तथा B पर पश्च दिक्मान 305°00' प्रेक्षित किया गया। यदि स्टेशन A स्थानीय आकर्षण से मुक्त हो, तो स्टेशन B पर स्थानीय आकर्षण के कारण त्रुटि और उसका संशोधन क्रमशः क्या होगा?",
+    "en": "In a prismatic compass traverse, the fore bearing of line AB is 124°30' and its observed back bearing at B is 305°00'. If station A is free from local attraction, what are the local attraction error and correction at station B respectively?"
+   },
+   "o": {
+    "hi": [
+     "त्रुटि −0°30', संशोधन +0°30'",
+     "त्रुटि +1°00', संशोधन −1°00'",
+     "त्रुटि +0°30', संशोधन −0°30'",
+     "त्रुटि −1°00', संशोधन +1°00'"
+    ],
+    "en": [
+     "Error −0°30', Correction +0°30'",
+     "Error +1°00', Correction −1°00'",
+     "Error +0°30', Correction −0°30'",
+     "Error −1°00', Correction +1°00'"
+    ]
+   },
+   "sol": {
+    "hi": "सही पश्च दिक्मान = 124°30' + 180° = 304°30'। प्रेक्षित मान 305°00' है, इसलिए त्रुटि = प्रेक्षित − सही = 305°00' − 304°30' = +0°30'। अतः स्टेशन B के सभी प्रेक्षणों पर संशोधन = −0°30' होगा।",
+    "en": "Correct BB of AB = 124°30' + 180° = 304°30'. Error = Observed − Correct = 305°00' − 304°30' = +0°30'. Therefore, the correction to apply to all bearings observed at B is −0°30'."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "यदि किसी रेखा का पूर्ण वृत्त दिक्मान (WCB) 230° है, तो उसका समानीत दिक्मान (RB) क्या होगा?",
+    "en": "If the Whole Circle Bearing (WCB) of a line is 230°, what is its Reduced Bearing (RB)?"
+   },
+   "o": {
+    "hi": [
+     "N 50° E",
+     "S 50° W",
+     "S 40° W",
+     "N 50° W"
+    ],
+    "en": [
+     "N 50° E",
+     "S 50° W",
+     "S 40° W",
+     "N 50° W"
+    ]
+   },
+   "sol": {
+    "hi": "230° तृतीय चतुर्थांश (S-W) में है। सूत्र: RB = WCB − 180° = 230° − 180° = S 50° W।",
+    "en": "230° lies in the third quadrant (S-W). Reduced Bearing = WCB − 180° = 230° − 180° = S 50° W."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "यदि किसी रेखा AB का अग्र दिक्मान (फोर बियरिंग) 65°30' है, तो उसका पश्च दिक्मान (बैक बियरिंग) कितना होगा?",
+    "en": "If the fore bearing of a line AB is 65°30', what is its back bearing?"
+   },
+   "o": {
+    "hi": [
+     "114°30'",
+     "155°30'",
+     "294°30'",
+     "245°30'"
+    ],
+    "en": [
+     "114°30'",
+     "155°30'",
+     "294°30'",
+     "245°30'"
+    ]
+   },
+   "sol": {
+    "hi": "चूँकि अग्र दिक्मान 180° से कम है, अतः पश्च दिक्मान = अग्र दिक्मान + 180° = 65°30' + 180° = 245°30'।",
+    "en": "Since the fore bearing is less than 180°, Back Bearing = Fore Bearing + 180° = 65°30' + 180° = 245°30'."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "समतल सर्वेक्षण का मूलभूत सिद्धांत क्या है?",
+    "en": "What is the fundamental principle of surveying?"
+   },
+   "o": {
+    "hi": [
+     "पूर्ण से अंश की ओर कार्य करना",
+     "अंश से पूर्ण की ओर कार्य करना",
+     "केवल सीधी रेखाओं का उपयोग करना",
+     "सदैव निचले बिंदु से ऊपर की ओर मापन करना"
+    ],
+    "en": [
+     "Working from whole to part",
+     "Working from part to whole",
+     "Using only straight boundary lines",
+     "Always measuring uphill from low points"
+    ]
+   },
+   "sol": {
+    "hi": "'पूर्ण से अंश की ओर' कार्य करने से स्थानीय त्रुटियों का संचय रुकता है और त्रुटियाँ पूरे क्षेत्र में नियंत्रित रहती हैं।",
+    "en": "Working from whole to part localizes minor errors and prevents them from accumulating across the survey."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक 30 m मीटरी जरीब से किसी रेखा की मापी गई लंबाई 450 m प्राप्त हुई। बाद में जाँच करने पर पाया गया कि जरीब 0.10 m अधिक लंबी थी। उस रेखा की वास्तविक लंबाई कितनी होगी?",
+    "en": "A line measured with a 30 m metric chain was found to be 450 m long. Upon checking, the chain was found to be 0.10 m too long. What is the true length of the line?"
+   },
+   "o": {
+    "hi": [
+     "451.50 m",
+     "448.50 m",
+     "450.10 m",
+     "453.00 m"
+    ],
+    "en": [
+     "451.50 m",
+     "448.50 m",
+     "450.10 m",
+     "453.00 m"
+    ]
+   },
+   "sol": {
+    "hi": "वास्तविक लंबाई = (गलत जरीब लंबाई / सही जरीब लंबाई) × मापी गई लंबाई = (30.10 / 30) × 450 = 30.10 × 15 = 451.50 m। चूँकि जरीब लंबी थी, इसलिए वास्तविक दूरी मापी गई दूरी से अधिक होगी।",
+    "en": "True length = (L'/L) × Measured length = (30.10 / 30) × 450 = 30.10 × 15 = 451.50 m. Because the chain was too long, true length exceeds measured length."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "तलेक्षण में 2 किमी की क्षैतिज दूरी के लिए वक्रता और अपवर्तन का संयुक्त संशोधन (लगभग) कितना होगा?",
+    "en": "What is the approximate combined correction for curvature and refraction in levelling for a horizontal distance of 2 km?"
+   },
+   "o": {
+    "hi": [
+     "0.067 मी",
+     "0.269 मी",
+     "0.538 मी",
+     "0.135 मी"
+    ],
+    "en": [
+     "0.067 m",
+     "0.269 m",
+     "0.538 m",
+     "0.135 m"
+    ]
+   },
+   "sol": {
+    "hi": "संयुक्त संशोधन सूत्र: C = 0.0673 × d² (जहाँ d किमी में है)। d = 2 रखने पर C = 0.0673 × 4 = 0.269 मीटर (ऋणात्मक)।",
+    "en": "Combined correction C = 0.0673 × d² (d in km). For d = 2 km, C = 0.0673 × 4 = 0.269 m (subtractive)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "यदि किसी रेखा का वास्तविक दिक्मान 45° और चुंबकीय दिक्मान 48° हो, तो उस स्थान पर चुंबकीय दिक्पात (डिक्लिनेशन) क्या है?",
+    "en": "If the true bearing of a line is 45° and its magnetic bearing is 48°, what is the magnetic declination at that place?"
+   },
+   "o": {
+    "hi": [
+     "3° पूर्व",
+     "4.5° पूर्व",
+     "4.5° पश्चिम",
+     "3° पश्चिम"
+    ],
+    "en": [
+     "3° East",
+     "4.5° East",
+     "4.5° West",
+     "3° West"
+    ]
+   },
+   "sol": {
+    "hi": "वास्तविक दिक्मान = चुंबकीय दिक्मान ± दिक्पात। 45° = 48° − 3°, अतः चुंबकीय उत्तर वास्तविक उत्तर से 3° पश्चिम में है।",
+    "en": "True Bearing = Magnetic Bearing + Declination ⇒ Declination = 45° − 48° = −3°, which means 3° West."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "मानचित्र पर अत्यंत पास-पास बनी समोच्च रेखाएँ (कंटूर लाइन्स) किस प्रकार की स्थलाकृति को दर्शाती हैं?",
+    "en": "Closely spaced contour lines on a topographic map indicate which type of terrain?"
+   },
+   "o": {
+    "hi": [
+     "तीव्र ढाल",
+     "समतल मैदान",
+     "हल्का ढाल",
+     "तालाब या झील"
+    ],
+    "en": [
+     "Steep slope",
+     "Flat plain",
+     "Gentle slope",
+     "Pond or lake"
+    ]
+   },
+   "sol": {
+    "hi": "जब कम क्षैतिज दूरी में ऊँचाई तेजी से बदलती है तो समोच्च रेखाएँ एक-दूसरे के बहुत पास खींची जाती हैं, जो तीव्र ढाल का संकेत है।",
+    "en": "Rapid change in elevation over a short horizontal distance causes contours to lie close together, indicating a steep slope."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "'एलिडेड' (दर्शी पटल) किस सर्वेक्षण विधि का एक अनिवार्य उपकरण है?",
+    "en": "The alidade is an essential instrument used in which type of survey?"
+   },
+   "o": {
+    "hi": [
+     "थियोडोलाइट सर्वेक्षण",
+     "दिक्सूचक सर्वेक्षण",
+     "प्लेन टेबल सर्वेक्षण",
+     "हाइड्रोग्राफिक सर्वेक्षण"
+    ],
+    "en": [
+     "Theodolite surveying",
+     "Compass surveying",
+     "Plane table surveying",
+     "Hydrographic surveying"
+    ]
+   },
+   "sol": {
+    "hi": "प्लेन टेबल सर्वेक्षण में वस्तु की ओर दृष्टि डालकर उसी दिशा में कागज पर किरण खींचने के लिए एलिडेड का उपयोग किया जाता है।",
+    "en": "In plane table surveying, an alidade is used to sight targets and draw rays along the line of sight directly onto the sheet."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "जरीब सर्वेक्षण में सर्वेक्षण कार्य की शुद्धता जाँचने के लिए मुख्य रेखाओं को जोड़ने वाली रेखा क्या कहलाती है?",
+    "en": "In chain surveying, what is a line joining two points on the main survey lines to verify accuracy called?"
+   },
+   "o": {
+    "hi": [
+     "ऑफसेट रेखा",
+     "चेक लाइन (जाँच रेखा)",
+     "बेस लाइन",
+     "कंटूर रेखा"
+    ],
+    "en": [
+     "Offset line",
+     "Check line",
+     "Base line",
+     "Contour line"
+    ]
+   },
+   "sol": {
+    "hi": "चेक लाइन (प्रूफ लाइन) का उपयोग त्रिभुजों के नाप और आरेखण की शुद्धता सत्यापित करने के लिए किया जाता है।",
+    "en": "A check line (proof line) is measured in the field and plotted on the plan to verify the accuracy of the framework."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "किसी लेवल उपकरण में बबल ट्यूब की संवेदनशीलता (सेंसिटिविटी) तब बढ़ती है जब:",
+    "en": "The sensitivity of a bubble tube in a levelling instrument increases when:"
+   },
+   "o": {
+    "hi": [
+     "ट्यूब की आंतरिक वक्रता त्रिज्या कम हो जाती है",
+     "द्रव की श्यानता बढ़ जाती है",
+     "ट्यूब की लंबाई कम हो जाती है",
+     "ट्यूब की आंतरिक वक्रता त्रिज्या बढ़ जाती है"
+    ],
+    "en": [
+     "Internal radius of curvature decreases",
+     "Viscosity of the liquid increases",
+     "Length of the tube decreases",
+     "Internal radius of curvature increases"
+    ]
+   },
+   "sol": {
+    "hi": "अधिक आंतरिक वक्रता त्रिज्या वाली बबल ट्यूब में छोटे से झुकाव पर भी बुलबुला अधिक दूरी तक खिसकता है, अतः उसकी संवेदनशीलता बढ़ जाती है।",
+    "en": "A larger internal radius of curvature causes the bubble to move farther for a given tilt, increasing sensitivity."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "5 भुजाओं वाले एक बंद माला रेखा (पेंटागोनल क्लोज्ड ट्रैवर्स) के सभी अंतः कोणों का सैद्धांतिक योग कितना होगा?",
+    "en": "What is the theoretical sum of all interior angles of a closed pentagonal traverse (5 sides)?"
+   },
+   "o": {
+    "hi": [
+     "540°",
+     "360°",
+     "720°",
+     "450°"
+    ],
+    "en": [
+     "540°",
+     "360°",
+     "720°",
+     "450°"
+    ]
+   },
+   "sol": {
+    "hi": "सूत्र: अंतः कोणों का योग = (2n − 4) × 90°। n = 5 रखने पर (10 − 4) × 90° = 6 × 90° = 540°।",
+    "en": "Sum of interior angles = (2n − 4) × 90°. For n = 5, (10 − 4) × 90° = 540°."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "एक असंपीड्य समदैशिक प्रत्यास्थ पदार्थ के लिए प्वॉसों अनुपात (μ) का सैद्धांतिक मान कितना होता है?",
+    "en": "What is the theoretical value of Poisson's ratio (μ) for an incompressible isotropic elastic material?"
+   },
+   "o": {
+    "hi": [
+     "0.0",
+     "0.25",
+     "0.5",
+     "1.0"
+    ],
+    "en": [
+     "0.0",
+     "0.25",
+     "0.5",
+     "1.0"
+    ]
+   },
+   "sol": {
+    "hi": "असंपीड्य पदार्थ में आयतन परिवर्तन शून्य होता है, इसलिए 1 − 2μ = 0 ⇒ μ = 0.5 (जैसे रबर के लगभग)।",
+    "en": "For an incompressible material, volumetric strain is zero, so 1 − 2μ = 0, giving μ = 0.5."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "एक सोपानित इस्पात छड़ के दो भाग हैं: प्रथम भाग की लंबाई 1.2 m और क्षेत्रफल 400 mm², तथा द्वितीय भाग की लंबाई 0.8 m और क्षेत्रफल 200 mm² है। यदि छड़ पर 60 kN का अक्षीय तनन बल लगाया जाए और E = 200 GPa हो, तो छड़ का कुल दीर्घीकरण कितना होगा?",
+    "en": "A stepped steel bar consists of two segments: Segment 1 of length 1.2 m and area 400 mm², and Segment 2 of length 0.8 m and area 200 mm². If it carries an axial tensile load of 60 kN and E = 200 GPa, what is the total elongation of the bar?"
+   },
+   "o": {
+    "hi": [
+     "1.5 mm",
+     "1.8 mm",
+     "2.4 mm",
+     "2.1 mm"
+    ],
+    "en": [
+     "1.5 mm",
+     "1.8 mm",
+     "2.4 mm",
+     "2.1 mm"
+    ]
+   },
+   "sol": {
+    "hi": "P = 60,000 N, E = 2×10⁵ N/mm²। ΔL₁ = (60,000 × 1200)/(400 × 2×10⁵) = 0.9 mm। ΔL₂ = (60,000 × 800)/(200 × 2×10⁵) = 1.2 mm। कुल दीर्घीकरण ΔL = 0.9 + 1.2 = 2.1 mm।",
+    "en": "With P = 60,000 N and E = 2×10⁵ N/mm²: ΔL₁ = (60,000 × 1200)/(400 × 2×10⁵) = 0.9 mm; ΔL₂ = (60,000 × 800)/(200 × 2×10⁵) = 1.2 mm. Total elongation = 0.9 + 1.2 = 2.1 mm."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "L विस्तृति (स्पैन) वाली एक सरल आलंबित धरन (सिंपली सपोर्टेड बीम) के केंद्र पर W बिंदु भार लगने पर अधिकतम बंकन आघूर्ण कितना होगा?",
+    "en": "What is the maximum bending moment in a simply supported beam of span L carrying a central point load W?"
+   },
+   "o": {
+    "hi": [
+     "WL/2",
+     "WL/8",
+     "WL/6",
+     "WL/4"
+    ],
+    "en": [
+     "WL/2",
+     "WL/8",
+     "WL/6",
+     "WL/4"
+    ]
+   },
+   "sol": {
+    "hi": "प्रत्येक आलंबन पर प्रतिक्रिया W/2 होती है। केंद्र (L/2) पर अधिकतम बंकन आघूर्ण = (W/2) × (L/2) = WL/4।",
+    "en": "Each support reaction is W/2. At mid-span (L/2), maximum bending moment = (W/2) × (L/2) = WL/4."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "6 m विस्तार वाली एक सरल आलंबित धरन पर पूरे विस्तार में 10 kN/m का एकसमान वितरित भार तथा मध्य विस्तार पर 40 kN का बिंदु भार लगा है। धरन में अधिकतम बंकन आघूर्ण का मान कितना होगा?",
+    "en": "A simply supported beam of span 6 m carries a uniformly distributed load of 10 kN/m over the entire span along with a central point load of 40 kN. What is the maximum bending moment in the beam?"
+   },
+   "o": {
+    "hi": [
+     "90 kN·m",
+     "105 kN·m",
+     "120 kN·m",
+     "85 kN·m"
+    ],
+    "en": [
+     "90 kN·m",
+     "105 kN·m",
+     "120 kN·m",
+     "85 kN·m"
+    ]
+   },
+   "sol": {
+    "hi": "दोनों भार सममित होने के कारण अधिकतम बंकन आघूर्ण मध्य बिंदु पर होगा: M_max = wL²/8 + WL/4 = (10 × 6²)/8 + (40 × 6)/4 = 45 + 60 = 105 kN·m।",
+    "en": "By symmetry, the maximum bending moment occurs at midspan: M_max = wL²/8 + WL/4 = (10 × 36)/8 + (40 × 6)/4 = 45 + 60 = 105 kN·m."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "L लंबाई वाली कैंटीलीवर धरन के मुक्त सिरे पर W बिंदु भार लगने से अधिकतम विक्षेप (डिफ्लेक्शन) कितना होगा?",
+    "en": "What is the maximum deflection at the free end of a cantilever beam of length L carrying a point load W at the free end?"
+   },
+   "o": {
+    "hi": [
+     "WL³/(8EI)",
+     "WL³/(48EI)",
+     "WL³/(3EI)",
+     "WL²/(2EI)"
+    ],
+    "en": [
+     "WL³/(8EI)",
+     "WL³/(48EI)",
+     "WL³/(3EI)",
+     "WL²/(2EI)"
+    ]
+   },
+   "sol": {
+    "hi": "एकसमान EI वाले कैंटीलीवर बीम के मुक्त सिरे पर बिंदु भार W लगने से अधिकतम विक्षेप WL³/(3EI) और ढलान WL²/(2EI) होता है।",
+    "en": "For a prismatic cantilever beam under a tip load W, the free-end deflection is WL³/(3EI) and slope is WL²/(2EI)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "एक ही सामग्री और समान क्रॉस-सेक्शन क्षेत्रफल वाले दो स्तंभों में से एक के दोनों सिरे आबद्ध हैं तथा दूसरे का एक सिरा आबद्ध और दूसरा मुक्त है। यूलर के सूत्र के अनुसार आबद्ध-आबद्ध स्तंभ का क्रांतिक व्याकुंचन भार आबद्ध-मुक्त स्तंभ के क्रांतिक भार का कितना गुना होगा?",
+    "en": "Two identical columns of length L have the same material and cross-section: Column 1 is fixed at both ends, and Column 2 is fixed at one end and free at the other. According to Euler's formula, the critical buckling load of Column 1 is how many times that of Column 2?"
+   },
+   "o": {
+    "hi": [
+     "4 गुना",
+     "8 गुना",
+     "16 गुना",
+     "2 गुना"
+    ],
+    "en": [
+     "4 times",
+     "8 times",
+     "16 times",
+     "2 times"
+    ]
+   },
+   "sol": {
+    "hi": "दोनों सिरे आबद्ध होने पर प्रभावी लंबाई L_e1 = L/2 तथा आबद्ध-मुक्त होने पर L_e2 = 2L होती है। चूँकि P_cr ∝ 1/L_e², अतः अनुपात P₁/P₂ = (2L / (L/2))² = 4² = 16 गुना।",
+    "en": "Effective lengths are L_e1 = L/2 (both fixed) and L_e2 = 2L (fixed-free). Since Euler load P_cr ∝ 1/L_e², the ratio P₁/P₂ = (2L / (L/2))² = 4² = 16."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "किसी धरन में 'पॉइंट ऑफ कॉन्ट्राफ्लेक्चर' (वक्रता परिवर्तन बिंदु) वह बिंदु होता है जहाँ:",
+    "en": "In a beam, a 'point of contraflexure' is the section where:"
+   },
+   "o": {
+    "hi": [
+     "अपरूपण बल अधिकतम होता है",
+     "विक्षेप शून्य होता है",
+     "ढलान अधिकतम होता है",
+     "बंकन आघूर्ण अपना चिह्न बदलता है"
+    ],
+    "en": [
+     "Shear force is maximum",
+     "Deflection is zero",
+     "Slope is maximum",
+     "Bending moment changes sign"
+    ]
+   },
+   "sol": {
+    "hi": "जहाँ बंकन आघूर्ण धनात्मक से ऋणात्मक (या विपरीत) चिह्न में बदलता है और शून्य से गुजरता है, उसे पॉइंट ऑफ कॉन्ट्राफ्लेक्चर कहते हैं।",
+    "en": "The point of contraflexure is where the bending moment passes through zero and reverses its sign (sagging to hogging or vice versa)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "किसी प्रतिबलित बिंदु पर अभिलंब प्रतिबल σₓ = 100 MPa (तनन), σᵧ = 20 MPa (तनन) तथा अपरूपण प्रतिबल τₓᵧ = 30 MPa है। उस बिंदु पर अधिकतम मुख्य प्रतिबल तथा अधिकतम अंतःतलीय अपरूपण प्रतिबल क्रमशः कितने होंगे?",
+    "en": "At a point in a stressed body, σₓ = 100 MPa (tensile), σᵧ = 20 MPa (tensile), and τₓᵧ = 30 MPa. What are the maximum principal stress and maximum in-plane shear stress respectively?"
+   },
+   "o": {
+    "hi": [
+     "110 MPa और 50 MPa",
+     "120 MPa और 40 MPa",
+     "110 MPa और 40 MPa",
+     "100 MPa और 50 MPa"
+    ],
+    "en": [
+     "110 MPa and 50 MPa",
+     "120 MPa and 40 MPa",
+     "110 MPa and 40 MPa",
+     "100 MPa and 50 MPa"
+    ]
+   },
+   "sol": {
+    "hi": "औसत प्रतिबल = (100 + 20)/2 = 60 MPa। मोहर वृत्त की त्रिज्या τ_max = √[((100 − 20)/2)² + 30²] = √(40² + 30²) = 50 MPa। अतः अधिकतम मुख्य प्रतिबल σ₁ = 60 + 50 = 110 MPa।",
+    "en": "Average stress = (100 + 20)/2 = 60 MPa. Mohr's circle radius τ_max = √[((100 − 20)/2)² + 30²] = √(40² + 30²) = 50 MPa. Thus maximum principal stress σ₁ = 60 + 50 = 110 MPa."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "यूलर सिद्धांत के अनुसार यदि एक स्तंभ के दोनों सिरे आबद्ध (फिक्स्ड) हों, तो उसकी प्रभावी लंबाई (L_e) वास्तविक लंबाई (L) की कितनी होगी?",
+    "en": "According to Euler's buckling theory, what is the effective length (L_e) of a column with both ends fixed?"
+   },
+   "o": {
+    "hi": [
+     "2L",
+     "L",
+     "L/2",
+     "L/√2"
+    ],
+    "en": [
+     "2L",
+     "L",
+     "L/2",
+     "L/√2"
+    ]
+   },
+   "sol": {
+    "hi": "यूलर के सैद्धांतिक सिद्धांत में दोनों सिरे फिक्स्ड होने पर L_e = L/2, एक फिक्स्ड व एक हिंज्ड होने पर L/√2 और दोनों हिंज्ड होने पर L होती है।",
+    "en": "Theoretically in Euler's theory, L_e = L/2 when both ends are fixed, L/√2 for one fixed–one hinged, and L for both hinged."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "d व्यास वाले एक ठोस वृत्ताकार शाफ्ट का ध्रुवीय जड़त्व आघूर्ण (पोलर मोमेंट ऑफ इनर्शिया J) क्या होता है?",
+    "en": "What is the polar moment of inertia (J) of a solid circular shaft of diameter d?"
+   },
+   "o": {
+    "hi": [
+     "πd⁴/64",
+     "πd⁴/32",
+     "πd³/16",
+     "πd⁴/16"
+    ],
+    "en": [
+     "πd⁴/64",
+     "πd⁴/32",
+     "πd³/16",
+     "πd⁴/16"
+    ]
+   },
+   "sol": {
+    "hi": "ध्रुवीय जड़त्व आघूर्ण J = I_xx + I_yy = (πd⁴/64) + (πd⁴/64) = πd⁴/32 होता है।",
+    "en": "Polar moment of inertia J = I_xx + I_yy = (πd⁴/64) + (πd⁴/64) = πd⁴/32."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "समतल प्रतिबल स्थिति में वह तल जिस पर अपरूपण प्रतिबल शून्य होता है, क्या कहलाता है?",
+    "en": "In a state of plane stress, a plane on which shear stress is zero is called a:"
+   },
+   "o": {
+    "hi": [
+     "अधिकतम अपरूपण तल",
+     "उदासीन तल",
+     "अनुप्रस्थ तल",
+     "मुख्य तल (प्रिंसिपल प्लेन)"
+    ],
+    "en": [
+     "Plane of maximum shear",
+     "Neutral plane",
+     "Transverse plane",
+     "Principal plane"
+    ]
+   },
+   "sol": {
+    "hi": "मुख्य तल (प्रिंसिपल प्लेन) पर कोई अपरूपण प्रतिबल नहीं होता और उस पर लगने वाला अभिलंब प्रतिबल मुख्य प्रतिबल कहलाता है।",
+    "en": "A principal plane carries zero shear stress, and the normal stresses acting on it are the principal stresses."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक सिरे पर आबद्ध और दूसरे सिरे पर रोलर आलंबित (प्रॉप्ड कैंटीलीवर) समतलीय धरन की स्थैतिक अनिर्धार्यता की कोटि कितनी होती है?",
+    "en": "What is the degree of static indeterminacy of a 2D propped cantilever beam (fixed at one end, roller at the other) under general loading?"
+   },
+   "o": {
+    "hi": [
+     "1",
+     "0",
+     "2",
+     "3"
+    ],
+    "en": [
+     "1",
+     "0",
+     "2",
+     "3"
+    ]
+   },
+   "sol": {
+    "hi": "कुल अज्ञात प्रतिक्रियाएँ = 3 (फिक्स्ड सिरे पर) + 1 (रोलर पर) = 4। समतलीय संतुलन समीकरण = 3। अतः अनिर्धार्यता = 4 − 3 = 1।",
+    "en": "Total unknown reactions = 3 (fixed) + 1 (roller) = 4. Planar equilibrium equations = 3. Static indeterminacy = 4 − 3 = 1."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "समान सामर्थ्य वाली धरन (बीम ऑफ यूनिफॉर्म स्ट्रेंथ) की प्रमुख विशेषता क्या होती है?",
+    "en": "What is the defining feature of a beam of uniform strength?"
+   },
+   "o": {
+    "hi": [
+     "पूरी लंबाई में जड़त्व आघूर्ण समान रहता है",
+     "पूरी लंबाई में विक्षेप समान रहता है",
+     "प्रत्येक अनुप्रस्थ काट पर अधिकतम बंकन प्रतिबल समान रहता है",
+     "पूरी लंबाई में अपरूपण बल शून्य रहता है"
+    ],
+    "en": [
+     "Moment of inertia is constant throughout",
+     "Deflection is uniform throughout",
+     "Maximum bending stress is the same at every cross-section",
+     "Shear force is zero along the entire span"
+    ]
+   },
+   "sol": {
+    "hi": "ऐसी धरन में बंकन आघूर्ण के अनुसार खंड का परिच्छेद मापांक बदला जाता है ताकि हर काट पर अधिकतम बंकन प्रतिबल सुरक्षित सीमा के बराबर रहे।",
+    "en": "The section modulus varies along the span to match the bending moment so that extreme bending stress stays constant at every section."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "शुद्ध मरोड़ के अंतर्गत एक वृत्ताकार शाफ्ट में अपरूपण प्रतिबल (τ) किस प्रकार वितरित होता है?",
+    "en": "Under pure torsion, how does the shear stress (τ) vary across the radius of a solid circular shaft?"
+   },
+   "o": {
+    "hi": [
+     "संपूर्ण काट में एकसमान",
+     "केंद्र पर शून्य और सतह पर अधिकतम (रैखिक रूप से)",
+     "केंद्र पर अधिकतम और सतह पर शून्य",
+     "परवलयाकार रूप से"
+    ],
+    "en": [
+     "Uniform across the entire section",
+     "Zero at the centre and maximum at the outer surface (linearly)",
+     "Maximum at the centre and zero at the surface",
+     "Parabolically across the radius"
+    ]
+   },
+   "sol": {
+    "hi": "मरोड़ समीकरण τ/r = T/J के अनुसार अपरूपण प्रतिबल त्रिज्या r के सीधे समानुपाती होता है, अतः केंद्र पर शून्य और बाहरी सतह पर अधिकतम होता है।",
+    "en": "From τ/r = T/J, shear stress varies linearly with radius r, being zero at the axis and maximum at the outer edge."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "IS 456:2000 के सीमा अवस्था अभिकल्पन के अनुसार M20 कंक्रीट और Fe415 इस्पात से बने एक एकल प्रबलित आयताकार धरन (चौड़ाई b = 250 mm, प्रभावी गहराई d = 500 mm) की सीमित प्रतिरोध आघूर्ण क्षमता कितनी होगी?",
+    "en": "As per IS 456:2000 limit state method, what is the limiting moment of resistance of a singly reinforced rectangular beam of width b = 250 mm and effective depth d = 500 mm using M20 concrete and Fe415 steel?"
+   },
+   "o": {
+    "hi": [
+     "152.5 kN·m",
+     "166.3 kN·m",
+     "186.2 kN·m",
+     "172.5 kN·m"
+    ],
+    "en": [
+     "152.5 kN·m",
+     "166.3 kN·m",
+     "186.2 kN·m",
+     "172.5 kN·m"
+    ]
+   },
+   "sol": {
+    "hi": "Fe415 इस्पात के लिए M_u,lim = 0.138 × f_ck × b × d² = 0.138 × 20 × 250 × 500² N·mm = 172,500,000 N·mm = 172.5 kN·m।",
+    "en": "For Fe415 steel, M_u,lim = 0.138 f_ck b d² = 0.138 × 20 × 250 × 500² = 172,500,000 N·mm = 172.5 kN·m."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "IS 800:2007 के अनुसार इस्पात संरचनाओं में अधिकतम अनुमेय तनुता अनुपात के संदर्भ में निम्नलिखित युग्मों पर विचार कीजिए:\n1. मृत और अधिरोपित भारों को वहन करने वाला संपीडन सदस्य — 180\n2. केवल पवन या भूकंप बलों से प्रत्यावर्ती प्रतिबल सहने वाला संपीडन सदस्य — 250\n3. केवल तनन सदस्य जिसकी लंबाई में पूर्व-प्रतिबलन नहीं है — 400\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+    "en": "Consider the following pairs regarding maximum permissible effective slenderness ratios for steel members as per IS 800:2007:\n1. A member carrying compressive loads resulting from dead and imposed loads — 180\n2. A compression member subject to reversal of stress due solely to wind or seismic forces — 250\n3. A member always under tension (other than pre-tensioned members) — 400\nWhich of the pairs given above are correctly matched?"
+   },
+   "o": {
+    "hi": [
+     "केवल 1 और 2",
+     "1, 2 और 3",
+     "केवल 1 और 3",
+     "केवल 2 और 3"
+    ],
+    "en": [
+     "1 and 2 only",
+     "1, 2 and 3",
+     "1 and 3 only",
+     "2 and 3 only"
+    ]
+   },
+   "sol": {
+    "hi": "IS 800:2007 की तालिका 3 के अनुसार मृत एवं अधिरोपित भार वाले संपीडन सदस्य की सीमा 180, केवल पवन/भूकंप से भार वाले संपीडन सदस्य की सीमा 250 और हमेशा तनन में रहने वाले सदस्य (पूर्व-तनित को छोड़कर) की सीमा 400 होती है।",
+    "en": "Per Table 3 of IS 800:2007, maximum slenderness ratio is 180 for compression members under dead/imposed loads, 250 under wind/seismic loads, and 400 for members always in tension."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "IS 456:2000 के सूत्र Ec = 5000√fck के अनुसार M25 ग्रेड कंक्रीट का अल्पकालिक प्रत्यास्थता मापांक कितना होगा?",
+    "en": "Using the IS 456:2000 formula Ec = 5000√fck, what is the short-term static modulus of elasticity of M25 concrete?"
+   },
+   "o": {
+    "hi": [
+     "20000 MPa",
+     "22360 MPa",
+     "28000 MPa",
+     "25000 MPa"
+    ],
+    "en": [
+     "20000 MPa",
+     "22360 MPa",
+     "28000 MPa",
+     "25000 MPa"
+    ]
+   },
+   "sol": {
+    "hi": "M25 के लिए fck = 25 MPa है। अतः Ec = 5000 × √25 = 5000 × 5 = 25000 MPa।",
+    "en": "For M25 concrete, fck = 25 MPa. Therefore, Ec = 5000 × √25 = 5000 × 5 = 25000 MPa."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "IS 456:2000 के अनुसार सामान्य स्थिति में एक प्रबलित कंक्रीट स्तंभ (कॉलम) के लिए न्यूनतम नाममात्र आवरण (नॉमिनल कवर) कितना होता है?",
+    "en": "As per IS 456:2000, what is the minimum nominal cover required for an RCC column under ordinary conditions?"
+   },
+   "o": {
+    "hi": [
+     "20 मिमी",
+     "40 मिमी",
+     "25 मिमी",
+     "50 मिमी"
+    ],
+    "en": [
+     "20 mm",
+     "40 mm",
+     "25 mm",
+     "50 mm"
+    ]
+   },
+   "sol": {
+    "hi": "IS 456:2000 के अनुसार सामान्यतः कॉलम के लिए 40 मिमी (12 मिमी या छोटे छड़ व्यास पर 25 मिमी), बीम के लिए 25 मिमी और स्लैब के लिए 20 मिमी कवर लिया जाता है।",
+    "en": "IS 456:2000 specifies 40 mm minimum nominal cover for columns (25 mm permitted for bars ≤12 mm), 25 mm for beams, and 20 mm for slabs."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "IS 456:2000 के अनुसार Fe 415 इस्पात प्रयुक्त संतुलित खंड के लिए उदासीन अक्ष की अधिकतम गहराई का अनुपात (xu,max / d) कितना होता है?",
+    "en": "In limit state design as per IS 456:2000, what is the limiting neutral axis depth ratio (xu,max / d) for Fe 415 steel?"
+   },
+   "o": {
+    "hi": [
+     "0.48",
+     "0.53",
+     "0.46",
+     "0.42"
+    ],
+    "en": [
+     "0.48",
+     "0.53",
+     "0.46",
+     "0.42"
+    ]
+   },
+   "sol": {
+    "hi": "IS 456:2000 में xu,max/d का मान Fe 250 के लिए 0.53, Fe 415 के लिए 0.48 और Fe 500 के लिए 0.46 निर्धारित है।",
+    "en": "Per IS 456:2000, xu,max/d is 0.53 for Fe 250, 0.48 for Fe 415, and 0.46 for Fe 500."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "IS 456:2000 के अनुसार RCC स्तंभ में न्यूनतम अनुदैर्ध्य प्रबलन (लॉन्गीट्यूडिनल स्टील) सकल क्षेत्रफल का कितना प्रतिशत होना चाहिए?",
+    "en": "According to IS 456:2000, what is the minimum percentage of longitudinal reinforcement in an RCC column based on gross cross-sectional area?"
+   },
+   "o": {
+    "hi": [
+     "0.12%",
+     "0.5%",
+     "0.8%",
+     "1.5%"
+    ],
+    "en": [
+     "0.12%",
+     "0.5%",
+     "0.8%",
+     "1.5%"
+    ]
+   },
+   "sol": {
+    "hi": "कॉलम के सकल अनुप्रस्थ क्षेत्रफल का न्यूनतम 0.8% और अधिकतम 6% (लैप न होने पर) अनुदैर्ध्य इस्पात प्रदान किया जाना अनिवार्य है।",
+    "en": "IS 456:2000 mandates longitudinal steel in columns between 0.8% (minimum) and 6% (maximum) of the gross cross-sectional area."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "अति-प्रबलित (ओवर-रीइंफोर्स्ड) RCC धरन खंड में विफलता किस प्रकार होती है?",
+    "en": "How does failure initiate in an over-reinforced RCC beam section?"
+   },
+   "o": {
+    "hi": [
+     "इस्पात में क्रमिक लचीली खिंचाव से",
+     "उचित चेतावनी के साथ तन्य विफलता",
+     "आधार से फिसलन के कारण",
+     "इस्पात के पराभव से पहले कंक्रीट के अचानक कुचलने से"
+    ],
+    "en": [
+     "Gradual ductile elongation of steel",
+     "Ductile failure with ample warning",
+     "Slipping off the support",
+     "Sudden crushing of concrete before steel yields"
+    ]
+   },
+   "sol": {
+    "hi": "अति-प्रबलित खंड में कंक्रीट अपनी चरम विकृति (0.0035) तक पहले पहुँच जाता है और बिना पूर्व चेतावनी के भंगुर रूप से कुचलकर विफल हो जाता है।",
+    "en": "In an over-reinforced section, concrete reaches its ultimate compressive strain before steel yields, causing sudden brittle failure."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "IS 456:2000 के अनुसार एकल-दिशा स्लैब और धरन में मुख्य तनन प्रबलन की अधिकतम केंद्र-से-केंद्र अंतराल सीमा के संदर्भ में निम्नलिखित में से कौन-सा विकल्प सही है?",
+    "en": "According to IS 456:2000, what is the maximum permissible centre-to-centre spacing of main tensile reinforcement bars in a solid reinforced concrete slab?"
+   },
+   "o": {
+    "hi": [
+     "2d या 250 mm, जो भी कम हो",
+     "3d या 450 mm, जो भी कम हो",
+     "3d या 300 mm, जो भी कम हो",
+     "5d या 450 mm, जो भी कम हो"
+    ],
+    "en": [
+     "2d or 250 mm, whichever is smaller",
+     "3d or 450 mm, whichever is smaller",
+     "3d or 300 mm, whichever is smaller",
+     "5d or 450 mm, whichever is smaller"
+    ]
+   },
+   "sol": {
+    "hi": "IS 456:2000 के खंड 26.3.3 के अनुसार स्लैब में मुख्य प्रबलन की अधिकतम दूरी प्रभावी गहराई के तीन गुना (3d) या 300 mm, जो भी कम हो, से अधिक नहीं होनी चाहिए। वितरण छड़ों के लिए यह सीमा 5d या 450 mm होती है।",
+    "en": "Per Clause 26.3.3 of IS 456:2000, main bars in slabs shall not be spaced farther than 3d or 300 mm, whichever is smaller. For distribution/secondary bars, the limit is 5d or 450 mm."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "IS 800:2007 के अनुसार बोल्ट जोड़ में केंद्र-से-केंद्र न्यूनतम पिच बोल्ट के नाममात्र व्यास (d) की कितनी होनी चाहिए?",
+    "en": "According to IS 800:2007, what is the minimum centre-to-centre pitch of bolts in terms of nominal bolt diameter (d)?"
+   },
+   "o": {
+    "hi": [
+     "2.5d",
+     "1.5d",
+     "3.0d",
+     "4.0d"
+    ],
+    "en": [
+     "2.5d",
+     "1.5d",
+     "3.0d",
+     "4.0d"
+    ]
+   },
+   "sol": {
+    "hi": "IS 800:2007 के खंड 10.2.2 के अनुसार दो समीपवर्ती बोल्ट या रिवेट छिद्रों के केंद्रों के बीच न्यूनतम दूरी 2.5d होनी चाहिए।",
+    "en": "Per Clause 10.2.2 of IS 800:2007, the minimum spacing (pitch) between centres of fasteners is 2.5 times the nominal diameter."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "IS 800:2007 के अनुसार यदि कोई इस्पात संपीडन अवयव दोनों सिरों पर स्थिति में प्रभावी ढंग से जकड़ा हो और दोनों सिरों पर घूर्णन के विरुद्ध प्रतिरोधित हो, तो उसकी प्रभावी लंबाई कितनी होगी?",
+    "en": "As per IS 800:2007, what is the recommended effective length of a steel compression member effectively held in position and restrained against rotation at both ends?"
+   },
+   "o": {
+    "hi": [
+     "0.50L",
+     "0.80L",
+     "0.65L",
+     "1.00L"
+    ],
+    "en": [
+     "0.50L",
+     "0.80L",
+     "0.65L",
+     "1.00L"
+    ]
+   },
+   "sol": {
+    "hi": "व्यावहारिक इस्पात डिज़ाइन (IS 800:2007, तालिका 11) में दोनों सिरों पर फिक्स्ड स्थिति के लिए प्रभावी लंबाई 0.65L ली जाती है।",
+    "en": "Table 11 of IS 800:2007 recommends a design effective length of 0.65L for compression members fixed at both ends."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "सुघट्य विश्लेषण (प्लास्टिक एनालिसिस) में एक आयताकार इस्पात खंड का आकृति गुणांक (शेप फैक्टर) कितना होता है?",
+    "en": "In plastic analysis, what is the shape factor of a rectangular steel cross-section?"
+   },
+   "o": {
+    "hi": [
+     "1.12",
+     "1.70",
+     "2.00",
+     "1.50"
+    ],
+    "en": [
+     "1.12",
+     "1.70",
+     "2.00",
+     "1.50"
+    ]
+   },
+   "sol": {
+    "hi": "आयताकार खंड के लिए प्लास्टिक मॉड्यूलस Zp = bd²/4 और इलास्टिक मॉड्यूलस Ze = bd²/6 होता है। अतः शेप फैक्टर = Zp/Ze = 1.50।",
+    "en": "For a rectangle, Zp = bd²/4 and Ze = bd²/6. Shape factor = Zp / Ze = 1.50."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "IS 456:2000 के अनुसार एक RCC स्लैब में मुख्य तन्यता छड़ों के बीच अधिकतम क्षैतिज अंतराल कितना अनुमत है?",
+    "en": "As per IS 456:2000, what is the maximum permissible horizontal spacing between main tensile bars in an RCC slab?"
+   },
+   "o": {
+    "hi": [
+     "5d या 450 मिमी (जो कम हो)",
+     "3d या 300 मिमी (जो कम हो)",
+     "2d या 200 मिमी (जो कम हो)",
+     "4d या 400 मिमी (जो कम हो)"
+    ],
+    "en": [
+     "5d or 450 mm (whichever is less)",
+     "3d or 300 mm (whichever is less)",
+     "2d or 200 mm (whichever is less)",
+     "4d or 400 mm (whichever is less)"
+    ]
+   },
+   "sol": {
+    "hi": "दरार नियंत्रण के लिए IS 456:2000 में मुख्य छड़ों का अधिकतम अंतराल 3d या 300 मिमी तथा वितरण छड़ों का 5d या 450 मिमी (जो कम हो) रखा जाता है।",
+    "en": "IS 456:2000 limits main bar spacing in slabs to the lesser of 3d or 300 mm (distribution bars to 5d or 450 mm)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "यदि किसी मृदा नमूने का रिक्तता अनुपात (वॉइड रेशियो e) 0.5 है, तो उसकी सरंध्रता (पोरोसिटी n) क्या होगी?",
+    "en": "If the void ratio (e) of a soil sample is 0.5, what is its porosity (n)?"
+   },
+   "o": {
+    "hi": [
+     "33.3%",
+     "25.0%",
+     "50.0%",
+     "66.7%"
+    ],
+    "en": [
+     "33.3%",
+     "25.0%",
+     "50.0%",
+     "66.7%"
+    ]
+   },
+   "sol": {
+    "hi": "सूत्र: n = e / (1 + e) = 0.5 / (1 + 0.5) = 0.5 / 1.5 = 1/3 ≈ 33.3%।",
+    "en": "Using n = e / (1 + e) = 0.5 / 1.5 = 1/3 ≈ 33.3%."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक नम मृदा प्रतिदर्श का स्थूल इकाई भार 19.8 kN/m³, जलांश 10% और कणों का विशिष्ट गुरुत्व 2.7 है। यदि जल का इकाई भार 10 kN/m³ माना जाए, तो मृदा का शुष्क इकाई भार और रिक्ति अनुपात क्रमशः क्या होंगे?",
+    "en": "A moist soil sample has a bulk unit weight of 19.8 kN/m³, water content of 10%, and specific gravity of solids G = 2.7. Taking γ_w = 10 kN/m³, what are the dry unit weight and void ratio respectively?"
+   },
+   "o": {
+    "hi": [
+     "18.0 kN/m³ और 0.50",
+     "17.8 kN/m³ और 0.52",
+     "18.0 kN/m³ और 0.45",
+     "16.5 kN/m³ और 0.64"
+    ],
+    "en": [
+     "18.0 kN/m³ and 0.50",
+     "17.8 kN/m³ and 0.52",
+     "18.0 kN/m³ and 0.45",
+     "16.5 kN/m³ and 0.64"
+    ]
+   },
+   "sol": {
+    "hi": "शुष्क इकाई भार γ_d = γ / (1 + w) = 19.8 / (1 + 0.10) = 18.0 kN/m³। रिक्ति अनुपात e = (G·γ_w / γ_d) − 1 = (2.7 × 10 / 18.0) − 1 = 1.50 − 1 = 0.50।",
+    "en": "Dry unit weight γ_d = γ / (1 + w) = 19.8 / 1.10 = 18.0 kN/m³. Void ratio e = (G·γ_w / γ_d) − 1 = (27 / 18) − 1 = 0.50."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "यदि किसी मिट्टी की द्रव सीमा (LL) 48% और सुघट्य सीमा (PL) 22% है, तो उसका सुघट्यता सूचकांक (IP) कितना होगा?",
+    "en": "If the liquid limit (LL) of a soil is 48% and its plastic limit (PL) is 22%, what is its plasticity index (IP)?"
+   },
+   "o": {
+    "hi": [
+     "70%",
+     "26%",
+     "24%",
+     "35%"
+    ],
+    "en": [
+     "70%",
+     "26%",
+     "24%",
+     "35%"
+    ]
+   },
+   "sol": {
+    "hi": "सुघट्यता सूचकांक IP = LL − PL = 48% − 22% = 26%।",
+    "en": "Plasticity index IP = LL − PL = 48% − 22% = 26%."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "मोटे दाने वाली पारगम्य मिट्टी (जैसे रेत और बजरी) का पारगम्यता गुणांक (k) प्रयोगशाला में सामान्यतः किस परीक्षण से ज्ञात किया जाता है?",
+    "en": "The coefficient of permeability (k) of coarse-grained soil (such as sand and gravel) is commonly determined in the laboratory using which test?"
+   },
+   "o": {
+    "hi": [
+     "स्थिर शीर्ष पारगम्यतामापी",
+     "पतनशील शीर्ष पारगम्यतामापी",
+     "कंसोलिडोमीटर",
+     "प्रोक्टर कॉम्पैक्शन"
+    ],
+    "en": [
+     "Constant head permeameter",
+     "Falling head permeameter",
+     "Consolidometer",
+     "Proctor compaction test"
+    ]
+   },
+   "sol": {
+    "hi": "अधिक पारगम्यता वाली मोटे दाने की मिट्टी के लिए स्थिर शीर्ष (कॉन्स्टेंट हेड) विधि तथा कम पारगम्यता वाली महीन मिट्टी के लिए पतनशील शीर्ष विधि उपयुक्त होती है।",
+    "en": "The constant head permeameter suits pervious coarse-grained soils, while the falling head method is preferred for fine-grained soils."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "एक स्थिर शीर्ष पारगम्यतामापी में मृदा नमूने की लंबाई 20 cm और अनुप्रस्थ क्षेत्रफल 50 cm² है। यदि 40 cm के स्थिर शीर्ष अंतर के अधीन 100 सेकंड में 300 cm³ जल प्रवाहित होता है, तो मृदा का पारगम्यता गुणांक (k) m/s में कितना होगा?",
+    "en": "In a constant-head permeameter test, a soil specimen is 20 cm long with a cross-sectional area of 50 cm². Under a constant head loss of 40 cm, 300 cm³ of water is collected in 100 seconds. What is the coefficient of permeability (k) in m/s?"
+   },
+   "o": {
+    "hi": [
+     "3.0 × 10⁻³ m/s",
+     "3.0 × 10⁻⁴ m/s",
+     "1.5 × 10⁻⁴ m/s",
+     "6.0 × 10⁻⁴ m/s"
+    ],
+    "en": [
+     "3.0 × 10⁻³ m/s",
+     "3.0 × 10⁻⁴ m/s",
+     "1.5 × 10⁻⁴ m/s",
+     "6.0 × 10⁻⁴ m/s"
+    ]
+   },
+   "sol": {
+    "hi": "प्रवाह दर q = 300 / 100 = 3 cm³/s तथा द्रवचालित ढाल i = h / L = 40 / 20 = 2। डार्सी नियम से k = q / (i·A) = 3 / (2 × 50) = 0.03 cm/s = 3.0 × 10⁻⁴ m/s।",
+    "en": "Discharge rate q = 300 / 100 = 3 cm³/s and hydraulic gradient i = 40 / 20 = 2. By Darcy's law, k = q / (i·A) = 3 / (2 × 50) = 0.03 cm/s = 3.0 × 10⁻⁴ m/s."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "पवन (वायु) द्वारा परिवहित और निक्षेपित की गई मिट्टी को क्या कहा जाता है?",
+    "en": "Soil transported and deposited by wind is termed:"
+   },
+   "o": {
+    "hi": [
+     "जलोढ़ मृदा",
+     "हिमनद मृदा",
+     "समुद्री मृदा",
+     "वायुढ़ (इओलियन) मृदा"
+    ],
+    "en": [
+     "Alluvial soil",
+     "Glacial soil",
+     "Marine soil",
+     "Aeolian soil"
+    ]
+   },
+   "sol": {
+    "hi": "वायु द्वारा उड़ाकर जमा की गई मिट्टी इओलियन मृदा (जैसे लोएस और टिब्बा रेत) कहलाती है, जबकि जल द्वारा जमा मिट्टी जलोढ़ कहलाती है।",
+    "en": "Wind-deposited soils such as loess and dune sand are called aeolian soils; water-deposited soils are alluvial."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "सूची-I (मृदा यांत्रिकी के सिद्धांत/नियम) को सूची-II (मुख्य अनुप्रयोग/अर्थ) से सुमेलित कीजिए:\nA. टरज़ैगी का एक-आयामी संघनन सिद्धांत — 1. ससंजनहीन मृदा में नींव की धारण क्षमता\nB. रैंकिन का मृदा दाब सिद्धांत — 2. प्रतिधारक दीवार पर सक्रिय व निष्क्रिय दाब\nC. कूलम्ब का अपरूपण सामर्थ्य समीकरण — 3. संतृप्त मृत्तिका में समय-निर्भर बैठान\nD. स्केम्पटन का पोर दाब पैरामीटर — 4. असंपीडित एवं असंतृप्त परिस्थितियों में पोर जल दाब परिवर्तन",
+    "en": "Match List-I (Soil mechanics theories) with List-II (Primary application):\nA. Terzaghi's 1D consolidation theory — 1. Bearing capacity of shallow foundations\nB. Rankine's earth pressure theory — 2. Active and passive lateral earth pressures\nC. Mohr-Coulomb failure criterion — 3. Time-dependent settlement of saturated clay\nD. Skempton's pore pressure parameters — 4. Excess pore water pressure change under undrained loading"
+   },
+   "o": {
+    "hi": [
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "en": [
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-2, C-3, D-4"
+    ]
+   },
+   "sol": {
+    "hi": "Terzaghi → समय के साथ निषदन, Rankine → पार्श्व मृदा दाब, Mohr-Coulomb → धारण क्षमता, Skempton → रंध्र जल दाब।",
+    "en": "Terzaghi → time-dependent settlement, Rankine → lateral earth pressure, Mohr-Coulomb → bearing capacity, Skempton → pore pressure."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "रैंकिन सिद्धांत के अनुसार यदि किसी ससंजनहीन मृदा का आंतरिक घर्षण कोण (φ) 30° हो, तो सक्रिय मृदा दाब गुणांक (Ka) कितना होगा?",
+    "en": "According to Rankine's theory, what is the coefficient of active earth pressure (Ka) for a cohesionless soil with an angle of internal friction φ = 30°?"
+   },
+   "o": {
+    "hi": [
+     "1/3",
+     "3",
+     "1/2",
+     "2/3"
+    ],
+    "en": [
+     "1/3",
+     "3",
+     "1/2",
+     "2/3"
+    ]
+   },
+   "sol": {
+    "hi": "सूत्र: Ka = (1 − sin φ) / (1 + sin φ)। φ = 30° के लिए sin 30° = 0.5। अतः Ka = (1 − 0.5)/(1 + 0.5) = 0.5/1.5 = 1/3।",
+    "en": "Ka = (1 − sin 30°) / (1 + sin 30°) = (1 − 0.5) / (1 + 0.5) = 0.5 / 1.5 = 1/3."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "जब किसी मिट्टी का प्राकृतिक जलांश (w) उसकी सुघट्य सीमा (PL) के ठीक बराबर होता है, तो उसका तरलता सूचकांक (लिक्विडिटी इंडेक्स IL) कितना होता है?",
+    "en": "When the natural water content (w) of a soil equals its plastic limit (PL), what is its liquidity index (IL)?"
+   },
+   "o": {
+    "hi": [
+     "1",
+     "0.5",
+     "0",
+     "−1"
+    ],
+    "en": [
+     "1",
+     "0.5",
+     "0",
+     "−1"
+    ]
+   },
+   "sol": {
+    "hi": "सूत्र: IL = (w − PL) / (LL − PL)। जब w = PL हो तो अंश शून्य हो जाता है, अतः IL = 0।",
+    "en": "Since IL = (w − PL) / (LL − PL), substituting w = PL makes the numerator zero, giving IL = 0."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "मृदा में 'क्विक सैंड स्थिति' (चोर बालू की अवस्था) कब उत्पन्न होती है?",
+    "en": "When does the 'quick sand' condition occur in cohesionless soils?"
+   },
+   "o": {
+    "hi": [
+     "जब कुल प्रतिबल शून्य हो जाता है",
+     "जब जल दाब शून्य हो जाता है",
+     "जब रिक्तता अनुपात शून्य हो जाता है",
+     "जब ऊपर की ओर रिसने से प्रभावी प्रतिबल शून्य हो जाता है"
+    ],
+    "en": [
+     "When total stress becomes zero",
+     "When pore water pressure becomes zero",
+     "When void ratio becomes zero",
+     "When upward seepage reduces effective stress to zero"
+    ]
+   },
+   "sol": {
+    "hi": "ऊपर की ओर क्रांतिक जलीय ढाल (ic = (G−1)/(1+e)) पर जल रिसने से प्रभावी प्रतिबल शून्य हो जाता है और रेत अपनी अपरूपण सामर्थ्य खो देती है।",
+    "en": "At the critical hydraulic gradient ic = (G−1)/(1+e), upward seepage balances submerged weight, driving effective stress and shear strength to zero."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "100 m लंबे और 0.1 m व्यास वाले एक क्षैतिज पाइप से घनत्व 1000 kg/m³ तथा गतिक श्यानता 0.1 Pa·s वाला तेल 1.0 m/s के औसत वेग से प्रवाहित हो रहा है। g = 10 m/s² मानते हुए घर्षण के कारण शीर्ष हानि कितनी होगी?",
+    "en": "Oil of density 1000 kg/m³ and dynamic viscosity 0.1 Pa·s flows at a mean velocity of 1.0 m/s through a horizontal pipe of length 100 m and diameter 0.1 m. Taking g = 10 m/s², what is the head loss due to friction?"
+   },
+   "o": {
+    "hi": [
+     "3.2 m",
+     "1.6 m",
+     "6.4 m",
+     "0.8 m"
+    ],
+    "en": [
+     "3.2 m",
+     "1.6 m",
+     "6.4 m",
+     "0.8 m"
+    ]
+   },
+   "sol": {
+    "hi": "रेनॉल्ड्स संख्या Re = ρVD/μ = (1000 × 1.0 × 0.1) / 0.1 = 1000 (< 2000, अतः प्रवाह स्तरीय है)। घर्षण गुणांक f = 64 / Re = 0.064। डार्सी-वाइज़बैक समीकरण से h_f = fLV² / (2gD) = (0.064 × 100 × 1²) / (2 × 10 × 0.1) = 6.4 / 2.0 = 3.2 m।",
+    "en": "Reynolds number Re = ρVD/μ = (1000 × 1.0 × 0.1) / 0.1 = 1000 (< 2000, laminar flow). Darcy friction factor f = 64 / Re = 0.064. Head loss h_f = fLV² / (2gD) = (0.064 × 100 × 1) / (2 × 10 × 0.1) = 3.2 m."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "एक खुले आयताकार चैनल में क्रांतिक प्रवाह की स्थिति में निम्नलिखित कथनों पर विचार कीजिए:\n1. फ्राउड संख्या का मान इकाई (1) होता है।\n2. दी गई प्रवाह दर के लिए विशिष्ट ऊर्जा न्यूनतम होती है।\n3. दी गई विशिष्ट ऊर्जा के लिए प्रवाह दर न्यूनतम होती है।\nकौन-सा/से कथन सही हैं?",
+    "en": "Consider the following statements regarding critical flow in an open rectangular channel:\n1. The Froude number equals unity (1).\n2. Specific energy is minimum for a given discharge.\n3. Discharge is minimum for a given specific energy.\nWhich of the statements given above are correct?"
+   },
+   "o": {
+    "hi": [
+     "केवल 1",
+     "केवल 2 और 3",
+     "1, 2 और 3",
+     "केवल 1 और 2"
+    ],
+    "en": [
+     "1 only",
+     "2 and 3 only",
+     "1, 2 and 3",
+     "1 and 2 only"
+    ]
+   },
+   "sol": {
+    "hi": "क्रांतिक प्रवाह पर फ्राउड संख्या Fr = 1 होती है तथा दी गई प्रवाह दर के लिए विशिष्ट ऊर्जा न्यूनतम होती है। परंतु दी गई विशिष्ट ऊर्जा के लिए प्रवाह दर अधिकतम होती है, न्यूनतम नहीं। अतः कथन 3 गलत है।",
+    "en": "At critical flow, Froude number equals 1 and specific energy is minimum for a given discharge. However, for a fixed specific energy, discharge is maximum rather than minimum, so statement 3 is incorrect."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "एक वृत्ताकार पाइप में प्रवाह के स्तरीय (लैमिनार) होने के लिए रेनोल्ड्स संख्या (Re) का मान सामान्यतः कितना होना चाहिए?",
+    "en": "For fluid flow through a circular pipe to be laminar, the Reynolds number (Re) is normally:"
+   },
+   "o": {
+    "hi": [
+     "4000 से अधिक",
+     "2000 से 4000 के बीच",
+     "2000 से कम",
+     "10000 से अधिक"
+    ],
+    "en": [
+     "Greater than 4000",
+     "Between 2000 and 4000",
+     "Less than 2000",
+     "Greater than 10000"
+    ]
+   },
+   "sol": {
+    "hi": "वृत्ताकार पाइप में Re < 2000 पर प्रवाह स्तरीय (लैमिनार), 2000–4000 के बीच संक्रमणशील और Re > 4000 पर विक्षुब्ध (टर्बुलेंट) माना जाता है।",
+    "en": "In circular pipes, flow is laminar for Re < 2000, transitional between 2000 and 4000, and turbulent for Re > 4000."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "पाइप में घर्षण के कारण शीर्ष हानि ज्ञात करने का डार्सी-वाइस्बाक सूत्र कौन-सा है?",
+    "en": "Which of the following is the Darcy-Weisbach formula for head loss due to friction in a pipe?"
+   },
+   "o": {
+    "hi": [
+     "hf = fLV/(2gD)",
+     "hf = fLV²/(gD²)",
+     "hf = 2fLV²/(gD)",
+     "hf = fLV²/(2gD)"
+    ],
+    "en": [
+     "hf = fLV/(2gD)",
+     "hf = fLV²/(gD²)",
+     "hf = 2fLV²/(gD)",
+     "hf = fLV²/(2gD)"
+    ]
+   },
+   "sol": {
+    "hi": "डार्सी घर्षण गुणांक f का उपयोग करने पर मानक सूत्र hf = fLV²/(2gD) होता है।",
+    "en": "Using the Darcy friction factor f, frictional head loss in a pipe is hf = fLV²/(2gD)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "एक वृत्ताकार पाइप में पूर्ण विकसित स्तरीय (लैमिनार) प्रवाह के लिए औसत वेग और अधिकतम वेग का अनुपात कितना होता है?",
+    "en": "For fully developed laminar flow through a circular pipe, what is the ratio of average velocity to maximum velocity?"
+   },
+   "o": {
+    "hi": [
+     "0.25",
+     "0.50",
+     "0.67",
+     "0.75"
+    ],
+    "en": [
+     "0.25",
+     "0.50",
+     "0.67",
+     "0.75"
+    ]
+   },
+   "sol": {
+    "hi": "परवलयाकार वेग वितरण के कारण पाइप के केंद्र पर अधिकतम वेग औसत वेग का ठीक दोगुना होता है, अतः Vavg / Vmax = 0.50।",
+    "en": "Due to the parabolic velocity profile, maximum centreline velocity is twice the mean velocity, so Vavg / Vmax = 0.50."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "हाइड्रोलिक जम्प के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+    "en": "Which of the following statements is true regarding a hydraulic jump in a horizontal rectangular channel?"
+   },
+   "o": {
+    "hi": [
+     "इसमें प्रवाह उपक्रांतिक से अतिक्रांतिक अवस्था में बदलता है",
+     "इसमें विशिष्ट बल संवेग सिद्धांत के अनुसार स्थिर रहता है जबकि ऊर्जा में हानि होती है",
+     "इसमें विशिष्ट ऊर्जा संवेग की तुलना में अधिक संरक्षित रहती है",
+     "यह केवल तीव्र ढलान वाली नहरों में ही संभव है"
+    ],
+    "en": [
+     "Flow transitions from subcritical to supercritical state",
+     "Specific force remains conserved while mechanical energy is dissipated",
+     "Specific energy is conserved whereas momentum is dissipated",
+     "It can occur only on steep sloping channels"
+    ]
+   },
+   "sol": {
+    "hi": "हाइड्रोलिक जम्प में तीव्र अतिक्रांतिक प्रवाह अचानक शांत उपक्रांतिक प्रवाह में बदलता है। इस तीव्र विक्षोभ में यांत्रिक ऊर्जा की काफी हानि होती है, परंतु संवेग समीकरण के अनुसार विशिष्ट बल संरक्षित रहता है।",
+    "en": "A hydraulic jump transitions rapidly from supercritical to subcritical flow, dissipating significant kinetic energy through turbulence while conserving specific force (momentum flux plus hydrostatic force)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "एक आयताकार खुली नहर (चैनल) जिसकी चौड़ाई b और प्रवाह गहराई y है, की जलीय त्रिज्या (हाइड्रोलिक रेडियस R) क्या होगी?",
+    "en": "What is the hydraulic radius (R) of a rectangular open channel of width b and flow depth y?"
+   },
+   "o": {
+    "hi": [
+     "by / (b + y)",
+     "2by / (b + y)",
+     "by / (b + 2y)",
+     "b / (b + 2y)"
+    ],
+    "en": [
+     "by / (b + y)",
+     "2by / (b + y)",
+     "by / (b + 2y)",
+     "b / (b + 2y)"
+    ]
+   },
+   "sol": {
+    "hi": "जलीय त्रिज्या R = प्रवाह क्षेत्रफल (A) / आर्द्र परिमाप (P) = by / (b + 2y)।",
+    "en": "Hydraulic radius R = Flow Area (A) / Wetted Perimeter (P) = by / (b + 2y)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "खुली नहर में क्रांतिक प्रवाह (क्रिटिकल फ्लो) की अवस्था में फ्राउड संख्या (Fr) का मान क्या होता है?",
+    "en": "What is the value of the Froude number (Fr) for critical flow in an open channel?"
+   },
+   "o": {
+    "hi": [
+     "0",
+     "0.5",
+     "2.0",
+     "1.0"
+    ],
+    "en": [
+     "0",
+     "0.5",
+     "2.0",
+     "1.0"
+    ]
+   },
+   "sol": {
+    "hi": "खुली नहर प्रवाह में Fr < 1 होने पर उप-क्रांतिक, Fr = 1 होने पर क्रांतिक और Fr > 1 होने पर अति-क्रांतिक प्रवाह होता है।",
+    "en": "In open-channel flow, Fr < 1 is subcritical, Fr = 1 is critical, and Fr > 1 is supercritical flow."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "पंप या टर्बाइन में 'कैविटेशन' (कोटरन) की समस्या तब उत्पन्न होती है जब द्रव का स्थानीय दाब गिरकर किसके बराबर या कम हो जाता है?",
+    "en": "Cavitation occurs in a pump or turbine when the local pressure of the liquid falls below its:"
+   },
+   "o": {
+    "hi": [
+     "वायुमंडलीय दाब",
+     "वाष्प दाब",
+     "क्रांतिक दाब",
+     "गेज दाब"
+    ],
+    "en": [
+     "Atmospheric pressure",
+     "Vapour pressure",
+     "Critical pressure",
+     "Gauge pressure"
+    ]
+   },
+   "sol": {
+    "hi": "जब दाब वाष्प दाब से नीचे गिरता है तो द्रव उबलकर वाष्प बुलबुले बनाता है, जो उच्च दाब क्षेत्र में फूटकर धातु की सतह को क्षतिग्रस्त कर देते हैं।",
+    "en": "When local pressure drops below vapour pressure, vapour bubbles form and collapse violently in higher-pressure zones, pitting the metal."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "असंपीड्य द्रव के स्थिर प्रवाह के लिए सातत्य समीकरण (कंटिन्यूटी इक्वेशन) का सरल रूप कौन-सा है?",
+    "en": "Which is the simplified continuity equation for steady flow of an incompressible fluid through a variable-area pipe?"
+   },
+   "o": {
+    "hi": [
+     "A1V1 = A2V2",
+     "A1/V1 = A2/V2",
+     "A1V1² = A2V2²",
+     "V1/A1 = V2/A2"
+    ],
+    "en": [
+     "A1V1 = A2V2",
+     "A1/V1 = A2/V2",
+     "A1V1² = A2V2²",
+     "V1/A1 = V2/A2"
+    ]
+   },
+   "sol": {
+    "hi": "द्रव्यमान संरक्षण के आधार पर स्थिर असंपीड्य प्रवाह में प्रत्येक काट पर आयतन प्रवाह दर Q = AV समान रहती है।",
+    "en": "By conservation of mass, volumetric discharge Q = AV remains constant at every cross-section for steady incompressible flow."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "यदि किसी फसल का आधार काल (बेस पीरियड B) 120 दिन और ड्यूटी (D) 864 हेक्टेयर/क्यूमेक हो, तो डेल्टा (Δ) का मान कितना होगा?",
+    "en": "If the base period (B) of a crop is 120 days and the duty (D) is 864 hectares/cumec, what is the delta (Δ) in metres?"
+   },
+   "o": {
+    "hi": [
+     "0.8 मी",
+     "1.0 मी",
+     "1.2 मी",
+     "1.5 मी"
+    ],
+    "en": [
+     "0.8 m",
+     "1.0 m",
+     "1.2 m",
+     "1.5 m"
+    ]
+   },
+   "sol": {
+    "hi": "मानक सूत्र: Δ = (8.64 × B) / D = (8.64 × 120) / 864 = 1.2 मीटर।",
+    "en": "Using Δ = (8.64 × B) / D = (8.64 × 120) / 864 = 1.2 m."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "एक फसल का आधार काल 120 दिन है और खेत में उसकी ड्यूटी 864 हेक्टेयर प्रति क्यूमेक है। फसल की कुल जल गहराई (डेल्टा) कितनी होगी?",
+    "en": "A crop has a base period of 120 days and a field duty of 864 hectares per cumec. What is the total depth of water (delta) required by the crop?"
+   },
+   "o": {
+    "hi": [
+     "80 cm",
+     "100 cm",
+     "120 cm",
+     "140 cm"
+    ],
+    "en": [
+     "80 cm",
+     "100 cm",
+     "120 cm",
+     "140 cm"
+    ]
+   },
+   "sol": {
+    "hi": "ड्यूटी, डेल्टा और आधार काल में मानक संबंध Δ = (8.64 × B) / D (मीटर में) होता है। अतः Δ = (8.64 × 120) / 864 = 1.20 m = 120 cm।",
+    "en": "Using the standard relation Δ = (8.64 × B) / D (in metres), Δ = (8.64 × 120) / 864 = 1.20 m = 120 cm."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "लेसी के गाद सिद्धांत में औसत कण आकार d (मिमी में) के पदों में गाद गुणांक (f) का सूत्र क्या है?",
+    "en": "In Lacey's regime theory, how is the silt factor (f) related to the mean particle diameter d (in mm)?"
+   },
+   "o": {
+    "hi": [
+     "f = 1.50√d",
+     "f = 2.00√d",
+     "f = 0.76√d",
+     "f = 1.76√d"
+    ],
+    "en": [
+     "f = 1.50√d",
+     "f = 2.00√d",
+     "f = 0.76√d",
+     "f = 1.76√d"
+    ]
+   },
+   "sol": {
+    "hi": "लेसी के अनुसार गाद गुणांक f = 1.76√d होता है, जहाँ d जलोढ़ तल कणों का औसत व्यास मिलीमीटर में है।",
+    "en": "Lacey defines the silt factor as f = 1.76√d, where d is the average particle size in millimetres."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "वह पार-जलनिकास (क्रॉस ड्रेनेज) संरचना जिसमें सिंचाई नहर प्राकृतिक नाले के ऊपर से निकलती है, क्या कहलाती है?",
+    "en": "A cross-drainage structure in which an irrigation canal is carried over a natural drain is called an:"
+   },
+   "o": {
+    "hi": [
+     "एक्वाडक्ट",
+     "सुपर पैसेज",
+     "लेवल क्रॉसिंग",
+     "इनलेट और आउटलेट"
+    ],
+    "en": [
+     "Aqueduct",
+     "Superpassage",
+     "Level crossing",
+     "Inlet and outlet"
+    ]
+   },
+   "sol": {
+    "hi": "जब नहर ऊपर और नाला नीचे बहता है तो उसे एक्वाडक्ट कहते हैं, जबकि नाला ऊपर और नहर नीचे होने पर सुपर पैसेज कहलाता है।",
+    "en": "When the canal passes above the drain, it is an aqueduct; when the drain passes above the canal, it is a superpassage."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "फसल के जड़ क्षेत्र में संग्रहित जल और खेत में पहुँचाए गए कुल जल का अनुपात क्या कहलाता है?",
+    "en": "What is the ratio of water stored in the root zone to the total water delivered to the field called?"
+   },
+   "o": {
+    "hi": [
+     "जल वाहन दक्षता",
+     "जल संग्रहण दक्षता",
+     "जल अनुप्रयोग दक्षता",
+     "जल वितरण दक्षता"
+    ],
+    "en": [
+     "Water conveyance efficiency",
+     "Water storage efficiency",
+     "Water application efficiency",
+     "Water distribution efficiency"
+    ]
+   },
+   "sol": {
+    "hi": "जल अनुप्रयोग दक्षता (Ea = Ws/Wf × 100) दर्शाती है कि खेत में दिए गए पानी का कितना भाग वास्तव में पौधों के जड़ क्षेत्र में उपयोग हेतु उपलब्ध रहा।",
+    "en": "Water application efficiency (Ea = Ws/Wf × 100) measures the fraction of delivered field water retained in the crop root zone."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "कृषि भूमि में 'जलाक्रांति' (वाटरलॉगिंग) की स्थिति तब मानी जाती है जब:",
+    "en": "Agricultural land is said to be waterlogged when:"
+   },
+   "o": {
+    "hi": [
+     "मिट्टी में बिल्कुल नमी न बचे",
+     "भूजल स्तर बढ़कर फसल के जड़ क्षेत्र तक आ जाए और वायु संचार रुक जाए",
+     "सिंचाई नहर सूख जाए",
+     "मिट्टी पूरी तरह रेतीली हो जाए"
+    ],
+    "en": [
+     "Soil becomes completely dry",
+     "The water table rises into the root zone, cutting off aeration",
+     "The irrigation canal runs dry",
+     "Soil turns completely sandy"
+    ]
+   },
+   "sol": {
+    "hi": "भूजल स्तर के जड़ क्षेत्र में पहुँचने से मिट्टी के रंध्र पूरी तरह पानी से भर जाते हैं और पौधों की जड़ों को ऑक्सीजन नहीं मिल पाती।",
+    "en": "A rising water table saturates pores in the root zone, preventing air circulation needed for healthy crop growth."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "72 km/h की अभिकल्प गति वाली एक दो-लेन सड़क पर 5% चढ़ाव (आरोही ढाल) है। यदि प्रतिक्रिया समय 2.5 सेकंड, अनुदैर्ध्य घर्षण गुणांक 0.35 तथा g = 10 m/s² हो, तो रोकने की दृष्टि दूरी (SSD) कितनी होगी?",
+    "en": "A highway section with an ascending gradient of 5% has a design speed of 72 km/h. Taking reaction time t = 2.5 s, coefficient of longitudinal friction f = 0.35, and g = 10 m/s², what is the Stopping Sight Distance (SSD)?"
+   },
+   "o": {
+    "hi": [
+     "100.0 m",
+     "114.3 m",
+     "107.1 m",
+     "125.0 m"
+    ],
+    "en": [
+     "100.0 m",
+     "114.3 m",
+     "107.1 m",
+     "125.0 m"
+    ]
+   },
+   "sol": {
+    "hi": "गति v = 72 × (5/18) = 20 m/s। विलंब दूरी = v × t = 20 × 2.5 = 50.0 m। ब्रेकिंग दूरी = v² / [2g(f + n)] = 400 / [20 × (0.35 + 0.05)] = 400 / 8 = 50.0 m। अतः SSD = 50.0 + 50.0 = 100.0 m।",
+    "en": "Speed v = 72 × (5/18) = 20 m/s. Lag distance = 20 × 2.5 = 50.0 m. Braking distance = v² / [2g(f + n)] = 400 / [20 × (0.35 + 0.05)] = 50.0 m. Total SSD = 50.0 + 50.0 = 100.0 m."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "भारतीय रेलवे में मानक ब्रॉड गेज (BG) की दो पटरियों के भीतरी सिरों के बीच की दूरी कितनी होती है?",
+    "en": "What is the standard distance between the inner faces of the two rails for Broad Gauge (BG) in Indian Railways?"
+   },
+   "o": {
+    "hi": [
+     "1.676 मी",
+     "1.000 मी",
+     "0.762 मी",
+     "1.435 मी"
+    ],
+    "en": [
+     "1.676 m",
+     "1.000 m",
+     "0.762 m",
+     "1.435 m"
+    ]
+   },
+   "sol": {
+    "hi": "भारतीय ब्रॉड गेज की मानक चौड़ाई 1.676 मी (1676 मिमी) होती है। 1.000 मी मीटर गेज और 1.435 मी स्टैंडर्ड गेज (मेट्रो) है।",
+    "en": "Broad Gauge in India measures 1.676 m (1676 mm); 1.000 m is Metre Gauge and 1.435 m is Standard Gauge used in many metros."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "सड़क पेवमेंट अभिकल्पन में बिटुमेन के निम्नलिखित परीक्षणों और उनके उद्देश्यों में कौन-सा युग्म सही सुमेलित नहीं है?",
+    "en": "Which of the following pairs of bitumen tests and their primary purposes in highway engineering is NOT correctly matched?"
+   },
+   "o": {
+    "hi": [
+     "वेधन परीक्षण — बिटुमेन की कठोरता या मुलायमता ग्रेड का निर्धारण",
+     "तन्यता परीक्षण — खिंचाव के अधीन दरार से बचने की क्षमता",
+     "मृदुलन बिंदु परीक्षण — वह तापमान जिस पर बिटुमेन निश्चित तरलता प्राप्त करता है",
+     "फ़्लैश एवं फायर प्वाइंट परीक्षण — बिटुमेन के शुद्धिकरण और घनत्व की जाँच"
+    ],
+    "en": [
+     "Penetration test — Determines hardness or consistency grade of bitumen",
+     "Ductility test — Evaluates stretching ability without breaking",
+     "Softening point test — Finds temperature at which bitumen attains a defined softness",
+     "Flash and fire point test — Measures specific gravity and purity of bitumen"
+    ]
+   },
+   "sol": {
+    "hi": "फ़्लैश और फायर प्वाइंट परीक्षण का उद्देश्य यह निर्धारित करना है कि गर्म करते समय बिटुमेन किस सुरक्षित अधिकतम तापमान तक बिना आग पकड़े उपयोग किया जा सकता है। विशिष्ट गुरुत्व के लिए पिक्नोमीटर परीक्षण होता है।",
+    "en": "Flash and fire point tests identify the safe maximum heating temperature before bitumen ignites during mixing/laying. Specific gravity is determined by a pycnometer test."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "भारतीय रेलवे की ब्रॉड गेज (1.676 m) पटरी पर 2° के क्षैतिज वक्र के लिए वक्रता की त्रिज्या लगभग कितनी होगी (30 m मानक चेन लंबाई के आधार पर)?",
+    "en": "On a Broad Gauge railway track using a standard 30 m chord length, what is the approximate radius of a 2° horizontal curve?"
+   },
+   "o": {
+    "hi": [
+     "573 m",
+     "860 m",
+     "1146 m",
+     "1719 m"
+    ],
+    "en": [
+     "573 m",
+     "860 m",
+     "1146 m",
+     "1719 m"
+    ]
+   },
+   "sol": {
+    "hi": "30 m जीवा लंबाई के लिए मानक सूत्र R = 1719 / D (अथवा 1720 / D) होता है। इसलिए D = 2° रखने पर R = 1719 / 2 ≈ 859.5 m ≈ 860 m।",
+    "en": "For a 30 m standard chord, radius R = 1719 / D metres. Substituting D = 2° yields R = 1719 / 2 ≈ 859.5 m (approximately 860 m)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "राजमार्गों पर क्षैतिज वक्रों के लिए IRC द्वारा अनुशंसित सबसे उपयुक्त संक्रमण वक्र (ट्रांजिशन कर्व) कौन-सा है?",
+    "en": "Which is the ideal transition curve recommended by IRC for horizontal alignment of highways?"
+   },
+   "o": {
+    "hi": [
+     "क्यूबिक पैराबोला",
+     "लेम्निस्केट",
+     "सरल वृत्त",
+     "सर्पिल (क्लॉथॉइड)"
+    ],
+    "en": [
+     "Cubic parabola",
+     "Lemniscate",
+     "Simple circular curve",
+     "Spiral (clothoid)"
+    ]
+   },
+   "sol": {
+    "hi": "सर्पिल (क्लॉथॉइड) वक्र में वक्रता त्रिज्या लंबाई के व्युत्क्रमानुपाती होती है, जिससे अपकेंद्रीय त्वरण में परिवर्तन एकसमान रहता है।",
+    "en": "In a spiral (clothoid), radius varies inversely with arc length, providing a uniform rate of change of centrifugal acceleration."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "भारी वर्षा वाले क्षेत्र में सीमेंट कंक्रीट (CC) सड़क सतह के लिए IRC द्वारा अनुशंसित कैम्बर (अनुप्रस्थ ढाल) कितना है?",
+    "en": "As per IRC, what is the recommended camber for a cement concrete (CC) highway surface in a heavy rainfall area?"
+   },
+   "o": {
+    "hi": [
+     "1 में 50 (2%)",
+     "1 में 33 (3%)",
+     "1 में 25 (4%)",
+     "1 में 60 (1.7%)"
+    ],
+    "en": [
+     "1 in 50 (2%)",
+     "1 in 33 (3%)",
+     "1 in 25 (4%)",
+     "1 in 60 (1.7%)"
+    ]
+   },
+   "sol": {
+    "hi": "IRC तालिका के अनुसार CC या उच्च कोटि बिटुमिनस सड़क के लिए भारी वर्षा में कैम्बर 2% (1 में 50) और हल्की वर्षा में 1.7% (1 में 60) होता है।",
+    "en": "IRC recommends 2% (1 in 50) camber for CC pavements in heavy rainfall areas and 1.7% (1 in 60) in light rainfall areas."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "सड़क निर्माण में प्रयुक्त गिट्टी (एग्रीगेट) का घिसाव प्रतिरोध ज्ञात करने के लिए कौन-सा परीक्षण किया जाता है?",
+    "en": "Which laboratory test is used to determine the abrasion (wear) resistance of road aggregates?"
+   },
+   "o": {
+    "hi": [
+     "फ्लेकीनेस इंडेक्स टेस्ट",
+     "क्रशिंग वैल्यू टेस्ट",
+     "लॉस एंजेलिस एब्रेशन टेस्ट",
+     "बिटुमेन स्ट्रिपिंग टेस्ट"
+    ],
+    "en": [
+     "Flakiness index test",
+     "Crushing value test",
+     "Los Angeles abrasion test",
+     "Bitumen stripping test"
+    ]
+   },
+   "sol": {
+    "hi": "लॉस एंजेलिस मशीन में इस्पात की गेंदों के साथ घुमाकर यातायात के कारण होने वाले घिसाव के प्रति गिट्टी के प्रतिरोध का मापन किया जाता है।",
+    "en": "The Los Angeles abrasion test tumbles aggregate with steel charges to measure resistance to surface wear under traffic."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "कैलिफ़ोर्निया बियरिंग रेशियो (CBR) विधि का उपयोग किसकी डिज़ाइन के लिए किया जाता है?",
+    "en": "The California Bearing Ratio (CBR) method is primarily used for the design of:"
+   },
+   "o": {
+    "hi": [
+     "दृढ़ (रिजिड) कंक्रीट पेवमेंट",
+     "लचीले (फ्लेक्सिबल) पेवमेंट की मोटाई",
+     "पुल के पायों की गहराई",
+     "रेलवे स्लीपर का अंतराल"
+    ],
+    "en": [
+     "Rigid concrete pavement",
+     "Thickness of flexible pavement",
+     "Depth of bridge piers",
+     "Spacing of railway sleepers"
+    ]
+   },
+   "sol": {
+    "hi": "सबग्रेड मिट्टी के CBR मान और डिज़ाइन यातायात के आधार पर लचीली सड़क (फ्लेक्सिबल पेवमेंट) की परतों की कुल मोटाई निर्धारित की जाती है।",
+    "en": "Flexible pavement layer thickness is designed empirically using the subgrade soil's CBR value and cumulative traffic."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "IRC मानकों के अनुसार समतल और लहरदार भूभाग में राजमार्गों के लिए नियंत्रक ढाल (रूलिंग ग्रेडिएंट) कितना है?",
+    "en": "As per IRC standards, what is the ruling gradient for highways in plain and rolling terrain?"
+   },
+   "o": {
+    "hi": [
+     "1 में 15 (6.7%)",
+     "1 में 20 (5%)",
+     "1 में 50 (2%)",
+     "1 में 30 (3.3%)"
+    ],
+    "en": [
+     "1 in 15 (6.7%)",
+     "1 in 20 (5%)",
+     "1 in 50 (2%)",
+     "1 in 30 (3.3%)"
+    ]
+   },
+   "sol": {
+    "hi": "समतल/लहरदार क्षेत्र में रूलिंग ग्रेडिएंट 1 में 30 (3.3%), लिमिटिंग 1 में 20 (5%) और एक्सेप्शनल 1 में 15 (6.7%) होता है।",
+    "en": "For plain/rolling terrain, IRC sets ruling gradient at 1 in 30 (3.3%), limiting at 1 in 20 (5%), and exceptional at 1 in 15 (6.7%)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "सड़क यातायात अभियांत्रिकी में मिश्रित यातायात मात्रा (वॉल्यूम) को मानक रूप से किस इकाई में व्यक्त किया जाता है?",
+    "en": "In traffic engineering, mixed traffic volume is commonly converted and expressed in terms of:"
+   },
+   "o": {
+    "hi": [
+     "यात्री कार इकाई (PCU)",
+     "मील प्रति घंटा (mph)",
+     "बियरिंग अनुपात (CBR)",
+     "सुपरएलीवेशन (e)"
+    ],
+    "en": [
+     "Passenger Car Unit (PCU)",
+     "Miles per hour (mph)",
+     "Bearing Ratio (CBR)",
+     "Superelevation (e)"
+    ]
+   },
+   "sol": {
+    "hi": "विभिन्न आकार व गति के वाहनों को एक समतुल्य आधार पर लाने के लिए उन्हें Passenger Car Unit (PCU) में परिवर्तित किया जाता है।",
+    "en": "Heterogeneous vehicles are converted into equivalent Passenger Car Units (PCU) to evaluate road capacity uniformly."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "किसी अपशिष्ट जल नमूने का 20°C पर 5-दिवसीय जैव रासायनिक ऑक्सीजन माँग (BOD₅) 171 mg/L है। यदि आधार-e पर प्रतिक्रिया दर स्थिरांक k = 0.23 प्रति दिन हो (e⁻¹·¹⁵ ≈ 0.316), तो अंतिम (अल्टीमेट) कार्बनयुक्त BOD कितना होगा?",
+    "en": "The 5-day BOD at 20°C of a wastewater sample is 171 mg/L. If the base-e deoxygenation rate constant is k = 0.23 day⁻¹ (taking e⁻¹·¹⁵ ≈ 0.316), what is the ultimate carbonaceous BOD (L₀)?"
+   },
+   "o": {
+    "hi": [
+     "225 mg/L",
+     "280 mg/L",
+     "250 mg/L",
+     "300 mg/L"
+    ],
+    "en": [
+     "225 mg/L",
+     "280 mg/L",
+     "250 mg/L",
+     "300 mg/L"
+    ]
+   },
+   "sol": {
+    "hi": "BOD₅ = L₀(1 − e⁻⁵ᵏ) = L₀(1 − e⁻¹·¹⁵) = L₀(1 − 0.316) = 0.684 L₀। अतः अंतिम BOD, L₀ = 171 / 0.684 = 250 mg/L।",
+    "en": "Using BOD₅ = L₀(1 − e⁻⁵ᵏ) = L₀(1 − e⁻¹·¹⁵) = L₀(1 − 0.316) = 0.684 L₀. Therefore L₀ = 171 / 0.684 = 250 mg/L."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "IS 10500:2012 के अनुसार पेयजल में कुल घुलित ठोस (TDS) की स्वीकार्य सीमा कितनी है?",
+    "en": "As per IS 10500:2012, what is the acceptable limit of Total Dissolved Solids (TDS) in drinking water?"
+   },
+   "o": {
+    "hi": [
+     "250 मिग्रा/ली",
+     "500 मिग्रा/ली",
+     "1000 मिग्रा/ली",
+     "2000 मिग्रा/ली"
+    ],
+    "en": [
+     "250 mg/L",
+     "500 mg/L",
+     "1000 mg/L",
+     "2000 mg/L"
+    ]
+   },
+   "sol": {
+    "hi": "पेयजल हेतु TDS की स्वीकार्य सीमा 500 मिग्रा/ली है। वैकल्पिक स्रोत न होने पर अधिकतम अनुमेय सीमा 2000 मिग्रा/ली तक है।",
+    "en": "The acceptable TDS limit is 500 mg/L, relaxable up to 2000 mg/L only in the absence of an alternate source."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "अभिकथन (A): क्लोरीनीकरण प्रक्रिया में जब जल में मुक्त अवशिष्ट क्लोरीन मौजूद होता है, तब भी pH का मान बढ़ने पर रोगाणुनाशन की क्षमता घट जाती है।\nकारण (R): उच्च pH पर शक्तिशाली रोगाणुनाशक हाइपोक्लोरस अम्ल (HOCl) अपेक्षाकृत कम प्रभावी हाइपोक्लोराइट आयन (OCl⁻) में वियोजित हो जाता है।",
+    "en": "Assertion (A): During chlorination of drinking water, disinfection efficiency decreases as pH rises even when total free chlorine concentration remains constant.\nReason (R): At higher pH values, the potent hypochlorous acid (HOCl) dissociates into the far less effective hypochlorite ion (OCl⁻)."
+   },
+   "o": {
+    "hi": [
+     "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
+     "A सत्य है, परंतु R असत्य है",
+     "A असत्य है, परंतु R सत्य है"
+    ],
+    "en": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ]
+   },
+   "sol": {
+    "hi": "HOCl की रोगाणुनाशन क्षमता OCl⁻ आयन से लगभग 80 से 100 गुना अधिक होती है। pH 7.5 से ऊपर जाने पर OCl⁻ की मात्रा बढ़ती है जिससे क्लोरीनीकरण की प्रभावी क्षमता घट जाती है।",
+    "en": "HOCl is roughly 80–100 times more effective as a disinfectant than OCl⁻. As pH increases above about 7.5, dissociation shifts equilibrium toward OCl⁻, reducing overall disinfection efficiency."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "जल आपूर्ति वितरण प्रणाली में उपभोक्ता के छोर पर न्यूनतम अवशिष्ट मुक्त क्लोरीन कितना बनाए रखा जाना चाहिए?",
+    "en": "What minimum residual free chlorine should normally be maintained at the consumer's end in a potable water distribution system?"
+   },
+   "o": {
+    "hi": [
+     "0.2 मिग्रा/ली",
+     "0.02 मिग्रा/ली",
+     "2.0 मिग्रा/ली",
+     "5.0 मिग्रा/ली"
+    ],
+    "en": [
+     "0.2 mg/L",
+     "0.02 mg/L",
+     "2.0 mg/L",
+     "5.0 mg/L"
+    ]
+   },
+   "sol": {
+    "hi": "IS 10500 के अनुसार पाइपलाइन में द्वितीयक संदूषण को रोकने के लिए न्यूनतम 0.2 मिग्रा/ली अवशिष्ट मुक्त क्लोरीन आवश्यक है।",
+    "en": "IS 10500 recommends a minimum residual free chlorine of 0.2 mg/L at the tap to guard against post-treatment contamination."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "नगरपालिका जल शोधन संयंत्रों में गंदलेपन को दूर करने के लिए सर्वाधिक प्रयुक्त स्कंदक (कोएगुलेंट) कौन-सा है?",
+    "en": "Which is the most commonly used coagulant in municipal water treatment plants to remove turbidity?"
+   },
+   "o": {
+    "hi": [
+     "ब्लीचिंग पाउडर",
+     "पोटेशियम परमैंगनेट",
+     "फिटकरी (एलम)",
+     "सोडियम क्लोराइड"
+    ],
+    "en": [
+     "Bleaching powder",
+     "Potassium permanganate",
+     "Alum (aluminium sulphate)",
+     "Sodium chloride"
+    ]
+   },
+   "sol": {
+    "hi": "फिटकरी (Al2(SO4)3·18H2O) पानी की प्राकृतिक क्षारीयता से क्रिया कर जिलेटिनस अवक्षेप बनाती है जो निलंबित कणों को जमा कर नीचे बैठा देती है।",
+    "en": "Alum reacts with natural alkalinity in water to form a gelatinous floc that traps and settles fine suspended turbidity."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "सेप्टिक टैंक मुख्य रूप से किस प्रकार की संयुक्त इकाई के रूप में कार्य करता है?",
+    "en": "A septic tank primarily functions as a combined unit for:"
+   },
+   "o": {
+    "hi": [
+     "छानने और क्लोरीनीकरण",
+     "अवसादन और अवायवीय (एनेरोबिक) पाचन",
+     "वायुवीय ऑक्सीकरण और कीटाणुशोधन",
+     "लवण निष्कासन और मृदुकरण"
+    ],
+    "en": [
+     "Filtration and chlorination",
+     "Sedimentation and anaerobic digestion",
+     "Aerobic oxidation and disinfection",
+     "Desalination and softening"
+    ]
+   },
+   "sol": {
+    "hi": "सेप्टिक टैंक में ठोस पदार्थ नीचे बैठ जाते हैं (अवसादन) और ऑक्सीजन की अनुपस्थिति में बैक्टीरिया द्वारा उनका अवायवीय पाचन होता है।",
+    "en": "Solids settle to the bottom of a septic tank (sedimentation) and are broken down in the absence of oxygen by anaerobic bacteria."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "मलयुक्त सीवर पाइपों में ठोस कणों को नीचे बैठने से रोकने हेतु न्यूनतम स्व-स्वच्छन वेग (सेल्फ-क्लींजिंग वेलोसिटी) सामान्यतः लगभग कितना रखा जाता है?",
+    "en": "What minimum self-cleansing velocity is typically maintained in sanitary sewers to prevent deposition of suspended solids?"
+   },
+   "o": {
+    "hi": [
+     "0.15 मी/से",
+     "0.30 मी/से",
+     "2.50 मी/से",
+     "0.60 से 0.75 मी/से"
+    ],
+    "en": [
+     "0.15 m/s",
+     "0.30 m/s",
+     "2.50 m/s",
+     "0.60 to 0.75 m/s"
+    ]
+   },
+   "sol": {
+    "hi": "सीवर में गाद जमने से बचाने के लिए न्यूनतम स्व-स्वच्छन वेग लगभग 0.60–0.75 मी/से और पाइप कटाव से बचाने हेतु अधिकतम लगभग 2.4–3.0 मी/से रखा जाता है।",
+    "en": "A minimum self-cleansing velocity of about 0.60–0.75 m/s keeps solids in suspension without causing scouring (which starts above ~2.4–3.0 m/s)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "IS 10500:2012 के अनुसार पीने के पानी में फ्लोराइड की स्वीकार्य अधिकतम सीमा कितनी है?",
+    "en": "As per IS 10500:2012, what is the acceptable limit of fluoride in drinking water?"
+   },
+   "o": {
+    "hi": [
+     "1.0 मिग्रा/ली",
+     "0.2 मिग्रा/ली",
+     "3.0 मिग्रा/ली",
+     "5.0 मिग्रा/ली"
+    ],
+    "en": [
+     "1.0 mg/L",
+     "0.2 mg/L",
+     "3.0 mg/L",
+     "5.0 mg/L"
+    ]
+   },
+   "sol": {
+    "hi": "IS 10500:2012 में फ्लोराइड की स्वीकार्य सीमा 1.0 मिग्रा/ली तथा वैकल्पिक स्रोत के अभाव में अनुमेय सीमा 1.5 मिग्रा/ली है।",
+    "en": "IS 10500:2012 sets the acceptable fluoride limit at 1.0 mg/L and the permissible limit (no alternate source) at 1.5 mg/L."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "IS 1200 के अनुसार ईंट चिनाई के मापन और भुगतान के नियमों में निम्नलिखित में से किस आकार के खुले स्थान (ओपनिंग) के लिए कोई कटौती नहीं की जाती?",
+    "en": "As per IS 1200 standard method of measurement for brickwork, no deduction is made for openings in masonry walls whose area does not exceed:"
+   },
+   "o": {
+    "hi": [
+     "0.25 m²",
+     "0.50 m²",
+     "1.00 m²",
+     "0.10 m²"
+    ],
+    "en": [
+     "0.25 m²",
+     "0.50 m²",
+     "1.00 m²",
+     "0.10 m²"
+    ]
+   },
+   "sol": {
+    "hi": "IS 1200 (भाग 3) के अनुसार 0.10 m² (1000 cm²) तक के क्षेत्रफल वाले खुले स्थानों के लिए चिनाई मात्रा से कोई कटौती नहीं की जाती। प्लास्टर कार्य में यह सीमा 0.50 m² होती है।",
+    "en": "Under IS 1200 (Part 3), no deduction is made for brickwork openings up to 0.10 m² in area. By contrast, for plastering work, openings up to 0.50 m² are not deducted."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "IS 1200 के अनुसार ईंट चिनाई के परिमाणन (मापन) में कितने क्षेत्रफल तक के छिद्रों या खुले स्थानों के लिए कोई कटौती नहीं की जाती?",
+    "en": "As per IS 1200, in brick masonry estimation, no deduction is made for openings up to an area of:"
+   },
+   "o": {
+    "hi": [
+     "0.05 मी²",
+     "0.10 मी²",
+     "0.50 मी²",
+     "1.00 मी²"
+    ],
+    "en": [
+     "0.05 m²",
+     "0.10 m²",
+     "0.50 m²",
+     "1.00 m²"
+    ]
+   },
+   "sol": {
+    "hi": "IS 1200 (भाग 3) के अनुसार 0.10 मी² (1000 सेमी²) तक के खुले स्थानों के लिए ईंट चिनाई में कोई कटौती नहीं की जाती।",
+    "en": "Per IS 1200 (Part 3), no deduction is made for openings up to 0.10 m² in brickwork measurement."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "साधारण मिट्टी की खुदाई (अर्थवर्क इन एक्सकैवेशन) का भुगतान किस मानक इकाई में किया जाता है?",
+    "en": "In which standard unit is earthwork in excavation in ordinary soil measured for payment?"
+   },
+   "o": {
+    "hi": [
+     "घन मीटर (मी³)",
+     "वर्ग मीटर (मी²)",
+     "मीटर (मी)",
+     "क्विंटल"
+    ],
+    "en": [
+     "Cubic metre (m³)",
+     "Square metre (m²)",
+     "Running metre (m)",
+     "Quintal"
+    ]
+   },
+   "sol": {
+    "hi": "मिट्टी की खुदाई में लंबाई, चौड़ाई और गहराई तीनों मापी जाती हैं, अतः इसकी मानक इकाई घन मीटर (मी³) है।",
+    "en": "Excavation involves length, width, and depth, so it is universally measured in cubic metres (m³)."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "भवन प्राक्कलन (एस्टीमेट) में अप्रत्याशित लघु व्ययों को पूरा करने के लिए सामान्यतः कुल लागत का कितना प्रतिशत आकस्मिक व्यय (कंटीजेंसी) जोड़ा जाता है?",
+    "en": "What percentage of the estimated cost is normally added as contingencies in a building estimate for minor unforeseen expenses?"
+   },
+   "o": {
+    "hi": [
+     "0.5% से 1%",
+     "10% से 12%",
+     "15% से 20%",
+     "3% से 5%"
+    ],
+    "en": [
+     "0.5% to 1%",
+     "10% to 12%",
+     "15% to 20%",
+     "3% to 5%"
+    ]
+   },
+   "sol": {
+    "hi": "सरकारी लोक निर्माण विभाग के मानकों में सामान्यतः 3% से 5% तक आकस्मिक व्यय (कंटीजेंसी) जोड़ा जाता है।",
+    "en": "Standard PWD estimating practice adds 3% to 5% of the estimated cost for contingencies."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "PERT नेटवर्क विश्लेषण में किसी गतिविधि के लिए आशावादी समय (t_o) = 6 दिन, सर्वाधिक संभावित समय (t_m) = 9 दिन तथा निराशावादी समय (t_p) = 18 दिन है। उस गतिविधि का अपेक्षित समय और प्रसरण क्रमशः कितने होंगे?",
+    "en": "In a PERT network, an activity has optimistic time t_o = 6 days, most likely time t_m = 9 days, and pessimistic time t_p = 18 days. What are the expected time and variance of this activity respectively?"
+   },
+   "o": {
+    "hi": [
+     "11 दिन और 2 दिन²",
+     "10 दिन और 4 दिन²",
+     "10 दिन और 2 दिन²",
+     "9 दिन और 4 दिन²"
+    ],
+    "en": [
+     "11 days and 2 days²",
+     "10 days and 4 days²",
+     "10 days and 2 days²",
+     "9 days and 4 days²"
+    ]
+   },
+   "sol": {
+    "hi": "अपेक्षित समय t_e = (t_o + 4t_m + t_p) / 6 = (6 + 36 + 18) / 6 = 60 / 6 = 10 दिन। मानक विचलन σ = (t_p − t_o) / 6 = (18 − 6) / 6 = 2 दिन, इसलिए प्रसरण σ² = 2² = 4 दिन²।",
+    "en": "Expected time t_e = (6 + 4×9 + 18) / 6 = 60 / 6 = 10 days. Standard deviation σ = (18 − 6) / 6 = 2 days, so variance σ² = 4 days²."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "क्रांतिक पथ विधि (CPM) नेटवर्क में 'क्रिटिकल पाथ' की पहचान किस आधार पर की जाती है?",
+    "en": "In a Critical Path Method (CPM) network, how is the critical path identified?"
+   },
+   "o": {
+    "hi": [
+     "सबसे कम अवधि वाला मार्ग",
+     "सबसे अधिक अवधि वाला मार्ग जिसका कुल फ्लोट शून्य हो",
+     "सबसे कम गतिविधियों वाला मार्ग",
+     "अधिकतम संसाधन लागत वाला मार्ग"
+    ],
+    "en": [
+     "The shortest-duration path",
+     "The longest-duration path with zero total float",
+     "The path with the fewest activities",
+     "The path with maximum resource cost"
+    ]
+   },
+   "sol": {
+    "hi": "क्रिटिकल पाथ प्रारंभ से अंत तक सबसे लंबा मार्ग होता है जो परियोजना की न्यूनतम पूर्णता अवधि निर्धारित करता है; इस पर कुल फ्लोट शून्य होता है।",
+    "en": "The critical path is the longest path through the network, fixing minimum project duration and having zero total float."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "PERT विश्लेषण में यदि किसी गतिविधि का आशावादी समय to = 4 दिन, संभावित समय tm = 6 दिन और निराशावादी समय tp = 14 दिन है, तो अपेक्षित समय (te) क्या होगा?",
+    "en": "In PERT analysis, if an activity has optimistic time to = 4 days, most likely time tm = 6 days, and pessimistic time tp = 14 days, what is its expected time (te)?"
+   },
+   "o": {
+    "hi": [
+     "7 दिन",
+     "6 दिन",
+     "8 दिन",
+     "9 दिन"
+    ],
+    "en": [
+     "7 days",
+     "6 days",
+     "8 days",
+     "9 days"
+    ]
+   },
+   "sol": {
+    "hi": "सूत्र: te = (to + 4tm + tp) / 6 = (4 + 4×6 + 14) / 6 = (4 + 24 + 14) / 6 = 42 / 6 = 7 दिन।",
+    "en": "Expected time te = (to + 4tm + tp) / 6 = (4 + 24 + 14) / 6 = 42 / 6 = 7 days."
+   }
+  },
+  {
+   "s": "ce",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "सिविल निर्माण परियोजनाओं में CPM नेटवर्क के अंतर्गत किसी गतिविधि का 'मुक्त फ्लोट' किन दो समयों का अंतर होता है?",
+    "en": "In Critical Path Method (CPM) scheduling, the Free Float of an activity is equal to its Total Float minus:"
+   },
+   "o": {
+    "hi": [
+     "पूर्ववर्ती घटना का स्लैक",
+     "अंतिम घटना का कुल स्लैक",
+     "अनुवर्ती (हेड) घटना का स्लैक",
+     "क्रांतिक पथ की कुल अवधि"
+    ],
+    "en": [
+     "Slack of the preceding (tail) event",
+     "Total slack of the finish event",
+     "Slack of the succeeding (head) event",
+     "Total duration of the critical path"
+    ]
+   },
+   "sol": {
+    "hi": "मुक्त फ्लोट = कुल फ्लोट − हेड (अनुवर्ती) घटना का स्लैक। यह वह अधिकतम अतिरिक्त समय है जिससे गतिविधि को विलंबित किया जा सकता है बिना अगली गतिविधि के प्रारंभिक समय को प्रभावित किए।",
+    "en": "Free Float = Total Float − Head event slack. It represents the maximum delay allowed for an activity without affecting the earliest start time of any succeeding activity."
+   }
+  }
+ ]
+}

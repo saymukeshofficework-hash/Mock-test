@@ -1,0 +1,2766 @@
+{
+ "test": 1,
+ "exam": "g5nurse",
+ "title": {
+  "hi": "MP स्टाफ नर्स (समूह-5) — मॉक टेस्ट 1",
+  "en": "MP Staff Nurse (Group-5) — Mock Test 1"
+ },
+ "minutes": 120,
+ "marks": {
+  "c": 1,
+  "w": 0
+ },
+ "sections": [
+  {
+   "key": "gk",
+   "label": {
+    "hi": "सामान्य ज्ञान (भारत एवं मध्य प्रदेश)",
+    "en": "General Knowledge (India & MP)"
+   }
+  },
+  {
+   "key": "hin",
+   "label": {
+    "hi": "सामान्य हिंदी",
+    "en": "General Hindi"
+   }
+  },
+  {
+   "key": "en",
+   "label": {
+    "hi": "सामान्य अंग्रेजी",
+    "en": "General English"
+   }
+  },
+  {
+   "key": "ma",
+   "label": {
+    "hi": "सामान्य गणित",
+    "en": "Basic Maths"
+   }
+  },
+  {
+   "key": "sc",
+   "label": {
+    "hi": "सामान्य विज्ञान",
+    "en": "General Science"
+   }
+  },
+  {
+   "key": "apt",
+   "label": {
+    "hi": "सामान्य अभिरुचि एवं तर्कशक्ति",
+    "en": "General Aptitude & Reasoning"
+   }
+  },
+  {
+   "key": "nur",
+   "label": {
+    "hi": "नर्सिंग",
+    "en": "Nursing"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "मध्य प्रदेश की भू-वैज्ञानिक संरचना के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. विंध्यन शैल समूह का विस्तार मुख्यतः सोन घाटी के उत्तर में है और इसमें चूना पत्थर व बलुआ पत्थर के प्रमुख भंडार हैं।\n2. गोंडवाना शैल समूह राज्य के प्रमुख कोयला क्षेत्रों, जैसे सोहागपुर और पाथाखेड़ा, से संबद्ध है।\n3. कडप्पा शैल समूह में पन्ना जिले के हीरा धारक किम्बरलाइट पाइप नहीं पाए जाते।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "en": "Consider the following statements regarding the geological formations of Madhya Pradesh:\n1. The Vindhyan system extends mainly north of the Son Valley and holds major limestone and sandstone deposits.\n2. The Gondwana system is associated with major coalfields of the state such as Sohagpur and Pathakhera.\n3. The diamond-bearing kimberlite pipes of Panna district are completely absent from the Cuddapah/Vindhyan transition zone.\nWhich of the statements given above are correct?"
+   },
+   "o": {
+    "hi": [
+     "केवल 1 और 3",
+     "केवल 1 और 2",
+     "केवल 2 और 3",
+     "1, 2 और 3"
+    ],
+    "en": [
+     "1 and 3 only",
+     "1 and 2 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "sol": {
+    "hi": "कथन 1 और 2 सही हैं क्योंकि विंध्यन शैलें चूना पत्थर व बलुआ पत्थर से समृद्ध हैं तथा गोंडवाना शैलें सोहागपुर व पाथाखेड़ा जैसे कोयला क्षेत्रों का आधार हैं। कथन 3 गलत है क्योंकि पन्ना में हीरा धारक मझगवां किम्बरलाइट पाइप विंध्यन-बीजावर क्षेत्र में ही स्थित है।",
+    "en": "Statements 1 and 2 are correct as Vindhyan rocks contain abundant limestone/sandstone and Gondwana formations host coalfields like Sohagpur and Pathakhera. Statement 3 is incorrect because the diamond-bearing Majhgawan kimberlite pipe in Panna occurs within this Vindhyan-Bijawar belt."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित संवैधानिक समितियों/आयोगों को उनकी स्थापना के सही कालानुक्रम में व्यवस्थित कीजिए:\n1. सरकारिया आयोग\n2. बलवंत राय मेहता समिति\n3. स्वर्ण सिंह समिति\n4. पुंछी आयोग",
+    "en": "Arrange the following constitutional committees/commissions in the correct chronological order of their appointment:\n1. Sarkaria Commission\n2. Balwant Rai Mehta Committee\n3. Swaran Singh Committee\n4. Punchhi Commission"
+   },
+   "o": {
+    "hi": [
+     "2, 1, 3, 4",
+     "3, 2, 1, 4",
+     "2, 3, 1, 4",
+     "2, 3, 4, 1"
+    ],
+    "en": [
+     "2, 1, 3, 4",
+     "3, 2, 1, 4",
+     "2, 3, 1, 4",
+     "2, 3, 4, 1"
+    ]
+   },
+   "sol": {
+    "hi": "सही क्रम है: बलवंत राय मेहता समिति (1957), स्वर्ण सिंह समिति (1976), सरकारिया आयोग (1983), और पुंछी आयोग (2007)।",
+    "en": "The correct chronological order is Balwant Rai Mehta Committee (1957), Swaran Singh Committee (1976), Sarkaria Commission (1983), and Punchhi Commission (2007)."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "सूची-I (मध्य प्रदेश के प्रमुख संस्थान) को सूची-II (स्थान) से सुमेलित कीजिए:\nA. अटल बिहारी वाजपेयी भारतीय सूचना प्रौद्योगिकी एवं प्रबंधन संस्थान — 1. जबलपुर\nB. राष्ट्रीय न्यायिक अकादमी — 2. ग्वालियर\nC. उष्णकटिबंधीय वन अनुसंधान संस्थान — 3. इंदौर\nD. भारतीय प्रबंधन संस्थान — 4. भोपाल",
+    "en": "Match List-I (Major Institutes of Madhya Pradesh) with List-II (Location):\nA. Atal Bihari Vajpayee Indian Institute of Information Technology and Management — 1. Jabalpur\nB. National Judicial Academy — 2. Gwalior\nC. Tropical Forest Research Institute — 3. Indore\nD. Indian Institute of Management — 4. Bhopal"
+   },
+   "o": {
+    "hi": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "en": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-4, C-1, D-3"
+    ]
+   },
+   "sol": {
+    "hi": "सही मिलान है: एबीवी-आईआईआईटीएम ग्वालियर (2), राष्ट्रीय न्यायिक अकादमी भोपाल (4), उष्णकटिबंधीय वन अनुसंधान संस्थान जबलपुर (1), और भारतीय प्रबंधन संस्थान इंदौर (3)।",
+    "en": "The correct match is: ABV-IIITM in Gwalior (2), National Judicial Academy in Bhopal (4), Tropical Forest Research Institute in Jabalpur (1), and Indian Institute of Management in Indore (3)."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "अभिकथन (A): भारतीय संविधान के अनुच्छेद 312 के अंतर्गत नई अखिल भारतीय सेवा का सृजन राज्यसभा द्वारा पारित संकल्प पर ही संसद कर सकती है।\nकारण (R): अखिल भारतीय सेवाओं के अधिकारी संघ तथा राज्यों दोनों की प्रशासनिक व्यवस्था को प्रभावित करते हैं और राज्यसभा राज्यों का प्रतिनिधित्व करती है।\nसही विकल्प चुनिए:",
+    "en": "Assertion (A): Under Article 312 of the Indian Constitution, Parliament can create a new All-India Service only after the Rajya Sabha passes a resolution to that effect.\nReason (R): Officers of All-India Services affect the administration of both the Union and the States, and the Rajya Sabha represents the States.\nChoose the correct option:"
+   },
+   "o": {
+    "hi": [
+     "A गलत है, पर R सही है",
+     "A सही है, पर R गलत है",
+     "A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+     "A और R दोनों सही हैं और R, A की सही व्याख्या है"
+    ],
+    "en": [
+     "A is false, but R is true",
+     "A is true, but R is false",
+     "Both A and R are true, but R is not the correct explanation of A",
+     "Both A and R are true and R is the correct explanation of A"
+    ]
+   },
+   "sol": {
+    "hi": "अनुच्छेद 312 के तहत राज्यसभा को उपस्थित और मतदान करने वाले सदस्यों के कम से कम दो-तिहाई बहुमत से प्रस्ताव पारित करना अनिवार्य है, क्योंकि ये सेवाएँ राज्यों की स्वायत्तता व प्रशासन से सीधे जुड़ी हैं।",
+    "en": "Under Article 312, a resolution passed by at least a two-thirds majority of members present and voting in the Rajya Sabha is mandatory because All-India Services serve both the Union and the States."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "भारतीय संसद द्वारा पारित 'मातृत्व लाभ (संशोधन) अधिनियम, 2017' के अनुसार दो जीवित बच्चों तक कामकाजी महिलाओं को कितना सवैतनिक मातृत्व अवकाश देय है?",
+    "en": "Under India's Maternity Benefit (Amendment) Act, 2017, what is the duration of paid maternity leave for eligible working women for their first two surviving children?"
+   },
+   "o": {
+    "hi": [
+     "12 सप्ताह",
+     "18 सप्ताह",
+     "26 सप्ताह",
+     "32 सप्ताह"
+    ],
+    "en": [
+     "12 weeks",
+     "18 weeks",
+     "26 weeks",
+     "32 weeks"
+    ]
+   },
+   "sol": {
+    "hi": "मातृत्व लाभ (संशोधन) अधिनियम, 2017 ने सवैतनिक मातृत्व अवकाश को 12 सप्ताह से बढ़ाकर 26 सप्ताह कर दिया (दो से अधिक बच्चों के लिए 12 सप्ताह)।",
+    "en": "The 2017 amendment increased paid maternity leave from 12 weeks to 26 weeks for women with fewer than two surviving children."
+   }
+  },
+  {
+   "s": "gk",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "मध्य प्रदेश में 'इंदिरा गांधी राष्ट्रीय मानव संग्रहालय' किस शहर की श्यामला पहाड़ियों पर स्थित है?",
+    "en": "On the Shyamla Hills of which city in Madhya Pradesh is the Indira Gandhi Rashtriya Manav Sangrahalaya located?"
+   },
+   "o": {
+    "hi": [
+     "भोपाल",
+     "इंदौर",
+     "जबलपुर",
+     "ग्वालियर"
+    ],
+    "en": [
+     "Bhopal",
+     "Indore",
+     "Jabalpur",
+     "Gwalior"
+    ]
+   },
+   "sol": {
+    "hi": "इंदिरा गांधी राष्ट्रीय मानव संग्रहालय भोपाल में स्थित है। यह भारत की समृद्ध सांस्कृतिक एवं मानवशास्त्रीय विरासत को प्रदर्शित करने वाला विशाल मुक्त-आकाश संग्रहालय है।",
+    "en": "The Indira Gandhi Rashtriya Manav Sangrahalaya (National Museum of Mankind) is located on the Shyamla Hills in Bhopal."
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित में से किस विकल्प में संधि-विच्छेद और संधि के प्रकार दोनों का युग्म शुद्ध है?",
+    "en": "निम्नलिखित में से किस विकल्प में संधि-विच्छेद और संधि के प्रकार दोनों का युग्म शुद्ध है?"
+   },
+   "o": {
+    "hi": [
+     "उच्छ्वास = उत् + श्वास (व्यंजन संधि)",
+     "मनोरथ = मनो + रथ (विसर्ग संधि)",
+     "पवन = पा + अन (अयादि संधि)",
+     "सदैव = सद् + एव (वृद्धि संधि)"
+    ],
+    "en": [
+     "उच्छ्वास = उत् + श्वास (व्यंजन संधि)",
+     "मनोरथ = मनो + रथ (विसर्ग संधि)",
+     "पवन = पा + अन (अयादि संधि)",
+     "सदैव = सद् + एव (वृद्धि संधि)"
+    ]
+   },
+   "sol": {
+    "hi": "'उत् + श्वास = उच्छ्वास' व्यंजन संधि का शुद्ध रूप है (त् + श् → च्छ्)। अन्य विकल्पों के शुद्ध रूप मनः + रथ, पो + अन और सदा + एव होते हैं।",
+    "en": "'उत् + श्वास = उच्छ्वास' व्यंजन संधि का शुद्ध रूप है (त् + श् → च्छ्)। अन्य विकल्पों के शुद्ध रूप मनः + रथ, पो + अन और सदा + एव होते हैं।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "'कमलनयन' और 'चक्रपाणि' शब्दों के समास-विग्रह के संदर्भ में कौन-सा कथन सर्वाधिक उपयुक्त है?",
+    "en": "'कमलनयन' और 'चक्रपाणि' शब्दों के समास-विग्रह के संदर्भ में कौन-सा कथन सर्वाधिक उपयुक्त है?"
+   },
+   "o": {
+    "hi": [
+     "दोनों में केवल अव्ययीभाव समास है",
+     "कमलनयन में कर्मधारय (अथवा विशेष संदर्भ में बहुव्रीहि) और चक्रपाणि में बहुव्रीहि समास है",
+     "कमलनयन में तत्पुरुष और चक्रपाणि में द्वंद्व समास है",
+     "दोनों में केवल द्विगु समास है"
+    ],
+    "en": [
+     "दोनों में केवल अव्ययीभाव समास है",
+     "कमलनयन में कर्मधारय (अथवा विशेष संदर्भ में बहुव्रीहि) और चक्रपाणि में बहुव्रीहि समास है",
+     "कमलनयन में तत्पुरुष और चक्रपाणि में द्वंद्व समास है",
+     "दोनों में केवल द्विगु समास है"
+    ]
+   },
+   "sol": {
+    "hi": "'कमल के समान नयन' होने पर कर्मधारय समास होता है (और विष्णु के अर्थ में बहुव्रीहि भी)। 'चक्र है पाणि में जिसके' अर्थात् विष्णु—यह शुद्ध बहुव्रीहि समास है।",
+    "en": "'कमल के समान नयन' होने पर कर्मधारय समास होता है (और विष्णु के अर्थ में बहुव्रीहि भी)। 'चक्र है पाणि में जिसके' अर्थात् विष्णु—यह शुद्ध बहुव्रीहि समास है।"
+   }
+  },
+  {
+   "s": "hin",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित में से 'अग्नि' शब्द का पर्यायवाची समूह कौन-सा नहीं है?",
+    "en": "निम्नलिखित में से 'अग्नि' शब्द का पर्यायवाची समूह कौन-सा नहीं है?"
+   },
+   "o": {
+    "hi": [
+     "पावक",
+     "हुताशन",
+     "मरुत",
+     "कृशानु"
+    ],
+    "en": [
+     "पावक",
+     "हुताशन",
+     "मरुत",
+     "कृशानु"
+    ]
+   },
+   "sol": {
+    "hi": "पावक, हुताशन और कृशानु तीनों अग्नि के पर्यायवाची हैं। 'मरुत' वायु (पवन) का पर्यायवाची शब्द है।",
+    "en": "Paavak, Hutaashan, and Krishaantu are all synonyms of fire (agni). 'Marut' is a synonym for wind (vayu)."
+   }
+  },
+  {
+   "s": "hin",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित में से किस शब्द की वर्तनी मानक हिंदी के अनुसार पूर्णतः शुद्ध है?",
+    "en": "निम्नलिखित में से किस शब्द की वर्तनी मानक हिंदी के अनुसार पूर्णतः शुद्ध है?"
+   },
+   "o": {
+    "hi": [
+     "कवियत्री",
+     "उज्वल",
+     "उज्ज्वल",
+     "अनुग्रहित"
+    ],
+    "en": [
+     "कवियत्री",
+     "उज्वल",
+     "उज्ज्वल",
+     "अनुग्रहित"
+    ]
+   },
+   "sol": {
+    "hi": "'उज्ज्वल' (उत् + ज्वल) में दोनों 'ज' आधे होते हैं, यही शुद्ध रूप है। शेष शब्दों के शुद्ध रूप कवयित्री और अनुगृहीत हैं।",
+    "en": "'उज्ज्वल' (उत् + ज्वल) में दोनों 'ज' आधे होते हैं, यही शुद्ध रूप है। शेष शब्दों के शुद्ध रूप कवयित्री और अनुगृहीत हैं।"
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "Identify the segment that contains a grammatical error:\n\"Scarcely had the chief surgeon entered the ward / when the monitor began to alarm / and the resident rushed / to check the patient's pulse.\"",
+    "en": "Identify the segment that contains a grammatical error:\n\"Scarcely had the chief surgeon entered the ward / when the monitor began to alarm / and the resident rushed / to check the patient's pulse.\""
+   },
+   "o": {
+    "hi": [
+     "Scarcely had the chief surgeon entered the ward",
+     "when the monitor began to alarm",
+     "and the resident rushed",
+     "No error"
+    ],
+    "en": [
+     "Scarcely had the chief surgeon entered the ward",
+     "when the monitor began to alarm",
+     "and the resident rushed",
+     "No error"
+    ]
+   },
+   "sol": {
+    "hi": "The correlative conjunction 'Scarcely ... when' with inversion ('had the chief surgeon entered') and consistent past tense ('began', 'rushed') is grammatically correct. Hence, there is no error.",
+    "en": "The correlative conjunction 'Scarcely ... when' with inversion ('had the chief surgeon entered') and consistent past tense ('began', 'rushed') is grammatically correct. Hence, there is no error."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "Choose the word that is MOST OPPOSITE in meaning to the given word:\nOBSEQUIOUS",
+    "en": "Choose the word that is MOST OPPOSITE in meaning to the given word:\nOBSEQUIOUS"
+   },
+   "o": {
+    "hi": [
+     "Assertive",
+     "Servile",
+     "Sycophantic",
+     "Compliant"
+    ],
+    "en": [
+     "Assertive",
+     "Servile",
+     "Sycophantic",
+     "Compliant"
+    ]
+   },
+   "sol": {
+    "hi": "'Obsequious' means excessively obedient or fawning to gain favor. 'Servile', 'sycophantic', and 'compliant' are near-synonyms; 'assertive' is the closest antonym.",
+    "en": "'Obsequious' means excessively obedient or fawning to gain favor. 'Servile', 'sycophantic', and 'compliant' are near-synonyms; 'assertive' is the closest antonym."
+   }
+  },
+  {
+   "s": "en",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "Identify the part of the sentence that contains a grammatical error: 'Neither the doctor (A) / nor the nurses (B) / was present (C) / in the emergency ward. (D)'",
+    "en": "Identify the part of the sentence that contains a grammatical error: 'Neither the doctor (A) / nor the nurses (B) / was present (C) / in the emergency ward. (D)'"
+   },
+   "o": {
+    "hi": [
+     "Part C",
+     "Part A",
+     "Part B",
+     "Part D"
+    ],
+    "en": [
+     "Part C",
+     "Part A",
+     "Part B",
+     "Part D"
+    ]
+   },
+   "sol": {
+    "hi": "'Neither...nor' से जुड़े कर्ताओं में क्रिया निकटतम कर्ता के अनुसार लगती है। यहाँ निकटतम कर्ता 'nurses' बहुवचन है, इसलिए 'was' के स्थान पर 'were' होगा।",
+    "en": "With 'neither...nor', the verb agrees with the subject closest to it. Since 'nurses' is plural, 'was' in Part C should be replaced with 'were'."
+   }
+  },
+  {
+   "s": "en",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "Choose the correct passive voice form of the sentence: 'The pharmacist has dispensed the prescribed tablets.'",
+    "en": "Choose the correct passive voice form of the sentence: 'The pharmacist has dispensed the prescribed tablets.'"
+   },
+   "o": {
+    "hi": [
+     "The prescribed tablets had been dispensed by the pharmacist.",
+     "The prescribed tablets were dispensed by the pharmacist.",
+     "The prescribed tablets have dispensed by the pharmacist.",
+     "The prescribed tablets have been dispensed by the pharmacist."
+    ],
+    "en": [
+     "The prescribed tablets had been dispensed by the pharmacist.",
+     "The prescribed tablets were dispensed by the pharmacist.",
+     "The prescribed tablets have dispensed by the pharmacist.",
+     "The prescribed tablets have been dispensed by the pharmacist."
+    ]
+   },
+   "sol": {
+    "hi": "यह वाक्य वर्तमान पूर्ण काल (present perfect) में है। बहुवचन कर्म 'the prescribed tablets' के लिए कर्मवाच्य संरचना 'have been + V3' का उपयोग होता है।",
+    "en": "The active sentence is in the present perfect tense. With the plural subject 'the prescribed tablets', the passive form uses 'have been + past participle'."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "एक दुकानदार ₹1,250 में खरीदी गई वस्तु का मूल्य क्रय मूल्य से 40% अधिक अंकित करता है। फिर वह उस पर 10% और 8% की दो क्रमिक छूटें देता है। दुकानदार का वास्तविक लाभ प्रतिशत क्या होगा?",
+    "en": "A shopkeeper marks an article bought for ₹1,250 at 40% above its cost price. He then offers two successive discounts of 10% and 8% on the marked price. What is his actual profit percentage?"
+   },
+   "o": {
+    "hi": [
+     "14.80%",
+     "15.92%",
+     "16.40%",
+     "18.00%"
+    ],
+    "en": [
+     "14.80%",
+     "15.92%",
+     "16.40%",
+     "18.00%"
+    ]
+   },
+   "sol": {
+    "hi": "अंकित मूल्य = 1,250 × 1.40 = ₹1,750। पहली छूट (10%) के बाद = 1,750 × 0.90 = ₹1,575। दूसरी छूट (8%) के बाद विक्रय मूल्य = 1,575 × 0.92 = ₹1,449। लाभ = 1,449 − 1,250 = ₹199। लाभ% = (199 / 1,250) × 100 = 15.92%।",
+    "en": "MP = 1,250 × 1.40 = ₹1,750 → after 10% discount = 1,750 × 0.90 = ₹1,575 → after 8% discount, SP = 1,575 × 0.92 = ₹1,449. Profit = ₹199 → Profit% = (199 / 1,250) × 100 = 15.92%."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "A एक कार्य को 18 दिनों में और B उसी कार्य को 24 दिनों में पूरा कर सकता है। दोनों ने एक साथ 6 दिनों तक कार्य किया, जिसके बाद A काम छोड़कर चला गया। पूरा कार्य कुल कितने दिनों में समाप्त हुआ?",
+    "en": "A can complete a piece of work in 18 days and B can complete it in 24 days. Both worked together for 6 days, after which A left. In how many total days was the entire work completed?"
+   },
+   "o": {
+    "hi": [
+     "10 दिन",
+     "14 दिन",
+     "16 दिन",
+     "18 दिन"
+    ],
+    "en": [
+     "10 days",
+     "14 days",
+     "16 days",
+     "18 days"
+    ]
+   },
+   "sol": {
+    "hi": "कुल कार्य = ल.स.(18, 24) = 72 इकाई। A की क्षमता = 4 इकाई/दिन, B की क्षमता = 3 इकाई/दिन। 6 दिनों में दोनों का कार्य = 6 × 7 = 42 इकाई। शेष कार्य = 30 इकाई, जिसे B ने 30/3 = 10 दिनों में पूरा किया। कुल समय = 6 + 10 = 16 दिन।",
+    "en": "Total work = LCM(18, 24) = 72 units. Rates: A = 4 units/day, B = 3 units/day. Work in 6 days = 6 × 7 = 42 units. Remaining = 30 units → B takes 30/3 = 10 days. Total time = 6 + 10 = 16 days."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "एक वस्तु को 15% की छूट पर बेचने के बाद दुकानदार ने ₹1,020 प्राप्त किए। उस वस्तु का अंकित मूल्य क्या था?",
+    "en": "After allowing a discount of 15%, a shopkeeper sold an item for ₹1,020. What was the marked price of the item?"
+   },
+   "o": {
+    "hi": [
+     "₹1,200",
+     "₹1,150",
+     "₹1,173",
+     "₹1,250"
+    ],
+    "en": [
+     "₹1,200",
+     "₹1,150",
+     "₹1,173",
+     "₹1,250"
+    ]
+   },
+   "sol": {
+    "hi": "अंकित मूल्य का 85% = 1020। इसलिए अंकित मूल्य = (1020 × 100) / 85 = 1200 रुपये।",
+    "en": "85% of the marked price = ₹1,020. Therefore, marked price = (1,020 × 100) / 85 = ₹1,200."
+   }
+  },
+  {
+   "s": "ma",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "₹8,000 की राशि पर 10% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच कितना अंतर होगा?",
+    "en": "What is the difference between compound interest and simple interest on ₹8,000 at 10% per annum for 2 years?"
+   },
+   "o": {
+    "hi": [
+     "₹60",
+     "₹72",
+     "₹80",
+     "₹96"
+    ],
+    "en": [
+     "₹60",
+     "₹72",
+     "₹80",
+     "₹96"
+    ]
+   },
+   "sol": {
+    "hi": "2 वर्ष के लिए सूत्र: अंतर = मूलधन × (दर/100)² = 8000 × (10/100)² = 8000 × 0.01 = ₹80।",
+    "en": "For 2 years, difference = P × (r/100)² = 8,000 × (10/100)² = 8,000 × 0.01 = ₹80."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "एक 1.5 kW का विद्युत हीटर प्रतिदिन 40 मिनट चलाया जाता है। इसके द्वारा एक दिन में व्यय की गई ऊर्जा जूल (J) में कितनी होगी?",
+    "en": "A 1.5 kW electric heater is operated for 40 minutes in a day. How much electrical energy does it consume in joules (J)?"
+   },
+   "o": {
+    "hi": [
+     "1.8 × 10⁶ J",
+     "2.4 × 10⁶ J",
+     "6.0 × 10⁵ J",
+     "3.6 × 10⁶ J"
+    ],
+    "en": [
+     "1.8 × 10⁶ J",
+     "2.4 × 10⁶ J",
+     "6.0 × 10⁵ J",
+     "3.6 × 10⁶ J"
+    ]
+   },
+   "sol": {
+    "hi": "शक्ति P = 1.5 kW = 1,500 W। समय t = 40 मिनट = 40 × 60 = 2,400 सेकंड। ऊर्जा E = P × t = 1,500 × 2,400 = 3,600,000 J = 3.6 × 10⁶ J।",
+    "en": "Power P = 1.5 kW = 1,500 W. Time t = 40 min = 2,400 s. Energy E = P × t = 1,500 × 2,400 = 3.6 × 10⁶ J (equivalent to 1.0 kWh)."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "रासायनिक बंधन और अम्ल-क्षार के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. एक प्रबल अम्ल का संयुग्मी क्षार सदैव दुर्बल होता है।\n2. सोडियम कार्बोनेट का जलीय विलयन लिटमस पत्र को लाल कर देता है।\n3. अमोनिया अणु में नाइट्रोजन परमाणु पर एक एकाकी इलेक्ट्रॉन युग्म उपस्थित होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+    "en": "Consider the following statements regarding chemical bonding and acids-bases:\n1. The conjugate base of a strong acid is always weak.\n2. An aqueous solution of sodium carbonate turns blue litmus paper red.\n3. The nitrogen atom in an ammonia molecule possesses one lone pair of electrons.\nWhich of the statements given above are correct?"
+   },
+   "o": {
+    "hi": [
+     "केवल 1 और 3",
+     "केवल 1 और 2",
+     "केवल 2 और 3",
+     "1, 2 और 3"
+    ],
+    "en": [
+     "1 and 3 only",
+     "1 and 2 only",
+     "2 and 3 only",
+     "1, 2 and 3"
+    ]
+   },
+   "sol": {
+    "hi": "कथन 1 और 3 सही हैं। कथन 2 गलत है क्योंकि सोडियम कार्बोनेट (Na₂CO₃) एक क्षारीय लवण है, जो लाल लिटमस को नीला करता है।",
+    "en": "Statements 1 and 3 are correct. Statement 2 is incorrect because aqueous sodium carbonate is alkaline (basic) and turns red litmus blue."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "अस्पतालों में घाव साफ करने में प्रयुक्त होने वाले हाइड्रोजन पेरॉक्साइड का रासायनिक सूत्र क्या होता है?",
+    "en": "What is the chemical formula of hydrogen peroxide, commonly used as a mild antiseptic and disinfectant?"
+   },
+   "o": {
+    "hi": [
+     "HO",
+     "H2O",
+     "H2O3",
+     "H2O2"
+    ],
+    "en": [
+     "HO",
+     "H2O",
+     "H2O3",
+     "H2O2"
+    ]
+   },
+   "sol": {
+    "hi": "हाइड्रोजन पेरॉक्साइड का रासायनिक सूत्र H2O2 है। यह जैविक ऊतक के कैटालेज़ एंजाइम के संपर्क में आने पर जल और ऑक्सीजन में टूट जाता है।",
+    "en": "Hydrogen peroxide has the chemical formula H2O2. Upon contact with catalase in tissues, it decomposes into water and oxygen bubbles."
+   }
+  },
+  {
+   "s": "sc",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "अभिकथन (A): मानव शरीर में धमनियाँ प्रायः मोटी और लचीली भित्ति वाली होती हैं।\nकारण (R): धमनियों को हृदय से उच्च दाब पर पंप किए गए रक्त को वहन करना होता है।",
+    "en": "Assertion (A): Arteries in the human body generally have thick, elastic walls.\nReason (R): Arteries have to carry blood pumped from the heart under high pressure."
+   },
+   "o": {
+    "hi": [
+     "A सत्य है, परंतु R असत्य है।",
+     "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है।",
+     "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है।",
+     "A असत्य है, परंतु R सत्य है।"
+    ],
+    "en": [
+     "A is true, but R is false.",
+     "Both A and R are true and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is false, but R is true."
+    ]
+   },
+   "sol": {
+    "hi": "दोनों कथन सत्य हैं और कारण सही व्याख्या करता है। हृदय के बाएँ निलय से रक्त उच्च दाब पर धमनियों में निकलता है, इसलिए धमनियों की भित्ति मोटी व पेशीय-लचीली होती है।",
+    "en": "Both statements are true and R correctly explains A. Blood leaves the left ventricle under high pressure, requiring arteries to have thick, muscular, elastic walls."
+   }
+  },
+  {
+   "s": "apt",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "यदि 'A + B' का अर्थ 'A, B का पिता है', 'A - B' का अर्थ 'A, B की माता है', 'A * B' का अर्थ 'A, B का भाई है', और 'A / B' का अर्थ 'A, B की बहन है', तो व्यंजक P + Q * R - S / T में P का T से क्या संबंध है?",
+    "en": "If 'A + B' means 'A is the father of B', 'A - B' means 'A is the mother of B', 'A * B' means 'A is the brother of B', and 'A / B' means 'A is the sister of B', then in the expression P + Q * R - S / T, how is P related to T?"
+   },
+   "o": {
+    "hi": [
+     "दादा",
+     "नाना",
+     "मामा",
+     "पिता"
+    ],
+    "en": [
+     "Paternal grandfather",
+     "Maternal grandfather",
+     "Maternal uncle",
+     "Father"
+    ]
+   },
+   "sol": {
+    "hi": "P + Q अर्थात् P, Q का पिता है। Q * R अर्थात् Q, R का भाई है (अतः P, R का भी पिता है)। R - S अर्थात् R, S की माता है। S / T अर्थात् S, T की बहन है (अतः R, T की माता है)। इसलिए P, T के नाना हैं।",
+    "en": "P is Q's father and Q is R's brother, so P is R's father. R is S's mother and S is T's sister, so R is T's mother. Thus P is T's maternal grandfather."
+   }
+  },
+  {
+   "s": "apt",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "एक व्यक्ति बिंदु X से उत्तर दिशा में 8 m चलता है, दाएँ मुड़कर 6 m चलता है, फिर दाएँ मुड़कर 4 m चलता है। इसके बाद वह बाएँ मुड़कर 3 m चलता है, फिर बाएँ मुड़कर 12 m चलता है, और अंत में बाएँ मुड़कर 9 m चलता है। वह बिंदु X से किस दिशा और कितनी दूरी पर है?",
+    "en": "A person walks 8 m north from point X, turns right and walks 6 m, turns right and walks 4 m, then turns left and walks 3 m, turns left and walks 12 m, and finally turns left and walks 9 m. How far and in which direction is he from point X?"
+   },
+   "o": {
+    "hi": [
+     "12 m उत्तर",
+     "16 m दक्षिण",
+     "16 m उत्तर",
+     "10 m पूर्व"
+    ],
+    "en": [
+     "12 m North",
+     "16 m South",
+     "16 m North",
+     "10 m East"
+    ]
+   },
+   "sol": {
+    "hi": "उत्तर-दक्षिण विस्थापन = +8 − 4 + 12 = +16 m (उत्तर)। पूर्व-पश्चिम विस्थापन = +6 + 3 − 9 = 0 m। अतः वह प्रारंभिक बिंदु X से ठीक 16 m उत्तर में है।",
+    "en": "Net N–S displacement = +8 − 4 + 12 = +16 m (North). Net E–W displacement = +6 + 3 − 9 = 0 m. Therefore, he is 16 m North of point X."
+   }
+  },
+  {
+   "s": "apt",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "दी गई संख्या श्रृंखला में प्रश्नवाचक चिह्न के स्थान पर क्या आएगा: 4, 9, 19, 39, 79, ?",
+    "en": "What will come in place of the question mark in the given number series: 4, 9, 19, 39, 79, ?"
+   },
+   "o": {
+    "hi": [
+     "159",
+     "149",
+     "158",
+     "169"
+    ],
+    "en": [
+     "159",
+     "149",
+     "158",
+     "169"
+    ]
+   },
+   "sol": {
+    "hi": "पैटर्न है: पिछली संख्या × 2 + 1। जाँच: 4×2+1=9, 9×2+1=19, 19×2+1=39, 39×2+1=79। अतः 79×2+1 = 159।",
+    "en": "The pattern is: previous number × 2 + 1. Check: 4×2+1=9, 9×2+1=19, 19×2+1=39, 39×2+1=79. Hence 79×2+1 = 159."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "एक रोगी को 10 घंटे में 1,500 mL रिंगर लैक्टेट घोल देने का आदेश दिया गया है। यदि IV सेट का ड्रॉप फैक्टर 20 बूंद/mL है, तो प्रवाह दर (बूंद/मिनट) कितनी होनी चाहिए?",
+    "en": "A patient is prescribed 1,500 mL of Ringer's lactate to infuse over 10 hours. If the IV administration set has a drop factor of 20 gtt/mL, what should the flow rate be in gtt/min?"
+   },
+   "o": {
+    "hi": [
+     "30 बूंद/मिनट",
+     "40 बूंद/मिनट",
+     "60 बूंद/मिनट",
+     "50 बूंद/मिनट"
+    ],
+    "en": [
+     "30 gtt/min",
+     "40 gtt/min",
+     "60 gtt/min",
+     "50 gtt/min"
+    ]
+   },
+   "sol": {
+    "hi": "प्रवाह दर = (आयतन mL × ड्रॉप फैक्टर) / (समय मिनटों में) = (1,500 × 20) / (10 × 60) = 30,000 / 600 = 50 बूंद/मिनट।",
+    "en": "Flow rate = (Volume in mL × Drop factor) / Time in minutes = (1,500 × 20) / (10 × 60) = 30,000 / 600 = 50 gtt/min."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक रोगी के लिए 1,350 यूनिट/घंटा की दर से हिपैरिन इन्फ्यूजन निर्धारित किया गया है। उपलब्ध घोल 500 mL 5% डेक्सट्रोज़ में 25,000 यूनिट है। इन्फ्यूजन पंप को किस दर (mL/घंटा) पर सेट किया जाएगा?",
+    "en": "A heparin infusion is ordered at 1,350 units/hour. The available bag contains 25,000 units of heparin in 500 mL of D5W. At what rate (mL/hr) should the infusion pump be set?"
+   },
+   "o": {
+    "hi": [
+     "27 mL/घंटा",
+     "22 mL/घंटा",
+     "30 mL/घंटा",
+     "34 mL/घंटा"
+    ],
+    "en": [
+     "27 mL/hr",
+     "22 mL/hr",
+     "30 mL/hr",
+     "34 mL/hr"
+    ]
+   },
+   "sol": {
+    "hi": "घोल की सांद्रता = 25,000 / 500 = 50 यूनिट/mL। आवश्यक दर = 1,350 / 50 = 27 mL/घंटा।",
+    "en": "Concentration = 25,000 units / 500 mL = 50 units/mL. Required rate = 1,350 / 50 = 27 mL/hr."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "निम्नलिखित में से किस रोगी का आकलन स्टाफ नर्स को सर्वप्रथम (प्राथमिकता से) करना चाहिए?",
+    "en": "Which of the following four patients assigned to a ward nurse requires the FIRST priority assessment?"
+   },
+   "o": {
+    "hi": [
+     "मधुमेह रोगी जिसका रक्त शर्करा स्तर 168 mg/dL है",
+     "थायराइडक्टॉमी के 6 घंटे बाद रोगी जिसे स्ट्राइडर और गर्दन में कसाव है",
+     "अस्थिभंग के बाद प्लास्टर वाला रोगी जिसे हल्की खुजली है",
+     "हिप रिप्लेसमेंट के तीसरे दिन रोगी जिसका तापमान 37.6°C है"
+    ],
+    "en": [
+     "A diabetic patient with a fasting blood glucose of 168 mg/dL",
+     "A post-thyroidectomy patient 6 hours post-op with new stridor and neck tightness",
+     "A patient in a forearm cast reporting mild itching under the plaster",
+     "A patient 3 days post-hip replacement with a temperature of 37.6°C"
+    ]
+   },
+   "sol": {
+    "hi": "थायराइडक्टॉमी के बाद स्ट्राइडर और गर्दन में कसाव हेमाटोमा या स्वरयंत्र शोफ से वायुमार्ग अवरोध का आपातकालीन संकेत है। ABC सिद्धांत के अनुसार वायुमार्ग (A) सर्वोच्च प्राथमिकता है।",
+    "en": "Stridor and neck tightness after thyroidectomy indicate potential airway obstruction from hematoma or laryngeal edema. Under ABC prioritization, airway compromise requires immediate intervention."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "वयस्क मानव में सामान्य 'टाइडल वॉल्यूम' (सामान्य श्वास में अंदर या बाहर ली जाने वाली वायु) कितना होता है?",
+    "en": "What is the normal tidal volume of air inspired or expired during a quiet breath in a healthy adult?"
+   },
+   "o": {
+    "hi": [
+     "150 mL",
+     "300 mL",
+     "1,200 mL",
+     "500 mL"
+    ],
+    "en": [
+     "150 mL",
+     "300 mL",
+     "1,200 mL",
+     "500 mL"
+    ]
+   },
+   "sol": {
+    "hi": "एक स्वस्थ वयस्क में सामान्य श्वसन के दौरान टाइडल वॉल्यूम लगभग 500 mL (लगभग 6–8 mL/kg) होता है। इसमें से लगभग 150 mL शारीरिक मृत स्थान में रहता है।",
+    "en": "Normal tidal volume in a healthy adult is approximately 500 mL (about 6–8 mL/kg). Roughly 150 mL of this volume occupies the anatomical dead space."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "रक्त आधान शुरू करने के 15 मिनट के भीतर एक रोगी को बुखार, कंपकंपी, पीठ के निचले हिस्से में दर्द और रक्तचाप 84/52 mmHg हो जाता है। नर्स की सर्वप्रथम कार्रवाई क्या होनी चाहिए?",
+    "en": "Within 15 minutes of starting a blood transfusion, a patient develops chills, lower back pain, and a blood pressure of 84/52 mmHg. What is the nurse's FIRST action?"
+   },
+   "o": {
+    "hi": [
+     "चिकित्सक को सूचना देकर आधान की गति आधी कर दे",
+     "पैरासिटामोल देकर 30 मिनट बाद वाइटल साइन जाँचे",
+     "रक्त आधान तुरंत बंद करके नई ट्यूबिंग से नॉर्मल सलाइन शुरू करे",
+     "उसी ब्लड सेट के माध्यम से डेक्सट्रोज़ प्रवाहित करे"
+    ],
+    "en": [
+     "Slow the infusion rate by half and notify the physician",
+     "Administer paracetamol and recheck vitals after 30 minutes",
+     "Stop the transfusion immediately and infuse normal saline via new tubing",
+     "Flush the existing blood tubing with 5% dextrose solution"
+    ]
+   },
+   "sol": {
+    "hi": "ये तीव्र हीमोलिटिक ट्रांसफ्यूजन रिएक्शन के लक्षण हैं। पहली अनिवार्य कार्रवाई रक्त आधान तुरंत रोकना और नई ट्यूबिंग द्वारा 0.9% नॉर्मल सलाइन से IV लाइन खुली रखना है ताकि रक्त के अवशेष आगे न जाएँ।",
+    "en": "These findings indicate an acute hemolytic transfusion reaction. The nurse must stop the transfusion immediately and maintain venous access with 0.9% normal saline using new tubing, avoiding flushing blood left in the old line."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "मानव मस्तिष्क का कौन-सा भाग शरीर का तापमान, भूख और प्यास नियंत्रित करने के लिए मुख्य केंद्र है?",
+    "en": "Which part of the human brain serves as the primary center for regulating body temperature, hunger, and thirst?"
+   },
+   "o": {
+    "hi": [
+     "सेरिबैलम",
+     "पोंस",
+     "हाइपोथैलेमस",
+     "मेडुला ऑबोंगेटा"
+    ],
+    "en": [
+     "Cerebellum",
+     "Pons",
+     "Hypothalamus",
+     "Medulla oblongata"
+    ]
+   },
+   "sol": {
+    "hi": "हाइपोथैलेमस अंतःस्रावी और स्वायत्त तंत्रिका तंत्र को जोड़कर शरीर के तापमान, भूख, प्यास तथा सर्कैडियन लय को नियंत्रित करता है।",
+    "en": "The hypothalamus links the nervous and endocrine systems and regulates homeostasis including body temperature, hunger, thirst, and sleep-wake cycles."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सा हॉर्मोन अग्न्याशय के लैंगरहैंस द्वीपिकाओं की 'अल्फा कोशिकाओं' द्वारा स्रावित होता है?",
+    "en": "Which hormone is secreted by the alpha cells of the islets of Langerhans in the pancreas?"
+   },
+   "o": {
+    "hi": [
+     "ग्लूकागन",
+     "इंसुलिन",
+     "सोमेटोस्टैटिन",
+     "अग्न्याशयी पॉलीपेप्टाइड"
+    ],
+    "en": [
+     "Glucagon",
+     "Insulin",
+     "Somatostatin",
+     "Pancreatic polypeptide"
+    ]
+   },
+   "sol": {
+    "hi": "अल्फा कोशिकाएँ ग्लूकागन स्रावित करती हैं जो रक्त शर्करा स्तर को बढ़ाती हैं। बीटा कोशिकाएँ इंसुलिन और डेल्टा कोशिकाएँ सोमेटोस्टैटिन स्रावित करती हैं।",
+    "en": "Alpha cells secrete glucagon, which raises blood glucose levels. Beta cells secrete insulin and delta cells secrete somatostatin."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "स्तंभ-I में दी गई औषधियों का स्तंभ-II में उनके विशिष्ट प्रतिविष (एंटीडोट) से सही मिलान कीजिए:\n1. हिपैरिन — (a) फ्लुमाज़ेनिल\n2. वारफारिन — (b) प्रोटामाइन सल्फेट\n3. बेंजोडायजेपाइन — (c) एन-एसिटाइलसिस्टीन\n4. पैरासिटामोल — (d) विटामिन K",
+    "en": "Match the drugs in Column I with their specific antidotes in Column II:\n1. Heparin — (a) Flumazenil\n2. Warfarin — (b) Protamine sulfate\n3. Benzodiazepine — (c) N-acetylcysteine\n4. Paracetamol — (d) Vitamin K"
+   },
+   "o": {
+    "hi": [
+     "1-d, 2-b, 3-a, 4-c",
+     "1-b, 2-d, 3-c, 4-a",
+     "1-a, 2-d, 3-b, 4-c",
+     "1-b, 2-d, 3-a, 4-c"
+    ],
+    "en": [
+     "1-d, 2-b, 3-a, 4-c",
+     "1-b, 2-d, 3-c, 4-a",
+     "1-a, 2-d, 3-b, 4-c",
+     "1-b, 2-d, 3-a, 4-c"
+    ]
+   },
+   "sol": {
+    "hi": "हिपैरिन का एंटीडोट प्रोटामाइन सल्फेट, वारफारिन का विटामिन K, बेंजोडायजेपाइन का फ्लुमाज़ेनिल और पैरासिटामोल विषाक्तता का एन-एसिटाइलसिस्टीन है।",
+    "en": "The correct antidotes are Heparin–Protamine sulfate, Warfarin–Vitamin K, Benzodiazepine–Flumazenil, and Paracetamol–N-acetylcysteine."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "कोशिकीय श्वसन के दौरान एक ग्राम वसा के पूर्ण ऑक्सीकरण से लगभग कितनी किलो-कैलोरी ऊर्जा प्राप्त होती है?",
+    "en": "Approximately how many kilocalories of energy are yielded by the complete oxidation of 1 gram of fat?"
+   },
+   "o": {
+    "hi": [
+     "4 kcal",
+     "9 kcal",
+     "7 kcal",
+     "12 kcal"
+    ],
+    "en": [
+     "4 kcal",
+     "9 kcal",
+     "7 kcal",
+     "12 kcal"
+    ]
+   },
+   "sol": {
+    "hi": "मानक पोषण मानों के अनुसार 1 ग्राम कार्बोहाइड्रेट से 4 kcal, 1 ग्राम प्रोटीन से 4 kcal और 1 ग्राम वसा से लगभग 9 kcal ऊर्जा मिलती है।",
+    "en": "Standard Atwater energy values are 4 kcal/g for carbohydrate, 4 kcal/g for protein, and 9 kcal/g for fat."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "रक्त का सामान्य pH मान किस संकीर्ण सीमा में बनाए रखा जाता है?",
+    "en": "Within which narrow range is the normal arterial blood pH maintained in adults?"
+   },
+   "o": {
+    "hi": [
+     "7.15 से 7.25",
+     "7.25 से 7.35",
+     "7.35 से 7.45",
+     "7.45 से 7.55"
+    ],
+    "en": [
+     "7.15 to 7.25",
+     "7.25 to 7.35",
+     "7.35 to 7.45",
+     "7.45 to 7.55"
+    ]
+   },
+   "sol": {
+    "hi": "सामान्य धमनीय रक्त pH 7.35 से 7.45 के बीच होता है। 7.35 से कम मान अम्लता और 7.45 से अधिक मान क्षारीयता दर्शाता है।",
+    "en": "Normal arterial blood pH ranges from 7.35 to 7.45. Values below 7.35 indicate acidosis and values above 7.45 indicate alkalosis."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सा अमीनो अम्ल मानव शरीर में संश्लेषित नहीं होता और आहार से लेना आवश्यक है?",
+    "en": "Which of the following is an essential amino acid that cannot be synthesized by the human body?"
+   },
+   "o": {
+    "hi": [
+     "लाइसिन",
+     "ग्लूटामेट",
+     "एलेनिन",
+     "एस्पार्टेट"
+    ],
+    "en": [
+     "Lysine",
+     "Glutamate",
+     "Alanine",
+     "Aspartate"
+    ]
+   },
+   "sol": {
+    "hi": "लाइसिन एक आवश्यक अमीनो अम्ल है जिसे शरीर स्वयं नहीं बना सकता। ग्लूटामेट, एलेनिन और एस्पार्टेट अनावश्यक अमीनो अम्ल हैं।",
+    "en": "Lysine is an essential amino acid that must be obtained from the diet. Glutamate, alanine, and aspartate are non-essential amino acids."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "ग्लाइकोलाइसिस प्रक्रिया कोशिका के किस भाग में संपन्न होती है?",
+    "en": "In which part of the cell does the process of glycolysis take place?"
+   },
+   "o": {
+    "hi": [
+     "माइटोकॉन्ड्रियल मैट्रिक्स",
+     "केंद्रक",
+     "गॉल्जी उपकरण",
+     "कोशिकाद्रव्य"
+    ],
+    "en": [
+     "Mitochondrial matrix",
+     "Nucleus",
+     "Golgi apparatus",
+     "Cytoplasm"
+    ]
+   },
+   "sol": {
+    "hi": "ग्लाइकोलाइसिस कोशिकाद्रव्य (साइटोसोल) में होता है और इसमें ग्लूकोज का पायरुवेट में अपघटन होता है। इसके लिए ऑक्सीजन की आवश्यकता नहीं होती।",
+    "en": "Glycolysis occurs in the cytoplasm (cytosol), converting glucose into pyruvate without requiring oxygen."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक धमनी रक्त गैस (ABG) रिपोर्ट में pH = 7.28, PaCO₂ = 58 mmHg, और HCO₃⁻ = 26 mEq/L है। यह परिणाम किस अम्ल-क्षार असंतुलन को दर्शाता है?",
+    "en": "An arterial blood gas (ABG) report shows pH = 7.28, PaCO₂ = 58 mmHg, and HCO₃⁻ = 26 mEq/L. Which acid-base imbalance does this represent?"
+   },
+   "o": {
+    "hi": [
+     "अप्रतिपूरित श्वसन अम्लरक्तता",
+     "अप्रतिपूरित चयापचय अम्लरक्तता",
+     "प्रतिपूरित श्वसन क्षाररक्तता",
+     "पूर्ण प्रतिपूरित श्वसन अम्लरक्तता"
+    ],
+    "en": [
+     "Uncompensated respiratory acidosis",
+     "Uncompensated metabolic acidosis",
+     "Compensated respiratory alkalosis",
+     "Fully compensated respiratory acidosis"
+    ]
+   },
+   "sol": {
+    "hi": "कम pH (< 7.35) अम्लरक्तता दर्शाता है, बढ़ा हुआ PaCO₂ (> 45 mmHg) श्वसन कारण बताता है, और सामान्य HCO₃⁻ (22–26 mEq/L) से स्पष्ट है कि गुर्दे की प्रतिपूर्ति अभी प्रारंभ नहीं हुई है।",
+    "en": "Low pH (<7.35) indicates acidosis, elevated PaCO₂ (>45 mmHg) identifies a respiratory cause, and a normal HCO₃⁻ (22–26 mEq/L) shows no renal compensation yet."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "कौन-सा इम्यूनोग्लोबुलिन अपरा (प्लेसेंटा) को पार करके भ्रूण को निष्क्रिय प्रतिरक्षा प्रदान करता है?",
+    "en": "Which class of immunoglobulin crosses the placenta to provide passive immunity to the fetus?"
+   },
+   "o": {
+    "hi": [
+     "IgA",
+     "IgM",
+     "IgG",
+     "IgE"
+    ],
+    "en": [
+     "IgA",
+     "IgM",
+     "IgG",
+     "IgE"
+    ]
+   },
+   "sol": {
+    "hi": "IgG एकमात्र इम्यूनोग्लोबुलिन है जो प्लेसेंटा को पार कर सकता है। IgA स्तन के दूध और स्रावों में मिलता है, जबकि IgM प्राथमिक प्रतिरक्षा प्रतिक्रिया में बनता है।",
+    "en": "IgG is the only immunoglobulin capable of crossing the placenta. IgA predominates in breast milk and mucosal secretions, while IgM appears first in primary immune response."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "माइकोबैक्टीरियम ट्यूबरकुलोसिस की पहचान के लिए प्रयोगशाला में सामान्यतः किस अभिरंजन विधि का उपयोग किया जाता है?",
+    "en": "Which staining technique is routinely used in the laboratory to identify Mycobacterium tuberculosis?"
+   },
+   "o": {
+    "hi": [
+     "ज़ील-नीलसन अभिरंजन",
+     "ग्राम अभिरंजन",
+     "इंडिया इंक अभिरंजन",
+     "मेथिलीन ब्लू अभिरंजन"
+    ],
+    "en": [
+     "Ziehl-Neelsen staining",
+     "Gram staining",
+     "India ink staining",
+     "Methylene blue staining"
+    ]
+   },
+   "sol": {
+    "hi": "माइकोबैक्टीरियम की कोशिका भित्ति में माईकोलिक अम्ल की अधिकता होती है, इसलिए इसकी पहचान एसिड-फास्ट (ज़ील-नीलसन) अभिरंजन से की जाती है।",
+    "en": "Because Mycobacterium has a lipid-rich mycolic acid cell wall, it resists regular Gram staining and is identified using acid-fast (Ziehl-Neelsen) staining."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "अस्पताल में तीव्र रक्तप्रवाह संक्रमण पैदा करने वाला कौन-सा जीवाणु सामान्यतः 'ग्राम-धनात्मक कोकई' के रूप में गुच्छों में दिखाई देता है?",
+    "en": "Which bacterium commonly appears as Gram-positive cocci arranged in grape-like clusters under microscopy?"
+   },
+   "o": {
+    "hi": [
+     "स्ट्रेप्टोकॉकस पायोजीन्स",
+     "स्यूडोमोनस एरुजिनोसा",
+     "एश्चेरिकिया कोलाई",
+     "स्टैफिलोकोकस ऑरियस"
+    ],
+    "en": [
+     "Streptococcus pyogenes",
+     "Pseudomonas aeruginosa",
+     "Escherichia coli",
+     "Staphylococcus aureus"
+    ]
+   },
+   "sol": {
+    "hi": "स्टैफिलोकोकस ऑरियस ग्राम-धनात्मक कोकई है जो सूक्ष्मदर्शी में अंगूर के गुच्छों जैसी संरचना में दिखता है। स्ट्रेप्टोकॉकस शृंखलाओं में व्यवस्थित होते हैं।",
+    "en": "Staphylococcus aureus is a Gram-positive coccus arranged in grape-like clusters. Streptococci appear in chains, whereas E. coli and Pseudomonas are Gram-negative bacilli."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "जैव चिकित्सा अपशिष्ट प्रबंधन नियम (2016) के अनुसार प्रयुक्त मानव शारीरिक ऊतक/अपशिष्ट, नुकीले धातु उपकरण (सुई) और संदूषित प्लास्टिक ट्यूबिंग को क्रमशः किन रंग के डिब्बों में निस्तारित किया जाता है?",
+    "en": "Under India's Bio-Medical Waste Management Rules (2016), human anatomical waste, used sharp metal needles, and contaminated recyclable plastic tubing are segregated into which color-coded containers respectively?"
+   },
+   "o": {
+    "hi": [
+     "लाल, नीला, पीला",
+     "पीला, सफेद (छेदरोधी), लाल",
+     "नीला, पीला, सफेद",
+     "पीला, लाल, सफेद (छेदरोधी)"
+    ],
+    "en": [
+     "Red, Blue, Yellow",
+     "Yellow, White (puncture-proof), Red",
+     "Blue, Yellow, White",
+     "Yellow, Red, White (puncture-proof)"
+    ]
+   },
+   "sol": {
+    "hi": "बायोमेडिकल वेस्ट नियम 2016 के तहत मानव शारीरिक अपशिष्ट पीले बैग में, नुकीले धातु उपकरण सफेद छेदरोधी कंटेनर में, और संदूषित प्लास्टिक/ट्यूबिंग लाल बैग में डाले जाते हैं।",
+    "en": "Under the BMW Management Rules 2016, anatomical waste goes in Yellow, metal sharps go in White puncture-proof translucent containers, and contaminated recyclable plastics/tubing go in Red bags."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "नर्सिंग प्रक्रिया के पाँच क्रमिक चरणों का सही क्रम कौन-सा है?",
+    "en": "What is the correct sequential order of the five steps of the nursing process?"
+   },
+   "o": {
+    "hi": [
+     "आकलन → निदान → नियोजन → क्रियान्वयन → मूल्यांकन",
+     "निदान → आकलन → नियोजन → मूल्यांकन → क्रियान्वयन",
+     "आकलन → नियोजन → निदान → क्रियान्वयन → मूल्यांकन",
+     "नियोजन → आकलन → निदान → क्रियान्वयन → मूल्यांकन"
+    ],
+    "en": [
+     "Assessment → Diagnosis → Planning → Implementation → Evaluation",
+     "Diagnosis → Assessment → Planning → Evaluation → Implementation",
+     "Assessment → Planning → Diagnosis → Implementation → Evaluation",
+     "Planning → Assessment → Diagnosis → Implementation → Evaluation"
+    ]
+   },
+   "sol": {
+    "hi": "नर्सिंग प्रक्रिया (ADPIE) का मानक क्रम है: आकलन, निदान, नियोजन, क्रियान्वयन और मूल्यांकन।",
+    "en": "The nursing process follows the ADPIE sequence: Assessment, Diagnosis, Planning, Implementation, and Evaluation."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "जैव-चिकित्सा अपशिष्ट प्रबंधन नियम (2016) के अनुसार मानव शारीरिक अपशिष्ट, प्लेसेंटा और रक्त से सनी पट्टियाँ किस रंग के डिब्बे में डाली जाती हैं?",
+    "en": "According to Biomedical Waste Management Rules (2016) in India, human anatomical waste, placenta, and blood-soaked dressings are disposed of in which color-coded bag?"
+   },
+   "o": {
+    "hi": [
+     "लाल",
+     "पीला",
+     "नीला",
+     "सफेद"
+    ],
+    "en": [
+     "Red",
+     "Yellow",
+     "Blue",
+     "White"
+    ]
+   },
+   "sol": {
+    "hi": "पीले बैग का उपयोग मानव शारीरिक अपशिष्ट, पशु अपशिष्ट, दूषित रक्त-सनी पट्टियों तथा समय-समाप्त दवाओं के लिए किया जाता है।",
+    "en": "Yellow bags are designated for human anatomical waste, placenta, soiled blood-contaminated dressings, and expired medicines."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "श्वास लेने में कठिनाई (डिस्पनिया) से पीड़ित रोगी के लिए सबसे उपयुक्त बिस्तर स्थिति कौन-सी है?",
+    "en": "Which bed position is most appropriate to facilitate lung expansion in a patient experiencing dyspnea?"
+   },
+   "o": {
+    "hi": [
+     "ट्रेंडेलेनबर्ग स्थिति",
+     "सुपिन स्थिति",
+     "प्रोन स्थिति",
+     "फाउलर स्थिति"
+    ],
+    "en": [
+     "Trendelenburg position",
+     "Supine position",
+     "Prone position",
+     "Fowler's position"
+    ]
+   },
+   "sol": {
+    "hi": "फाउलर या हाई-फाउलर स्थिति में सिरहाना 45–90 डिग्री ऊँचा रहता है जिससे डायाफ्राम नीचे आता है और फेफड़ों का विस्तार बेहतर होता है।",
+    "en": "Fowler's or high-Fowler's position elevates the head of the bed 45–90 degrees, allowing the diaphragm to descend and maximizing lung expansion."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "दवा देने के लिए अंतःपेशीय इंजेक्शन लगाते समय सुई किस कोण पर प्रविष्ट की जाती है?",
+    "en": "At what angle should the needle be inserted when administering an intramuscular (IM) injection?"
+   },
+   "o": {
+    "hi": [
+     "15 डिग्री",
+     "45 डिग्री",
+     "90 डिग्री",
+     "30 डिग्री"
+    ],
+    "en": [
+     "15 degrees",
+     "45 degrees",
+     "90 degrees",
+     "30 degrees"
+    ]
+   },
+   "sol": {
+    "hi": "अंतःपेशीय इंजेक्शन 90 डिग्री के कोण पर दिया जाता है ताकि दवा सीधे मांसपेशी ऊतक में पहुँचे। अवत्वचीय 45° तथा अंतःत्वचीय 10–15° पर दिया जाता है।",
+    "en": "Intramuscular injections are administered at a 90-degree angle to ensure medication reaches deep muscle tissue. Subcutaneous is typically 45° and intradermal 10–15°."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक वयस्क रोगी को 20 मिनट में 100 mL आइसोटोनिक तरल चढ़ाया जा रहा है। यदि इन्फ्यूजन साइट पर अचानक ठंडापन, सूजन और धीमा प्रवाह दिखाई दे, तो नर्स का प्रथम कदम क्या होना चाहिए?",
+    "en": "A patient receiving an IV infusion develops coolness, swelling, and slowed flow around the insertion site. What should be the nurse's first action?"
+   },
+   "o": {
+    "hi": [
+     "इन्फ्यूजन तुरंत बंद करना",
+     "साइट पर गर्म सेक लगाना",
+     "कैनुला को थोड़ा आगे धकेलना",
+     "प्रवाह दर को दोगुना करना"
+    ],
+    "en": [
+     "Stop the infusion immediately",
+     "Apply a warm compress directly",
+     "Advance the cannula slightly",
+     "Double the infusion flow rate"
+    ]
+   },
+   "sol": {
+    "hi": "ठंडापन, सूजन और प्रवाह में कमी इन्फिल्ट्रेशन (तरल का ऊतक में रिसाव) के लक्षण हैं। सबसे पहला आवश्यक कदम इन्फ्यूजन को तुरंत बंद करना और कैनुला हटाना है।",
+    "en": "Coolness, swelling, and slowed flow indicate IV infiltration. The immediate priority action is to stop the infusion before removing the cannula and notifying the provider."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "वयस्क रोगियों में शरीर का तापमान मापने की सबसे सटीक केंद्रीय विधि निम्नलिखित में से कौन-सी मानी जाती है?",
+    "en": "Which route is generally considered the most accurate reflection of core body temperature in standard bedside nursing assessment?"
+   },
+   "o": {
+    "hi": [
+     "बगल का तापमान",
+     "मलाशय तापमान",
+     "मौखिक तापमान",
+     "त्वचा स्पर्श आकलन"
+    ],
+    "en": [
+     "Axillary temperature",
+     "Rectal temperature",
+     "Oral temperature",
+     "Skin palpation"
+    ]
+   },
+   "sol": {
+    "hi": "बगल और मौखिक तापमान की तुलना में मलाशय तापमान केंद्रीय शरीर तापमान के सबसे निकट माना जाता है (यह मौखिक से लगभग 0.5°C अधिक होता है)।",
+    "en": "Rectal temperature is the most reliable bedside indicator of core temperature and typically reads about 0.5°C higher than oral temperature."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "प्रेशर अल्सर (बेड सोर) के जोखिम का आकलन करने के लिए सामान्यतः किस मानक स्केल का उपयोग किया जाता है?",
+    "en": "Which standardized scale is widely used by nurses to assess a patient's risk for developing pressure ulcers?"
+   },
+   "o": {
+    "hi": [
+     "ग्लासगो कोमा स्केल",
+     "अपगार स्कोर",
+     "एल्ड्रेट स्कोर",
+     "ब्रेडन स्केल"
+    ],
+    "en": [
+     "Glasgow Coma Scale",
+     "Apgar Score",
+     "Aldrete Score",
+     "Braden Scale"
+    ]
+   },
+   "sol": {
+    "hi": "ब्रेडन स्केल संवेदी बोध, नमी, गतिविधि, गतिशीलता, पोषण और घर्षण के आधार पर प्रेशर अल्सर के जोखिम का आकलन करता है। कम स्कोर उच्च जोखिम दर्शाता है।",
+    "en": "The Braden Scale evaluates pressure injury risk across sensory perception, moisture, activity, mobility, nutrition, and friction/shear. Lower scores indicate higher risk."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "किसी रोगी के नाड़ी दबाव (पल्स प्रेशर) की गणना किस सूत्र से की जाती है?",
+    "en": "How is a patient's pulse pressure calculated?"
+   },
+   "o": {
+    "hi": [
+     "प्रकुंचन + अनुशिथिलन रक्तचाप",
+     "अनुशिथिलन × 2",
+     "प्रकुंचन − अनुशिथिलन रक्तचाप",
+     "(प्रकुंचन − अनुशिथिलन) / 2"
+    ],
+    "en": [
+     "Systolic + Diastolic BP",
+     "Diastolic BP × 2",
+     "Systolic − Diastolic BP",
+     "(Systolic − Diastolic) / 2"
+    ]
+   },
+   "sol": {
+    "hi": "पल्स प्रेशर प्रकुंचन (सिस्टोलिक) और अनुशिथिलन (डायस्टोलिक) रक्तचाप का अंतर है। उदाहरण के लिए 120/80 mmHg पर पल्स प्रेशर 40 mmHg होता है।",
+    "en": "Pulse pressure is the difference between systolic and diastolic blood pressure. For a normal BP of 120/80 mmHg, the pulse pressure is 40 mmHg."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "वयस्क रोगियों में बार-बार उपयोग किए जाने वाले 'एनिमा' देने के लिए कौन-सी शारीरिक स्थिति सबसे उपयुक्त होती है?",
+    "en": "Which body position is most appropriate for administering a cleansing enema to an adult patient?"
+   },
+   "o": {
+    "hi": [
+     "दाईं पार्श्व स्थिति",
+     "बाईं सिम्स स्थिति",
+     "सुपिन स्थिति",
+     "लिथोटॉमी स्थिति"
+    ],
+    "en": [
+     "Right lateral position",
+     "Left Sims' position",
+     "Supine position",
+     "Lithotomy position"
+    ]
+   },
+   "sol": {
+    "hi": "बाईं सिम्स (बाईं पार्श्व) स्थिति में गुरुत्वाकर्षण की सहायता से द्रव मलाशय और सिग्मॉइड कोलन की प्राकृतिक वक्रता के अनुरूप आसानी से आगे बढ़ता है।",
+    "en": "Left Sims' position aligns with the anatomical curvature of the rectum and sigmoid colon, allowing gravity to facilitate smooth flow of the enema solution."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "रक्त आधान (ब्लड ट्रांसफ्यूजन) शुरू होने के बाद रोगी को पहले 15 मिनट तक किस उद्देश्य से लगातार निगरानी में रखा जाता है?",
+    "en": "Why should a nurse closely monitor a patient during the first 15 minutes of a blood transfusion?"
+   },
+   "o": {
+    "hi": [
+     "रक्त समूह की दोबारा जाँच करने के लिए",
+     "द्रव प्रवाह दर बढ़ाने के लिए",
+     "थ्रॉम्बस बनने की आशंका कम करने के लिए",
+     "तीव्र हेमोलिटिक या एलर्जी प्रतिक्रिया पहचानने के लिए"
+    ],
+    "en": [
+     "To repeat blood group matching",
+     "To increase fluid infusion rate",
+     "To prevent venous thrombus formation",
+     "To detect acute hemolytic or allergic reactions"
+    ]
+   },
+   "sol": {
+    "hi": "सबसे गंभीर और जानलेवा रक्त आधान प्रतिक्रियाएँ (जैसे तीव्र हेमोलिटिक या एनाफाइलैक्टिक प्रतिक्रिया) सामान्यतः पहले 15 मिनट के भीतर प्रकट होती हैं।",
+    "en": "Most severe, life-threatening transfusion reactions such as acute hemolytic or anaphylactic reactions occur within the first 15 minutes of infusion."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "अब्राहम मास्लो के आवश्यकता पदानुक्रम सिद्धांत में सबसे निचली (मौलिक) श्रेणी कौन-सी है?",
+    "en": "Which level forms the base (most fundamental level) of Abraham Maslow's hierarchy of needs?"
+   },
+   "o": {
+    "hi": [
+     "शारीरिक आवश्यकताएँ",
+     "सुरक्षा आवश्यकताएँ",
+     "आत्म-सम्मान आवश्यकताएँ",
+     "आत्म-सिद्धि"
+    ],
+    "en": [
+     "Physiological needs",
+     "Safety and security needs",
+     "Esteem needs",
+     "Self-actualization"
+    ]
+   },
+   "sol": {
+    "hi": "मास्लो के अनुसार व्यक्ति सबसे पहले जीवित रहने की मौलिक शारीरिक आवश्यकताओं (वायु, जल, भोजन, निद्रा) की पूर्ति करता है, उसके बाद उच्च स्तर की आवश्यकताओं पर ध्यान देता है।",
+    "en": "In Maslow's hierarchy, basic physiological needs (air, water, food, sleep) occupy the base and must be met before higher-level needs become primary motivators."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "एक छात्र परीक्षा में असफल होने के बाद कहता है कि 'प्रश्न पत्र ही पाठ्यक्रम से बाहर था।' यह किस रक्षा तंत्र का उदाहरण है?",
+    "en": "After failing an exam, a student insists that 'the question paper was entirely out of syllabus.' Which defense mechanism does this represent?"
+   },
+   "o": {
+    "hi": [
+     "दमन",
+     "प्रक्षेपण",
+     "युक्तीकरण",
+     "उदात्तीकरण"
+    ],
+    "en": [
+     "Repression",
+     "Projection",
+     "Rationalization",
+     "Sublimation"
+    ]
+   },
+   "sol": {
+    "hi": "युक्तीकरण में व्यक्ति अपनी असफलता या अस्वीकार्य व्यवहार को तर्कसंगत दिखाने के लिए बाहरी कारण या बहाने बनाता है।",
+    "en": "Rationalization involves creating logical-sounding excuses or external reasons to justify failure or unacceptable behavior."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "इवान पावलोव के शास्त्रीय अनुबंधन सिद्धांत में घंटी की ध्वनि (भोजन के साथ बार-बार जोड़ने के बाद) को क्या कहा जाता है?",
+    "en": "In Ivan Pavlov's classical conditioning experiment, what is the bell called after it has been repeatedly paired with food to elicit salivation?"
+   },
+   "o": {
+    "hi": [
+     "अननुबंधित उद्दीपक",
+     "अनुबंधित उद्दीपक",
+     "अननुबंधित अनुक्रिया",
+     "प्राथमिक पुनर्बलक"
+    ],
+    "en": [
+     "Unconditioned stimulus",
+     "Conditioned stimulus",
+     "Unconditioned response",
+     "Primary reinforcer"
+    ]
+   },
+   "sol": {
+    "hi": "प्रारंभ में घंटी एक तटस्थ उद्दीपक थी, परंतु भोजन के साथ जुड़कर लार उत्पन्न करने पर वह अनुबंधित उद्दीपक बन जाती है।",
+    "en": "Initially neutral, the bell becomes a conditioned stimulus once repeated pairing with food enables it to trigger salivation on its own."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "भारत की ग्रामीण स्वास्थ्य प्रणाली में मैदानी क्षेत्रों में एक 'उप-स्वास्थ्य केंद्र' कितनी जनसंख्या को सेवा प्रदान करने के लिए स्थापित किया जाता है?",
+    "en": "Under India's rural public health norms, what population does one Sub-Health Centre (SHC) cover in plain areas?"
+   },
+   "o": {
+    "hi": [
+     "3,000",
+     "20,000",
+     "5,000",
+     "30,000"
+    ],
+    "en": [
+     "3,000",
+     "20,000",
+     "5,000",
+     "30,000"
+    ]
+   },
+   "sol": {
+    "hi": "राष्ट्रीय स्वास्थ्य मानकों के अनुसार एक उप-केंद्र मैदानी क्षेत्र में 5,000 और पहाड़ी/जनजातीय क्षेत्रों में 3,000 जनसंख्या को कवर करता है।",
+    "en": "According to Indian Public Health Standards, one Sub-Centre serves 5,000 population in plain areas and 3,000 in hilly or tribal areas."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "टीकाकरण के बाद 'आइस-लाइन्ड रेफ्रिजरेटर' में टीकों को सामान्यतः किस तापमान सीमा में संग्रहीत किया जाता है?",
+    "en": "At what temperature range are routine vaccines stored inside an Ice-Lined Refrigerator (ILR) at a cold chain point?"
+   },
+   "o": {
+    "hi": [
+     "+2°C से +8°C",
+     "−15°C से −25°C",
+     "+8°C से +15°C",
+     "0°C से −4°C"
+    ],
+    "en": [
+     "+2°C to +8°C",
+     "−15°C to −25°C",
+     "+8°C to +15°C",
+     "0°C to −4°C"
+    ]
+   },
+   "sol": {
+    "hi": "प्राथमिक स्वास्थ्य केंद्र स्तर पर ILR में सभी नियमित टीके +2°C से +8°C की सुरक्षित शीत-शृंखला सीमा में रखे जाते हैं।",
+    "en": "At Primary Health Centres, vaccines in an Ice-Lined Refrigerator (ILR) are maintained between +2°C and +8°C to preserve potency."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सा 'प्राथमिक रोकथाम' का उपयुक्त उदाहरण है?",
+    "en": "Which of the following is an example of primary prevention in community health?"
+   },
+   "o": {
+    "hi": [
+     "मधुमेह रोगी को इंसुलिन देना",
+     "स्तन कैंसर के लिए मैमोग्राफी करना",
+     "लकवे के बाद फिजियोथेरेपी",
+     "खसरा रोग से बचाव के लिए टीकाकरण"
+    ],
+    "en": [
+     "Insulin therapy for diabetes",
+     "Mammography screening for breast cancer",
+     "Physiotherapy after a stroke",
+     "Immunization against measles"
+    ]
+   },
+   "sol": {
+    "hi": "रोग उत्पन्न होने से पहले ही उसे रोकने के उपाय (जैसे टीकाकरण और स्वास्थ्य शिक्षा) प्राथमिक रोकथाम कहलाते हैं। मैमोग्राफी द्वितीयक और पुनर्वास तृतीयक रोकथाम है।",
+    "en": "Primary prevention aims to prevent disease before it occurs, such as immunization. Screening (mammography) is secondary prevention, and rehabilitation is tertiary."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "महामारी विज्ञान में किसी निश्चित समय अवधि में पहले से उपस्थित और नए दोनों रोगियों की कुल संख्या को क्या कहते हैं?",
+    "en": "In epidemiology, what term describes the total number of both old and new cases of a disease present in a population during a given time period?"
+   },
+   "o": {
+    "hi": [
+     "आपतन दर",
+     "व्यापकता",
+     "मृत्यु दर",
+     "आक्रमण दर"
+    ],
+    "en": [
+     "Incidence",
+     "Prevalence",
+     "Case fatality rate",
+     "Attack rate"
+    ]
+   },
+   "sol": {
+    "hi": "व्यापकता (प्रिवेलेंस) में किसी निश्चित समय पर उपस्थित सभी पुराने और नए मामले शामिल होते हैं, जबकि आपतन (इंसिडेंस) केवल नए मामलों को मापता है।",
+    "en": "Prevalence counts both existing (old) and new cases at a point or period in time, whereas incidence counts only newly developed cases."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "सार्वभौमिक टीकाकरण कार्यक्रम में नवजात शिशु को जन्म के समय BCG टीके की मानक खुराक कितनी दी जाती है?",
+    "en": "Under India's Universal Immunization Programme, what is the standard dose of BCG vaccine given at birth?"
+   },
+   "o": {
+    "hi": [
+     "0.5 mL अंतःपेशीय",
+     "0.1 mL अंतःत्वचीय",
+     "0.05 mL अंतःत्वचीय",
+     "0.25 mL अवत्वचीय"
+    ],
+    "en": [
+     "0.5 mL intramuscular",
+     "0.1 mL intradermal",
+     "0.05 mL intradermal",
+     "0.25 mL subcutaneous"
+    ]
+   },
+   "sol": {
+    "hi": "जन्म से 1 माह की आयु तक BCG की खुराक 0.05 mL अंतःत्वचीय (बाएँ ऊपरी हाथ में) दी जाती है। एक माह के बाद यह 0.1 mL अंतःत्वचीय होती है।",
+    "en": "For newborns up to 1 month of age, the standard BCG dose is 0.05 mL intradermally in the left upper arm. After 1 month of age, the dose is 0.1 mL."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "भारत में मातृ मृत्यु अनुपात किस हर के सापेक्ष व्यक्त किया जाता है?",
+    "en": "In India, the Maternal Mortality Ratio (MMR) is expressed per how many live births?"
+   },
+   "o": {
+    "hi": [
+     "1,00,000 जीवित जन्म",
+     "1,000 जीवित जन्म",
+     "10,000 जीवित जन्म",
+     "50,000 जीवित जन्म"
+    ],
+    "en": [
+     "100,000 live births",
+     "1,000 live births",
+     "10,000 live births",
+     "50,000 live births"
+    ]
+   },
+   "sol": {
+    "hi": "मातृ मृत्यु अनुपात को प्रति 1,00,000 जीवित जन्मों पर होने वाली मातृ मृत्यु की संख्या के रूप में मापा जाता है।",
+    "en": "Maternal Mortality Ratio (MMR) is universally calculated as the number of maternal deaths per 100,000 live births."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "विश्व स्वास्थ्य संगठन के मानक कम-परासरणी ORS घोल की कुल ऑस्मोलैरिटी कितनी होती है?",
+    "en": "What is the total osmolarity of the WHO-recommended low-osmolarity Oral Rehydration Salts (ORS) solution?"
+   },
+   "o": {
+    "hi": [
+     "180 mOsm/L",
+     "210 mOsm/L",
+     "311 mOsm/L",
+     "245 mOsm/L"
+    ],
+    "en": [
+     "180 mOsm/L",
+     "210 mOsm/L",
+     "311 mOsm/L",
+     "245 mOsm/L"
+    ]
+   },
+   "sol": {
+    "hi": "मानक कम-परासरणी ORS घोल की कुल ऑस्मोलैरिटी 245 mOsm/L होती है (सोडियम 75 mmol/L, ग्लूकोज 75 mmol/L)। पुराना घोल 311 mOsm/L का था।",
+    "en": "Low-osmolarity WHO ORS has a total osmolarity of 245 mOsm/L (containing 75 mmol/L sodium and 75 mmol/L glucose), reducing stool output compared with the older 311 mOsm/L formula."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "मलेरिया रोग किस मच्छर की मादा प्रजाति के काटने से फैलता है?",
+    "en": "Malaria is transmitted to humans through the bite of which infected female mosquito?"
+   },
+   "o": {
+    "hi": [
+     "एडीज",
+     "एनोफिलीज़",
+     "क्यूलेक्स",
+     "मैनसोनिया"
+    ],
+    "en": [
+     "Aedes",
+     "Anopheles",
+     "Culex",
+     "Mansonia"
+    ]
+   },
+   "sol": {
+    "hi": "मलेरिया प्लाज्मोडियम परजीवी के कारण होता है और मादा एनोफिलीज़ मच्छर द्वारा फैलता है। एडीज डेंगू और चिकनगुनिया फैलाता है।",
+    "en": "Malaria is caused by Plasmodium parasites transmitted by infected female Anopheles mosquitoes. Aedes transmits dengue and chikungunya."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "तीव्र हृदपेशी रोधगलन (हार्ट अटैक) में हृदय पेशी क्षति के सबसे विशिष्ट जैव-रासायनिक मार्कर कौन-से हैं?",
+    "en": "Which cardiac biomarker is considered the most sensitive and specific indicator of acute myocardial infarction?"
+   },
+   "o": {
+    "hi": [
+     "सीरम एमाइलेज",
+     "एल्कालाइन फॉस्फेटेज",
+     "कार्डियक ट्रोपोनिन (I और T)",
+     "सीरम बिलीरुबिन"
+    ],
+    "en": [
+     "Serum amylase",
+     "Alkaline phosphatase",
+     "Cardiac troponins (I and T)",
+     "Serum bilirubin"
+    ]
+   },
+   "sol": {
+    "hi": "हृदय पेशी को क्षति पहुँचने पर ट्रोपोनिन I और T रक्त में 3–6 घंटे के भीतर बढ़ जाते हैं और कई दिनों तक उच्च बने रहते हैं।",
+    "en": "Cardiac troponins I and T rise within 3–6 hours of myocardial injury and remain elevated for days, making them the gold-standard biomarker for acute MI."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "मधुमेह रोगियों में पिछले 2 से 3 महीनों के औसत रक्त शर्करा नियंत्रण का आकलन किस जाँच से किया जाता है?",
+    "en": "Which laboratory test reflects a patient's average blood glucose control over the past 2 to 3 months?"
+   },
+   "o": {
+    "hi": [
+     "HbA1c (ग्लाइकेटेड हीमोग्लोबिन)",
+     "उपवास रक्त शर्करा",
+     "मूत्र कीटोन परीक्षण",
+     "यादृच्छिक रक्त शर्करा"
+    ],
+    "en": [
+     "HbA1c (Glycated hemoglobin)",
+     "Fasting blood glucose",
+     "Urine ketone test",
+     "Random blood glucose"
+    ]
+   },
+   "sol": {
+    "hi": "HbA1c लाल रक्त कोशिकाओं के लगभग 120 दिनों के जीवनकाल के दौरान हीमोग्लोबिन से जुड़े ग्लूकोज की मात्रा दर्शाता है, जिससे 2–3 माह का औसत नियंत्रण पता चलता है।",
+    "en": "HbA1c measures glucose bound to hemoglobin over the ~120-day lifespan of red blood cells, reflecting average glycemic control over the previous 2–3 months."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "वयस्क रोगियों में जलने की कुल शारीरिक सतह क्षेत्र (TBSA) का त्वरित अनुमान लगाने के लिए 'रूल ऑफ नाइन' के अनुसार प्रत्येक पूरी ऊपरी भुजा को कितना प्रतिशत दिया जाता है?",
+    "en": "Using the Rule of Nines to estimate burn TBSA in an adult, what percentage is assigned to one entire upper limb (arm)?"
+   },
+   "o": {
+    "hi": [
+     "4.5%",
+     "18%",
+     "1%",
+     "9%"
+    ],
+    "en": [
+     "4.5%",
+     "18%",
+     "1%",
+     "9%"
+    ]
+   },
+   "sol": {
+    "hi": "वयस्क रूल ऑफ नाइन में सिर व गर्दन 9%, प्रत्येक पूरी भुजा 9%, प्रत्येक पूरा पैर 18%, अग्र धड़ 18%, पश्च धड़ 18% और पेरिनियम 1% होता है।",
+    "en": "In the adult Rule of Nines: head/neck 9%, each entire arm 9%, each entire leg 18%, anterior trunk 18%, posterior trunk 18%, and perineum 1%."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "एक वयस्क रोगी के सीरम पोटैशियम का स्तर 6.4 mEq/L पाया गया है। इस स्थिति में ECG पर कौन-सा प्रारंभिक परिवर्तन सबसे विशिष्ट रूप से दिखाई देता है?",
+    "en": "An adult patient has a serum potassium level of 6.4 mEq/L. Which characteristic early ECG change is most commonly associated with this electrolyte imbalance?"
+   },
+   "o": {
+    "hi": [
+     "प्रमुख U तरंग",
+     "ऊँची एवं नुकीली T तरंग",
+     "ST खंड का अवनमन",
+     "लंबा QT अंतराल"
+    ],
+    "en": [
+     "Prominent U wave",
+     "Tall, peaked T waves",
+     "ST-segment depression",
+     "Prolonged QT interval"
+    ]
+   },
+   "sol": {
+    "hi": "हाइपरकेलिमिया (पोटैशियम > 5.0 mEq/L) में सबसे प्रारंभिक ECG लक्षण ऊँची और नुकीली (पीक्ड) T तरंगें होती हैं। प्रमुख U तरंग हाइपोकेलिमिया में दिखती है।",
+    "en": "Hyperkalemia (serum K+ > 5.0 mEq/L) classically produces tall, peaked T waves on the ECG. Prominent U waves are associated with hypokalemia."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "हेपरिन की अधिक मात्रा (ओवरडोज) से होने वाले रक्तस्राव को नियंत्रित करने के लिए कौन-सा विशिष्ट प्रतिविष (एंटीडोट) दिया जाता है?",
+    "en": "Which specific antidote is administered to reverse heparin-induced bleeding or overdose?"
+   },
+   "o": {
+    "hi": [
+     "विटामिन K",
+     "नालोक्सोन",
+     "प्रोटामिन सल्फेट",
+     "एन-एसिटाइलसिस्टीन"
+    ],
+    "en": [
+     "Vitamin K",
+     "Naloxone",
+     "Protamine sulfate",
+     "N-acetylcysteine"
+    ]
+   },
+   "sol": {
+    "hi": "प्रोटामिन सल्फेट धनावेशित अणु है जो ऋणावेशित हेपरिन से बंधकर उसका थक्कारोधी प्रभाव निष्क्रिय कर देता है। विटामिन K वारफेरिन का एंटीडोट है।",
+    "en": "Protamine sulfate binds to heparin and neutralizes its anticoagulant activity. Vitamin K is the antidote for warfarin."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "हृदय विफलता (हार्ट फेलियर) से ग्रस्त रोगी में तरल भार को सबसे सटीक रूप से मॉनिटर करने के लिए कौन-सा दैनिक नर्सिंग माप सर्वाधिक विश्वसनीय है?",
+    "en": "Which daily nursing measurement is the most reliable indicator of fluid balance changes in a patient with heart failure?"
+   },
+   "o": {
+    "hi": [
+     "समान समय और समान तौलने वाली मशीन से दैनिक वजन",
+     "सप्ताहांत पर रक्तचाप की जाँच",
+     "दैनिक हृदय गति का औसत",
+     "त्वचा के रंग का अवलोकन"
+    ],
+    "en": [
+     "Daily weight at the same time on the same scale",
+     "Weekly blood pressure measurement",
+     "Average resting heart rate",
+     "Visual inspection of skin color"
+    ]
+   },
+   "sol": {
+    "hi": "1 किलोग्राम वजन में अचानक परिवर्तन लगभग 1 लीटर द्रव के संचय या हानि के बराबर होता है। इसलिए समान समय पर दैनिक वजन सबसे सटीक सूचक है।",
+    "en": "A weight change of 1 kg corresponds to roughly 1 liter of fluid gain or loss, making daily weight on the same scale the most accurate fluid indicator."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "अधिकतर वयस्कों में वक्ष पर संपीड़न-से-श्वास (CPR) का मानक अनुपात क्या है जब एक बचावकर्ता कार्य कर रहा हो?",
+    "en": "What is the standard compression-to-ventilation ratio for single-rescuer adult CPR?"
+   },
+   "o": {
+    "hi": [
+     "15:2",
+     "15:1",
+     "30:1",
+     "30:2"
+    ],
+    "en": [
+     "15:2",
+     "15:1",
+     "30:1",
+     "30:2"
+    ]
+   },
+   "sol": {
+    "hi": "वयस्क CPR में 100–120 प्रति मिनट की दर से 30 वक्ष संपीड़न और उसके बाद 2 बचाव श्वास (30:2 अनुपात) दिए जाते हैं।",
+    "en": "Standard adult CPR uses a ratio of 30 chest compressions to 2 rescue breaths at a rate of 100–120 compressions per minute."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "पेप्टिक अल्सर रोग के प्रमुख जीवाणु कारण के रूप में किस सूक्ष्मजीव की पहचान की जाती है?",
+    "en": "Which microorganism is recognized as the leading infectious cause of peptic ulcer disease?"
+   },
+   "o": {
+    "hi": [
+     "क्लोस्ट्रीडियम डिफिसाइल",
+     "हेलिकोबैक्टर पाइलोरी",
+     "साल्मोनेला टाइफी",
+     "कैम्पिलोबैक्टर जेजुनी"
+    ],
+    "en": [
+     "Clostridioides difficile",
+     "Helicobacter pylori",
+     "Salmonella Typhi",
+     "Campylobacter jejuni"
+    ]
+   },
+   "sol": {
+    "hi": "हेलिकोबैक्टर पाइलोरी आमाशय की श्लेष्मा परत को कमजोर कर देता है जिससे गैस्ट्रिक और ड्यूओडनल अल्सर का जोखिम काफी बढ़ जाता है।",
+    "en": "Helicobacter pylori disrupts the gastric mucosal barrier, leading to chronic inflammation and peptic ulceration."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "एक रोगी को अंतःशिरा वैंकोमाइसिन बहुत तेजी से दिया गया और उसके चेहरे, गर्दन व ऊपरी धड़ पर अचानक लालिमा व खुजली हो गई। यह स्थिति क्या कहलाती है?",
+    "en": "A patient develops sudden flushing, erythema, and itching of the face, neck, and upper torso during rapid IV vancomycin infusion. What is this reaction called?"
+   },
+   "o": {
+    "hi": [
+     "रेड मैन सिंड्रोम",
+     "स्टीवंस-जॉनसन सिंड्रोम",
+     "सेरोटोनिन सिंड्रोम",
+     "न्यूरोलेप्टिक मैलिग्नेंट सिंड्रोम"
+    ],
+    "en": [
+     "Red Man Syndrome",
+     "Stevens-Johnson Syndrome",
+     "Serotonin Syndrome",
+     "Neuroleptic Malignant Syndrome"
+    ]
+   },
+   "sol": {
+    "hi": "वैंकोमाइसिन को बहुत तेजी से चढ़ाने से मास्ट कोशिकाओं से सीधे हिस्टामिन निकलता है जिसे रेड मैन सिंड्रोम कहते हैं। इसे धीमी गति (कम से कम 60 मिनट) से देना चाहिए।",
+    "en": "Rapid infusion of vancomycin triggers non-IgE-mediated histamine release known as Red Man Syndrome (vancomycin flushing reaction). Infusing slowly over at least 60 minutes prevents it."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "निम्नलिखित में से कौन-सा अंग मुख्य रूप से ग्लूकोज होमियोस्टेसिस, पित्त निर्माण और औषधि डिटॉक्सीफिकेशन का कार्य करता है?",
+    "en": "Which abdominal organ performs bile production, glycogen storage, plasma protein synthesis, and drug detoxification?"
+   },
+   "o": {
+    "hi": [
+     "प्लीहा",
+     "अग्न्याशय",
+     "यकृत",
+     "वृक्क"
+    ],
+    "en": [
+     "Spleen",
+     "Pancreas",
+     "Liver",
+     "Kidney"
+    ]
+   },
+   "sol": {
+    "hi": "यकृत शरीर की सबसे बड़ी आंतरिक ग्रंथि है जो पित्त बनाती है, ग्लाइकोजन संग्रहीत करती है, एल्ब्यूमिन बनाती है और दवाओं का चयापचय करती है।",
+    "en": "The liver produces bile, stores glycogen, synthesizes albumin and clotting factors, and detoxifies drugs and metabolic waste."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "एक रोगी को अंतःकपाल दाब (ICP) बढ़ने की आशंका है। मस्तिष्क से शिरापरक जलनिकासी सुगम करने हेतु बिस्तर का सिरहाना कितने अंश पर ऊँचा रखा जाना चाहिए?",
+    "en": "To promote venous drainage and reduce elevated intracranial pressure (ICP), how should the head of the bed be positioned?"
+   },
+   "o": {
+    "hi": [
+     "बिल्कुल सपाट (0°)",
+     "10° नीचे झुका हुआ",
+     "60° से अधिक सीधा",
+     "30° पर ऊँचा और गर्दन सीधी"
+    ],
+    "en": [
+     "Completely flat (0°)",
+     "Lowered 10° below level",
+     "Upright above 60°",
+     "Elevated 30° with neck neutral"
+    ]
+   },
+   "sol": {
+    "hi": "बिस्तर का सिरहाना 30 डिग्री ऊँचा रखने और गर्दन को मध्य रेखा (तटस्थ) में रखने से मस्तिष्क से शिरापरक प्रवाह बेहतर होता है और ICP कम होता है।",
+    "en": "Elevating the head of the bed to 30 degrees while maintaining the head and neck in a neutral midline position maximizes cerebral venous outflow and helps lower ICP."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "अधिकतर वयस्कों में सामान्य ग्लासगो कोमा स्केल (GCS) का अधिकतम और न्यूनतम स्कोर कितना होता है?",
+    "en": "What are the minimum and maximum possible total scores on the Glasgow Coma Scale (GCS)?"
+   },
+   "o": {
+    "hi": [
+     "0 से 10",
+     "3 से 15",
+     "1 से 12",
+     "4 से 16"
+    ],
+    "en": [
+     "0 to 10",
+     "3 to 15",
+     "1 to 12",
+     "4 to 16"
+    ]
+   },
+   "sol": {
+    "hi": "GCS में नेत्र खुलना (1–4), मौखिक प्रतिक्रिया (1–5) और पेशीय प्रतिक्रिया (1–6) जोड़े जाते हैं। इसलिए न्यूनतम स्कोर 3 और अधिकतम 15 होता है।",
+    "en": "The GCS sums eye opening (1–4), verbal response (1–5), and motor response (1–6), giving a minimum score of 3 and a maximum score of 15."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 0,
+   "q": {
+    "hi": "जन्म के तुरंत बाद नवजात शिशु की सामान्य हृदय गति कितनी होती है?",
+    "en": "What is the normal resting heart rate range of a healthy newborn immediately after birth?"
+   },
+   "o": {
+    "hi": [
+     "120 से 160 धड़कन प्रति मिनट",
+     "60 से 100 धड़कन प्रति मिनट",
+     "80 से 110 धड़कन प्रति मिनट",
+     "160 से 200 धड़कन प्रति मिनट"
+    ],
+    "en": [
+     "120 to 160 beats per minute",
+     "60 to 100 beats per minute",
+     "80 to 110 beats per minute",
+     "160 to 200 beats per minute"
+    ]
+   },
+   "sol": {
+    "hi": "एक स्वस्थ नवजात शिशु की सामान्य हृदय गति 120 से 160 प्रति मिनट (कुछ पुस्तकों में 110–160) होती है। 100 से कम हृदय गति पुनर्जीवन का संकेत मानी जाती है।",
+    "en": "A healthy newborn's normal heart rate is 120 to 160 beats per minute. A heart rate below 100 beats/min warrants immediate neonatal resuscitation evaluation."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "शिशु का जन्म के समय का सामान्य वजन सामान्यतः किस आयु तक दोगुना और किस आयु तक तिगुना हो जाता है?",
+    "en": "A healthy infant typically doubles their birth weight by what age and triples it by what age?"
+   },
+   "o": {
+    "hi": [
+     "3 माह में दोगुना, 9 माह में तिगुना",
+     "8 माह में दोगुना, 18 माह में तिगुना",
+     "5–6 माह में दोगुना, 12 माह में तिगुना",
+     "4 माह में दोगुना, 24 माह में तिगुना"
+    ],
+    "en": [
+     "Doubles at 3 months, triples at 9 months",
+     "Doubles at 8 months, triples at 18 months",
+     "Doubles at 5–6 months, triples at 12 months",
+     "Doubles at 4 months, triples at 24 months"
+    ]
+   },
+   "sol": {
+    "hi": "मानक बाल स्वास्थ्य नर्सिंग के अनुसार स्वस्थ शिशु का जन्म वजन लगभग 5–6 माह की आयु में दोगुना और 1 वर्ष (12 माह) की आयु में तिगुना हो जाता है।",
+    "en": "Standard pediatric growth milestones indicate that birth weight typically doubles by 5–6 months of age and triples by 12 months (1 year)."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "अपगार स्कोर के मूल्यांकन में निम्नलिखित में से कौन-सा मानदंड शामिल नहीं होता है?",
+    "en": "Which of the following parameters is NOT included in the Apgar score assessment of a newborn?"
+   },
+   "o": {
+    "hi": [
+     "हृदय गति",
+     "शरीर का तापमान",
+     "मांसपेशियों की तान",
+     "श्वसन प्रयास"
+    ],
+    "en": [
+     "Heart rate",
+     "Body temperature",
+     "Muscle tone",
+     "Respiratory effort"
+    ]
+   },
+   "sol": {
+    "hi": "अपगार स्कोर के पाँच मानदंड हैं: त्वचा का रंग, हृदय गति, प्रतिवर्त उत्तेजना (ग्रिमेस), मांसपेशियों की तान और श्वसन। तापमान इसमें शामिल नहीं है।",
+    "en": "The five Apgar criteria are Appearance (color), Pulse (heart rate), Grimace (reflex irritability), Activity (muscle tone), and Respiration. Temperature is not part of the score."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "खसरा (मीजल्स) रोग से पीड़ित बच्चे के मुँह के भीतर गाल की श्लेष्मा पर दिखाई देने वाले विशिष्ट छोटे नीले-सफेद धब्बे क्या कहलाते हैं?",
+    "en": "What are the characteristic small bluish-white spots found on the buccal mucosa in a child with measles called?"
+   },
+   "o": {
+    "hi": [
+     "फॉर्चहाइमर धब्बे",
+     "रोज़ धब्बे",
+     "मेक्यूल पैच",
+     "कोप्लिक धब्बे"
+    ],
+    "en": [
+     "Forchheimer spots",
+     "Rose spots",
+     "Macular patches",
+     "Koplik spots"
+    ]
+   },
+   "sol": {
+    "hi": "कोप्लिक धब्बे खसरा (मीजल्स) का रोगनिदानिक (पैथोग्नोमोनिक) लक्षण हैं जो त्वचा पर चकत्ते निकलने से 1–2 दिन पहले दिखाई देते हैं।",
+    "en": "Koplik spots are pathognomonic of measles and typically appear on the buccal mucosa opposite the molars 1–2 days before the generalized rash."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 0,
+   "q": {
+    "hi": "गंभीर निर्जलीकरण से पीड़ित 6 माह से छोटे शिशु में केवल स्तनपान के बावजूद बार-बार उल्टी और हरा पित्तयुक्त वमन होना किस आपात स्थिति का संकेत हो सकता है?",
+    "en": "A 6-week-old male infant presents with forceful, non-bilious projectile vomiting after every feeding and a palpable olive-shaped mass in the right upper abdomen. What is the most likely diagnosis?"
+   },
+   "o": {
+    "hi": [
+     "पाइलोरिक स्टेनोसिस",
+     "आंतों का अवशोषण दोष",
+     "हिरस्प्रुंग रोग",
+     "गैस्ट्रोइसोफेजियल रिफ्लक्स"
+    ],
+    "en": [
+     "Pyloric stenosis",
+     "Celiac malabsorption",
+     "Hirschsprung disease",
+     "Gastroesophageal reflux"
+    ]
+   },
+   "sol": {
+    "hi": "पाइलोरिक स्टेनोसिस में 3–6 सप्ताह के शिशु में भोजन के बाद वेगपूर्ण अपित्तयुक्त उल्टी और ऊपरी दाएँ उदर में जैतून के आकार की गांठ महसूस होती है।",
+    "en": "Hypertrophic pyloric stenosis classically presents between 3 and 6 weeks of age with projectile, non-bilious vomiting and a palpable olive-like mass in the right upper quadrant."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "कुपोषण के प्रकार 'क्वाशिओरकोर' में बच्चों में कौन-सा प्रमुख लक्षण इसे 'मैरास्मस' से स्पष्ट रूप से अलग करता है?",
+    "en": "Which clinical feature classically differentiates Kwashiorkor from Marasmus in young children?"
+   },
+   "o": {
+    "hi": [
+     "अत्यधिक मांसपेशी क्षय",
+     "त्वचा के नीचे वसा की पूर्ण कमी",
+     "द्विपक्षीय पिटिंग एडिमा (सूजन)",
+     "बंदर जैसा झुर्रीदार चेहरा"
+    ],
+    "en": [
+     "Severe muscle wasting",
+     "Complete loss of subcutaneous fat",
+     "Bilateral pitting edema",
+     "Wrinkled monkey-like face"
+    ]
+   },
+   "sol": {
+    "hi": "प्रोटीन की गंभीर कमी से होने वाले क्वाशिओरकोर में सीरम एल्ब्यूमिन घटने के कारण शरीर व पैरों में सूजन (पिटिंग एडिमा) पाई जाती है, जो मैरास्मस में नहीं होती।",
+    "en": "Kwashiorkor results from severe protein deficiency causing hypoalbuminemia and bilateral pitting edema, whereas marasmus causes severe wasting without edema."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 1,
+   "q": {
+    "hi": "WHO एवं भारत सरकार के दिशानिर्देशों के अनुसार नवजात शिशु को जन्म के पहले कितने माह तक केवल अनन्य स्तनपान कराया जाना चाहिए?",
+    "en": "According to WHO and Government of India guidelines, for how many months should an infant be exclusively breastfed?"
+   },
+   "o": {
+    "hi": [
+     "पहले 3 माह",
+     "पहले 6 माह",
+     "पहले 9 माह",
+     "पहले 12 माह"
+    ],
+    "en": [
+     "First 3 months",
+     "First 6 months",
+     "First 9 months",
+     "First 12 months"
+    ]
+   },
+   "sol": {
+    "hi": "नवजात को जन्म के 1 घंटे के भीतर स्तनपान शुरू कराकर पहले 6 माह तक केवल माँ का दूध (अनन्य स्तनपान) देना चाहिए; पानी या ऊपरी आहार भी नहीं।",
+    "en": "Exclusive breastfeeding is recommended for the first 6 months of life, initiated within the first hour after birth, with no additional food or water."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "नाएगेले के नियम के अनुसार यदि किसी गर्भवती महिला के अंतिम मासिक धर्म का प्रथम दिन (LMP) 10 जनवरी 2026 है, तो संभावित प्रसव तिथि (EDD) क्या होगी?",
+    "en": "Using Naegele's rule, if a pregnant woman's last menstrual period (LMP) started on 10 January 2026, what is her estimated date of delivery (EDD)?"
+   },
+   "o": {
+    "hi": [
+     "10 अक्टूबर 2026",
+     "17 नवंबर 2026",
+     "3 अक्टूबर 2026",
+     "17 अक्टूबर 2026"
+    ],
+    "en": [
+     "10 October 2026",
+     "17 November 2026",
+     "3 October 2026",
+     "17 October 2026"
+    ]
+   },
+   "sol": {
+    "hi": "नाएगेले नियम: LMP + 9 माह + 7 दिन। 10 जनवरी + 9 माह = 10 अक्टूबर, उसमें 7 दिन जोड़ने पर 17 अक्टूबर 2026 प्राप्त होता है।",
+    "en": "Naegele's rule adds 9 calendar months and 7 days to the first day of the LMP: 10 January 2026 + 9 months + 7 days = 17 October 2026."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "गंभीर प्री-एक्लेम्पसिया या एक्लेम्पसिया में दौरे रोकने के लिए पहली पसंद की दवा कौन-सी है?",
+    "en": "Which medication is the drug of choice for preventing and controlling seizures in severe preeclampsia and eclampsia?"
+   },
+   "o": {
+    "hi": [
+     "मैग्नीशियम सल्फेट",
+     "डायजेपाम",
+     "फेनिटोइन",
+     "ऑक्सीटोसिन"
+    ],
+    "en": [
+     "Magnesium sulfate",
+     "Diazepam",
+     "Phenytoin",
+     "Oxytocin"
+    ]
+   },
+   "sol": {
+    "hi": "मैग्नीशियम सल्फेट एक्लेम्पसिया में आक्षेप (दौरे) की रोकथाम और उपचार की प्रथम पंक्ति की दवा है। इसकी विषाक्तता का एंटीडोट कैल्शियम ग्लूकोनेट होता है।",
+    "en": "Magnesium sulfate is the first-line anticonvulsant for eclampsia and severe preeclampsia. Calcium gluconate is kept ready as its antidote."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "सामान्य गर्भावस्था के दौरान प्लेसेंटा के निषेचन के बाद मूत्र गर्भावस्था परीक्षण किस हॉर्मोन की उपस्थिति का पता लगाता है?",
+    "en": "Which hormone is detected in a woman's urine to confirm pregnancy in a standard home pregnancy test?"
+   },
+   "o": {
+    "hi": [
+     "एस्ट्रोजन",
+     "प्रोजेस्टेरोन",
+     "ह्यूमन कोरियोनिक गोनाडोट्रोपिन (hCG)",
+     "ऑक्सीटोसिन"
+    ],
+    "en": [
+     "Estrogen",
+     "Progesterone",
+     "Human chorionic gonadotropin (hCG)",
+     "Oxytocin"
+    ]
+   },
+   "sol": {
+    "hi": "निषेचन के बाद ट्रोफोब्लास्ट कोशिकाएँ hCG स्रावित करती हैं। यही हॉर्मोन प्रारंभिक गर्भावस्था में मूत्र और रक्त परीक्षण में सकारात्मक आता है।",
+    "en": "Human chorionic gonadotropin (hCG) is produced by the developing trophoblast after implantation and is the target hormone in urine pregnancy tests."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "प्रसवोत्तर काल (प्यूपेरियम) में सामान्यतः पहले 1 से 3 दिनों के दौरान आने वाला चमकीला लाल योनि स्राव क्या कहलाता है?",
+    "en": "What is the bright red vaginal discharge observed during the first 1 to 3 days following childbirth called?"
+   },
+   "o": {
+    "hi": [
+     "लोकिया सिरोसा",
+     "लोकिया रूब्रा",
+     "लोकिया अल्बा",
+     "फंडस स्राव"
+    ],
+    "en": [
+     "Lochia serosa",
+     "Lochia rubra",
+     "Lochia alba",
+     "Fundal discharge"
+    ]
+   },
+   "sol": {
+    "hi": "प्रसव के बाद लोकिया का क्रम है: लोकिया रूब्रा (1–3 दिन, लाल), लोकिया सिरोसा (4–10 दिन, गुलाबी-भूरा) और लोकिया अल्बा (10 दिन के बाद, पीला-सफेद)।",
+    "en": "Postpartum lochia progresses from lochia rubra (bright red, days 1–3) to lochia serosa (pinkish-brown, days 4–10) to lochia alba (yellowish-white, after day 10)."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 3,
+   "q": {
+    "hi": "प्रसव के तृतीय चरण का सक्रिय प्रबंधन (AMTSL) मुख्य रूप से किस गंभीर जटिलता को रोकने के लिए किया जाता है?",
+    "en": "Active Management of the Third Stage of Labour (AMTSL) is primarily performed to prevent which life-threatening obstetric complication?"
+   },
+   "o": {
+    "hi": [
+     "गर्भनाल का आगे निकलना",
+     "अंतःगर्भाशय संक्रमण",
+     "गर्भाशय ग्रीवा का अवरोध",
+     "प्रसवोत्तर रक्तस्राव (PPH)"
+    ],
+    "en": [
+     "Umbilical cord prolapse",
+     "Intrauterine infection",
+     "Cervical dystocia",
+     "Postpartum hemorrhage (PPH)"
+    ]
+   },
+   "sol": {
+    "hi": "AMTSL (ऑक्सीटोसिन देना, नियंत्रित कॉर्ड ट्रैक्शन और गर्भाशय मालिश) का मुख्य उद्देश्य एटोनिक प्रसवोत्तर रक्तस्राव (PPH) को रोकना है।",
+    "en": "AMTSL—comprising prophylactic oxytocin, controlled cord traction, and fundal assessment—is designed primarily to prevent atonic postpartum hemorrhage (PPH)."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "प्रसव के प्रथम चरण के दौरान सामान्यतः पूर्ण गर्भाशय ग्रीवा फैलाव (डाइलेशन) कितने सेंटीमीटर पर माना जाता है?",
+    "en": "In normal labour, full dilation of the cervix marking the end of the first stage is how many centimeters?"
+   },
+   "o": {
+    "hi": [
+     "10 cm",
+     "6 cm",
+     "8 cm",
+     "12 cm"
+    ],
+    "en": [
+     "10 cm",
+     "6 cm",
+     "8 cm",
+     "12 cm"
+    ]
+   },
+   "sol": {
+    "hi": "प्रसव का पहला चरण वास्तविक संकुचन शुरू होने से गर्भाशय ग्रीवा के 10 cm पूर्ण फैलाव तक चलता है, जिसके बाद दूसरा चरण (शिशु जन्म) शुरू होता है।",
+    "en": "The first stage of labour extends from the onset of true labour contractions until full cervical dilation of 10 cm."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 2,
+   "q": {
+    "hi": "गर्भावस्था के 20 सप्ताह के बाद लेकिन प्रसव से पहले योनि से बिना दर्द का चमकीला लाल रक्तस्राव मुख्य रूप से किस स्थिति का संकेत है?",
+    "en": "Painless bright red vaginal bleeding after 20 weeks of gestation is the classic presenting sign of which condition?"
+   },
+   "o": {
+    "hi": [
+     "एब्रप्टियो प्लेसेंटा",
+     "एक्टोपिक गर्भावस्था",
+     "प्लेसेंटा प्रीविया",
+     "हाइडैटिडिफॉर्म मोल"
+    ],
+    "en": [
+     "Abruptio placentae",
+     "Ectopic pregnancy",
+     "Placenta previa",
+     "Hydatidiform mole"
+    ]
+   },
+   "sol": {
+    "hi": "प्लेसेंटा प्रीविया में बिना दर्द का चमकीला लाल रक्तस्राव होता है। इसके विपरीत, एब्रप्टियो प्लेसेंटा में प्रायः दर्दयुक्त और गहरा लाल रक्तस्राव तथा कठोर गर्भाशय होता है।",
+    "en": "Placenta previa classically presents with painless bright red vaginal bleeding after 20 weeks, whereas abruptio placentae typically causes painful dark bleeding and a rigid uterus."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "गर्भावस्था के दौरान न्यूरल ट्यूब दोष (जैसे स्पाइना बिफिडा) की रोकथाम के लिए किस विटामिन की खुराक सबसे आवश्यक है?",
+    "en": "Supplementation with which vitamin before conception and during early pregnancy prevents neural tube defects such as spina bifida?"
+   },
+   "o": {
+    "hi": [
+     "विटामिन A",
+     "फोलिक अम्ल",
+     "विटामिन E",
+     "राइबोफ्लेविन"
+    ],
+    "en": [
+     "Vitamin A",
+     "Folic acid",
+     "Vitamin E",
+     "Riboflavin"
+    ]
+   },
+   "sol": {
+    "hi": "गर्भधारण से पूर्व और प्रारंभिक गर्भावस्था में फोलिक अम्ल (विटामिन B9) लेने से भ्रूण में न्यूरल ट्यूब दोषों का जोखिम काफी कम हो जाता है।",
+    "en": "Folic acid (vitamin B9) taken periconceptionally and during early pregnancy substantially reduces the risk of fetal neural tube defects."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "किसी बाहरी उद्दीपक की पूर्ण अनुपस्थिति में भी ध्वनि सुनाई देना या वस्तु दिखाई देना क्या कहलाता है?",
+    "en": "What is the psychiatric term for a false sensory perception occurring in the absence of any actual external stimulus?"
+   },
+   "o": {
+    "hi": [
+     "भ्रम",
+     "भ्रांति (मिथ्या विश्वास)",
+     "अवसाद",
+     "विभ्रम (हैलोसिनेशन)"
+    ],
+    "en": [
+     "Illusion",
+     "Delusion",
+     "Obsession",
+     "Hallucination"
+    ]
+   },
+   "sol": {
+    "hi": "बाहरी उद्दीपक के बिना संवेदी अनुभव होना विभ्रम (हैलोसिनेशन) है। वास्तविक उद्दीपक की गलत व्याख्या भ्रम (इल्यूजन) और अडिग मिथ्या विश्वास भ्रांति (डेल्यूजन) कहलाता है।",
+    "en": "A hallucination is a false sensory perception without an external stimulus. An illusion is a misinterpretation of a real stimulus, and a delusion is a fixed false belief."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "द्विध्रुवी विकार (बाइपोलर डिसऑर्डर) के उपचार में लिथियम कार्बोनेट लेने वाले रोगी की सीरम लिथियम की सुरक्षित चिकित्सीय सीमा क्या होती है?",
+    "en": "What is the standard therapeutic maintenance serum level range for lithium carbonate in bipolar disorder?"
+   },
+   "o": {
+    "hi": [
+     "0.6 से 1.2 mEq/L",
+     "0.1 से 0.4 mEq/L",
+     "1.5 से 2.5 mEq/L",
+     "2.5 से 3.5 mEq/L"
+    ],
+    "en": [
+     "0.6 to 1.2 mEq/L",
+     "0.1 to 0.4 mEq/L",
+     "1.5 to 2.5 mEq/L",
+     "2.5 to 3.5 mEq/L"
+    ]
+   },
+   "sol": {
+    "hi": "लिथियम एक संकीर्ण चिकित्सीय सूचकांक वाली दवा है जिसका सामान्य रखरखाव स्तर 0.6–1.2 mEq/L होता है। 1.5 mEq/L से ऊपर विषाक्तता शुरू हो जाती है।",
+    "en": "Lithium has a narrow therapeutic index; standard maintenance serum levels are 0.6–1.2 mEq/L, with toxicity typically beginning above 1.5 mEq/L."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 2,
+   "q": {
+    "hi": "एक रोगी बार-बार यह जाँच करने के लिए घर लौटता है कि उसने ताला बंद किया या नहीं, यद्यपि वह जानता है कि ताला बंद है। यह व्यवहार किस विकार का लक्षण है?",
+    "en": "A patient repeatedly returns home to check whether the front door is locked, even though they recognize the urge is excessive. This behavior is characteristic of which disorder?"
+   },
+   "o": {
+    "hi": [
+     "मनोविदलता",
+     "आतंक विकार",
+     "मनोग्रसित-बाध्यता विकार (OCD)",
+     "उन्माद"
+    ],
+    "en": [
+     "Schizophrenia",
+     "Panic disorder",
+     "Obsessive-Compulsive Disorder (OCD)",
+     "Mania"
+    ]
+   },
+   "sol": {
+    "hi": "बार-बार आने वाले अवांछित विचार (मनोग्रस्ति) और चिंता कम करने हेतु दोहराए जाने वाले कार्य (बाध्यता) OCD के प्रमुख लक्षण हैं।",
+    "en": "Recurrent intrusive thoughts (obsessions) and repetitive checking behaviors performed to relieve anxiety (compulsions) are hallmark features of OCD."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 1,
+   "q": {
+    "hi": "एक रोगी ने जो नर्स से कहा है, उसे ठीक उसी रूप में न दोहराकर नर्स उसके अर्थ को अपने शब्दों में वापस दोहराती है ताकि सही समझ सुनिश्चित हो। यह चिकित्सीय संचार तकनीक क्या कहलाती है?",
+    "en": "When a nurse restates the main idea of a patient's message in the nurse's own words to confirm understanding, which therapeutic communication technique is used?"
+   },
+   "o": {
+    "hi": [
+     "टकराव",
+     "व्याख्यात्मक पुनर्कथन (पैराफ्रेजिंग)",
+     "चुप्पी साधना",
+     "आश्वासन देना"
+    ],
+    "en": [
+     "Confrontation",
+     "Paraphrasing",
+     "Silence",
+     "Reassurance"
+    ]
+   },
+   "sol": {
+    "hi": "पैराफ्रेजिंग में नर्स रोगी की बात के मुख्य भाव को अपने शब्दों में संक्षेप में दोहराकर सक्रिय श्रवण और स्पष्ट समझ सुनिश्चित करती है।",
+    "en": "Paraphrasing involves restating the core content of the client's statement in the nurse's own words to validate accurate understanding."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 3,
+   "q": {
+    "hi": "ऊँचे स्थानों से अत्यधिक और तर्कहीन भय महसूस करने की स्थिति को क्या कहा जाता है?",
+    "en": "An intense, irrational fear of heights is known by which term?"
+   },
+   "o": {
+    "hi": [
+     "क्लॉस्ट्रोफोबिया",
+     "एगोराफोबिया",
+     "हाइड्रोफोबिया",
+     "एक्रोफोबिया"
+    ],
+    "en": [
+     "Claustrophobia",
+     "Agoraphobia",
+     "Hydrophobia",
+     "Acrophobia"
+    ]
+   },
+   "sol": {
+    "hi": "एक्रोफोबिया ऊँचाई का भय है। क्लॉस्ट्रोफोबिया बंद स्थानों का और एगोराफोबिया खुले या भीड़भाड़ वाले स्थानों का भय है।",
+    "en": "Acrophobia is the specific phobia of heights. Claustrophobia is fear of enclosed spaces, and agoraphobia is fear of situations where escape may be difficult."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "नर्सिंग अनुसंधान में केंद्रीय प्रवृत्ति का वह मान कौन-सा है जो आँकड़ों में सबसे अधिक बार दोहराया जाता है?",
+    "en": "In nursing research statistics, which measure of central tendency represents the value that occurs most frequently in a dataset?"
+   },
+   "o": {
+    "hi": [
+     "बहुलक",
+     "माध्यिका",
+     "माध्य",
+     "मानक विचलन"
+    ],
+    "en": [
+     "Mode",
+     "Median",
+     "Mean",
+     "Standard deviation"
+    ]
+   },
+   "sol": {
+    "hi": "बहुलक (मोड) वह मान है जिसकी आवृत्ति सर्वाधिक होती है। माध्य औसत होता है और माध्यिका क्रमबद्ध आँकड़ों का मध्य मान होती है।",
+    "en": "The mode is the most frequently occurring value in a distribution. The mean is the arithmetic average and the median is the middle value."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "h",
+   "a": 2,
+   "q": {
+    "hi": "एक शोधकर्ता एक ही रोगी समूह पर प्रशिक्षण से पहले और प्रशिक्षण के बाद ज्ञान स्कोर मापकर तुलना करता है। इस तुलना के लिए कौन-सा सांख्यिकीय परीक्षण सबसे उपयुक्त होगा?",
+    "en": "A nurse researcher compares the knowledge scores of the exact same group of nurses before and after an infection-control training program. Which statistical test is most appropriate?"
+   },
+   "o": {
+    "hi": [
+     "स्वतंत्र t-परीक्षण",
+     "काई-स्क्वायर परीक्षण",
+     "युग्मित t-परीक्षण",
+     "एक-तरफा ANOVA"
+    ],
+    "en": [
+     "Independent t-test",
+     "Chi-square test",
+     "Paired t-test",
+     "One-way ANOVA"
+    ]
+   },
+   "sol": {
+    "hi": "एक ही समूह के पूर्व-परीक्षण और पश्च-परीक्षण (आश्रित जोड़े) के माध्यों की तुलना करने के लिए युग्मित t-परीक्षण (पेयर्ड t-टेस्ट) का उपयोग किया जाता है।",
+    "en": "A paired t-test is used to compare mean scores from the same group measured at two different time points (pre-test and post-test)."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 1,
+   "q": {
+    "hi": "नर्सिंग सेवा प्रबंधन में 'आदेश की एकता' सिद्धांत का क्या अर्थ होता है?",
+    "en": "In nursing service management, what does the principle of 'unity of command' state?"
+   },
+   "o": {
+    "hi": [
+     "सभी नर्सों का समान वेतन होना चाहिए",
+     "प्रत्येक कर्मचारी को केवल एक ही निकटतम पर्यवेक्षक से आदेश मिलने चाहिए",
+     "वार्ड में सभी कार्य बारी-बारी से किए जाने चाहिए",
+     "निर्णय केवल रोगी की समिति द्वारा लिए जाएँ"
+    ],
+    "en": [
+     "All nurses should receive equal pay",
+     "Each employee should receive orders from only one immediate supervisor",
+     "All ward duties should rotate daily",
+     "Decisions should be taken only by patient committees"
+    ]
+   },
+   "sol": {
+    "hi": "हेनरी फेयोल के 'आदेश की एकता' सिद्धांत के अनुसार भ्रम और टकराव से बचने के लिए प्रत्येक अधीनस्थ को केवल एक ही अधिकारी से निर्देश मिलने चाहिए।",
+    "en": "Unity of command ensures that each subordinate reports to and receives instructions from only one direct supervisor, avoiding conflicting directives."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "e",
+   "a": 3,
+   "q": {
+    "hi": "समाजशास्त्र में वह सामाजिक समूह जिसमें सदस्यों के बीच घनिष्ठ, आमने-सामने के और भावनात्मक संबंध होते हैं (जैसे परिवार), क्या कहलाता है?",
+    "en": "In sociology, a small social group characterized by intimate, face-to-face, and enduring personal relationships (such as a family) is called a:"
+   },
+   "o": {
+    "hi": [
+     "द्वितीयक समूह",
+     "भीड़ समूह",
+     "औपचारिक समिति",
+     "प्राथमिक समूह"
+    ],
+    "en": [
+     "Secondary group",
+     "Crowd group",
+     "Formal committee",
+     "Primary group"
+    ]
+   },
+   "sol": {
+    "hi": "सी. एच. कूली के अनुसार परिवार, पड़ोस और घनिष्ठ मित्र मंडल प्राथमिक समूह हैं जहाँ प्रत्यक्ष, अनौपचारिक और स्थायी संबंध होते हैं।",
+    "en": "Coined by C. H. Cooley, primary groups (such as family and close friends) feature direct, informal, emotionally supportive, and lasting relationships."
+   }
+  },
+  {
+   "s": "nur",
+   "d": "m",
+   "a": 0,
+   "q": {
+    "hi": "वार्ड प्रबंधन में दवा स्टॉक समाप्त होने से बचाने के लिए 'FIFO' (प्रथम आवक, प्रथम निकासी) नियम का मुख्य उद्देश्य क्या है?",
+    "en": "In ward inventory and drug management, what is the primary purpose of following the 'FIFO' (First In, First Out) principle?"
+   },
+   "o": {
+    "hi": [
+     "पहले प्राप्त दवाओं का पहले उपयोग करके एक्सपायरी से होने वाली बर्बादी रोकना",
+     "केवल महँगी दवाओं को अलग रखना",
+     "आपातकालीन दवाओं को ताले में बंद रखना",
+     "नई दवाओं को सबसे आगे रखकर उपयोग करना"
+    ],
+    "en": [
+     "Using older stock first to prevent wastage from expiry",
+     "Segregating only expensive medications",
+     "Locking emergency drugs separately",
+     "Placing newly arrived stock in front for immediate use"
+    ]
+   },
+   "sol": {
+    "hi": "FIFO सिद्धांत के तहत पहले आने वाली आपूर्ति या दवाएँ आगे रखी और पहले उपयोग की जाती हैं, जिससे समय-समाप्ति (एक्सपायरी) और नुकसान रोका जा सके।",
+    "en": "FIFO ensures items received earlier are dispensed or used first, minimizing loss from expired drugs and supplies in the ward."
+   }
+  }
+ ]
+}
