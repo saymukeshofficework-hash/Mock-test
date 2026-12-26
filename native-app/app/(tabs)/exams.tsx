@@ -14,7 +14,7 @@ import { EXAMS } from "@/services/exams";
 type Folder = { key: string; emoji: string; name: string; color: string; ids: string[] };
 const FOLDERS: Folder[] = [
   { key: "ssc", emoji: "🎯", name: "SSC", color: "#F97316", ids: ["hub-sscgd", "hub-ssccgl", "hub-sscmts", "hub-sscchsl"] },
-  { key: "esb", emoji: "📋", name: "MP ESB / VYAPAM", color: "#8B5CF6", ids: ["hub-group4", "hub-nt", "hub-forest", "hub-abkari", "hub-pnst"] },
+  { key: "esb", emoji: "📋", name: "MP ESB / VYAPAM", color: "#8B5CF6", ids: ["hub-group4", "hub-nt", "hub-forest", "hub-abkari", "hub-pnst", "hub-g2aeo", "hub-g3civil", "hub-g5nurse"] },
   { key: "hc", emoji: "⚖️", name: "MP High Court", color: "#14B8A6", ids: ["hub-ag3"] },
   { key: "police", emoji: "👮", name: "MP Police", color: "#EF4444", ids: ["hub-pcgd", "hub-pcdr", "hub-mpsi", "hub-asi"] },
   { key: "rrb", emoji: "🚆", name: "RRB Railway", color: "#0EA5E9", ids: ["rrbntpc-g-full", "rrbntpc-g-ga", "rrbntpc-g-maths", "rrbntpc-g-reason", "rrbntpc-u-full", "rrbntpc-u-ga", "rrbntpc-u-maths", "rrbntpc-u-reason", "hub-rrbsm", "hub-rrbalp", "hub-rrbgd", "hub-rrbrpf", "hub-rrbpara"] },

@@ -98,6 +98,9 @@ export const SERIES: Series[] = [
   hub("forest", "forest-tests", { hi: "MP वनरक्षक, क्षेत्ररक्षक एवं जेल प्रहरी", en: "MP Forest Guard, Field Guard & Jail Prahari" }, "mp", [], 120, neg(1, 0.25)),
   hub("abkari", "abkari-tests", { hi: "MP आबकारी आरक्षक", en: "MP Abkari Arakshak (Excise Constable)" }, "mp", [], 120, M1),
   hub("pnst", "pnst-tests", { hi: "MP PNST (प्री नर्सिंग सिलेक्शन टेस्ट)", en: "MP PNST (Pre-Nursing Selection Test)" }, "mp", [], 120, neg(1, 0.25)),
+  hub("g2aeo", "g2aeo-tests", { hi: "MP कृषि विस्तार अधिकारी (समूह-2 उप समूह-1)", en: "MP Agriculture Extension Officer (Group-2 SG-1)" }, "mp", [], 180, M1, 25, 200),
+  hub("g3civil", "g3civil-tests", { hi: "MP उप यंत्री (सिविल) समूह-3", en: "MP Sub Engineer (Civil) Group-3" }, "mp", [], 180, M1, 25, 200),
+  hub("g5nurse", "g5nurse-tests", { hi: "MP स्टाफ नर्स (समूह-5)", en: "MP Staff Nurse (Group-5)" }, "mp", [], 120, M1),
   // Same 25 papers; the student picks Language II by picking the series, as with MP TET Primary above.
   { ...hub("tetv3", "tetv3-tests", { hi: "MP TET वर्ग-3 (प्राथमिक शिक्षक) — भाषा-2 अंग्रेज़ी", en: "MP TET Varg-3 (Primary Teacher) — Language II English" }, "teaching", ["mp-teacher-eligibility-test-2026"], 150, M1, 25, 150), id: "hub-tetv3-eng", dropSection: "san" },
   { ...hub("tetv3", "tetv3-tests", { hi: "MP TET वर्ग-3 (प्राथमिक शिक्षक) — भाषा-2 संस्कृत", en: "MP TET Varg-3 (Primary Teacher) — Language II Sanskrit" }, "teaching", ["mp-teacher-eligibility-test-2026"], 150, M1, 25, 150), id: "hub-tetv3-san", dropSection: "eng" },

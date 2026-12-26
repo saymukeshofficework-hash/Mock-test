@@ -40,7 +40,7 @@ export function normalizeMain(key: string, series: Series, n: number, sections: 
 
 type HubJson = {
   title?: Bi;
-  sections?: { key: string; label: Bi }[];
+  sections?: { key?: string; id?: string; label: Bi }[]; // a few files name the key "id"
   questions?: { s: string; a: number; q: Bi; o: BiList | string[]; sol?: Bi; p?: Bi; f?: string }[];
   marks?: { c: number; w: number };
   minutes?: number;
@@ -48,7 +48,7 @@ type HubJson = {
 
 /** exam-hub test JSON (public test 01 or a paid test served by notes-checkout). */
 export function normalizeHub(key: string, series: Series, n: number, d: HubJson): NTest {
-  const secs = (d.sections ?? []).filter((s) => s.key !== series.dropSection);
+  const secs = (d.sections ?? []).map((s) => ({ key: s.key ?? s.id, label: s.label })).filter((s) => s.key !== series.dropSection);
   const idx = new Map(secs.map((s, i) => [s.key, i]));
   const counters = secs.map(() => 0);
   const questions: NQuestion[] = [];
