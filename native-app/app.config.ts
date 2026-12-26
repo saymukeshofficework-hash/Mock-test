@@ -37,7 +37,7 @@ const config: ExpoConfig = {
     ["expo-splash-screen", { image: "./assets/splash-icon.png", imageWidth: 180, backgroundColor: "#19336F" }],
   ],
   experiments: { typedRoutes: false },
-  extra: { variant },
+  extra: { variant, versionCode }, // versionCode: read by the "new update" screen
 };
 
 export default config;

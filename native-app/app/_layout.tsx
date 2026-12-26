@@ -13,6 +13,7 @@ import { useAuth } from "@/store/auth";
 import { ThemeProvider, useColors, useIsDark } from "@/lib/theme";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { ReminderTap } from "@/components/ReminderTap";
+import { UpdateSheet } from "@/components/UpdateSheet";
 import { restoreLatestCa } from "@/services/caCache";
 
 SplashScreen.preventAutoHideAsync().catch(() => undefined);
@@ -108,6 +109,7 @@ function App() {
             </Stack.Protected>
           </Stack>
           {session ? <ReminderTap /> : null}
+          {session ? <UpdateSheet /> : null}
         </QueryClientProvider>
       </SafeAreaProvider>
     </ErrorBoundary>
