@@ -6,7 +6,7 @@ jest.mock("expo-constants", () => ({ __esModule: true, default: { expoConfig: { 
 let mockReply: () => Promise<unknown>;
 jest.mock("@/lib/net", () => ({ timedFetch: () => mockReply() }));
 
-const file = { versionCode: 16, version: "2.0.12", sections: [{ title: { en: "New" }, items: [{ en: "a" }] }] };
+const file = { versionCode: 16, version: "2.0.12", sections: [{ title: "New", items: ["a"] }] };
 
 test("only a newer version is offered", () => {
   expect(parseUpdate(file, 15)?.version).toBe("2.0.12");

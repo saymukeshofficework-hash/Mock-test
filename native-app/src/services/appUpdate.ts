@@ -1,14 +1,13 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import Constants from "expo-constants";
 import { EXAMHELP_URL } from "@/lib/config";
-import type { Bi } from "@/lib/i18n";
 import { timedFetch } from "@/lib/net";
 
 /**
  * "New update" screen. The website file examhelp/public/app-update.json says what the newest Play Store version is.
- * Change that file only after Google Play shows the new version; without the file nothing is shown.
+ * Change that file only after Google Play shows the new version; without the file nothing is shown. All text in it is English.
  */
-export type AppUpdate = { versionCode: number; version: string; intro?: Bi; sections: { title: Bi; items: Bi[] }[] };
+export type AppUpdate = { versionCode: number; version: string; intro?: string; sections: { title: string; items: string[] }[] };
 
 const DISMISSED = "tth-update-dismissed";
 const REMIND_MS = 24 * 60 * 60 * 1000; // closed with ✕: ask again after a day
@@ -19,7 +18,7 @@ export function parseUpdate(raw: unknown, installed: number): AppUpdate | null {
   const u = raw as AppUpdate | null;
   if (!u || typeof u !== "object" || typeof u.versionCode !== "number" || typeof u.version !== "string") return null;
   if (!installed || u.versionCode <= installed) return null;
-  const sections = (Array.isArray(u.sections) ? u.sections : []).filter((s) => s && s.title && Array.isArray(s.items));
+  const sections = (Array.isArray(u.sections) ? u.sections : []).filter((s) => s && typeof s.title === "string" && Array.isArray(s.items));
   return { ...u, sections };
 }
 
