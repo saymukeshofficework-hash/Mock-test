@@ -27,6 +27,7 @@ jobs:
   apk:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    env: { META_APP_ID: "1000000000000000", META_CLIENT_TOKEN: "compile-test-only" } # TEMP compile test
     strategy:
       fail-fast: false
       matrix:
