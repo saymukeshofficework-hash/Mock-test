@@ -79,7 +79,7 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - run: npm ci
       - name: Generate Android project (production variant)
-        env: { APP_VARIANT: production, ANDROID_VERSION_CODE: "${{ inputs.version_code }}", CI: "1" }
+        env: { APP_VARIANT: production, ANDROID_VERSION_CODE: "${{ inputs.version_code }}", CI: "1", META_APP_ID: "${{ vars.META_APP_ID }}", META_CLIENT_TOKEN: "${{ secrets.META_CLIENT_TOKEN }}" }
         run: |
           [ -n "$ANDROID_VERSION_CODE" ] || { echo "version_code input is required for the AAB"; exit 1; }
           npx expo prebuild --platform android --no-install
@@ -87,6 +87,8 @@ jobs:
         env:
           APP_VARIANT: production
           ANDROID_VERSION_CODE: "${{ inputs.version_code }}"
+          META_APP_ID: ${{ vars.META_APP_ID }}
+          META_CLIENT_TOKEN: ${{ secrets.META_CLIENT_TOKEN }}
           KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           STORE_PW: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           KEY_PW: ${{ secrets.ANDROID_KEY_PASSWORD }}

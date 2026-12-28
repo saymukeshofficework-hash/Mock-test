@@ -7,6 +7,22 @@ const isProd = variant === "production";
 // Play Console's latest uploaded versionCode must be checked before a production build.
 // The TWA manifest in this repo says 3, so the first native release must be 4 or higher.
 const versionCode = Number(process.env.ANDROID_VERSION_CODE ?? 16);
+// Meta (Facebook) SDK, so Meta ads can count installs. Built in only when both values are given
+// (GitHub repo variable META_APP_ID and secret META_CLIENT_TOKEN); otherwise the app is unchanged.
+const metaAppId = process.env.META_APP_ID;
+const metaClientToken = process.env.META_CLIENT_TOKEN;
+const meta: NonNullable<ExpoConfig["plugins"]> =
+  metaAppId && metaClientToken
+    ? [["react-native-fbsdk-next", {
+        appID: metaAppId,
+        clientToken: metaClientToken,
+        displayName: "TETTESTHUB",
+        scheme: `fb${metaAppId}`,
+        isAutoInitEnabled: true,
+        autoLogAppEventsEnabled: true, // install and app-open events, no custom events
+        advertiserIDCollectionEnabled: true,
+      }]]
+    : [];
 
 const config: ExpoConfig = {
   name: isProd ? "TETTESTHUB" : "TETTESTHUB Preview",
@@ -35,6 +51,7 @@ const config: ExpoConfig = {
     "./plugins/withLocaleFilter",
     "./plugins/withNoScreenshots",
     ["expo-splash-screen", { image: "./assets/splash-icon.png", imageWidth: 180, backgroundColor: "#19336F" }],
+    ...meta,
   ],
   experiments: { typedRoutes: false },
   extra: { variant, versionCode }, // versionCode: read by the "new update" screen
