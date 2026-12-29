@@ -303,7 +303,7 @@ export const MOCK_SERIES: Record<string, MockSeries> = {
     scorePrefix: "testhub_nt_mock_",
     listPath: "/mp-naib-tehsildar-mock-tests",
     meta: { hi: "200 प्रश्न · 240 मिनट", en: "200 Qs · 240 min" },
-    title: { hi: "MP नायब तहसीलदार सीमित परीक्षा — 25 फुल मॉक टेस्ट", en: "MP Naib Tehsildar Limited Exam — 25 Full Mock Tests" },
+    title: { hi: "MP नायब तहसीलदार विभागीय परीक्षा — 25 फुल मॉक टेस्ट", en: "MP Naib Tehsildar Departmental Exam — 25 Full Mock Tests" },
     sub: { hi: "MPESB नायब तहसीलदार (पटवारी/RI/लिपिक संवर्ग)", en: "MPESB Naib Tehsildar (Patwari/RI/clerical cadre)" },
     rows: {
       hi: [

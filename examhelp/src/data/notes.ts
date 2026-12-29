@@ -190,7 +190,7 @@ export const notes: NoteProduct[] = [
     slug: "mp-nayab-tahsildar-2026-notes",
     title: { hi: "नायब तहसीलदार विभागीय परीक्षा 2026 — नोट्स", en: "Nayab Tahsildar Departmental Test 2026 — Notes" },
     subject: { hi: "राजस्व एवं सामान्य अध्ययन", en: "Revenue & General Studies" },
-    shortDescription: { hi: "विभागीय सीमित प्रतियोगिता परीक्षा के लिए।", en: "For the departmental limited competitive exam." },
+    shortDescription: { hi: "विभागीय परीक्षा के लिए।", en: "For the departmental exam." },
     category: "revenue",
     examSlugs: ["mp-nayab-tahsildar-2026"],
     pages: null,

@@ -144,7 +144,7 @@ export const exams: Exam[] = [
     id: "mp-nayab-tahsildar-2026",
     slug: "mp-nayab-tahsildar-2026",
     name: {
-      hi: "नायब तहसीलदार विभागीय (सीमित प्रतियोगिता) भर्ती परीक्षा 2026",
+      hi: "नायब तहसीलदार विभागीय भर्ती परीक्षा 2026",
       en: "MP Nayab Tahsildar Departmental Recruitment Test 2026",
     },
     shortName: "Nayab Tahsildar 2026",
@@ -154,8 +154,8 @@ export const exams: Exam[] = [
     mode: { hi: "ऑनलाइन (CBT)", en: "Online (CBT)" },
     posts: 73,
     description: {
-      hi: "लिपिकवर्गीय सेवाओं तथा पटवारी/राजस्व निरीक्षक संवर्ग के कर्मचारियों के लिए सीमित प्रतियोगिता परीक्षा।",
-      en: "Limited competitive exam for clerical staff and Patwari/Revenue Inspector cadre employees.",
+      hi: "लिपिकवर्गीय सेवाओं तथा पटवारी/राजस्व निरीक्षक संवर्ग के कर्मचारियों के लिए विभागीय परीक्षा।",
+      en: "Departmental exam for clerical staff and Patwari/Revenue Inspector cadre employees.",
     },
     dates: {
       applicationStart: { date: "2026-09-17", status: "CONFIRMED" },
