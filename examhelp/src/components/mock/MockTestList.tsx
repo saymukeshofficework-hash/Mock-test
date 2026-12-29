@@ -32,7 +32,7 @@ const T = {
   freeLogin: { hi: "बस लॉगिन करें और कोई भी टेस्ट दें", en: "Just log in and take any test" },
   freeLoginBtn: { hi: "लॉगिन करें", en: "Log in" },
 };
-export function MockTestList({ series = "ag3", topCta, topCtaIn, noFreeBadge }: { series?: string; topCta?: ReactNode; topCtaIn?: ReactNode; noFreeBadge?: boolean }) {
+export function MockTestList({ series = "ag3", topCta, topCtaIn, noFreeBadge, bare }: { series?: string; topCta?: ReactNode; topCtaIn?: ReactNode; noFreeBadge?: boolean; bare?: boolean /* list only: the page has its own heading and pattern */ }) {
   const S = MOCK_SERIES[series];
   const TOKEN_KEY = `testhub_dl_${S.product}`;
   const [lang, setLang] = useState<Lang>("hi");
@@ -170,8 +170,12 @@ export function MockTestList({ series = "ag3", topCta, topCtaIn, noFreeBadge }: 
     <div className="container-page py-8 sm:py-12">
       <div className="flex min-w-0 items-start justify-between gap-3">
         <div className="min-w-0 flex-1">
-          <h1 className="text-2xl font-extrabold text-brand-900 sm:text-3xl">{S.title[lang]}</h1>
-          <p className="mt-2 max-w-2xl text-ink-600"><span data-sale>{S.sub[lang]}</span><span data-app-only>{priceSafe(S.sub[lang]).app}</span></p>
+          {bare ? null : (
+            <>
+              <h1 className="text-2xl font-extrabold text-brand-900 sm:text-3xl">{S.title[lang]}</h1>
+              <p className="mt-2 max-w-2xl text-ink-600"><span data-sale>{S.sub[lang]}</span><span data-app-only>{priceSafe(S.sub[lang]).app}</span></p>
+            </>
+          )}
         </div>
         <div className={`flex shrink-0 items-center gap-1 rounded-xl border border-ink-200 bg-surface p-1 ${headerToggle}`} role="group" aria-label="Language / भाषा">
           <button type="button" onClick={() => chooseLang("hi")} aria-pressed={lang === "hi"} className={`rounded-lg px-3 py-2 text-sm font-bold ${lang === "hi" ? "bg-brand-700 text-white" : "text-ink-700"}`}>हिन्दी</button>
@@ -182,6 +186,7 @@ export function MockTestList({ series = "ag3", topCta, topCtaIn, noFreeBadge }: 
       {topCta && !loggedIn ? <div className="mt-5">{topCta}</div> : null}
       {topCtaIn && loggedIn && !token && !S.unlockHref && !freeNow ? <div className="mt-5">{topCtaIn}</div> : null}
 
+      {bare ? null : (
       <section className="exam-pattern-panel mt-6" aria-labelledby="pat-h">
         <div className="exam-pattern-intro">
           <h2 className="exam-pattern-exam-name">{S.title[lang]}</h2>
@@ -211,6 +216,7 @@ export function MockTestList({ series = "ag3", topCta, topCtaIn, noFreeBadge }: 
         <p className="exam-pattern-total">{S.totalLine[lang]}</p>
         <p className="exam-pattern-negative">{S.neg[lang]}</p>
       </section>
+      )}
 
       {prelaunch ? (
         <section className="mt-6 rounded-2xl border-2 border-brand-700 bg-brand-50 p-5 text-center" aria-live="polite">
