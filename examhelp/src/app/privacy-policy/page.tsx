@@ -22,7 +22,15 @@ function Hindi() {
         <li>सूचनाएँ (push): अगर आप अनुमति देते हैं, तो डिवाइस का push सब्सक्रिप्शन टोकन, ताकि रोज़ के करेंट अफेयर्स और ज़रूरी अपडेट भेजे जा सकें। आप फ़ोन की सेटिंग में इसे कभी भी बंद कर सकते हैं।</li>
         <li>ऐप रेटिंग: ऐप में दी गई स्टार रेटिंग और आपका लिखा नाम (वैकल्पिक)।</li>
         <li>संपर्क फ़ॉर्म/WhatsApp पर आप जो जानकारी भेजते हैं, और भाषा की पसंद (कुकी)।</li>
-        <li>आप किस साइट या लिंक से आए (जैसे Google या WhatsApp) और कौन-सा पेज खोला, आपके नाम के बिना। यह आपके ब्राउज़र में याद रखा जाता है और ऑर्डर के साथ सेव होता है।</li>
+      </ul>
+      <h2>विज़िट और ऑर्डर कहाँ से आए</h2>
+      <p>tettesthub.in और shiksha.buzz पर हम नोट करते हैं कि आप कहाँ से आए (जैसे Google, Instagram, WhatsApp, विज्ञापन, कोई दूसरी साइट या सीधे), ताकि पता चले कि विद्यार्थी किस रास्ते से आते हैं।</p>
+      <ul>
+        <li>हर विज़िट पर: स्रोत, लिंक का कैंपेन टैग, खोला गया पेज, साइट, समय, और यह ब्राउज़र हमारे लिए नया है या नहीं। इस रिकॉर्ड में नाम, फ़ोन नंबर, ईमेल या खाते की जानकारी नहीं होती।</li>
+        <li>आपके ब्राउज़र में: आप पहली बार कहाँ से आए, उसका कैंपेन टैग, पहला पेज और समय, तथा पिछली विज़िट का समय याद रखा जाता है। पहला स्रोत 90 दिन बाद बदला जा सकता है। shiksha.buzz से tettesthub.in के लिंक पर यह स्रोत साथ जाता है।</li>
+        <li>भुगतान शुरू करने पर: वही पहला स्रोत, टैग, पेज और समय आपके ऑर्डर नंबर के साथ सेव होते हैं। इसलिए यह आपके ऑर्डर और उसमें दिए गए संपर्क विवरण से जुड़ता है, भुगतान पूरा न हो तब भी।</li>
+        <li>यह जानकारी Supabase में रखी जाती है और बेची नहीं जाती। TETTESTHUB Android ऐप के अंदर की विज़िट नहीं गिनी जातीं।</li>
+        <li>किसी ब्राउज़र में इसे बंद करने के लिए, हर साइट पर एक बार किसी पेज के पते के अंत में <code>?notrack=1</code> जोड़कर खोलें। ब्राउज़र का डेटा साफ़ करने पर याद रखी गई जानकारी और यह बंद करने की सेटिंग, दोनों हट जाती हैं।</li>
       </ul>
       <h2>उपयोग</h2>
       <p>लॉगिन, खरीदी गई सामग्री तक पहुँच, टेस्ट परिणाम दिखाने, सूचनाएँ भेजने, सहायता देने और सेवा सुधारने के लिए। हम कोई विज्ञापन नहीं दिखाते और आपकी जानकारी बेचते या विज्ञापन के लिए साझा नहीं करते।</p>
@@ -50,7 +58,15 @@ function English() {
         <li>Notifications (push): if you allow them, your device&apos;s push subscription token, used to send daily current affairs and important updates. You can turn this off in your phone settings at any time.</li>
         <li>App rating: the star rating you give in the app and the name you type (optional).</li>
         <li>What you send through the contact form or WhatsApp, and your language choice (cookie).</li>
-        <li>Which site or link brought you here (for example Google or WhatsApp) and the page you opened, without your name. This is remembered in your browser and saved with an order.</li>
+      </ul>
+      <h2>Where visits and orders come from</h2>
+      <p>On tettesthub.in and shiksha.buzz we note where you came from (for example Google, Instagram, WhatsApp, an ad, another site or a direct visit), so we know how students find us.</p>
+      <ul>
+        <li>Each visit: the source, the campaign tag in the link, the page you opened, the site, the time, and whether this browser is new to us. This record has no name, phone number, email or account details.</li>
+        <li>In your browser: we remember where you first came from, its campaign tag, the first page and time, and the time of your last visit. The first source can be replaced after 90 days. Links from shiksha.buzz to tettesthub.in carry it across.</li>
+        <li>When you start a payment: that first source, tag, page and time are saved with your order number. So they are linked to your order and the contact details given for it, even if the payment is not completed.</li>
+        <li>This is stored with Supabase and is not sold. Visits inside the TETTESTHUB Android app are not counted.</li>
+        <li>To switch it off in a browser, open any page with <code>?notrack=1</code> at the end of its address, once on each site. Clearing your browser data removes what was remembered, and this off setting too.</li>
       </ul>
       <h2>How we use it</h2>
       <p>To log you in, give access to purchased content, show test results, send notifications, provide support and improve the service. We show no ads and do not sell your information or share it for advertising.</p>
