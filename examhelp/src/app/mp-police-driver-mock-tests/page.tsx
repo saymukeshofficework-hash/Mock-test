@@ -2,9 +2,9 @@ import { ExamLanding } from "@/components/landing/ExamLanding";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "MP Police Constable Driver Mock Test 2026 — 25 Full Tests (Hindi)",
+  title: "MP Police Driver Mock Test 2026 हिंदी में | परीक्षा 4 जनवरी",
   description:
-    "MP पुलिस आरक्षक (चालक) 2026 के 25 फुल मॉक टेस्ट — MPESB पैटर्न: 100 प्रश्न, 120 मिनट, 3 खंड, ऋणात्मक अंकन नहीं। 25 full mock tests for MP Police Driver 2026 on the MPESB pattern.",
+    "MP Police Driver की तैयारी: 25 full mock test, हिंदी में, व्याख्या के साथ। परीक्षा 4 जनवरी 2027 से। Test 1 से शुरू करें।",
   path: "/mp-police-driver-mock-tests",
 });
 

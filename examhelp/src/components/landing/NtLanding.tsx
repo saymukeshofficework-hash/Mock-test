@@ -24,6 +24,7 @@ const PAPERS: [string, [string, number][]][] = [
 
 const FAQS = [
   { q: "परीक्षा कब है? (When is the exam?)", a: "10 जनवरी 2027 (MPESB सूचना दिनांक 11.11.2026)। अंतिम तिथि esb.mp.gov.in पर देख लें। The exam is on 10 January 2027; check esb.mp.gov.in for the final date." },
+  { q: "नायब तहसीलदार परीक्षा का admit card कहाँ से डाउनलोड करें? (Admit card)", a: "MPESB की आधिकारिक वेबसाइट esb.mp.gov.in से। जारी होने की तारीख और निर्देश वहीं देखें। Download it from the official MPESB website esb.mp.gov.in." },
   { q: "पैसे कैसे दें? (How to pay?)", a: `UPI, card या net banking से, Razorpay पर। एक बार ₹${S.price}। One payment of ₹${S.price} by UPI, card or net banking.`, sale: true },
   { q: "फ़ोन बदल गया तो? (New phone?)", a: "Payment ID से दूसरे फ़ोन या computer पर टेस्ट खोल सकते हैं। Use your Payment ID to open the tests on another device.", sale: true },
 ];

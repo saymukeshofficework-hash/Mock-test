@@ -3,9 +3,9 @@ import { ExamLanding } from "@/components/landing/ExamLanding";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "MPPSC Prelims CSAT Mock Test 2027 — 25 Full Tests (Paper 2, Hindi/English)",
+  title: "MPPSC CSAT Mock Test 2027 in Hindi | Paper 2",
   description:
-    "MPPSC राज्य सेवा प्रारंभिक परीक्षा प्रश्नपत्र-2 (सामान्य अभिरुचि परीक्षण, CSAT) के 25 मॉक टेस्ट — हर टेस्ट 100 प्रश्न: बोधगम्यता, तर्कशक्ति, निर्णय क्षमता, संख्यात्मकता, आँकड़ों का निर्वचन, हिंदी बोधगम्यता, हल सहित। 25 CSAT mock tests for MPPSC Prelims Paper 2.",
+    "MPPSC CSAT की तैयारी: 25 full mock test, हिंदी-English में, व्याख्या के साथ। परीक्षा 7 फ़रवरी 2027। Test 1 से शुरू करें।",
   path: "/mppsc-csat-mock-tests",
 });
 

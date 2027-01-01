@@ -2,7 +2,7 @@ import { ExamLanding } from "@/components/landing/ExamLanding";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "UPTET 2026 Mock Test — 25 Full Tests (Paper 1 + Paper 2)",
+  title: "UPTET Mock Test 2026 in Hindi — Free Test 1 (Paper 1 + 2)",
   description:
     "UPTET 2026 के 25 मॉक टेस्ट (पेपर 1 कक्षा 1–5 और पेपर 2 कक्षा 6–8): बाल विकास, हिंदी, अंग्रेज़ी, गणित, EVS/विज्ञान/सामाजिक अध्ययन, व्याख्या सहित। 25 UPTET practice tests with explanations. 150 questions, 150 minutes.",
   path: "/uptet-mock-tests",

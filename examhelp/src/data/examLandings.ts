@@ -23,6 +23,7 @@ export type ExamLandingCfg = GdCfg & {
   sourceHi: string; // official source, as printed on the page
   sourceUrl: string;
   label: string; // short name for the sticky bar
+  extraFaqs?: { q: string; a: string }[]; // questions people search for; official facts only
   premium?: boolean; // gradient hero + premium card style (ExamHero)
   packCount?: number; // tests opened by one payment, if more than this series
 };
@@ -67,14 +68,24 @@ const MPPSC = {
   theme: "red" as const,
   examHi: "MPPSC राज्य सेवा प्रारंभिक परीक्षा 2027",
   examEn: "MPPSC State Service Prelims 2027",
-  examAt: "2027-01-24T00:00:00+05:30",
-  dateHi: "24 जनवरी (प्रस्तावित)",
-  dateLongHi: "24 जनवरी 2027 (प्रस्तावित)",
-  dateLongEn: "24 January 2027 (proposed)",
+  examAt: "2027-02-07T00:00:00+05:30",
+  dateHi: "7 फ़रवरी (प्रस्तावित)",
+  dateLongHi: "7 फ़रवरी 2027 (प्रस्तावित)",
+  dateLongEn: "7 February 2027 (proposed)",
   proposed: true,
-  sourceHi: "MPPSC प्रस्तावित परीक्षा कार्यक्रम 2027, दिनांक 20.11.2026 (mppsc.mp.gov.in)",
-  sourceUrl: "https://mppsc.mp.gov.in/uploads/files/Exam_Calendar_2027_Dated_20_11_2026.pdf",
+  sourceHi: "MPPSC राज्य सेवा परीक्षा 2027 विज्ञापन, दिनांक 24.12.2026 (mppsc.mp.gov.in)",
+  sourceUrl: "https://mppsc.mp.gov.in/",
   label: "MPPSC",
+  extraFaqs: [
+    {
+      q: "MPPSC प्रारंभिक परीक्षा का admit card कहाँ से डाउनलोड करें? (Admit card)",
+      a: "आयोग की आधिकारिक वेबसाइट mppsc.mp.gov.in से। जारी होने की तारीख और निर्देश वहीं देखें। Download it from the official website mppsc.mp.gov.in.",
+    },
+    {
+      q: "MPPSC Prelims का syllabus हिंदी में क्या है? (Syllabus)",
+      a: "प्रश्नपत्र-1 सामान्य अध्ययन (10 इकाइयाँ) और प्रश्नपत्र-2 सामान्य अभिरुचि (CSAT)। पूरा पाठ्यक्रम mppsc.mp.gov.in पर देखें। Paper 1 is General Studies (10 units) and Paper 2 is the General Aptitude Test (CSAT); see mppsc.mp.gov.in for the full syllabus.",
+    },
+  ],
 };
 
 export const EXAM_LANDINGS: Record<string, ExamLandingCfg> = {
@@ -96,6 +107,20 @@ export const EXAM_LANDINGS: Record<string, ExamLandingCfg> = {
     sourceHi: "MPESB आरक्षक (चालक) नियम पुस्तिका 2026, दिनांक 07.10.2026 (esb.mp.gov.in)",
     sourceUrl: "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_Driver_2026_rulebook_07102026.pdf",
     label: "MP Driver",
+    extraFaqs: [
+      {
+        q: "MP Police Driver का admit card और result कहाँ मिलेगा? (Admit card and result)",
+        a: "MPESB की आधिकारिक वेबसाइट esb.mp.gov.in पर। जारी होने की तारीख और निर्देश वहीं देखें। Both are published on the official MPESB website esb.mp.gov.in.",
+      },
+      {
+        q: "MP Police Driver mock test हिंदी में कहाँ दें? (Mock test in Hindi)",
+        a: "इसी पेज पर 25 फुल मॉक टेस्ट हैं, प्रश्न हिंदी में और व्याख्या के साथ। Test 1 रजिस्टर करके मुफ़्त दें। 25 full mock tests in Hindi with explanations; Test 1 is free after registration.",
+      },
+      {
+        q: "MP Police Driver का syllabus क्या है? (Syllabus)",
+        a: "परीक्षा में 3 खंड हैं और इन टेस्ट में मोटर वाहन अधिनियम, सड़क संकेत, सुरक्षित ड्राइविंग और वाहन यांत्रिकी भी शामिल हैं। पूरा पाठ्यक्रम esb.mp.gov.in की नियम पुस्तिका में देखें। The paper has 3 sections; these tests also cover the Motor Vehicles Act, road signs, safe driving and vehicle mechanics. See the MPESB rule book for the full syllabus.",
+      },
+    ],
   },
   nt: {
     series: "nt",
@@ -127,5 +152,11 @@ export const EXAM_LANDINGS: Record<string, ExamLandingCfg> = {
     sourceHi: "UPESSC विज्ञापन 10/2026 पर आधारित समाचार रिपोर्ट; पुष्टि upessc.up.gov.in पर करें",
     sourceUrl: "https://upessc.up.gov.in/",
     label: "UPTET",
+    extraFaqs: [
+      {
+        q: "UPTET का syllabus और विषय क्या हैं? (Syllabus)",
+        a: "इन मॉक टेस्ट में: पेपर 1 (कक्षा 1 से 5) बाल विकास, हिंदी, अंग्रेज़ी, गणित और पर्यावरण अध्ययन; पेपर 2 (कक्षा 6 से 8) गणित-विज्ञान या सामाजिक अध्ययन। पूरा आधिकारिक पाठ्यक्रम upessc.up.gov.in पर देखें। Paper 1 covers child development, Hindi, English, maths and EVS; Paper 2 covers maths-science or social studies. See upessc.up.gov.in for the official syllabus.",
+      },
+    ],
   },
 };

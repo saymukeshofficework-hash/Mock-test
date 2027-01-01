@@ -33,6 +33,7 @@ export function ExamLanding({ id, tabs }: { id: string; tabs?: ReactNode }) {
       q: "परीक्षा से पहले कितने मॉक टेस्ट देने चाहिए? (How many tests before the exam?)",
       a: "रोज़ कम से कम 1 फुल टेस्ट पूरे समय में देकर गलत प्रश्नों की व्याख्या पढ़ें। Take at least one full timed test a day and review every wrong answer.",
     },
+    ...(c.extraFaqs ?? []),
   ];
 
   const inside = [

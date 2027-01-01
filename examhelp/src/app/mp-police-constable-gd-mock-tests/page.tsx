@@ -6,9 +6,9 @@ import { JsonLd } from "@/components/ui/Primitives";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "MP Police Constable GD Mock Test 2026 — 50 Full Tests (Hindi & English)",
+  title: "MP Police Constable Mock Test 2026 in Hindi — Free Test 1",
   description:
-    "MP पुलिस आरक्षक (जी.डी.) 2026 के 50 फुल मॉक टेस्ट — MPESB पैटर्न: 100 प्रश्न, 120 मिनट, 3 खंड, ऋणात्मक अंकन नहीं। 50 full mock tests on the MPESB pattern in Hindi and English.",
+    "MP Police Constable GD की तैयारी: 50 full mock test, हिंदी-English में, व्याख्या के साथ। mp gk, general knowledge, reasoning के सवाल। Test 1 से शुरू करें।",
   path: "/mp-police-constable-gd-mock-tests",
 });
 
@@ -16,7 +16,7 @@ export const metadata = pageMeta({
 const FAQS = [
   {
     q: "MP पुलिस आरक्षक (जी.डी.) परीक्षा 2026 कब है? (When is the exam?)",
-    a: "MPESB की सूचना दिनांक 23.11.2026 के अनुसार परीक्षा 09 दिसंबर 2026 से शुरू होगी। Per the MPESB notice dated 23 Nov 2026, the exam starts on 9 December 2026.",
+    a: "MPESB की सूचना दिनांक 23.11.2026 के अनुसार परीक्षा 09 दिसंबर 2026 से शुरू होना तय है। Per the MPESB notice dated 23 Nov 2026, the exam is scheduled from 9 December 2026.",
   },
   {
     q: "लिखित परीक्षा का पैटर्न क्या है? (What is the exam pattern?)",
@@ -34,9 +34,23 @@ const FAQS = [
     q: "परीक्षा से पहले कितने मॉक टेस्ट देने चाहिए? (How many mock tests before the exam?)",
     a: "परीक्षा से पहले रोज़ कम से कम 1 फुल टेस्ट 120 मिनट में देकर गलत प्रश्नों की व्याख्या पढ़ें। Take at least one full timed test a day and review every wrong answer.",
   },
+  {
+    q: "MP पुलिस कांस्टेबल का admit card कहाँ से डाउनलोड करें? (Admit card)",
+    a: "MPESB की आधिकारिक वेबसाइट esb.mp.gov.in से। जारी होने की तारीख और निर्देश वहीं देखें। Download it from the official MPESB website esb.mp.gov.in.",
+  },
+  {
+    q: "MP Police Constable mock test हिंदी में कहाँ दें? (Mock test in Hindi)",
+    a: "इसी पेज पर 50 फुल मॉक टेस्ट हैं, हिंदी और English में, व्याख्या के साथ। 50 full mock tests here in Hindi and English with explanations.",
+  },
+  {
+    q: "MP Police Constable का syllabus क्या है? (Syllabus)",
+    a: "MPESB नियम पुस्तिका 2026 के अनुसार: सामान्य ज्ञान एवं तार्किक ज्ञान 40 अंक, बौद्धिक क्षमता एवं मानसिक अभिरुचि 30, विज्ञान एवं सरल अंक गणित 30; कक्षा 8 के स्तर के प्रश्न। General and logical knowledge 40, intellectual ability and aptitude 30, science and simple arithmetic 30, at Class 8 level.",
+  },
 ];
 
 const LINKS = [
+  { href: "/mp-police-constable-syllabus/", label: "MP Police Constable syllabus in Hindi" },
+  { href: "/mp-police-constable-previous-year-paper/", label: "MP Police Constable पुराने प्रश्नपत्र" },
   { href: "/exams/mp-police-constable-2026/", label: "MP Police Constable Vacancy 2026 — पद, तिथियाँ, नियम पुस्तिका" },
   { href: "/exam-calendar/", label: "MP परीक्षा कैलेंडर 2026 (Exam Calendar)" },
   { href: "/admit-card/", label: "प्रवेश पत्र अपडेट (Admit Card)" },
@@ -51,7 +65,7 @@ const TopCta = (
   <section aria-labelledby="gd-top-h" className="card border-2 border-brand-600 p-5 sm:p-6">
     <GdDaysChip />
     <h2 id="gd-top-h" className="mt-3 text-lg font-bold text-brand-900 sm:text-xl">
-      9 दिसंबर की परीक्षा से पहले टेस्ट 1 अभी दें (Take Test 1 now)
+      परीक्षा की तैयारी के लिए टेस्ट 1 अभी दें (Take Test 1 now)
     </h2>
     <ol className="mt-3 grid grid-cols-3 gap-2 text-center text-xs text-brand-800">
       {["रजिस्टर (Register)", "Test 1 दें (Take Test 1)", "रिज़ल्ट देखें (See result)"].map((x, i) => (

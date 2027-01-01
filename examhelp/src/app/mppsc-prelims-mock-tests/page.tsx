@@ -3,9 +3,9 @@ import { ExamLanding } from "@/components/landing/ExamLanding";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "MPPSC Prelims Mock Test 2027 — 25 Full Tests (Hindi/English)",
+  title: "MPPSC Prelims Mock Test 2027 — Free Test 1 | परीक्षा 7 फ़रवरी",
   description:
-    "MPPSC राज्य सेवा प्रारंभिक परीक्षा (सामान्य अध्ययन) के 25 मॉक टेस्ट — हर टेस्ट 100 प्रश्न, 10 इकाइयाँ, म.प्र. इतिहास, भूगोल, जनजातियाँ, हिंदी/English व्याख्या सहित। 25 mock tests for MPPSC State Service Prelims General Studies.",
+    "MPPSC Prelims की तैयारी: 25 full mock test, हिंदी-English में, व्याख्या के साथ। mp gk, history, geography के सवाल। परीक्षा 7 फ़रवरी 2027। Test 1 से शुरू करें।",
   path: "/mppsc-prelims-mock-tests",
 });
 

@@ -1,8 +1,9 @@
+import { SeriesFaq } from "@/components/landing/SeriesFaq";
 import { MockTestList } from "@/components/mock/MockTestList";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Navodaya (JNVST) Class 6 Mock Test 2027 — 15 Full Tests (Hindi/English)",
+  title: "Navodaya Class 6 Mock Test 2027 in Hindi — Free Test 1",
   description:
     "नवोदय विद्यालय (JNVST) कक्षा 6 के 15 फुल मॉक टेस्ट — प्रवेश परीक्षा पैटर्न: मानसिक योग्यता 40, अंकगणित 20, भाषा 20 · 80 प्रश्न, 100 अंक, 2 घंटे। टेस्ट 1 फ्री, बाकी 14 टेस्ट ₹99। 15 full JNVST Class 6 mock tests in Hindi/English.",
   path: "/navodaya-class-6-mock-tests",
@@ -29,6 +30,7 @@ export default function Page() {
         </div>
       </div>
       <MockTestList series="jnv6" />
+      <SeriesFaq id="jnv6" name="Navodaya Class 6" official="navodaya.gov.in" />
     </>
   );
 }
