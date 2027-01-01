@@ -107,20 +107,6 @@ export const EXAM_LANDINGS: Record<string, ExamLandingCfg> = {
     sourceHi: "MPESB आरक्षक (चालक) नियम पुस्तिका 2026, दिनांक 07.10.2026 (esb.mp.gov.in)",
     sourceUrl: "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_Driver_2026_rulebook_07102026.pdf",
     label: "MP Driver",
-    extraFaqs: [
-      {
-        q: "MP Police Driver का admit card और result कहाँ मिलेगा? (Admit card and result)",
-        a: "MPESB की आधिकारिक वेबसाइट esb.mp.gov.in पर। जारी होने की तारीख और निर्देश वहीं देखें। Both are published on the official MPESB website esb.mp.gov.in.",
-      },
-      {
-        q: "MP Police Driver mock test हिंदी में कहाँ दें? (Mock test in Hindi)",
-        a: "इसी पेज पर 25 फुल मॉक टेस्ट हैं, प्रश्न हिंदी में और व्याख्या के साथ। Test 1 रजिस्टर करके मुफ़्त दें। 25 full mock tests in Hindi with explanations; Test 1 is free after registration.",
-      },
-      {
-        q: "MP Police Driver का syllabus क्या है? (Syllabus)",
-        a: "परीक्षा में 3 खंड हैं और इन टेस्ट में मोटर वाहन अधिनियम, सड़क संकेत, सुरक्षित ड्राइविंग और वाहन यांत्रिकी भी शामिल हैं। पूरा पाठ्यक्रम esb.mp.gov.in की नियम पुस्तिका में देखें। The paper has 3 sections; these tests also cover the Motor Vehicles Act, road signs, safe driving and vehicle mechanics. See the MPESB rule book for the full syllabus.",
-      },
-    ],
   },
   nt: {
     series: "nt",
