@@ -15,6 +15,43 @@
     var host = loc.hostname.replace(/^www\./, "");
     if (host !== "tettesthub.in" && host !== "shiksha.buzz") return;
 
+    // links that people send on from our WhatsApp, Telegram and Share buttons carry their own tag
+    // (this runs for every browser, counted or not: the tag is for the person who receives the link)
+    var tagged = function (link, source) {
+      var u = new URL(link);
+      ["tsrc", "tvia", "src", "utm_medium"].forEach(function (k) { u.searchParams.delete(k); });
+      u.searchParams.set("utm_source", source);
+      u.searchParams.set("utm_campaign", "share");
+      return u.toString();
+    };
+    document.addEventListener("click", function (ev) {
+      try {
+        var a = ev.target && ev.target.closest && ev.target.closest("a[href]");
+        var m = a && /^https:\/\/(wa\.me\/\?|api\.whatsapp\.com\/send\?text|t\.me\/share)/.exec(a.href);
+        if (!m) return;
+        var source = m[1].indexOf("t.me") === 0 ? "telegram" : "whatsapp";
+        var cut = a.href.indexOf("?");
+        var query = a.href.slice(cut + 1).split("&").map(function (pair) {
+          var key = pair.split("=")[0];
+          if (key !== "text" && key !== "url") return pair;
+          var value = decodeURIComponent(pair.slice(key.length + 1));
+          return key + "=" + encodeURIComponent(value.replace(/https?:\/\/(www\.)?(tettesthub\.in|shiksha\.buzz)[^\s]*/g, function (l) { return tagged(l, source); }));
+        }).join("&");
+        a.href = a.href.slice(0, cut + 1) + query;
+      } catch (e) { /* leave the link as it is */ }
+    }, true);
+    try {
+      if (navigator.share) {
+        var share = navigator.share.bind(navigator);
+        navigator.share = function (data) {
+          try {
+            if (data && data.url && /^https?:\/\/(www\.)?(tettesthub\.in|shiksha\.buzz)/.test(data.url)) data = Object.assign({}, data, { url: tagged(data.url, "share") });
+          } catch (e) { /* share it as it is */ }
+          return share(data);
+        };
+      }
+    } catch (e) { /* older browser */ }
+
     var API = "https://znulepzdihzhjmuvyroi.supabase.co/rest/v1/";
     // public anon key (same as examhelp/src/lib/checkout.ts); these two tables are insert-only
     var KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpudWxlcHpkaWh6aGptdXZ5cm9pIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTExMjE5MjIsImV4cCI6MjEwNjY5NzkyMn0.XoqC6vNDJkEAxgtXLVPCpTxocv3lAa-ZBeg69OdbhdU";
@@ -37,9 +74,9 @@
 
     var clean = function (v) { return String(v || "").toLowerCase().replace(/[^a-z0-9._\/-]+/g, "-").slice(0, 40); };
     var label = function (s) {
-      if (/^(ig$|insta)/.test(s)) return "instagram";
-      if (/^(fb$|facebook)/.test(s)) return "facebook";
-      if (/^(wa$|whatsapp)/.test(s)) return "whatsapp";
+      if (/^(ig([_-]|$)|insta)/.test(s)) return "instagram";
+      if (/^(fb([_-]|$)|facebook)/.test(s)) return "facebook";
+      if (/^(wa([_-]|$)|whatsapp)/.test(s)) return "whatsapp";
       return s;
     };
 

@@ -376,7 +376,7 @@ jobs:
               -X POST "https://znulepzdihzhjmuvyroi.supabase.co/functions/v1/ca-push" \
               -H "Content-Type: application/json" \
               -H "x-push-key: $PUSH_KEY" \
-              --data '{"action":"announce","title_hi":"नया टेस्ट पेपर उपलब्ध 📚","body_hi":"TETTESTHUB पर नया टेस्ट पेपर जोड़ा गया है। अभी देखें।","title_en":"New test paper available 📚","body_en":"A new test paper has been added to TETTESTHUB. Open it now.","url":"/examhelp/courses/"}' \
+              --data '{"action":"announce","title_hi":"नया टेस्ट पेपर उपलब्ध 📚","body_hi":"TETTESTHUB पर नया टेस्ट पेपर जोड़ा गया है। अभी देखें।","title_en":"New test paper available 📚","body_en":"A new test paper has been added to TETTESTHUB. Open it now.","url":"/examhelp/courses/?utm_source=notification"}' \
               || echo "Push announcement could not be sent; check Supabase function and secrets."
           else
             echo "No new mock-test files in this push; no announcement needed."
