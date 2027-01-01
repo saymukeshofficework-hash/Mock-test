@@ -32,8 +32,16 @@ function Hindi() {
         <li>यह जानकारी Supabase में रखी जाती है और बेची नहीं जाती। TETTESTHUB Android ऐप के अंदर की विज़िट नहीं गिनी जातीं।</li>
         <li>किसी ब्राउज़र में इसे बंद करने के लिए, हर साइट पर एक बार किसी पेज के पते के अंत में <code>?notrack=1</code> जोड़कर खोलें। ब्राउज़र का डेटा साफ़ करने पर याद रखी गई जानकारी और यह बंद करने की सेटिंग, दोनों हट जाती हैं।</li>
       </ul>
+      <h2>Meta Pixel (Facebook/Instagram विज्ञापन)</h2>
+      <p>tettesthub.in वेबसाइट Meta (Facebook और Instagram की कंपनी) का Meta Pixel इस्तेमाल करती है, ताकि हमारे विज्ञापनों का असर नापा जा सके और वे सही लोगों को दिखें। आपके ब्राउज़र से Meta को सीधे यह जानकारी जाती है:</p>
+      <ul>
+        <li>आपने कौन-सा पेज खोला (पेज का पूरा पता, उसमें लगे टैग सहित), आपका IP पता, ब्राउज़र और डिवाइस की जानकारी, और Meta की कुकी पहचान।</li>
+        <li>कुछ काम, जैसे रजिस्टर का बटन दबाना, भुगतान की विंडो खोलना और भुगतान पूरा होना, साथ में प्रोडक्ट का नाम, राशि और भुगतान ID। Pixel पेज पर दबाए गए बटन अपने आप भी नोट कर सकता है।</li>
+        <li>इन घटनाओं के साथ हम आपका नाम, ईमेल या फ़ोन नंबर नहीं भेजते। फिर भी Meta इस जानकारी को आपके Facebook या Instagram खाते से जोड़ सकता है और अपनी डेटा नीति के अनुसार इस्तेमाल करता है।</li>
+        <li>TETTESTHUB Android ऐप के अंदर यह Pixel नहीं चलता, और shiksha.buzz पर भी नहीं। <code>?notrack=1</code> से यह बंद नहीं होता। इसे रोकने के लिए ब्राउज़र का tracking blocker या अपने Facebook खाते की विज्ञापन सेटिंग इस्तेमाल करें।</li>
+      </ul>
       <h2>उपयोग</h2>
-      <p>लॉगिन, खरीदी गई सामग्री तक पहुँच, टेस्ट परिणाम दिखाने, सूचनाएँ भेजने, सहायता देने और सेवा सुधारने के लिए। हम कोई विज्ञापन नहीं दिखाते और आपकी जानकारी बेचते या विज्ञापन के लिए साझा नहीं करते।</p>
+      <p>लॉगिन, खरीदी गई सामग्री तक पहुँच, टेस्ट परिणाम दिखाने, सूचनाएँ भेजने, सहायता देने और सेवा सुधारने के लिए। हम अपनी साइट पर कोई विज्ञापन नहीं दिखाते और आपकी जानकारी बेचते नहीं हैं। हमारी वेबसाइट विज्ञापन के लिए विज़िट और खरीद की कुछ जानकारी Meta को भेजती है, जैसा ऊपर Meta Pixel में बताया गया है।</p>
       <h2>सेवा प्रदाता</h2>
       <p>Supabase (खाता और डेटाबेस), Razorpay (भुगतान, केवल वेबसाइट पर) और GitHub Pages (होस्टिंग) हमारी ओर से डेटा प्रोसेस करते हैं। सारा डेटा HTTPS से एन्क्रिप्ट होकर भेजा जाता है।</p>
       <h2>डेटा रखना और हटाना</h2>
@@ -68,8 +76,16 @@ function English() {
         <li>This is stored with Supabase and is not sold. Visits inside the TETTESTHUB Android app are not counted.</li>
         <li>To switch it off in a browser, open any page with <code>?notrack=1</code> at the end of its address, once on each site. Clearing your browser data removes what was remembered, and this off setting too.</li>
       </ul>
+      <h2>Meta Pixel (Facebook and Instagram advertising)</h2>
+      <p>The tettesthub.in website uses Meta Pixel, a tool from Meta (the company behind Facebook and Instagram), to measure our ads and to show them to suitable people. Your browser sends Meta directly:</p>
+      <ul>
+        <li>The pages you open (the full page address, including any tags in it), your IP address, browser and device details, and Meta&apos;s cookie identifiers.</li>
+        <li>Actions such as pressing a register button, opening the payment window and completing a payment, with the product name, amount and payment ID. The pixel may also note button presses on a page by itself.</li>
+        <li>We do not send your name, email or phone number with these events. Meta may still connect the information to your Facebook or Instagram account, and uses it under its own data policy.</li>
+        <li>The pixel does not run inside the TETTESTHUB Android app or on shiksha.buzz. <code>?notrack=1</code> does not switch it off. To limit it, use your browser&apos;s tracking blocker or the ad settings in your Facebook account.</li>
+      </ul>
       <h2>How we use it</h2>
-      <p>To log you in, give access to purchased content, show test results, send notifications, provide support and improve the service. We show no ads and do not sell your information or share it for advertising.</p>
+      <p>To log you in, give access to purchased content, show test results, send notifications, provide support and improve the service. We show no ads on our site and do not sell your information. Our website does send Meta some visit and purchase information for advertising, as described above under Meta Pixel.</p>
       <h2>Service providers</h2>
       <p>Supabase (accounts and database), Razorpay (payments, website only) and GitHub Pages (hosting) process data on our behalf. All data is encrypted in transit over HTTPS.</p>
       <h2>Data retention and deletion</h2>
