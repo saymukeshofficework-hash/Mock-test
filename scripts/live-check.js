@@ -47,7 +47,7 @@ const IGNORE = /google-analytics|googletagmanager|doubleclick|razorpay|clarity\.
   console.log(`OK: ${PAGES.length} pages healthy, ${SALE_PAGES.length} sales pages show Unlock + Register`);
 })();
 
-const SALE_PAGES = ['/examhelp/mp-police-constable-gd-mock-tests/', '/examhelp/tet-mock-tests/',
+const SALE_PAGES = ['/examhelp/mp-police-constable-gd-mock-tests/', 
   '/examhelp/ctet-paper-1-mock-tests/', '/examhelp/mp-naib-tehsildar-mock-tests/'];
 const UNLOCK_RE = /(अनलॉक|unlock)[^]*₹\s*\d+/i, REGISTER_RE = /रजिस्टर|register|लॉगिन|login|sign ?up/i;
 

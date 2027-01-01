@@ -116,7 +116,7 @@ footer.site-footer{background:transparent!important;border:0!important;color:#9a
           </div>
         </div>
         <div class="course-grid">
-          <a class="course-card" data-own="tet" href="/examhelp/tet-mock-tests/"><span class="course-icon">TET</span><strong>TET Full Mock Tests</strong><small>Teacher Eligibility Test full mock tests</small><span class="course-btn">Open Course →</span></a>
+          <a class="course-card" data-own="tet" href="/tet/"><span class="course-icon">TET</span><strong>TET Subject Tests</strong><small>Primary and Secondary subject-wise tests</small><span class="course-btn">Open Course →</span></a>
           <a class="course-card" data-own="ag3-tests ag3-hi ag3-en" href="/examhelp/mp-high-court-assistant-grade-3-notes/"><span class="course-icon">HC</span><strong>MP High Court Assistant Grade-3</strong><small>Notes + preparation + mock tests</small><span class="course-btn">Open Course →</span></a>
           <a class="course-card" data-own="ca-30" href="/examhelp/current-affairs/"><span class="course-icon">CA</span><strong>Daily Current Affairs</strong><small>Daily exam-focused current affairs</small><span class="course-btn">Open Course →</span></a>
           <a class="course-card" data-own="pcgd-tests" href="/examhelp/mp-police-constable-gd-mock-tests/"><span class="course-icon">PC</span><strong>MP Police Constable GD</strong><small>Mock tests and preparation</small><span class="course-btn">Open Course →</span></a>
@@ -158,7 +158,7 @@ footer.site-footer{background:transparent!important;border:0!important;color:#9a
   function renderTests(purchasedTests) {
     lastPurchasedTests = purchasedTests || [];
     const grid = document.getElementById('myTestsGrid');
-    if (!grid) return; // TET test list now lives at /examhelp/tet-mock-tests/
+    if (!grid) return; // TET test list now lives at /tet/
     grid.innerHTML = '';
     TEST_CATALOG.forEach(item => {
       const isFree = FREE_TESTS && FREE_TESTS.includes(item.id);

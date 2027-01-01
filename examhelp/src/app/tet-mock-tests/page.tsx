@@ -1,13 +1,19 @@
-import { MockTestList } from "@/components/mock/MockTestList";
-import { pageMeta } from "@/lib/seo";
+import type { Metadata } from "next";
 
-export const metadata = pageMeta({
-  title: "MP TET 2026 Mock Test — 25 Full Tests (Hindi & English)",
-  description:
-    "MP TET 2026 के 25 फुल मॉक टेस्ट — 150 प्रश्न, 150 मिनट, 5 खंड, ऋणात्मक अंकन नहीं। टेस्ट 1 फ्री, बाकी ₹99। 25 full TET mock tests in Hindi and English.",
-  path: "/tet-mock-tests",
-});
+// The 25 full TET tests are no longer listed. Old links land on the subject-wise page.
+export const metadata: Metadata = {
+  title: "MP TET विषयवार टेस्ट | Subject-wise Tests",
+  robots: { index: false, follow: true },
+  alternates: { canonical: "https://tettesthub.in/tet/" },
+};
 
 export default function Page() {
-  return <MockTestList series="tet" />;
+  return (
+    <div style={{ padding: "32px 16px", textAlign: "center" }}>
+      <meta httpEquiv="refresh" content="0; url=/tet/" />
+      <p>
+        <a href="/tet/?level=primary">प्राथमिक / Primary</a> · <a href="/tet/?level=secondary">माध्यमिक / Secondary</a>
+      </p>
+    </div>
+  );
 }

@@ -338,10 +338,10 @@ const COURSES = (lang: Lang): Course[] => {
     {
       f: ["tests"], tone: "ink", art: "test",
       kick: hi ? "TET • शिक्षक पात्रता परीक्षा" : "TET • Teacher Eligibility Test", big: hi ? "TET मॉक टेस्ट सीरीज़" : "TET Mock Test Series",
-      sub: hi ? ["25 फुल टेस्ट", "टेस्ट 1 फ्री"] : ["25 full tests", "Test 1 free"],
+      sub: hi ? ["प्राथमिक और माध्यमिक", "टेस्ट 1 फ्री"] : ["Primary and Secondary", "Test 1 free"],
       tags: hi ? ["TET", "टेस्ट सीरीज़"] : ["TET", "Test series"], meta: [hi ? "हर टेस्ट" : "Each test", hi ? "150 प्रश्न · 150 मिनट" : "150 Qs · 150 min"],
-      title: hi ? "TET मॉक टेस्ट सीरीज़ — 25 फुल-लेंथ टेस्ट (हिंदी/English)" : "TET Mock Test Series — 25 full-length tests (Hindi/English)",
-      desc: hi ? "✅ टेस्ट 1 बिल्कुल फ्री ✅ बाकी 24 टेस्ट एक बंडल में ✅ असली परीक्षा जैसा इंटरफ़ेस" : "✅ Test 1 free ✅ Other 24 in one bundle ✅ Real exam interface",
+      title: hi ? "TET विषयवार टेस्ट सीरीज़ — प्राथमिक और माध्यमिक" : "TET subject-wise test series — Primary and Secondary",
+      desc: hi ? "✅ विषय के अनुसार टेस्ट ✅ टेस्ट 1 फ्री ✅ असली परीक्षा जैसा इंटरफ़ेस" : "✅ Tests by subject ✅ Test 1 free ✅ Real exam interface",
       price: 99, href: "/tests.html", abs: true,
     },
     {

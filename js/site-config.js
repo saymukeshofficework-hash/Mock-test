@@ -92,10 +92,10 @@ const TET_LEVELS = {
   primary: {
     hi: "प्राथमिक स्तर", en: "Primary Level",
     subjects: [
-      // Hindi = the original 20 full TET papers (test01..test20, pages tet-mock-test-N.html).
-      { key: "hindi", hi: "हिंदी", en: "Hindi", ready: true, legacy: 20 },
-      { key: "english", hi: "अंग्रेज़ी", en: "English", ready: true },
-      { key: "sanskrit", hi: "संस्कृत", en: "Sanskrit", ready: true },
+      // Each set is a full paper with Hindi as Language-I plus the named Language-II.
+      // The old full papers (test01..test20) are kept but no longer listed.
+      { key: "english", hi: "अंग्रेज़ी", en: "English", set: "हिंदी + अंग्रेज़ी", setEn: "Hindi + English", ready: true },
+      { key: "sanskrit", hi: "संस्कृत", en: "Sanskrit", set: "हिंदी + संस्कृत", setEn: "Hindi + Sanskrit", ready: true },
     ],
   },
   secondary: {

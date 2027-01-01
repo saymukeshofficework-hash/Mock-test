@@ -215,10 +215,10 @@ export const exams: Exam[] = [
     },
     testSeries: {
       href: "/tests.html",
-      title: { hi: "TET मॉक टेस्ट सीरीज़ — 25 फुल-लेंथ टेस्ट", en: "TET Mock Test Series — 25 full-length tests" },
+      title: { hi: "TET विषयवार टेस्ट सीरीज़ — प्राथमिक और माध्यमिक", en: "TET subject-wise test series — Primary and Secondary" },
       sub: {
-        hi: "हर टेस्ट में 150 प्रश्न · 150 मिनट · हिंदी/English · टेस्ट 1 फ्री, बाकी 24 टेस्ट ₹99 में",
-        en: "150 questions · 150 minutes each · Hindi/English · Test 1 free, other 24 for ₹99",
+        hi: "हर टेस्ट में 150 प्रश्न · 150 मिनट · हर विषय में टेस्ट 1 फ्री",
+        en: "150 questions · 150 minutes each · Test 1 free in every subject",
       },
       cta: { hi: "टेस्ट सीरीज़ देखें", en: "See test series" },
     },

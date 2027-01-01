@@ -88,7 +88,7 @@ h1{font-size:clamp(28px,6vw,40px);line-height:1.2;margin:34px 0 12px;color:#0d3b
 </main>
 <div class="foot">TETTESTHUB · <a href="/contact.html">संपर्क / Contact</a></div>
 <script src="../assets/vendor/supabase/supabase.js"></script>
-<script src="../js/site-config.js?v=12"></script>
+<script src="../js/site-config.js?v=13"></script>
 <script src="../js/auth.js?v=4"></script>
 <script>
 (function(){
@@ -104,7 +104,7 @@ h1{font-size:clamp(28px,6vw,40px);line-height:1.2;margin:34px 0 12px;color:#0d3b
   if (!sub) {
     $('ttl').textContent = 'TET ' + lv.hi + ' / ' + lv.en;
     grid.innerHTML = lv.subjects.map(s =>
-      `<div class="card t"><h3>${esc(s.hi)}</h3><p class="m">${esc(s.en)} · ${TET_TESTS_PER_SUBJECT} टेस्ट / tests</p>` +
+      `<div class="card t"><h3>${esc(s.hi)}</h3><p class="m">${esc(s.set ? `${s.set} · ${TET_TESTS_PER_SUBJECT} टेस्ट / ${s.setEn} · ${TET_TESTS_PER_SUBJECT} tests` : `${s.en} · ${TET_TESTS_PER_SUBJECT} टेस्ट / tests`)}</p>` +
       `<a class="btn btn-p w" href="?level=${lvKey}&subject=${s.key}">विषय खोलें / Open</a></div>`).join('');
     return;
   }
@@ -115,6 +115,12 @@ h1{font-size:clamp(28px,6vw,40px);line-height:1.2;margin:34px 0 12px;color:#0d3b
   const pattern = document.createElement('section');
   pattern.className = 'card pat exam-pattern-panel';
   pattern.innerHTML = '<div class="exam-pattern-head"><span class="exam-pattern-name">TET मॉक टेस्ट — ' + esc(sub.hi) + '</span><span class="exam-pattern-summary">विषयवार टेस्ट सीरीज़ / Subject-wise Test Series</span><span class="exam-pattern-note">कुल 25 अभ्यास टेस्ट · टेस्ट 1 निःशुल्क</span></div><h2 class="exam-pattern-title">परीक्षा पैटर्न / Exam Pattern</h2><table class="exam-pattern-table"><tbody><tr><td>विषय / Subject</td><td>टेस्ट / Tests</td><td>भाषा / Language</td></tr><tr><td>' + esc(sub.hi) + ' / ' + esc(sub.en) + '</td><td>25</td><td>हिंदी / English</td></tr></tbody></table><p class="exam-pattern-total">कुल <strong>25 टेस्ट</strong> · टेस्ट 1 फ्री · टेस्ट 2–25 सीरीज़ के अंतर्गत</p>';
+  if (sub.set) {
+    const rows = [['बाल विकास एवं शिक्षाशास्त्र / CDP', 'हिंदी'], ['भाषा-1 / Language-I', 'हिंदी'], ['भाषा-2 / Language-II', sub.hi], ['गणित / Mathematics', 'हिंदी'], ['पर्यावरण अध्ययन / EVS', 'हिंदी']];
+    pattern.querySelector('tbody').innerHTML = '<tr><td>विषय / Section</td><td>प्रश्न / Qs</td><td>भाषा / Language</td></tr>' +
+      rows.map(r => `<tr><td>${r[0]}</td><td>30</td><td>${esc(r[1])}</td></tr>`).join('');
+    pattern.querySelector('.exam-pattern-total').textContent = `${sub.set} · हर टेस्ट में 150 प्रश्न · टेस्ट 1 फ्री / ${sub.setEn} · 150 questions in every test · Test 1 free`;
+  }
   grid.insertAdjacentElement('beforebegin', pattern);
   let html = '';
   for (let n = 1; n <= TET_TESTS_PER_SUBJECT; n++) {

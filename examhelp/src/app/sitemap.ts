@@ -37,7 +37,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/rrb-group-d-mock-tests", priority: 0.8, freq: "weekly" },
     { path: "/rpf-constable-mock-tests", priority: 0.8, freq: "weekly" },
     { path: "/ssc-cgl-mock-tests", priority: 0.8, freq: "weekly" },
-    { path: "/tet-mock-tests", priority: 0.8, freq: "weekly" },
     { path: "/mp-grameen-bank-mock-tests", priority: 0.8, freq: "weekly" },
     { path: "/mp-police-driver-mock-tests", priority: 0.8, freq: "weekly" },
     { path: "/navodaya-class-6-mock-tests", priority: 0.8, freq: "weekly" },
