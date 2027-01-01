@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata = pageMeta({ title: "Privacy Policy", description: "How TETTESTHUB collects, uses and protects your information.", path: "/privacy-policy" });
 
-const UPDATED = "20 Nov 2026";
+const UPDATED = "1 Jan 2027";
 const DELETE_URL = "https://tettesthub.in/examhelp/delete-account/";
 
 // Both languages are always shown (Play reviewers read English). Keep in sync with the Play Data safety form.
@@ -22,6 +22,7 @@ function Hindi() {
         <li>सूचनाएँ (push): अगर आप अनुमति देते हैं, तो डिवाइस का push सब्सक्रिप्शन टोकन, ताकि रोज़ के करेंट अफेयर्स और ज़रूरी अपडेट भेजे जा सकें। आप फ़ोन की सेटिंग में इसे कभी भी बंद कर सकते हैं।</li>
         <li>ऐप रेटिंग: ऐप में दी गई स्टार रेटिंग और आपका लिखा नाम (वैकल्पिक)।</li>
         <li>संपर्क फ़ॉर्म/WhatsApp पर आप जो जानकारी भेजते हैं, और भाषा की पसंद (कुकी)।</li>
+        <li>आप किस साइट या लिंक से आए (जैसे Google या WhatsApp) और कौन-सा पेज खोला, आपके नाम के बिना। यह आपके ब्राउज़र में याद रखा जाता है और ऑर्डर के साथ सेव होता है।</li>
       </ul>
       <h2>उपयोग</h2>
       <p>लॉगिन, खरीदी गई सामग्री तक पहुँच, टेस्ट परिणाम दिखाने, सूचनाएँ भेजने, सहायता देने और सेवा सुधारने के लिए। हम कोई विज्ञापन नहीं दिखाते और आपकी जानकारी बेचते या विज्ञापन के लिए साझा नहीं करते।</p>
@@ -49,6 +50,7 @@ function English() {
         <li>Notifications (push): if you allow them, your device&apos;s push subscription token, used to send daily current affairs and important updates. You can turn this off in your phone settings at any time.</li>
         <li>App rating: the star rating you give in the app and the name you type (optional).</li>
         <li>What you send through the contact form or WhatsApp, and your language choice (cookie).</li>
+        <li>Which site or link brought you here (for example Google or WhatsApp) and the page you opened, without your name. This is remembered in your browser and saved with an order.</li>
       </ul>
       <h2>How we use it</h2>
       <p>To log you in, give access to purchased content, show test results, send notifications, provide support and improve the service. We show no ads and do not sell your information or share it for advertising.</p>

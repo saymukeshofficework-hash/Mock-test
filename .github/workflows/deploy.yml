@@ -316,6 +316,10 @@ jobs:
           # old cached header links: /examhelp/login.html → /login.html
           cp home/index.html _site/examhelp/login.html
 
+      # Visitor and buyer source tracking on every TETTESTHUB page (js/tth-source.js)
+      - name: Add source tag to pages
+        run: python3 scripts/add-source-tag.py _site
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
