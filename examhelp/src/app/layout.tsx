@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { AllSeriesLinks } from "@/components/landing/AllSeriesLinks";
 import Script from "next/script";
 import "@fontsource-variable/inter";
 import "@fontsource/noto-sans-devanagari/devanagari-400.css";
@@ -50,6 +51,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <Header lang={lang} />
         <main id="main" className="min-h-[60vh]">
           {children}
+          <AllSeriesLinks />
         </main>
         <BottomNav lang={lang} />
         <WhatsAppHelp />

@@ -5,8 +5,8 @@ import { getLang } from "@/i18n/server";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "MP Exam Test Series 2026 \u2014 MPESB, MPPSC, Police, TET Mock Tests",
-  description: "Online test series for Madhya Pradesh exams \u2014 MPPSC, MPESB, MP TET, Police, Group 1\u20134, Teacher, Nursing and Technical. Launching soon.",
+  title: "Mock Test Series 2027 \u2014 MP Police, MPPSC, ESB, TET, SSC, Railway",
+  description: "MPPSC, MP ESB, MP पुलिस, MP TET, CTET, UGC NET, SSC, रेलवे और नवोदय की ऑनलाइन मॉक टेस्ट सीरीज़ एक जगह। Online mock test series for MP and national exams.",
   path: "/test-series",
 });
 

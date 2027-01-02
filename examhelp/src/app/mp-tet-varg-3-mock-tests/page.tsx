@@ -1,4 +1,4 @@
-import { SeriesFaq } from "@/components/landing/SeriesFaq";
+import { SeriesGuide } from "@/components/landing/SeriesGuide";
 import { MockTestList } from "@/components/mock/MockTestList";
 import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
@@ -11,7 +11,7 @@ export default function Page() {
   return (
     <>
       <MockTestList series="tetv3" />
-      <SeriesFaq id="tetv3" name="MP TET Varg 3" official="esb.mp.gov.in" />
+      <SeriesGuide id="tetv3" name="MP TET वर्ग-3" official="esb.mp.gov.in" links={[{ href: "/tet-mock-tests", label: "MP TET मॉक टेस्ट" }, { href: "/mp-tet-varg-2-mock-tests", label: "MP TET वर्ग-2 मॉक टेस्ट" }]} />
     </>
   );
 }
