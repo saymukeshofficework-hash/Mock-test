@@ -291,7 +291,7 @@ export const MOCK_SERIES: Record<string, MockSeries> = {
       en: "Test 1 is free. Unlock the other 24 tests once for ₹99 — they open instantly on this device.",
     },
     unlockBtn: { hi: "सभी टेस्ट अनलॉक करें", en: "Unlock all tests" },
-    links: [{ href: "/mahila-supervisor-ebook/", label: { hi: "5000 वन-लाइनर PDF भी देखें →", en: "See the 5000 one-liner PDF too →" }, tone: "brand" }],
+    links: [{ href: "/mahila-supervisor-ebook/", label: { hi: "महिला सुपरवाइज़र नोट्स PDF (5000 वन-लाइनर) देखें →", en: "See Mahila Supervisor notes PDF →" }, tone: "brand" }],
   },
   nt: {
     id: "nt",

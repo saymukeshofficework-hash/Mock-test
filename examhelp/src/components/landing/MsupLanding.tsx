@@ -90,7 +90,7 @@ export function MsupLanding() {
         <section aria-labelledby="ms-end-h">
           <h2 id="ms-end-h" className="text-lg font-bold text-brand-900">पहले Test 1 देकर देखें</h2>
           <a href={TEST1} className="btn-primary mt-3 w-full">फ्री Test 1 शुरू करें (Start free Test 1)</a>
-          <a href="/mahila-supervisor-ebook/" className="mt-3 block text-sm font-medium text-brand-600 underline underline-offset-2">5000 वन-लाइनर PDF भी देखें →</a>
+          <a href="/mahila-supervisor-ebook/" className="mt-3 block text-sm font-medium text-brand-600 underline underline-offset-2">महिला सुपरवाइज़र नोट्स PDF (5000 वन-लाइनर) देखें →</a>
           <p className="mt-2 text-sm text-ink-500">ये हमारे बनाए अभ्यास पेपर हैं, सरकारी या पिछले वर्षों के प्रश्नपत्र नहीं। These are our own practice papers, not official or previous-year papers.</p>
         </section>
       </div>
